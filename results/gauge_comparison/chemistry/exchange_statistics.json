@@ -1,0 +1,229 @@
+{
+  "ground_sector": "Spin-independent scalar Hamiltonian; spatially symmetric nodeless ground infimum via positivity and permutation averaging. This equals distinguishable and boson absolute lowest energy.",
+  "spin_half": "Two fermions of each distinct species can each occupy a spin singlet; the spatially symmetric sector is allowed. This does not imply equality for polarized (space-antisymmetric) sectors.",
+  "B_and_C": "Separate particle species in both models; identical charge magnitudes in I do not impose exchange between B and C.",
+  "polarized_sectors": "Not determined from the ground-sector calculation.",
+  "variational_control": {
+    "exact_symmetry_reason": "If the lowest bound spatial eigenfunction is unique and nodeless, its permutation under identical species leaves it invariant. The exact bosonic and distinguishable lowest energies therefore coincide. Spin-1/2 identical pairs may use a singlet spin state to realize the same spatially symmetric sector when spin forces are absent; this does not apply to spin-polarized spatial antisymmetry.",
+    "distinguishable_rank_I_control": {
+      "species_indices": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "composition": "ABCABC",
+      "masses": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "A1-B2": -3.0,
+        "A1-C3": -3.0,
+        "A1-A4": 6.0,
+        "A1-B5": -3.0,
+        "A1-C6": -3.0,
+        "B2-C3": 1.5,
+        "B2-A4": -3.0,
+        "B2-B5": 1.5,
+        "B2-C6": 1.5,
+        "C3-A4": -3.0,
+        "C3-B5": 1.5,
+        "C3-C6": 1.5,
+        "A4-B5": -3.0,
+        "A4-C6": -3.0,
+        "B5-C6": 1.5
+      },
+      "seed": 329,
+      "permutation_order": 1,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -5.63956724057728,
+          "kinetic": 5.686864203134533,
+          "virial_relative": 0.008386629778424517,
+          "dilation_scale": 0.9958415604041342,
+          "dilated_energy_upper": -5.639665581358211,
+          "rms_pair_distance": {
+            "A1-B2": 1.328669456216181,
+            "A1-C3": 178.4724749643851,
+            "A1-A4": 178.46669451058224,
+            "A1-B5": 1.2970520451359382,
+            "A1-C6": 178.46257220113804,
+            "B2-C3": 178.49611865647904,
+            "B2-A4": 178.49074181134787,
+            "B2-B5": 1.7038855580570167,
+            "B2-C6": 178.48685585854838,
+            "C3-A4": 1.3116037805062284,
+            "C3-B5": 178.44990443520476,
+            "C3-C6": 1.6740852965376296,
+            "A4-B5": 178.44420470624914,
+            "A4-C6": 1.2455216787258265,
+            "B5-C6": 178.44001958698783
+          },
+          "rms_species_pair_distance": {
+            "AA": 178.46669451058224,
+            "AB": 126.19897663228363,
+            "AC": 126.19883678672387,
+            "BB": 1.7038855580570167,
+            "BC": 178.4682262146657,
+            "CC": 1.6740852965376296
+          },
+          "overlap_rank": 24,
+          "normalized_smallest_kept_eigenvalue": 0.009556233665888363,
+          "matrix_symmetry_error": 8.363665315869184e-11
+        },
+        {
+          "basis_size": 48,
+          "energy_upper": -5.831795311963838,
+          "kinetic": 5.83052852982207,
+          "virial_relative": -0.0002172199252552071,
+          "dilation_scale": 1.0001086335600016,
+          "dilated_energy_upper": -5.831795380771366,
+          "rms_pair_distance": {
+            "A1-B2": 1.3354670469999224,
+            "A1-C3": 181.03297052560455,
+            "A1-A4": 181.08361886972264,
+            "A1-B5": 1.3212651393264374,
+            "A1-C6": 181.12859771248188,
+            "B2-C3": 181.06402183685833,
+            "B2-A4": 181.11462913529041,
+            "B2-B5": 1.744507650111473,
+            "B2-C6": 181.15980994315615,
+            "C3-A4": 1.2883489637895498,
+            "C3-B5": 181.02964014449813,
+            "C3-C6": 1.6599747301617906,
+            "A4-B5": 181.08025764852394,
+            "A4-C6": 1.2761156585663347,
+            "B5-C6": 181.12534381122953
+          },
+          "rms_species_pair_distance": {
+            "AA": 181.08361886972264,
+            "AB": 128.05867581959413,
+            "AC": 128.04666497105757,
+            "BB": 1.744507650111473,
+            "BC": 181.09471107956284,
+            "CC": 1.6599747301617906
+          },
+          "overlap_rank": 48,
+          "normalized_smallest_kept_eigenvalue": 0.002126472917547713,
+          "matrix_symmetry_error": 3.836619910657646e-10
+        },
+        {
+          "basis_size": 72,
+          "energy_upper": -5.986296774529699,
+          "kinetic": 6.016504433351612,
+          "virial_relative": 0.005046134523506923,
+          "dilation_scale": 0.9974896005515711,
+          "dilated_energy_upper": -5.986334691174722,
+          "rms_pair_distance": {
+            "A1-B2": 1.3713698903369658,
+            "A1-C3": 178.28449772540628,
+            "A1-A4": 178.32990716289262,
+            "A1-B5": 1.3258815349128812,
+            "A1-C6": 178.37843775756224,
+            "B2-C3": 178.28329424846387,
+            "B2-A4": 178.328573550104,
+            "B2-B5": 1.7798059341075383,
+            "B2-C6": 178.37733640718378,
+            "C3-A4": 1.2801360346140997,
+            "C3-B5": 178.28810823225834,
+            "C3-C6": 1.7057697582898597,
+            "A4-B5": 178.33357206589807,
+            "A4-C6": 1.3103306990012336,
+            "B5-C6": 178.38237622444805
+          },
+          "rms_species_pair_distance": {
+            "AA": 178.32990716289262,
+            "AB": 126.10271774174662,
+            "AC": 126.10272092706482,
+            "BB": 1.7798059341075383,
+            "BC": 178.33278500904143,
+            "CC": 1.7057697582898597
+          },
+          "overlap_rank": 72,
+          "normalized_smallest_kept_eigenvalue": 0.0015139640260758039,
+          "matrix_symmetry_error": 1.2958238926330523e-09
+        },
+        {
+          "basis_size": 96,
+          "energy_upper": -6.1474482159731645,
+          "kinetic": 6.235964657953279,
+          "virial_relative": 0.014398891844280727,
+          "dilation_scale": 0.9929027466610781,
+          "dilated_energy_upper": -6.147762327779859,
+          "rms_pair_distance": {
+            "A1-B2": 1.3330958195010587,
+            "A1-C3": 170.66604503989822,
+            "A1-A4": 170.6861464172498,
+            "A1-B5": 1.2863941638404879,
+            "A1-C6": 170.7239236435942,
+            "B2-C3": 170.65229524015035,
+            "B2-A4": 170.6724475312733,
+            "B2-B5": 1.7208635562225116,
+            "B2-C6": 170.7102326185679,
+            "C3-A4": 1.3003694196475055,
+            "C3-B5": 170.6787385266256,
+            "C3-C6": 1.7720584942052637,
+            "A4-B5": 170.69887844526144,
+            "A4-C6": 1.3754582026186255,
+            "B5-C6": 170.736675881888
+          },
+          "rms_species_pair_distance": {
+            "AA": 170.6861464172498,
+            "AB": 120.6965444857413,
+            "AC": 120.70329311965668,
+            "BB": 1.7208635562225116,
+            "BC": 170.6944885370161,
+            "CC": 1.7720584942052637
+          },
+          "overlap_rank": 96,
+          "normalized_smallest_kept_eigenvalue": 0.0010264230266644498,
+          "matrix_symmetry_error": 1.2958238926330523e-09
+        }
+      ],
+      "trial_batch": 32,
+      "final_energy_upper": -6.1474482159731645,
+      "best_dilated_upper": -6.147762327779859,
+      "candidate_rejection_rounds": 0,
+      "selected_proposals": {
+        "partition_ABB_ACC:optimized": 1,
+        "balanced_trimers:forced": 1,
+        "compact:forced": 1,
+        "partition_ABB_ACC:forced": 1,
+        "full_spd": 92
+      },
+      "initial_topologies": [
+        {
+          "label": "partition_ABB_ACC",
+          "optimized_gaussian_upper": -5.276249355260902
+        },
+        {
+          "label": "balanced_trimers",
+          "optimized_gaussian_upper": -5.276237477583779
+        },
+        {
+          "label": "compact",
+          "optimized_gaussian_upper": -5.27614885428432
+        },
+        {
+          "label": "partition_AAC_BBC",
+          "optimized_gaussian_upper": -5.276148686171869
+        },
+        {
+          "label": "partition_AAB_BCC",
+          "optimized_gaussian_upper": -5.275772750684566
+        }
+      ],
+      "quadratic_forms": "real SPD precision matrices in star coordinates; projected onto symmetric species exchanges",
+      "stability_certified": false
+    },
+    "interpretation": "Basis-limited diagnostic, not an exchange energy shift."
+  }
+}
