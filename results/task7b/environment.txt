@@ -1,0 +1,7 @@
+Python 3.12.16
+Platform Linux x86_64
+NumPy 2.3.5
+SciPy 1.17.0
+Matplotlib 3.10.8
+Run: MPLCONFIGDIR=/tmp/thaumion-mpl OPENBLAS_NUM_THREADS=1 python experiments/task7b_phase_separation.py
+Tests: python -m unittest discover -s tests -p test_task7b_acceptance.py -v
