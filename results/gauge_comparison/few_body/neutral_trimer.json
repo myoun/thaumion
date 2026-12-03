@@ -1,0 +1,1752 @@
+{
+  "units": "hbar=c=1; length 1/(m0*alpha0), energy m0*alpha0^2; species masses in m0",
+  "normalization": "deepest pair-potential coefficient = -3 in each comparison",
+  "mass_benchmark": {
+    "energy_upper": -0.24999999986760935,
+    "exact": -0.25
+  },
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 329,
+      "charge_rank": 1,
+      "masses": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -0.9,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.1217508197632817,
+      "single_gaussian_stability_certified": false,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -2.375861996656181,
+          "virial_relative": 0.07397615291752328,
+          "rms_pair_distance": {
+            "AB": 1.1308272928197356,
+            "AC": 4.780114600607186,
+            "BC": 4.741705790214929
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -2.47908935764439,
+          "virial_relative": -0.0010103153669641372,
+          "rms_pair_distance": {
+            "AB": 1.1631089763827227,
+            "AC": 4.889352387861317,
+            "BC": 4.93946010853706
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -2.5063086015208884,
+          "virial_relative": -0.0035119353665472733,
+          "rms_pair_distance": {
+            "AB": 1.1816965092344693,
+            "AC": 4.865914715331952,
+            "BC": 4.924065922744759
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -2.5127948896059595,
+          "virial_relative": -0.005687780513694202,
+          "rms_pair_distance": {
+            "AB": 1.1845253213108773,
+            "AC": 4.811155170709302,
+            "BC": 4.869845333238783
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -2.5170035597355884,
+          "virial_relative": -0.0023219045148372584,
+          "rms_pair_distance": {
+            "AB": 1.181650681221558,
+            "AC": 4.792231712954621,
+            "BC": 4.850342388996112
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.2670035597355884
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 329,
+      "charge_rank": 1,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.6381375823210527,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -3.1652227098317685,
+          "virial_relative": 0.07752004793173353,
+          "rms_pair_distance": {
+            "AB": 1.2529026187297079,
+            "AC": 1.3759457607995824,
+            "BC": 1.7417594165404042
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.2732640085711333,
+          "virial_relative": 0.02075473024599231,
+          "rms_pair_distance": {
+            "AB": 1.3569032790799933,
+            "AC": 1.3541741099230773,
+            "BC": 1.7723856659907078
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.2995652361332937,
+          "virial_relative": 0.002303312052915972,
+          "rms_pair_distance": {
+            "AB": 1.3738439832603155,
+            "AC": 1.3952105186142585,
+            "BC": 1.816569242938198
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.3057029589925353,
+          "virial_relative": -0.0020569438293513618,
+          "rms_pair_distance": {
+            "AB": 1.3915129800435426,
+            "AC": 1.3936984600235294,
+            "BC": 1.8303454072102077
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.3063328450941256,
+          "virial_relative": -0.002224816099722811,
+          "rms_pair_distance": {
+            "AB": 1.391970495155774,
+            "AC": 1.393085832528625,
+            "BC": 1.8304004780228575
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 1.0563328450941256
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 1171,
+      "charge_rank": 1,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.6381375823210527,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -2.941033466063443,
+          "virial_relative": 0.01193242456011921,
+          "rms_pair_distance": {
+            "AB": 1.3314353839013395,
+            "AC": 1.3861160704726907,
+            "BC": 1.7539794616003372
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.253962745335512,
+          "virial_relative": 0.023886596485181186,
+          "rms_pair_distance": {
+            "AB": 1.3156864122765302,
+            "AC": 1.4112051178042073,
+            "BC": 1.7656625036267686
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.3028770269312258,
+          "virial_relative": 0.000790658515129247,
+          "rms_pair_distance": {
+            "AB": 1.3726393329333197,
+            "AC": 1.394956188991221,
+            "BC": 1.8144912855264819
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.3052271058894576,
+          "virial_relative": -0.0023713530704429628,
+          "rms_pair_distance": {
+            "AB": 1.3885332515898732,
+            "AC": 1.394569956576557,
+            "BC": 1.8286173605957587
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.306276852350022,
+          "virial_relative": -0.002092545402542727,
+          "rms_pair_distance": {
+            "AB": 1.3919891187606162,
+            "AC": 1.3927875657579338,
+            "BC": 1.830130219016513
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 1.056276852350022
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 329,
+      "charge_rank": 1,
+      "masses": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -3.6,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AC",
+      "dissociation_threshold": -3.6,
+      "single_gaussian_energy_upper": -3.7480866098958696,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -4.286038321318992,
+          "virial_relative": 0.022544894230513885,
+          "rms_pair_distance": {
+            "AB": 1.410976768483012,
+            "AC": 0.7694828200307307,
+            "BC": 1.4336409152185803
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -4.448652237465996,
+          "virial_relative": 0.029222873276204042,
+          "rms_pair_distance": {
+            "AB": 1.3812049817340237,
+            "AC": 0.7499992475402393,
+            "BC": 1.409934673684695
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -4.504245222726479,
+          "virial_relative": -0.005332864220071315,
+          "rms_pair_distance": {
+            "AB": 1.4728938747250133,
+            "AC": 0.7526771953580389,
+            "BC": 1.5073372459773047
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -4.513571201377624,
+          "virial_relative": -0.0064582581247390755,
+          "rms_pair_distance": {
+            "AB": 1.4877369582043616,
+            "AC": 0.752359367878082,
+            "BC": 1.5214233659884808
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -4.514695128755065,
+          "virial_relative": -0.006572615577225234,
+          "rms_pair_distance": {
+            "AB": 1.4900955209276059,
+            "AC": 0.7526767619095023,
+            "BC": 1.5238383742647552
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.9146951287550649
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 0.0
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -0.9,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.731807849481706,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -3.1017122099924137,
+          "virial_relative": 0.07466016492983987,
+          "rms_pair_distance": {
+            "AB": 1.0905669155506066,
+            "AC": 2.703342788949717,
+            "BC": 2.7028673400862764
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.1813277764870396,
+          "virial_relative": 0.009151860194178865,
+          "rms_pair_distance": {
+            "AB": 1.1378796591276752,
+            "AC": 2.7110627107285312,
+            "BC": 2.7867742204616897
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.2000083657929608,
+          "virial_relative": 5.452334575276738e-07,
+          "rms_pair_distance": {
+            "AB": 1.1410015938366755,
+            "AC": 2.7149812752240057,
+            "BC": 2.7934509749110714
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.202532962564886,
+          "virial_relative": -0.0016071923784132514,
+          "rms_pair_distance": {
+            "AB": 1.1414775835468844,
+            "AC": 2.724746484208328,
+            "BC": 2.8016829876083684
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.20443177280918,
+          "virial_relative": -0.0016479416242306283,
+          "rms_pair_distance": {
+            "AB": 1.1408529073031346,
+            "AC": 2.733316289249638,
+            "BC": 2.809759163732498
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.9544317728091798
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 0.0
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -4.0939620933978835,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -4.649667075926742,
+          "virial_relative": 0.04084236655758036,
+          "rms_pair_distance": {
+            "AB": 1.0013175110263757,
+            "AC": 1.1098664665672975,
+            "BC": 1.2701889404021183
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -4.732936503351992,
+          "virial_relative": 0.01530739207711804,
+          "rms_pair_distance": {
+            "AB": 1.062350085023511,
+            "AC": 1.0727146725856307,
+            "BC": 1.2945698340231464
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -4.757200169977449,
+          "virial_relative": -0.0011009399802940276,
+          "rms_pair_distance": {
+            "AB": 1.061764818480116,
+            "AC": 1.0698019581981706,
+            "BC": 1.2962771353904792
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -4.762249940924445,
+          "virial_relative": -0.0023608133804525026,
+          "rms_pair_distance": {
+            "AB": 1.0681731370165295,
+            "AC": 1.068415292091223,
+            "BC": 1.3017365366879328
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -4.7625788824002395,
+          "virial_relative": -0.0024185571369639836,
+          "rms_pair_distance": {
+            "AB": 1.06833420731572,
+            "AC": 1.0685506696996208,
+            "BC": 1.3020124711739196
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 2.5125788824002395
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 1171,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 0.0
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -4.0939620933978835,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -4.521406214070789,
+          "virial_relative": 0.03745365267250697,
+          "rms_pair_distance": {
+            "AB": 1.0428224404067552,
+            "AC": 1.03969513136286,
+            "BC": 1.2299541298407848
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -4.739446003917266,
+          "virial_relative": 0.0018825834320098853,
+          "rms_pair_distance": {
+            "AB": 1.064108708934168,
+            "AC": 1.0620203780253572,
+            "BC": 1.2867117675320072
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -4.76004417745294,
+          "virial_relative": -0.003347005997914409,
+          "rms_pair_distance": {
+            "AB": 1.0687982042412798,
+            "AC": 1.0694900421391862,
+            "BC": 1.302525737883888
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -4.76147794861165,
+          "virial_relative": -0.0028108987554112904,
+          "rms_pair_distance": {
+            "AB": 1.0684035180832903,
+            "AC": 1.0690521159286397,
+            "BC": 1.3023990608723528
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -4.762808650544489,
+          "virial_relative": -0.0020691162959527764,
+          "rms_pair_distance": {
+            "AB": 1.068299409458248,
+            "AC": 1.0682903161302117,
+            "BC": 1.301853389497754
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 2.512808650544489
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": 0.0
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -3.6,
+        "BC": -0.0
+      },
+      "deepest_threshold_pair": "AC",
+      "dissociation_threshold": -3.6,
+      "single_gaussian_energy_upper": -5.568727402122243,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -6.25019796948143,
+          "virial_relative": 0.053062858475373835,
+          "rms_pair_distance": {
+            "AB": 0.9201979528650699,
+            "AC": 0.6661775439136786,
+            "BC": 0.9252121677838298
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -6.3754517619818944,
+          "virial_relative": 0.011671560615395716,
+          "rms_pair_distance": {
+            "AB": 0.9588354941605712,
+            "AC": 0.6622312336829873,
+            "BC": 0.9515755814757296
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -6.4197541133379366,
+          "virial_relative": -0.006855026251136464,
+          "rms_pair_distance": {
+            "AB": 0.9643104962975472,
+            "AC": 0.6589088152482198,
+            "BC": 0.96129165673433
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -6.426911141769422,
+          "virial_relative": -0.0058266282523294875,
+          "rms_pair_distance": {
+            "AB": 0.9667582302641715,
+            "AC": 0.65813222802516,
+            "BC": 0.9636963282913981
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -6.428027520482803,
+          "virial_relative": -0.005259652893558763,
+          "rms_pair_distance": {
+            "AB": 0.9664579062864839,
+            "AC": 0.6579869483234023,
+            "BC": 0.9633857426955568
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 2.8280275204828027
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": -1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -0.9,
+        "BC": -0.225
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -3.670095057312601,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -4.129578929736303,
+          "virial_relative": 0.05913920971476444,
+          "rms_pair_distance": {
+            "AB": 1.0307988879946406,
+            "AC": 1.9891899436737754,
+            "BC": 1.9750395369492508
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -4.195850042910247,
+          "virial_relative": 0.009075242819016982,
+          "rms_pair_distance": {
+            "AB": 1.0659456169718438,
+            "AC": 1.9928303899702078,
+            "BC": 2.0395067351997964
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -4.218745018127727,
+          "virial_relative": -0.0006162413143732699,
+          "rms_pair_distance": {
+            "AB": 1.0634197842923527,
+            "AC": 1.9930493061420758,
+            "BC": 2.0410838552729387
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -4.220015374029014,
+          "virial_relative": -0.0012930303822003325,
+          "rms_pair_distance": {
+            "AB": 1.063257704204218,
+            "AC": 1.9969672339406874,
+            "BC": 2.0435054443784133
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -4.220583820729316,
+          "virial_relative": -0.0014814417662624675,
+          "rms_pair_distance": {
+            "AB": 1.0631660280875739,
+            "AC": 1.9989942945473562,
+            "BC": 2.045443043443321
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 1.970583820729316
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": -1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.5625
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -6.050662304445716,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -6.696604321066899,
+          "virial_relative": 0.02501629955639561,
+          "rms_pair_distance": {
+            "AB": 0.8507436160951085,
+            "AC": 0.9097766319637872,
+            "BC": 0.9512952165808582
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -6.790583454768424,
+          "virial_relative": 0.008173693776722758,
+          "rms_pair_distance": {
+            "AB": 0.8803631626106441,
+            "AC": 0.8842896925330059,
+            "BC": 0.9773533631495874
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -6.824811371839198,
+          "virial_relative": -0.0035659312742978818,
+          "rms_pair_distance": {
+            "AB": 0.8752037293343801,
+            "AC": 0.8775021214858517,
+            "BC": 0.9717777815129687
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -6.830383377899129,
+          "virial_relative": -0.0028623092291897093,
+          "rms_pair_distance": {
+            "AB": 0.876299578484306,
+            "AC": 0.8764114347572645,
+            "BC": 0.9730065575363576
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -6.830847184890214,
+          "virial_relative": -0.002665517813597588,
+          "rms_pair_distance": {
+            "AB": 0.876243832575095,
+            "AC": 0.8763502489413524,
+            "BC": 0.9729495240515653
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 4.580847184890214
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 1171,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": -1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -2.25,
+        "BC": -0.5625
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -6.050662304445716,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -6.641415736355661,
+          "virial_relative": 0.04784154814340117,
+          "rms_pair_distance": {
+            "AB": 0.871418122218336,
+            "AC": 0.8483382213834462,
+            "BC": 0.9126426337885392
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -6.807147901973732,
+          "virial_relative": -0.007370496266157881,
+          "rms_pair_distance": {
+            "AB": 0.8800413656663217,
+            "AC": 0.8756035806513357,
+            "BC": 0.9738433424375003
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -6.826609471866556,
+          "virial_relative": -0.003817105418493237,
+          "rms_pair_distance": {
+            "AB": 0.877101690838508,
+            "AC": 0.876902987168686,
+            "BC": 0.9736733371509025
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -6.8300966269464745,
+          "virial_relative": -0.002651445473058449,
+          "rms_pair_distance": {
+            "AB": 0.8763153889522882,
+            "AC": 0.8762801458520664,
+            "BC": 0.9729233669246529
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -6.831615910350429,
+          "virial_relative": -0.002213025247445514,
+          "rms_pair_distance": {
+            "AB": 0.8761730596653491,
+            "AC": 0.8760839170081178,
+            "BC": 0.9727617151974496
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 4.581615910350429
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "potential_coefficients": {
+        "AB": -3.0,
+        "AC": -3.0,
+        "BC": -1.5
+      },
+      "dimer_thresholds": {
+        "AB": -2.25,
+        "AC": -3.6,
+        "BC": -0.9
+      },
+      "deepest_threshold_pair": "AC",
+      "dissociation_threshold": -3.6,
+      "single_gaussian_energy_upper": -8.286805822751626,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -9.156909684659555,
+          "virial_relative": 0.007523497994601617,
+          "rms_pair_distance": {
+            "AB": 0.734436270065192,
+            "AC": 0.5971665012125239,
+            "BC": 0.6752259741092855
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -9.28645226364027,
+          "virial_relative": -0.005511491909372531,
+          "rms_pair_distance": {
+            "AB": 0.7425758513808112,
+            "AC": 0.5778142024905404,
+            "BC": 0.683349381145469
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -9.33156648407251,
+          "virial_relative": -0.005951935577867687,
+          "rms_pair_distance": {
+            "AB": 0.741789113105598,
+            "AC": 0.5722955988127792,
+            "BC": 0.6830351230500634
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -9.336741658149561,
+          "virial_relative": -0.004559467158862827,
+          "rms_pair_distance": {
+            "AB": 0.741501283775376,
+            "AC": 0.5719051552473172,
+            "BC": 0.6829335370237192
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -9.338671070382183,
+          "virial_relative": -0.003984787155327325,
+          "rms_pair_distance": {
+            "AB": 0.7413185300643375,
+            "AC": 0.5717551141604192,
+            "BC": 0.6827596314183475
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 5.738671070382184
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "potential_coefficients": {
+        "AB": -2.0,
+        "AC": -2.0,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -1.0,
+        "AC": -0.4,
+        "BC": -0.9
+      },
+      "deepest_threshold_pair": "AB",
+      "dissociation_threshold": -1.0,
+      "single_gaussian_energy_upper": -2.851242838049365,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -3.1546418953966002,
+          "virial_relative": 0.0323142556479781,
+          "rms_pair_distance": {
+            "AB": 1.4008363732342002,
+            "AC": 2.0492484511888707,
+            "BC": 1.9096741465343765
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.2065281310071816,
+          "virial_relative": 0.00684591038415113,
+          "rms_pair_distance": {
+            "AB": 1.381933121391036,
+            "AC": 2.0423048346069614,
+            "BC": 1.973340731463186
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.224193741454714,
+          "virial_relative": -3.624238678036158e-05,
+          "rms_pair_distance": {
+            "AB": 1.3720338508764753,
+            "AC": 2.046669495865983,
+            "BC": 1.9772395516386243
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.2252856091583904,
+          "virial_relative": -0.00045583949334688064,
+          "rms_pair_distance": {
+            "AB": 1.3719666167219673,
+            "AC": 2.0473283132844053,
+            "BC": 1.9764727167450487
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.225436933523718,
+          "virial_relative": -0.0005151994535140003,
+          "rms_pair_distance": {
+            "AB": 1.372006717881564,
+            "AC": 2.0473513575487563,
+            "BC": 1.9765084489209808
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 2.225436933523718
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -2.0,
+        "AC": -2.0,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -1.0,
+        "AC": -1.0,
+        "BC": -2.25
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -5.246950049487209,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -5.790452254691555,
+          "virial_relative": 0.007531028174856463,
+          "rms_pair_distance": {
+            "AB": 1.0326885066652807,
+            "AC": 1.0553575955430234,
+            "BC": 0.888962982365154
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -5.8794035087271865,
+          "virial_relative": 0.007422332101713288,
+          "rms_pair_distance": {
+            "AB": 1.0151911193255088,
+            "AC": 1.0178398181666657,
+            "BC": 0.9066073020410863
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -5.901157291320735,
+          "virial_relative": -0.0029797181739205274,
+          "rms_pair_distance": {
+            "AB": 1.008665341001196,
+            "AC": 1.0096870526409079,
+            "BC": 0.9034632854583847
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -5.905272301869627,
+          "virial_relative": -0.0024584327842711107,
+          "rms_pair_distance": {
+            "AB": 1.0089548102562362,
+            "AC": 1.008997811436466,
+            "BC": 0.9040597091557363
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -5.905714940484484,
+          "virial_relative": -0.0022817326942791176,
+          "rms_pair_distance": {
+            "AB": 1.008945571477311,
+            "AC": 1.0089657442003281,
+            "BC": 0.9040035769409747
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 3.6557149404844838
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 1171,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -2.0,
+        "AC": -2.0,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -1.0,
+        "AC": -1.0,
+        "BC": -2.25
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -5.246950049487209,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -5.705704399772625,
+          "virial_relative": 0.05546230280130484,
+          "rms_pair_distance": {
+            "AB": 1.0179579941543255,
+            "AC": 0.9767855017911076,
+            "BC": 0.8642138775812482
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -5.856382637625656,
+          "virial_relative": -0.014416590765099331,
+          "rms_pair_distance": {
+            "AB": 1.014741857714753,
+            "AC": 1.0172370057983187,
+            "BC": 0.9107118471079236
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -5.89332746981466,
+          "virial_relative": -0.004542801283070322,
+          "rms_pair_distance": {
+            "AB": 1.0105020939421334,
+            "AC": 1.0106140062940776,
+            "BC": 0.9061934352374866
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -5.905162297663819,
+          "virial_relative": -0.002346778529149901,
+          "rms_pair_distance": {
+            "AB": 1.009028318544349,
+            "AC": 1.0090047752428841,
+            "BC": 0.9041140207626019
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -5.9063091427343934,
+          "virial_relative": -0.002020298877143998,
+          "rms_pair_distance": {
+            "AB": 1.0089424574142578,
+            "AC": 1.0089233556930006,
+            "BC": 0.9039325431993321
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 3.6563091427343934
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "potential_coefficients": {
+        "AB": -2.0,
+        "AC": -2.0,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -1.0,
+        "AC": -1.6,
+        "BC": -3.6
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -3.6,
+      "single_gaussian_energy_upper": -7.454652681657882,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -8.280075684572783,
+          "virial_relative": 0.009127522348787198,
+          "rms_pair_distance": {
+            "AB": 0.8324941991031298,
+            "AC": 0.7327683850759749,
+            "BC": 0.5881064613018617
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -8.388017888016545,
+          "virial_relative": -0.004026492521285101,
+          "rms_pair_distance": {
+            "AB": 0.8184537777091527,
+            "AC": 0.7096299799010857,
+            "BC": 0.6003079613338292
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -8.419428309819143,
+          "virial_relative": -0.006690446640707816,
+          "rms_pair_distance": {
+            "AB": 0.8131663634965913,
+            "AC": 0.7040769016224291,
+            "BC": 0.5988555385367617
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -8.425729268235246,
+          "virial_relative": -0.005127712934745771,
+          "rms_pair_distance": {
+            "AB": 0.8130786069608945,
+            "AC": 0.704066506519686,
+            "BC": 0.5983611786216574
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -8.427093936514527,
+          "virial_relative": -0.004586052949972923,
+          "rms_pair_distance": {
+            "AB": 0.8128974004287086,
+            "AC": 0.703889812622808,
+            "BC": 0.5982392322641381
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 4.827093936514528
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "potential_coefficients": {
+        "AB": -0.8571428571428571,
+        "AC": -0.8571428571428571,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -0.18367346938775508,
+        "AC": -0.07346938775510203,
+        "BC": -0.9
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -0.9,
+      "single_gaussian_energy_upper": -1.2714168704138853,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -1.4203857703293297,
+          "virial_relative": 0.018665546783211025,
+          "rms_pair_distance": {
+            "AB": 2.7999947584704574,
+            "AC": 3.410820172806594,
+            "BC": 2.571436291488063
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -1.4429835605302355,
+          "virial_relative": -0.004876692052943555,
+          "rms_pair_distance": {
+            "AB": 2.6501935499572715,
+            "AC": 3.2608699641098484,
+            "BC": 2.5886729612185566
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -1.4514972036957836,
+          "virial_relative": -0.0006993474927481318,
+          "rms_pair_distance": {
+            "AB": 2.608787698354147,
+            "AC": 3.232969151925667,
+            "BC": 2.584148753552547
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -1.4531775491125254,
+          "virial_relative": -9.152132936788444e-06,
+          "rms_pair_distance": {
+            "AB": 2.605492739634332,
+            "AC": 3.230699155280096,
+            "BC": 2.583064076150611
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -1.4532406999016851,
+          "virial_relative": -0.00010971562080707301,
+          "rms_pair_distance": {
+            "AB": 2.606358071550346,
+            "AC": 3.231684936803084,
+            "BC": 2.5833303572150217
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.5532406999016851
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -0.8571428571428571,
+        "AC": -0.8571428571428571,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -0.18367346938775508,
+        "AC": -0.18367346938775508,
+        "BC": -2.25
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.6560909271928983,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -2.9914995603661234,
+          "virial_relative": 0.018808320976657394,
+          "rms_pair_distance": {
+            "AB": 1.921373375007741,
+            "AC": 1.9270995991085773,
+            "BC": 1.0753739447317945
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.0507889007916287,
+          "virial_relative": 0.001536153572673511,
+          "rms_pair_distance": {
+            "AB": 1.864224993058278,
+            "AC": 1.867643902281345,
+            "BC": 1.0967084696560954
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.065779630572994,
+          "virial_relative": -0.0027664754138274576,
+          "rms_pair_distance": {
+            "AB": 1.8575869914835135,
+            "AC": 1.857083194974174,
+            "BC": 1.1002137137059893
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.0687338991876674,
+          "virial_relative": -0.0020607797715799024,
+          "rms_pair_distance": {
+            "AB": 1.8579737198685469,
+            "AC": 1.8577715255163114,
+            "BC": 1.0999624325011563
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.0689938164549626,
+          "virial_relative": -0.002129274341804674,
+          "rms_pair_distance": {
+            "AB": 1.8577832332918152,
+            "AC": 1.857735755966622,
+            "BC": 1.1001630500243798
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.8189938164549626
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 1171,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "potential_coefficients": {
+        "AB": -0.8571428571428571,
+        "AC": -0.8571428571428571,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -0.18367346938775508,
+        "AC": -0.18367346938775508,
+        "BC": -2.25
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -2.25,
+      "single_gaussian_energy_upper": -2.6560909271928983,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -2.890076326829659,
+          "virial_relative": -0.0038792883287449152,
+          "rms_pair_distance": {
+            "AB": 2.216638891291155,
+            "AC": 2.1337092451096593,
+            "BC": 1.0660896612096737
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -3.0354624785900324,
+          "virial_relative": -0.022790581858132722,
+          "rms_pair_distance": {
+            "AB": 1.980328848024575,
+            "AC": 1.9743856336046033,
+            "BC": 1.1026892888801252
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -3.0579103929483864,
+          "virial_relative": -0.012899699607326062,
+          "rms_pair_distance": {
+            "AB": 1.8985627260479485,
+            "AC": 1.8986993641572856,
+            "BC": 1.1042177464701102
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -3.068908867840136,
+          "virial_relative": -0.002814399799313095,
+          "rms_pair_distance": {
+            "AB": 1.8624701284291572,
+            "AC": 1.8624079546894932,
+            "BC": 1.1003127906038384
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -3.069607814248558,
+          "virial_relative": -0.002010684417807433,
+          "rms_pair_distance": {
+            "AB": 1.8605412627507503,
+            "AC": 1.8604862203310275,
+            "BC": 1.1000114368174176
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 0.8196078142485579
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 329,
+      "charge_rank": 2,
+      "masses": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "potential_coefficients": {
+        "AB": -0.8571428571428571,
+        "AC": -0.8571428571428571,
+        "BC": -3.0
+      },
+      "dimer_thresholds": {
+        "AB": -0.18367346938775508,
+        "AC": -0.29387755102040813,
+        "BC": -3.6
+      },
+      "deepest_threshold_pair": "BC",
+      "dissociation_threshold": -3.6,
+      "single_gaussian_energy_upper": -4.0084314483913515,
+      "single_gaussian_stability_certified": true,
+      "basis_ladder": [
+        {
+          "basis_size": 24,
+          "energy_upper": -4.549826748556139,
+          "virial_relative": 0.010558302138054912,
+          "rms_pair_distance": {
+            "AB": 1.5642492439753684,
+            "AC": 1.4895516701526659,
+            "BC": 0.668013694126941
+          },
+          "overlap_rank": 24
+        },
+        {
+          "basis_size": 64,
+          "energy_upper": -4.611902088078164,
+          "virial_relative": -0.007192115919196962,
+          "rms_pair_distance": {
+            "AB": 1.4758206735419763,
+            "AC": 1.3882696725058081,
+            "BC": 0.6993069767947077
+          },
+          "overlap_rank": 64
+        },
+        {
+          "basis_size": 144,
+          "energy_upper": -4.638323105181538,
+          "virial_relative": -0.008170345392380996,
+          "rms_pair_distance": {
+            "AB": 1.4652725443704415,
+            "AC": 1.3772990994184955,
+            "BC": 0.7005958049536585
+          },
+          "overlap_rank": 144
+        },
+        {
+          "basis_size": 256,
+          "energy_upper": -4.6464816220229945,
+          "virial_relative": -0.00724501006503286,
+          "rms_pair_distance": {
+            "AB": 1.4771928312750098,
+            "AC": 1.3908217038684283,
+            "BC": 0.6995288624729632
+          },
+          "overlap_rank": 256
+        },
+        {
+          "basis_size": 321,
+          "energy_upper": -4.647372956601753,
+          "virial_relative": -0.006624512026851913,
+          "rms_pair_distance": {
+            "AB": 1.476314951589525,
+            "AC": 1.3899834625668732,
+            "BC": 0.6993921970458452
+          },
+          "overlap_rank": 321
+        }
+      ],
+      "stability_certified": true,
+      "binding_gap_lower_bound": 1.0473729566017531
+    }
+  ],
+  "equal_total_attraction": [
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 329,
+      "coefficient_scale": 1.0,
+      "energy_upper": -3.3063328450941256,
+      "threshold": -2.25,
+      "gap_lower_bound": 1.0563328450941256
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "seed": 1171,
+      "coefficient_scale": 1.0,
+      "energy_upper": -3.306276852350022,
+      "threshold": -2.25,
+      "gap_lower_bound": 1.056276852350022
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 329,
+      "coefficient_scale": 1.0,
+      "energy_upper": -4.7625788824002395,
+      "threshold": -2.25,
+      "gap_lower_bound": 2.5125788824002395
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "seed": 1171,
+      "coefficient_scale": 1.0,
+      "energy_upper": -4.762808650544489,
+      "threshold": -2.25,
+      "gap_lower_bound": 2.512808650544489
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 329,
+      "coefficient_scale": 0.8,
+      "energy_upper": -4.371742198329738,
+      "threshold": -1.4400000000000004,
+      "gap_lower_bound": 2.9317421983297374
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "seed": 1171,
+      "coefficient_scale": 0.8,
+      "energy_upper": -4.372234182624275,
+      "threshold": -1.4400000000000004,
+      "gap_lower_bound": 2.932234182624275
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 329,
+      "coefficient_scale": 0.8571428571428571,
+      "energy_upper": -4.338892609335539,
+      "threshold": -1.6530612244897958,
+      "gap_lower_bound": 2.6858313848457427
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "seed": 1171,
+      "coefficient_scale": 0.8571428571428571,
+      "energy_upper": -4.339329166090574,
+      "threshold": -1.6530612244897958,
+      "gap_lower_bound": 2.6862679416007786
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 329,
+      "coefficient_scale": 1.2727272727272727,
+      "energy_upper": -4.97126271095184,
+      "threshold": -3.644628099173554,
+      "gap_lower_bound": 1.3266346117782866
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "seed": 1171,
+      "coefficient_scale": 1.2727272727272727,
+      "energy_upper": -4.972257285890226,
+      "threshold": -3.644628099173554,
+      "gap_lower_bound": 1.3276291867166723
+    }
+  ]
+}
