@@ -1,0 +1,405 @@
+{
+  "task": "Task 6: Standard physics compatibility",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "backend": "Agg",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "input_sha256": {
+    "matter-stability-region.json": "02385dce495b57a9b7a4aba8cfbffdd62f2c3b4e202437a6f1eb4f4952b2d0a2",
+    "conversion-scales.json": "97821fb24ac711cfff6d9a8396e8453360023ecdb9b4ed4c4c74d5563029e7f8",
+    "task1/summary.json": "06a90a42787d6613e98382dbd04d58776df89877233049f96689def74d6dd01e",
+    "task2/summary.json": "afcd7e194c3627a10c1eecc7cded630e0429ba4254e1af31480b160cc486508f"
+  },
+  "verification": {
+    "baseline": {
+      "Hardy_abs": 1.734723475976807e-18,
+      "H2_zero_T_eV": 0.0,
+      "H_1s_Hartree": 0.0,
+      "conversion_static_max_abs_eV": 0.0,
+      "task2_vacuum_abs_probability": 4.900968519905291e-12,
+      "task2_blocking_threshold_abs_eV2": 0.0
+    },
+    "convergence": {
+      "pair_kernel_relative_error": 2.8199664825478976e-14,
+      "hydrogen_dipole_tail_relative_change": 1.475486399726833e-12,
+      "gaussian_field_integral_relative_error": 4.440892098500626e-16,
+      "classical_force_finite_difference_relative_error": 1.6671594105233112e-09
+    },
+    "png_glyph_warnings": 0
+  },
+  "fictional_matter_constraints": {
+    "Hardy_abs_g_me_upper": 0.010139093584111409,
+    "mana_sets": [
+      {
+        "set": "A",
+        "M_eV": 1.0,
+        "lambda4": 0.01,
+        "Lambda_eV": 10.0,
+        "lambda6": 1.0,
+        "kappa": 1e-08,
+        "xi": 100.0,
+        "rho_eV2": 0.75,
+        "rho_over_Lambda_sq": 0.0075,
+        "cs2_sat": 0.0018749999999999997,
+        "delta_m2_eV2": 7.500000000000001e-09,
+        "minimum_kappa_nontachyonic": -1.3333333333333336e-10,
+        "vacuum_stable_at_phi_zero": true,
+        "causal_sat_branch": true,
+        "task1_core_eft_valid": true,
+        "shift_error_eV2": 0.0,
+        "cs2_error": 0.0
+      },
+      {
+        "set": "B",
+        "M_eV": 0.0001,
+        "lambda4": 0.01,
+        "Lambda_eV": 0.001,
+        "lambda6": 1.0,
+        "kappa": 0.001,
+        "xi": 100.0,
+        "rho_eV2": 7.5e-09,
+        "rho_over_Lambda_sq": 0.0075,
+        "cs2_sat": 0.001875,
+        "delta_m2_eV2": 7.5e-12,
+        "minimum_kappa_nontachyonic": -0.013333333333333336,
+        "vacuum_stable_at_phi_zero": true,
+        "causal_sat_branch": true,
+        "task1_core_eft_valid": true,
+        "shift_error_eV2": 0.0,
+        "cs2_error": 0.0
+      },
+      {
+        "set": "C",
+        "M_eV": 1000.0,
+        "lambda4": 0.01,
+        "Lambda_eV": 10000.0,
+        "lambda6": 1.0,
+        "kappa": 1e-06,
+        "xi": 100.0,
+        "rho_eV2": 750000.0,
+        "rho_over_Lambda_sq": 0.0075,
+        "cs2_sat": 0.0018750000000000004,
+        "delta_m2_eV2": 0.75,
+        "minimum_kappa_nontachyonic": -1.3333333333333336e-16,
+        "vacuum_stable_at_phi_zero": true,
+        "causal_sat_branch": true,
+        "task1_core_eft_valid": true,
+        "shift_error_eV2": 0.0,
+        "cs2_error": 0.0
+      },
+      {
+        "set": "D",
+        "M_eV": 1.0,
+        "lambda4": 0.1,
+        "Lambda_eV": 14.142135623730951,
+        "lambda6": 1.0,
+        "kappa": 1e-08,
+        "xi": 0.49999999999999983,
+        "rho_eV2": 15.000000000000005,
+        "rho_over_Lambda_sq": 0.07500000000000001,
+        "cs2_sat": 0.37500000000000017,
+        "delta_m2_eV2": 1.5000000000000005e-07,
+        "minimum_kappa_nontachyonic": -6.6666666666666655e-12,
+        "vacuum_stable_at_phi_zero": true,
+        "causal_sat_branch": true,
+        "task1_core_eft_valid": true,
+        "shift_error_eV2": 0.0,
+        "cs2_error": 0.0
+      }
+    ]
+  },
+  "real_world_comparisons": {
+    "references": {
+      "CAST": {
+        "g_GeV_inv": 6.6e-11,
+        "mass_upper_eV": 0.02,
+        "source": "https://doi.org/10.1038/nphys4109",
+        "scope": "Solar production and helioscope conversion, 95% CL"
+      },
+      "HB": {
+        "g_GeV_inv": 6.6e-11,
+        "source": "https://doi.org/10.1103/PhysRevLett.113.191302",
+        "scope": "Light free-streaming particle and globular cluster stellar evolution, 95% CL"
+      },
+      "MICROSCOPE": {
+        "eta_Ti_Pt": -1.5e-15,
+        "eta_stat": 2.3e-15,
+        "eta_sys": 1.5e-15,
+        "source": "https://doi.org/10.1103/PhysRevLett.129.121102",
+        "scope": "Composition-dependent acceleration toward Earth; no universal mapping to kappa"
+      },
+      "short_range_gravity": {
+        "range_excluded_um_for_alpha_1": 38.6,
+        "source": "https://doi.org/10.1103/PhysRevLett.124.101101",
+        "scope": "Single Yukawa template; not the two-scalar loop potential"
+      },
+      "DM_self_scatter": {
+        "comparison_cm2_g": 1.0,
+        "source": "https://doi.org/10.1086/521392",
+        "scope": "Order-of-magnitude cluster benchmark if mana is the dominant dark matter"
+      }
+    },
+    "benchmark_abs_g_GeV_inv": 0.019569511809167196,
+    "benchmark_to_CAST_ratio": 296507754.68435144,
+    "conditional_tree_DM_sigma_over_mass_cm2_g": {
+      "A": 2.1727216982328227e+17,
+      "B": 2.172721698232822e+29,
+      "C": 217272169.82328224,
+      "D": 2.172721698232823e+19
+    }
+  },
+  "task2_reused": {
+    "benchmark": {
+      "vacuum": 0.500000000004901,
+      "air": 4.202887688092744e-10,
+      "water": 4.645684468733163e-16,
+      "dielectric": 2.569900575298786e-16,
+      "conductor": 2.2263637937210587e-18,
+      "plasma": 0.5000000458936928
+    },
+    "vacuum_baseline": {
+      "max_err_vs_analytic": 4.909406214892442e-12,
+      "max_err_vs_conversion_json": 4.909184170287517e-12,
+      "max_err_vs_2mode_ode": 7.127631818093505e-14,
+      "max_energy_flux_residual": 3.3306690738754696e-16,
+      "max_momentum_z_residual": 3.479479918604543e-16,
+      "max_err_vs_axion_em_td": 2.078248027892471e-06,
+      "passed": true
+    },
+    "conservation": {
+      "max_energy_flux_residual": 9.695906934639785e-16,
+      "max_momentum_residual": 1.7206543464521729e-15,
+      "energy_tolerance": 1e-10,
+      "momentum_tolerance": 1e-08,
+      "all_passed": true
+    },
+    "resonance": {
+      "resonant_omega_p_eV": 1e-05,
+      "resonant_n_e_m3": 7.252461042901877e+16,
+      "resonant_n_e_cm3": 72524610429.01877,
+      "peak_T_gamma_phi_nu1e-3": 0.500000045884278
+    },
+    "background": {
+      "tachyonic_threshold_eV2": -1.0000000000000002e-10,
+      "cutoff_threshold_at_2eV_eV2": 3.9999999999,
+      "mana_trapping_1meV": {
+        "omega_ev": 0.001,
+        "delta_m2_barrier_ev2": 2e-06,
+        "evanescent_length_m": 0.00019731711479089459,
+        "barrier_scan": [
+          {
+            "thickness_over_delta": 0.1,
+            "thickness_m": 1.973171147908946e-05,
+            "R_phi_phi": 0.009933709250910533,
+            "T_phi_phi": 0.9900662907490898,
+            "energy_residual": 2.2205570798801424e-16
+          },
+          {
+            "thickness_over_delta": 0.5,
+            "thickness_m": 9.865855739544729e-05,
+            "R_phi_phi": 0.21355226871354943,
+            "T_phi_phi": 0.7864477312864505,
+            "energy_residual": 0.0
+          },
+          {
+            "thickness_over_delta": 1.0,
+            "thickness_m": 0.00019731711479089459,
+            "R_phi_phi": 0.580025660821933,
+            "T_phi_phi": 0.4199743391780671,
+            "energy_residual": 5.551392699700356e-17
+          },
+          {
+            "thickness_over_delta": 2.0,
+            "thickness_m": 0.00039463422958178917,
+            "R_phi_phi": 0.9293491758034282,
+            "T_phi_phi": 0.07065082419657161,
+            "energy_residual": 2.49812671486516e-16
+          },
+          {
+            "thickness_over_delta": 5.0,
+            "thickness_m": 0.0009865855739544728,
+            "R_phi_phi": 0.9998184167708716,
+            "T_phi_phi": 0.00018158322912830406,
+            "energy_residual": 7.942178032286153e-18
+          }
+        ],
+        "core_thickness_m": 0.002,
+        "guided_modes": [
+          {
+            "mode_index": 0,
+            "parity": "even",
+            "kz_core_ev": 0.00027179865256850706,
+            "kx_guided_ev": 0.0009623021835483614,
+            "n_eff_phi": 0.9623021835483614
+          },
+          {
+            "mode_index": 1,
+            "parity": "odd",
+            "kz_core_ev": 0.0005422688288398452,
+            "kx_guided_ev": 0.0008401455333861288,
+            "n_eff_phi": 0.8401455333861289
+          },
+          {
+            "mode_index": 2,
+            "parity": "even",
+            "kz_core_ev": 0.0008096058300705605,
+            "kx_guided_ev": 0.0005868887457736422,
+            "n_eff_phi": 0.5868887457736421
+          }
+        ],
+        "cavity_peak_T_phi": 0.9612116501714548,
+        "cavity_min_T_phi": 0.0010701377986111437
+      },
+      "plasma_vs_mana_restoration": {
+        "wp_dense_ev": 0.001,
+        "delta_m2_resonance_ev2": 9.999e-07,
+        "P_without_mana": 0.017926892500134763,
+        "P_with_resonant_mana": 0.5000001438044348,
+        "restoration_enhancement": 27.8910661064474,
+        "m_eff_sq_90pct_analytic_ev2": 5.0972778197429336e-08,
+        "delta_m2_90pct_analytic_ev2": 5.0872778197429335e-08
+      }
+    }
+  },
+  "diagnostics": {
+    "phase_floor_rad": 1e-06,
+    "conversion_floor": 1e-06,
+    "max_scattering_born_stopping_eV_m": 8.975396038786332e-54,
+    "optics_air_10T": [
+      {
+        "medium": "air",
+        "delta_m2_eV2": 7.500000000000001e-09,
+        "mass_sq_eV2": 7.6e-09,
+        "B_T": 10.0,
+        "length_m": 1.0,
+        "delta_n_parallel_minus_perp": 3.3571874739736465e-13,
+        "delta_extinction_parallel_minus_perp": -1.0321612117580019e-21,
+        "phase_rad": 3.4026644173729486e-06,
+        "phase_ellipticity_small_signal_rad": 1.7013322086864743e-06,
+        "absorption_rotation_small_signal_rad": -5.230715078423213e-15,
+        "delta_bulk_attenuation_m_inv": -2.0922860313692852e-14,
+        "unmixed_optical_depth": 1.69431739400397e-05,
+        "lossless_forward_conversion_envelope": 4.938194969624594e-09,
+        "conversion_rotation_envelope_rad": 1.2345487454543696e-09,
+        "phase_crosses_benchmark": true,
+        "loss_envelope_crosses_benchmark": false,
+        "mode_mixing_over_detuning": 3.513614557231703e-05,
+        "ordinary_opaque_for_path": false,
+        "set": "A",
+        "probe_omega_over_mana_cutoff": 0.2
+      },
+      {
+        "medium": "air",
+        "delta_m2_eV2": 7.5e-12,
+        "mass_sq_eV2": 1.0750000000000002e-10,
+        "B_T": 10.0,
+        "length_m": 1.0,
+        "delta_n_parallel_minus_perp": 3.3571990331900344e-13,
+        "delta_extinction_parallel_minus_perp": -1.0321683185246363e-21,
+        "phase_rad": 3.402676133172141e-06,
+        "phase_ellipticity_small_signal_rad": 1.7013380665860705e-06,
+        "absorption_rotation_small_signal_rad": -5.23075109360279e-15,
+        "delta_bulk_attenuation_m_inv": -2.092300437441116e-14,
+        "unmixed_optical_depth": 1.69431739400397e-05,
+        "lossless_forward_conversion_envelope": 4.93822897532832e-09,
+        "conversion_rotation_envelope_rad": 1.2345572468803432e-09,
+        "phase_crosses_benchmark": true,
+        "loss_envelope_crosses_benchmark": false,
+        "mode_mixing_over_detuning": 3.513626655046135e-05,
+        "ordinary_opaque_for_path": false,
+        "set": "B",
+        "probe_omega_over_mana_cutoff": 2000.0
+      },
+      {
+        "medium": "air",
+        "delta_m2_eV2": 0.75,
+        "mass_sq_eV2": 0.7500000001,
+        "B_T": 10.0,
+        "length_m": 1.0,
+        "delta_n_parallel_minus_perp": 9.712511030780822e-16,
+        "delta_extinction_parallel_minus_perp": -9.44815717632299e-27,
+        "phase_rad": 9.844078099297587e-09,
+        "phase_ellipticity_small_signal_rad": 4.922039049648793e-09,
+        "absorption_rotation_small_signal_rad": -4.7880716347915036e-20,
+        "delta_bulk_attenuation_m_inv": -1.9152286539166014e-19,
+        "unmixed_optical_depth": 1.69431739400397e-05,
+        "lossless_forward_conversion_envelope": 4.144345551469747e-14,
+        "conversion_rotation_envelope_rad": 1.0360863878674583e-14,
+        "phase_crosses_benchmark": false,
+        "loss_envelope_crosses_benchmark": false,
+        "mode_mixing_over_detuning": 1.0165062382559477e-07,
+        "ordinary_opaque_for_path": false,
+        "set": "C",
+        "probe_omega_over_mana_cutoff": 0.0002
+      },
+      {
+        "medium": "air",
+        "delta_m2_eV2": 1.5000000000000005e-07,
+        "mass_sq_eV2": 1.5010000000000005e-07,
+        "B_T": 10.0,
+        "length_m": 1.0,
+        "delta_n_parallel_minus_perp": 3.3569676441697367e-13,
+        "delta_extinction_parallel_minus_perp": -1.0320260620011555e-21,
+        "phase_rad": 3.4024416097229616e-06,
+        "phase_ellipticity_small_signal_rad": 1.7012208048614808e-06,
+        "absorption_rotation_small_signal_rad": -5.230030175848956e-15,
+        "delta_bulk_attenuation_m_inv": -2.0920120703395823e-14,
+        "unmixed_optical_depth": 1.69431739400397e-05,
+        "lossless_forward_conversion_envelope": 4.937548281361872e-09,
+        "conversion_rotation_envelope_rad": 1.2343870733878908e-09,
+        "phase_crosses_benchmark": true,
+        "loss_envelope_crosses_benchmark": false,
+        "mode_mixing_over_detuning": 3.513384484527384e-05,
+        "ordinary_opaque_for_path": false,
+        "set": "D",
+        "probe_omega_over_mana_cutoff": 0.1414213562373095
+      }
+    ],
+    "atomic_100T_zero_shift": {
+      "delta_m2_eV2": 0,
+      "B_T": 100,
+      "mass_sq_eV2": 1.0000000000000002e-10,
+      "status": "stable_mass",
+      "vacuum_growth_eV": 0.0,
+      "B_energy_J_m3": 3978873577.822725,
+      "mass_eV": 1e-05,
+      "hardy_g_me_upper": 0.010139093584111409,
+      "hardy_pass": true,
+      "uniform_E_crit_V_m": 784189701775.9418,
+      "uniform_E_1MV_m_kmax_eV": 0.0,
+      "uniform_E_1MV_m_growth_eV": 0.0,
+      "gB_over_m": 0.038229583648071996,
+      "pair_exact_upper_eV": 3.553472032401887e-11,
+      "pair_leading_upper_eV": 3.555029517002851e-11,
+      "H_trial_margin_lower_eV": 13.605691882303788,
+      "H2_neutral_margin_lower_eV": 3.185917597907966,
+      "H2_ionization_margin_lower_eV": 1.7843564088471846,
+      "H2_legacy_leading_margin_eV": 3.185917597907842,
+      "H2_legacy_leading_ionization_eV": 1.7843564088470443,
+      "H_1s_diamagnetic_eV": 1.2312994104502265e-06,
+      "electron_Zeeman_eV": 0.0057883817982,
+      "H_pair_transition_bound_eV": 7.106944064803774e-11,
+      "H_pair_transition_over_Lamb": 1.6244908773192162e-05,
+      "H_pair_transition_over_Zeeman": 1.2277946259546674e-08
+    }
+  },
+  "csv_rows": {
+    "atomic_recheck.csv": 60,
+    "classical_forces.csv": 24,
+    "scattering.csv": 48,
+    "optics.csv": 72,
+    "fictional_constraints.csv": 2325,
+    "mana_sets.csv": 4,
+    "fictional_mana_constraints.csv": 2688
+  },
+  "png_files": [
+    "atomic_recheck.png",
+    "scattering_benchmark.png",
+    "optical_envelopes.png",
+    "constraint_layers.png"
+  ]
+}
