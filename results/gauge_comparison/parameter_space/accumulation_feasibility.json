@@ -1,0 +1,44 @@
+{
+  "families": [
+    {
+      "case": "VI_strict_1",
+      "required_kg": 0.039959182071243285,
+      "required_over_Witness_one_site_cap": 2448.122112598888,
+      "ordinary_test_over_Newtonian": 7.98802679067346e-05,
+      "leading_static_supported": true,
+      "formation_to_natural_detection_verified": false
+    },
+    {
+      "case": "VI_strict_2",
+      "required_kg": 0.039959182071243285,
+      "required_over_Witness_one_site_cap": 24.481221125988878,
+      "ordinary_test_over_Newtonian": 7.98802679067346e-05,
+      "leading_static_supported": true,
+      "formation_to_natural_detection_verified": false
+    },
+    {
+      "case": "VI_strict_3",
+      "required_kg": 0.1688944570604296,
+      "required_over_Witness_one_site_cap": 10343.914836401693,
+      "ordinary_test_over_Newtonian": 7.98802679067346e-05,
+      "leading_static_supported": true,
+      "formation_to_natural_detection_verified": false
+    },
+    {
+      "case": "VI_strict_4",
+      "required_kg": 0.1688944570604296,
+      "required_over_Witness_one_site_cap": 103.43914836401692,
+      "ordinary_test_over_Newtonian": 7.98802679067346e-05,
+      "leading_static_supported": true,
+      "formation_to_natural_detection_verified": false
+    },
+    {
+      "case": "VI_strict_5",
+      "required_kg": 0.9994047263094541,
+      "required_over_Witness_one_site_cap": 612.0305281497218,
+      "ordinary_test_over_Newtonian": 7.98802679067346e-05,
+      "leading_static_supported": true,
+      "formation_to_natural_detection_verified": false
+    }
+  ]
+}

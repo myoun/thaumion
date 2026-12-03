@@ -1,0 +1,858 @@
+{
+  "rows": [
+    {
+      "m0_eV": 510998.95,
+      "alpha0": 0.0072973525643314245,
+      "mphi_eV": [
+        1e-06,
+        3e-06
+      ],
+      "W_mana_scale": 1.0,
+      "W_ordinary_scale": 1.0,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 99.55596809345384,
+      "pulse_s": 1.7415967173689246e-15,
+      "partial_E1_lifetimes_s": [
+        4.179468882438262e-12,
+        2.0949355969092476e-12
+      ],
+      "ordinary_center_scalar_eV_per_atom": 96574672851162.19,
+      "pure_mana_fixed_density_acc_m_s2": 1.5594735640643078e+19,
+      "ordinary_fixed_density_acc_m_s2": 1.0251926614639566e+23,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 107702.06995162953,
+      "excited_minus_ground_acc_m_s2": -9.609753318326397e+18,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 6.412420338782756e-23,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e+21,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 1504412.7954940666,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": false,
+        "mana_local_Wilson_argument_lt_point01": false,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": false,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": false,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": false,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": false
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.9900004999625032,
+      "e0_eV": 27.211386209084736,
+      "a0_m": 5.2917721121989604e-11,
+      "t0_s": 2.418884329679062e-17,
+      "range_m": [
+        0.1973269804440411,
+        0.06577566014801368
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 1532836.0684129363,
+      "H_ground_charge": [
+        0.0001307397859263941,
+        0.0008675247487138414
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          1.2307143905418486e-10,
+          1.983925167306184e-10
+        ],
+        [
+          3.169929674569123e-11,
+          1.6366670289703396e-10
+        ],
+        [
+          8.901643808014957e-11,
+          6.826394412832282e-11
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504024e-13,
+        9.240950046837606e-13
+      ],
+      "ordinary_center_phi_eV": [
+        -2.4120784548096624e+16,
+        -1.0768698735277571e+17
+      ],
+      "pure_mana_center_phi_eV": [
+        -13906264268247.559,
+        -15082598853824.033
+      ],
+      "ordinary_center_abs_dln_alpha": 45658.182018651765,
+      "ordinary_center_abs_dln_Lambda": 111305.1050349902,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 1.2124393033625572e+27,
+      "ordinary_scalar_to_Newtonian": 7.970535089022572e+30,
+      "S_reference_scale_eV": 116554174778.59282,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 0.017892088161358666,
+      "absolute_gap_eV": [
+        63.9187822211266,
+        82.35361869091898
+      ],
+      "angular_carrier_omega_s_inv": [
+        9.710972514411125e+16,
+        1.2511717210179866e+17
+      ],
+      "carrier_frequency_Hz": [
+        1.5455492778980622e+16,
+        1.991301640568064e+16
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        1.9397146521767066e-08,
+        1.5055100236570757e-08
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        63.9187822211266,
+        82.35361869091898
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        3747780843862.0596,
+        4828679518405.046
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        8.967122257112346e+23,
+        2.3049298152788147e+24
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9995833839292597,
+        0.9991690088258923
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 82.40259464154252,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 2179.408785036798,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_anchor_not_bulk_valid",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 0.001632790483406401,
+      "zero_background_1kg_required_mass_kg": 6.412420338782756e-23,
+      "site_overfill_ratio": 3.9272768943415674e-20
+    },
+    {
+      "m0_eV": 5109.9895,
+      "alpha0": 0.015,
+      "mphi_eV": [
+        0.0001,
+        0.00030000000000000003
+      ],
+      "W_mana_scale": 0.01,
+      "W_ordinary_scale": 1e-15,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 4.206483206513718,
+      "pulse_s": 4.1218837378824374e-14,
+      "partial_E1_lifetimes_s": [
+        1.138915352260455e-11,
+        5.708750036021132e-12
+      ],
+      "ordinary_center_scalar_eV_per_atom": 4.62401710541077e-20,
+      "pure_mana_fixed_density_acc_m_s2": 0.02502553726492946,
+      "ordinary_fixed_density_acc_m_s2": 1.0274424933721939e-12,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 1.4626849649369538e-05,
+      "excited_minus_ground_acc_m_s2": -0.006926143072136249,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e-13,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 3.0923806590778965e-10,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": true,
+        "mana_local_Wilson_argument_lt_point01": true,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": true,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": true,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": true,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": true
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.993025284917374,
+      "e0_eV": 1.1497476374999998,
+      "a0_m": 2.5743951195208406e-09,
+      "t0_s": 5.724838524836718e-16,
+      "range_m": [
+        0.0019732698044404107,
+        0.0006577566014801369
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 15323.17508460911,
+      "H_ground_charge": [
+        1.307397859263941e-19,
+        8.675247487138413e-19
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          5.2000693830523415e-14,
+          8.382569181005349e-14
+        ],
+        [
+          1.3393728369340504e-14,
+          6.915318593010721e-14
+        ],
+        [
+          3.7611622794559367e-14,
+          2.8843186409139226e-14
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504027e-28,
+        9.240950046837606e-28
+      ],
+      "ordinary_center_phi_eV": [
+        -0.060025106845002285,
+        -0.04425522325663031
+      ],
+      "pure_mana_center_phi_eV": [
+        -1462684964.8769286,
+        -261984921.2026617
+      ],
+      "ordinary_center_abs_dln_alpha": 6.887615149632835e-29,
+      "ordinary_center_abs_dln_Lambda": 5.325898928338065e-29,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 1945653.0502952202,
+      "ordinary_scalar_to_Newtonian": 7.98802679067346e-05,
+      "S_reference_scale_eV": 11655417477859.28,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 7.569503373463461e-25,
+      "absolute_gap_eV": [
+        2.700724920293914,
+        3.4796418602830417
+      ],
+      "angular_carrier_omega_s_inv": [
+        4103123457394479.0,
+        5286506609012714.0
+      ],
+      "carrier_frequency_Hz": [
+        653032380360639.1,
+        841373658512347.0
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        4.590774776504017e-07,
+        3.5631310175561026e-07
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        2.700724920293914,
+        3.4796418602830417
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        15840649833047.664,
+        20409256729174.65
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        1.3908540087380538e+24,
+        3.575083266984209e+24
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9963874102659716,
+        0.9928057125269801
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 3.481711214012068,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 0.018928512514673233,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_strict_1",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 1.6322381087773128e-05,
+      "zero_background_1kg_required_mass_kg": 0.039959182071243285,
+      "site_overfill_ratio": 2448.122112598888
+    },
+    {
+      "m0_eV": 510998.95,
+      "alpha0": 0.015,
+      "mphi_eV": [
+        0.0001,
+        0.00030000000000000003
+      ],
+      "W_mana_scale": 0.01,
+      "W_ordinary_scale": 1e-15,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 420.6483206513718,
+      "pulse_s": 4.1218837378824363e-16,
+      "partial_E1_lifetimes_s": [
+        1.1389153522604547e-13,
+        5.708750036021132e-14
+      ],
+      "ordinary_center_scalar_eV_per_atom": 4.62401710541077e-20,
+      "pure_mana_fixed_density_acc_m_s2": 0.02502553726492946,
+      "ordinary_fixed_density_acc_m_s2": 1.0274424933721939e-12,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 1.4626849649369538e-05,
+      "excited_minus_ground_acc_m_s2": -0.006926143072136249,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e-13,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 0.030923806590778972,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": true,
+        "mana_local_Wilson_argument_lt_point01": true,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": true,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": true,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": true,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": true
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.993025284917374,
+      "e0_eV": 114.97476375,
+      "a0_m": 2.5743951195208404e-11,
+      "t0_s": 5.724838524836717e-18,
+      "range_m": [
+        0.0019732698044404107,
+        0.0006577566014801369
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 1532317.5084609112,
+      "H_ground_charge": [
+        1.307397859263941e-19,
+        8.675247487138413e-19
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          5.200069383052342e-12,
+          8.38256918100535e-12
+        ],
+        [
+          1.3393728369340507e-12,
+          6.915318593010721e-12
+        ],
+        [
+          3.761162279455937e-12,
+          2.884318640913923e-12
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504027e-28,
+        9.240950046837606e-28
+      ],
+      "ordinary_center_phi_eV": [
+        -0.060025106845002285,
+        -0.04425522325663031
+      ],
+      "pure_mana_center_phi_eV": [
+        -1462684964.8769286,
+        -261984921.2026617
+      ],
+      "ordinary_center_abs_dln_alpha": 6.887615149632835e-29,
+      "ordinary_center_abs_dln_Lambda": 5.325898928338065e-29,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 1945653.0502952202,
+      "ordinary_scalar_to_Newtonian": 7.98802679067346e-05,
+      "S_reference_scale_eV": 11655417477859.281,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 7.557291626390431e-21,
+      "absolute_gap_eV": [
+        270.07249202939147,
+        347.96418602830425
+      ],
+      "angular_carrier_omega_s_inv": [
+        4.10312345739448e+17,
+        5.286506609012715e+17
+      ],
+      "carrier_frequency_Hz": [
+        6.530323803606393e+16,
+        8.413736585123472e+16
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        4.590774776504016e-09,
+        3.5631310175561014e-09
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        270.07249202939147,
+        347.96418602830425
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        15840649833047.666,
+        20409256729174.652
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        1.3908540087380543e+26,
+        3.575083266984209e+26
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9963874102659716,
+        0.9928057125269801
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 348.17112140120685,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 18928.51251467323,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_strict_2",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 0.001632238108777313,
+      "zero_background_1kg_required_mass_kg": 0.039959182071243285,
+      "site_overfill_ratio": 24.481221125988878
+    },
+    {
+      "m0_eV": 5109.9895,
+      "alpha0": 0.0072973525643314245,
+      "mphi_eV": [
+        0.0001,
+        0.00030000000000000003
+      ],
+      "W_mana_scale": 0.01,
+      "W_ordinary_scale": 1e-15,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 0.9955596809345383,
+      "pulse_s": 1.741596717368925e-13,
+      "partial_E1_lifetimes_s": [
+        4.179468882438262e-10,
+        2.094935596909248e-10
+      ],
+      "ordinary_center_scalar_eV_per_atom": 4.62401710541077e-20,
+      "pure_mana_fixed_density_acc_m_s2": 0.005920857424244568,
+      "ordinary_fixed_density_acc_m_s2": 1.0274424933721939e-12,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 3.4606046789097936e-06,
+      "excited_minus_ground_acc_m_s2": -0.0016386743347767067,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e-13,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 1.5044127954940659e-10,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": true,
+        "mana_local_Wilson_argument_lt_point01": true,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": true,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": true,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": true,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": true
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.9900004999625032,
+      "e0_eV": 0.2721138620908473,
+      "a0_m": 5.291772112198961e-09,
+      "t0_s": 2.4188843296790626e-15,
+      "range_m": [
+        0.0019732698044404107,
+        0.0006577566014801369
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 15328.36068412936,
+      "H_ground_charge": [
+        1.307397859263941e-19,
+        8.675247487138413e-19
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          1.2307143905418482e-14,
+          1.983925167306184e-14
+        ],
+        [
+          3.1699296745691225e-15,
+          1.6366670289703394e-14
+        ],
+        [
+          8.901643808014956e-15,
+          6.8263944128322805e-15
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504027e-28,
+        9.240950046837606e-28
+      ],
+      "ordinary_center_phi_eV": [
+        -0.060025106845002285,
+        -0.04425522325663031
+      ],
+      "pure_mana_center_phi_eV": [
+        -346060467.83095425,
+        -61983698.864148244
+      ],
+      "ordinary_center_abs_dln_alpha": 6.887615149632835e-29,
+      "ordinary_center_abs_dln_Lambda": 5.325898928338065e-29,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 460327.15245592216,
+      "ordinary_scalar_to_Newtonian": 7.98802679067346e-05,
+      "S_reference_scale_eV": 11655417477859.28,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 1.792100958009784e-25,
+      "absolute_gap_eV": [
+        0.6391878222112658,
+        0.8235361869091897
+      ],
+      "angular_carrier_omega_s_inv": [
+        971097251441112.1,
+        1251171721017986.5
+      ],
+      "carrier_frequency_Hz": [
+        154554927789806.2,
+        199130164056806.38
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        1.939714652176707e-06,
+        1.505510023657076e-06
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        0.6391878222112658,
+        0.8235361869091897
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        3747780843862.0586,
+        4828679518405.046
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        8.967122257112343e+21,
+        2.3049298152788146e+22
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9995833839292597,
+        0.9991690088258923
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 0.8240259464154251,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 0.0021794087850367967,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_strict_3",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 1.6327904834064006e-05,
+      "zero_background_1kg_required_mass_kg": 0.1688944570604296,
+      "site_overfill_ratio": 10343.914836401693
+    },
+    {
+      "m0_eV": 510998.95,
+      "alpha0": 0.0072973525643314245,
+      "mphi_eV": [
+        0.0001,
+        0.00030000000000000003
+      ],
+      "W_mana_scale": 0.01,
+      "W_ordinary_scale": 1e-15,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 99.55596809345384,
+      "pulse_s": 1.7415967173689246e-15,
+      "partial_E1_lifetimes_s": [
+        4.179468882438262e-12,
+        2.0949355969092476e-12
+      ],
+      "ordinary_center_scalar_eV_per_atom": 4.62401710541077e-20,
+      "pure_mana_fixed_density_acc_m_s2": 0.005920857424244568,
+      "ordinary_fixed_density_acc_m_s2": 1.0274424933721939e-12,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 3.4606046789097936e-06,
+      "excited_minus_ground_acc_m_s2": -0.0016386743347767067,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e-13,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 0.015044127954940666,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": true,
+        "mana_local_Wilson_argument_lt_point01": true,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": true,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": true,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": true,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": true
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.9900004999625032,
+      "e0_eV": 27.211386209084736,
+      "a0_m": 5.2917721121989604e-11,
+      "t0_s": 2.418884329679062e-17,
+      "range_m": [
+        0.0019732698044404107,
+        0.0006577566014801369
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 1532836.0684129363,
+      "H_ground_charge": [
+        1.307397859263941e-19,
+        8.675247487138413e-19
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          1.2307143905418485e-12,
+          1.983925167306184e-12
+        ],
+        [
+          3.1699296745691227e-13,
+          1.6366670289703395e-12
+        ],
+        [
+          8.901643808014958e-13,
+          6.826394412832282e-13
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504027e-28,
+        9.240950046837606e-28
+      ],
+      "ordinary_center_phi_eV": [
+        -0.060025106845002285,
+        -0.04425522325663031
+      ],
+      "pure_mana_center_phi_eV": [
+        -346060467.83095425,
+        -61983698.86414824
+      ],
+      "ordinary_center_abs_dln_alpha": 6.887615149632835e-29,
+      "ordinary_center_abs_dln_Lambda": 5.325898928338065e-29,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 460327.15245592216,
+      "ordinary_scalar_to_Newtonian": 7.98802679067346e-05,
+      "S_reference_scale_eV": 11655417477859.281,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 1.7892088161358666e-21,
+      "absolute_gap_eV": [
+        63.9187822211266,
+        82.35361869091898
+      ],
+      "angular_carrier_omega_s_inv": [
+        9.710972514411125e+16,
+        1.2511717210179866e+17
+      ],
+      "carrier_frequency_Hz": [
+        1.5455492778980622e+16,
+        1.991301640568064e+16
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        1.9397146521767066e-08,
+        1.5055100236570757e-08
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        63.9187822211266,
+        82.35361869091898
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        3747780843862.0596,
+        4828679518405.046
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        8.967122257112346e+23,
+        2.3049298152788147e+24
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9995833839292597,
+        0.9991690088258923
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 82.40259464154252,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 2179.408785036798,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_strict_4",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 0.001632790483406401,
+      "zero_background_1kg_required_mass_kg": 0.1688944570604296,
+      "site_overfill_ratio": 103.43914836401692
+    },
+    {
+      "m0_eV": 510998.95,
+      "alpha0": 0.003,
+      "mphi_eV": [
+        0.0001,
+        0.00030000000000000003
+      ],
+      "W_mana_scale": 0.01,
+      "W_ordinary_scale": 1e-15,
+      "kinetic_cross_c": 0.01,
+      "dissociation_floor_eV": 16.825932826054874,
+      "pulse_s": 1.0304709344706092e-14,
+      "partial_E1_lifetimes_s": [
+        3.55911047581392e-10,
+        1.783984386256603e-10
+      ],
+      "ordinary_center_scalar_eV_per_atom": 4.62401710541077e-20,
+      "pure_mana_fixed_density_acc_m_s2": 0.001000595628252374,
+      "ordinary_fixed_density_acc_m_s2": 1.0274424933721939e-12,
+      "ordinary_1kg_test_newtonian_m_s2": 1.2862281515778085e-08,
+      "local_mana_Wilson_argument": 5.848250798273591e-07,
+      "excited_minus_ground_acc_m_s2": -0.0002769278599401742,
+      "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.9994047263094541,
+      "dimensionless_QCD_threshold_rank1_mass_matrix_estimate": 1.08225e-13,
+      "dimensionless_mana_threshold_2loop_diag_estimate": 0.0061847613181557955,
+      "classification_flags": {
+        "NR_velocity_proxy_lt_point1": true,
+        "dissociation_floor_gt_10kT_300K": true,
+        "partial_E1_survival_99pct_during_pulse": true,
+        "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom": true,
+        "mana_local_Wilson_argument_lt_point01": true,
+        "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2": true,
+        "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian": true,
+        "ground_state_detectable_if_pure_1kg_source": true,
+        "QCD_threshold_proxy_no_enhancement_over_input_mass_squared": true,
+        "mana_threshold_proxy_no_enhancement_over_input_mass_squared": true
+      },
+      "caveat": "leading c^0 scalar charges; nonzero c only enters labeled 3-gauge positive K check",
+      "gauge_K_min_eig": 0.9844055801103416,
+      "e0_eV": 4.59899055,
+      "a0_m": 1.2871975597604202e-10,
+      "t0_s": 1.4312096312091794e-16,
+      "range_m": [
+        0.0019732698044404107,
+        0.0006577566014801369
+      ],
+      "hydrogen_mass_eV": 938783073.5117128,
+      "mana_rest_mass_eV": 1532969.6763384365,
+      "H_ground_charge": [
+        1.307397859263941e-19,
+        8.675247487138413e-19
+      ],
+      "mana_ground_and_two_bright_charges": [
+        [
+          2.0800277532209368e-13,
+          3.3530276724021406e-13
+        ],
+        [
+          5.3574913477362035e-14,
+          2.7661274372042884e-13
+        ],
+        [
+          1.504464911782375e-13,
+          1.1537274563655693e-13
+        ]
+      ],
+      "hydrogen_dlnM_dphi_eV_inv": [
+        1.3926517170504027e-28,
+        9.240950046837606e-28
+      ],
+      "ordinary_center_phi_eV": [
+        -0.060025106845002285,
+        -0.04425522325663031
+      ],
+      "pure_mana_center_phi_eV": [
+        -58482507.92271081,
+        -10474938.621629024
+      ],
+      "ordinary_center_abs_dln_alpha": 6.887615149632835e-29,
+      "ordinary_center_abs_dln_Lambda": 5.325898928338065e-29,
+      "source_radius_m": 0.06203504908994,
+      "point_test_distance_from_center_m": 0.07203504908994,
+      "force_detection_N": 1e-06,
+      "newtonian_point_acc_m_s2": 1.2862281515778085e-08,
+      "pure_mana_scalar_to_Newtonian": 77793.01261793634,
+      "ordinary_scalar_to_Newtonian": 7.98802679067346e-05,
+      "S_reference_scale_eV": 11655417477859.28,
+      "scalar_only_point_yukawa_Bargmann_upper_for_s_count": 3.0242011331319676e-22,
+      "absolute_gap_eV": [
+        10.802899681175658,
+        13.91856744113217
+      ],
+      "angular_carrier_omega_s_inv": [
+        1.641249382957792e+16,
+        2.114602643605086e+16
+      ],
+      "carrier_frequency_Hz": [
+        2612129521442557.0,
+        3365494634049389.0
+      ],
+      "one_photon_vacuum_wavelength_m": [
+        1.1476936941260042e-07,
+        8.907827543890254e-08
+      ],
+      "photon_per_single_trimer_excitation_required_eV": [
+        10.802899681175658,
+        13.91856744113217
+      ],
+      "lossless_1kg_mana_excitation_J": [
+        633356431225.8077,
+        816022962580.3422
+      ],
+      "E1_pump_lower_W_per_kg_if_fully_excited": [
+        1.7795357450402485e+21,
+        4.5741597789016073e+21
+      ],
+      "E1_survival_over_projected_drive": [
+        0.9999710473719773,
+        0.9999422393389885
+      ],
+      "projected_pulse_input_work_eV_per_trimer": 13.926844856048275,
+      "counterfactual_plane_wave_fluence_J_per_m2_pulse": 151.42810011738595,
+      "bare_vector_EM_and_K_matched": "Stage V rational norm: electron-proton strength fixed; induced +c^2 q_a q_b in mana Gram",
+      "charge_order": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "identifier": "VI_strict_5",
+      "replay_relative_errors": {
+        "pure_mana_fixed_density_acc_m_s2": 0.0,
+        "ordinary_fixed_density_acc_m_s2": 0.0,
+        "dissociation_floor_eV": 0.0,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.0
+      },
+      "matching_order": "Leading c^0 source and matched ordinary derivatives; vector c remains a tag, not included in scalar transport",
+      "EFT_cutoff_status": "Undetermined; Wilson inverse scales are not measured cutoff",
+      "archived_source": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+      "one_site_capacity_mass_fraction_approx": 0.0016329328037456466,
+      "zero_background_1kg_required_mass_kg": 0.9994047263094541,
+      "site_overfill_ratio": 612.0305281497218
+    }
+  ],
+  "source_control": "6-stage anchor invalid as bulk; all and only the 5 distinct strict cases loaded, not re-fit",
+  "ordinary_slopes_reference": "Stage VI same low-energy reference masses and matched sigma terms"
+}

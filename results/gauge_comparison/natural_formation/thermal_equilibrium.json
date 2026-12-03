@@ -1,0 +1,4020 @@
+{
+  "assumptions": "Ideal nondegenerate ground-only Saha with external same-temperature blackbody (non-vanishing forward and reverse when a channel reaches equilibrium). ABC entries are conditional on actual equilibration and two extremes of its energy interval, not an ABC prediction. Excited partition function needs plasma cutoff; no equilibration implied by existence or Saha. Abundances normalized to initial free density per species.",
+  "models": [
+    {
+      "model_id": "I_rank1_matched_canonical_c0",
+      "relative_abundance_order": [
+        "A",
+        "B",
+        "C",
+        "AB",
+        "AC",
+        "ABC"
+      ],
+      "cases": [
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.5000000000000001,
+            0.5,
+            0.4999999999999138,
+            0.4999999999999138
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404887e-25,
+            "initial_weak_plasma_proxy": 2.008659568371871e-06,
+            "initial_shortest_Debye_screening_length_m": 247.79806658358453,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758.3304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.5000000000000001,
+            0.5,
+            0.4999999999999138,
+            0.4999999999999138
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404874e-19,
+            "initial_weak_plasma_proxy": 0.00020086595683718703,
+            "initial_shortest_Debye_screening_length_m": 0.2477980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620.7583304443,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.5000000000000001,
+            0.5,
+            0.4999999999999138,
+            0.4999999999999138
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040486e-13,
+            "initial_weak_plasma_proxy": 0.0200865956837187,
+            "initial_shortest_Debye_screening_length_m": 0.00024779806658358454,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573.6207583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.5000000000000001,
+            0.5,
+            0.4999999999999138,
+            0.4999999999999138
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040484e-07,
+            "initial_weak_plasma_proxy": 2.0086595683718693,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358453e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 0.5736207583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            4.2537416064992566e-241,
+            0.5000000000000001,
+            0.5,
+            0.5000000000000275,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751429e-26,
+            "initial_weak_plasma_proxy": 2.0086595683718708e-07,
+            "initial_shortest_Debye_screening_length_m": 783.6062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094.772087,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.2537416064992566e-241,
+            1.7871614573791155e-50,
+            1.7871614573791155e-50,
+            1.7871614573792172e-50,
+            1.7871614573792172e-50,
+            1.0000000000001137
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            3.6358132261199397e-246,
+            3.1076494620715262e-251,
+            3.1076494620715262e-251,
+            2.656210475756699e-256,
+            2.656210475756699e-256,
+            1.0000000000002274
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            4.2537416064995005e-247,
+            0.5000000000000001,
+            0.5,
+            0.5000000000000275,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514286e-20,
+            "initial_weak_plasma_proxy": 2.0086595683718705e-05,
+            "initial_shortest_Debye_screening_length_m": 0.7836062901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481.094772086,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.2537416064995005e-247,
+            1.787161457379065e-53,
+            1.787161457379065e-53,
+            1.787161457379065e-53,
+            1.787161457379065e-53,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            5.762375631137181e-251,
+            7.806062517665781e-255,
+            7.806062517665781e-255,
+            1.057456436897842e-258,
+            1.057456436897842e-258,
+            1.0
+          ],
+          "max_relative_constituent_error": 5.5067062021407764e-14,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            4.253741606499261e-253,
+            0.5000000000000001,
+            0.5,
+            0.5000000000000275,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751428e-14,
+            "initial_weak_plasma_proxy": 0.00200865956837187,
+            "initial_shortest_Debye_screening_length_m": 0.000783606290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139.48109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.253741606499261e-253,
+            1.7871614573791163e-56,
+            1.7871614573791163e-56,
+            1.7871614573791163e-56,
+            1.7871614573791163e-56,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            9.132749910193549e-256,
+            1.960794252164086e-258,
+            1.960794252164086e-258,
+            4.209809900770402e-261,
+            4.209809900770402e-261,
+            1.0000000000002274
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            4.2537416064990205e-259,
+            0.5000000000000001,
+            0.5,
+            0.5000000000000275,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514275e-08,
+            "initial_weak_plasma_proxy": 0.20086595683718692,
+            "initial_shortest_Debye_screening_length_m": 7.83606290190186e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18.13948109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.2537416064990205e-259,
+            1.7871614573791676e-59,
+            1.7871614573791676e-59,
+            1.7871614573791676e-59,
+            1.7871614573791676e-59,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.4474433161114619e-260,
+            4.9252924769925514e-262,
+            4.9252924769925514e-262,
+            1.6759555081636518e-263,
+            1.6759555081636518e-263,
+            0.9999999999997726
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.6276406533870476,
+            0.8138203266935238,
+            0.8138203266935238,
+            0.18617967330647617,
+            0.18617967330647617
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.31283039104049e-28,
+            "initial_weak_plasma_proxy": 2.0086595683718708e-08,
+            "initial_shortest_Debye_screening_length_m": 2477.9806658358452,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758330.4443,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.6276406533870474,
+            0.8138203266935236,
+            0.8138203266935236,
+            0.18617967330647608,
+            0.18617967330647608,
+            3.0614736097164603e-16
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            3.099974353070803e-09,
+            3.0999743565735457e-09,
+            3.0999743565735457e-09,
+            3.5027477857228535e-18,
+            3.5027477857228535e-18,
+            0.9999999969000157
+          ],
+          "max_relative_constituent_error": 9.880984919163893e-15,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            2.7434999204542902e-06,
+            0.5000013717500488,
+            0.5000013717500488,
+            0.49999862825004066,
+            0.49999862825004066
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040488e-22,
+            "initial_weak_plasma_proxy": 2.0086595683718706e-06,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358448,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758.3304442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            2.7434999204542805e-06,
+            0.5000013714974799,
+            0.50000137149748,
+            0.4999986279974709,
+            0.4999986279974709,
+            5.051376406769357e-10
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.3215689590592974e-12,
+            1.5013855706392114e-13,
+            1.5013855706392167e-13,
+            7.232271682431396e-20,
+            7.232271682431448e-20,
+            0.9999999999998721
+          ],
+          "max_relative_constituent_error": 1.1937117960769683e-12,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            2.743514974066962e-12,
+            0.5000000000011613,
+            0.5000000000011613,
+            0.4999999999988391,
+            0.4999999999988391
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404864e-16,
+            "initial_weak_plasma_proxy": 0.00020086595683718698,
+            "initial_shortest_Debye_screening_length_m": 0.0024779806658358455,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620.7583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            2.7435149740646424e-12,
+            0.49974768602303554,
+            0.49974768602303554,
+            0.4997476860202917,
+            0.4997476860202917,
+            0.0005046279566725345
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            2.9521457482515727e-15,
+            3.176641863178908e-18,
+            3.176641863178908e-18,
+            3.41820979972864e-21,
+            3.41820979972864e-21,
+            0.9999999999999858
+          ],
+          "max_relative_constituent_error": 4.2166270475263445e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            2.743514974079703e-18,
+            0.5000000000000001,
+            0.5,
+            0.49999999999999906,
+            0.49999999999999906
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040485e-10,
+            "initial_weak_plasma_proxy": 0.020086595683718695,
+            "initial_shortest_Debye_screening_length_m": 2.477980665835845e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573.6207583304442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            2.743514974079703e-18,
+            0.021757266248488456,
+            0.021757266248488456,
+            0.021757266248488536,
+            0.021757266248488536,
+            0.9564854675035823
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            4.67883569955692e-20,
+            7.979363593884515e-22,
+            7.979363593884515e-22,
+            1.3608138317282365e-23,
+            1.3608138317282365e-23,
+            1.0
+          ],
+          "max_relative_constituent_error": 5.593303598061539e-13,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514218e-29,
+            "initial_weak_plasma_proxy": 2.0086595683718707e-09,
+            "initial_shortest_Debye_screening_length_m": 7836.06290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094772.09,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26,
+            4.6471693124181467e-54
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26,
+            5.408350463315264e-50
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514213e-23,
+            "initial_weak_plasma_proxy": 2.0086595683718706e-07,
+            "initial_shortest_Debye_screening_length_m": 7.836062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094.77209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20,
+            4.647169312418142e-42
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20,
+            5.408350463315259e-38
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514208e-17,
+            "initial_weak_plasma_proxy": 2.0086595683718698e-05,
+            "initial_shortest_Debye_screening_length_m": 0.007836062901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481.09477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14,
+            4.6471693124181384e-30
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14,
+            5.408350463315254e-26
+          ],
+          "max_relative_constituent_error": 2.708944180085382e-14,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999729747936,
+            0.9999999864873967,
+            0.9999999864873967,
+            1.3512603221378732e-08,
+            1.3512603221378732e-08
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514203e-11,
+            "initial_weak_plasma_proxy": 0.0020086595683718694,
+            "initial_shortest_Debye_screening_length_m": 7.83606290190186e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139.48109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999729747935,
+            0.9999999864873967,
+            0.9999999864873967,
+            1.3512603221378732e-08,
+            1.3512603221378732e-08,
+            4.647169061236732e-18
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999729747394,
+            0.9999999864873427,
+            0.9999999864873427,
+            1.3512603221377243e-08,
+            1.3512603221377243e-08,
+            5.408350170990811e-14
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405375e-31,
+            "initial_weak_plasma_proxy": 2.0086595683718709e-10,
+            "initial_shortest_Debye_screening_length_m": 24779.80665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758330444.2,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30,
+            1.403431132600048e-60
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30,
+            3.579140437001276e-60
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040536e-25,
+            "initial_weak_plasma_proxy": 2.0086595683718705e-08,
+            "initial_shortest_Debye_screening_length_m": 24.77980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758330.4442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24,
+            1.403431132600027e-48
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24,
+            3.5791404370012726e-48
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040534e-19,
+            "initial_weak_plasma_proxy": 2.00865956837187e-06,
+            "initial_shortest_Debye_screening_length_m": 0.02477980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758.3304442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18,
+            1.4034311326000255e-36
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18,
+            3.5791404370012694e-36
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999965432,
+            0.9999999999982716,
+            0.9999999999982716,
+            1.728397700364455e-12,
+            1.728397700364455e-12
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405327e-13,
+            "initial_weak_plasma_proxy": 0.00020086595683718695,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358455e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620.7583304443,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999999965432,
+            0.9999999999982716,
+            0.9999999999982716,
+            1.728397700364455e-12,
+            1.728397700364455e-12,
+            1.4034311325903216e-24
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999999965432,
+            0.9999999999982716,
+            0.9999999999982716,
+            1.728397700364455e-12,
+            1.728397700364455e-12,
+            3.579140436976521e-24
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751422e-32,
+            "initial_weak_plasma_proxy": 2.008659568371871e-11,
+            "initial_shortest_Debye_screening_length_m": 78360.62901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 2221201915660055.2,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32,
+            6.240097384122618e-64
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32,
+            6.852517143501139e-64
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514215e-26,
+            "initial_weak_plasma_proxy": 2.0086595683718702e-09,
+            "initial_shortest_Debye_screening_length_m": 78.36062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 2221201915660.055,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26,
+            6.240097384122524e-52
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26,
+            6.852517143501132e-52
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751421e-20,
+            "initial_weak_plasma_proxy": 2.0086595683718698e-07,
+            "initial_shortest_Debye_screening_length_m": 0.0783606290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 2221201915.6600556,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20,
+            6.240097384122518e-40
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20,
+            6.852517143501126e-40
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514205e-14,
+            "initial_weak_plasma_proxy": 2.0086595683718695e-05,
+            "initial_shortest_Debye_screening_length_m": 7.836062901901858e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 2221201.9156600554,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14,
+            6.2400973841225115e-28
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14,
+            6.852517143501119e-28
+          ],
+          "max_relative_constituent_error": 6.306066779870889e-14,
+          "binding_interval_eV": [
+            90.05659462126103,
+            183.67685691132198
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "II_rank2_eta_0.5_canonical_c0",
+      "relative_abundance_order": [
+        "A",
+        "B",
+        "C",
+        "AB",
+        "AC",
+        "BC",
+        "ABC"
+      ],
+      "cases": [
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            3.083e-321,
+            3.083e-321,
+            0.5000000000003686,
+            0.5000000000003686,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404887e-25,
+            "initial_weak_plasma_proxy": 2.008659568371871e-06,
+            "initial_shortest_Debye_screening_length_m": 247.79806658358453,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758.3304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 7.371880883511039e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            5e-324,
+            5e-324,
+            0.4999999999999138,
+            0.4999999999999138,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404874e-19,
+            "initial_weak_plasma_proxy": 0.00020086595683718703,
+            "initial_shortest_Debye_screening_length_m": 0.2477980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620.7583304443,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.999999999996362
+          ],
+          "max_relative_constituent_error": 3.637978807091713e-12,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.0,
+            0.0,
+            0.4999999999999138,
+            0.4999999999999138,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040486e-13,
+            "initial_weak_plasma_proxy": 0.0200865956837187,
+            "initial_shortest_Debye_screening_length_m": 0.00024779806658358454,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573.6207583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.0,
+            0.0,
+            0.0,
+            0.4999999999999138,
+            0.4999999999999138,
+            0.5000000000000275
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040484e-07,
+            "initial_weak_plasma_proxy": 2.0086595683718693,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358453e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 0.5736207583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.724176357242868e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            8.94465907966398e-221,
+            2.3778109196863364e-21,
+            2.3778109196863364e-21,
+            0.5000000000000275,
+            0.5000000000000275,
+            0.49999999999999906
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751429e-26,
+            "initial_weak_plasma_proxy": 2.0086595683718708e-07,
+            "initial_shortest_Debye_screening_length_m": 783.6062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094.772087,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            3.1038e-319,
+            1.600309839683739e-219,
+            1.600309839683739e-219,
+            1.167697320274512e-297,
+            1.167697320274512e-297,
+            0.0,
+            0.9999999999997726
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            1.5199239970262022e-249,
+            1.5199239970262022e-249,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            8.944659079664743e-224,
+            2.377810919686337e-24,
+            2.377810919686337e-24,
+            0.5000000000000275,
+            0.5000000000000275,
+            0.49999999999999906
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514286e-20,
+            "initial_weak_plasma_proxy": 2.0086595683718705e-05,
+            "initial_shortest_Debye_screening_length_m": 0.7836062901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481.094772086,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            3e-323,
+            1.6003098396838004e-223,
+            1.6003098396838004e-223,
+            1.1676973202750653e-299,
+            1.1676973202750653e-299,
+            0.0,
+            1.0000000000002274
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            1.5199239970264332e-253,
+            1.5199239970264332e-253,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000000004547
+          ],
+          "max_relative_constituent_error": 4.547473508864641e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            8.944659079663983e-227,
+            2.3778109196863375e-27,
+            2.3778109196863375e-27,
+            0.5000000000000275,
+            0.5000000000000275,
+            0.49999999999999906
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751428e-14,
+            "initial_weak_plasma_proxy": 0.00200865956837187,
+            "initial_shortest_Debye_screening_length_m": 0.000783606290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139.48109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            1.6003098396836797e-227,
+            1.6003098396836797e-227,
+            1.1676973202746895e-301,
+            1.1676973202746895e-301,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            1.5199239970263184e-257,
+            1.5199239970263184e-257,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 5.5067062021407764e-14,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            8.944659079663223e-230,
+            2.377810919686338e-30,
+            2.377810919686338e-30,
+            0.49999999999997063,
+            0.49999999999997063,
+            0.49999999999999906
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514275e-08,
+            "initial_weak_plasma_proxy": 0.20086595683718692,
+            "initial_shortest_Debye_screening_length_m": 7.83606290190186e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18.13948109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            1.600309839683741e-231,
+            1.600309839683741e-231,
+            1.1676973202748444e-303,
+            1.1676973202748444e-303,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            1.5199239970262037e-261,
+            1.5199239970262037e-261,
+            0.0,
+            0.0,
+            0.0,
+            0.9999999999997726
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.6276406533870476,
+            0.8138203266935238,
+            0.8138203266935238,
+            0.18617967330647617,
+            0.18617967330647617,
+            2.7560581630374183e-21
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.31283039104049e-28,
+            "initial_weak_plasma_proxy": 2.0086595683718708e-08,
+            "initial_shortest_Debye_screening_length_m": 2477.9806658358452,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758330.4443,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.4786070168451847e-09,
+            1.478607017642075e-09,
+            1.478607017642075e-09,
+            7.968896587398735e-19,
+            7.968896587398735e-19,
+            9.097809498176081e-39,
+            0.999999998521389
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.4710063342829582e-12,
+            1.4710063342837474e-12,
+            1.4710063342837474e-12,
+            7.887179971480246e-25,
+            7.887179971480246e-25,
+            9.004516501467907e-45,
+            0.9999999999985363
+          ],
+          "max_relative_constituent_error": 7.327471962526033e-15,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            2.7434999204542953e-06,
+            0.5000013717500478,
+            0.5000013717500477,
+            0.49999862825003977,
+            0.49999862825003977,
+            1.0403361846558367e-15
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040488e-22,
+            "initial_weak_plasma_proxy": 2.0086595683718706e-06,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358448,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620758.3304442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            8.324020705416061e-13,
+            6.231786540936527e-14,
+            6.231786540936483e-14,
+            1.8907686194018143e-20,
+            1.8907686194018007e-20,
+            1.6160561653890296e-41,
+            0.999999999999929
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.887520424179057e-12,
+            1.2986017518960926e-18,
+            1.2986017518960926e-18,
+            8.934295430265638e-25,
+            8.934295430265638e-25,
+            7.017513898740986e-51,
+            0.9999999999999858
+          ],
+          "max_relative_constituent_error": 1.873390331752489e-12,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            2.7435149797729767e-12,
+            0.4999999989610413,
+            0.49999999896104136,
+            0.4999999999986295,
+            0.4999999999986295,
+            1.0403304720310414e-09
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404864e-16,
+            "initial_weak_plasma_proxy": 0.00020086595683718698,
+            "initial_shortest_Debye_screening_length_m": 0.0024779806658358455,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573620.7583304445,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.893366077857688e-15,
+            1.3066577506050224e-18,
+            1.3066577506050224e-18,
+            9.017561353734784e-22,
+            9.017561353734784e-22,
+            7.104851586352996e-45,
+            0.9999999999999858
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            2.991518270912689e-17,
+            3.2619401205224077e-22,
+            3.2619401205224077e-22,
+            3.556807074632175e-27,
+            3.556807074632175e-27,
+            4.4277519344026366e-52,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.4210854715202004e-14,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            2.7492114706403637e-18,
+            0.4989639762852928,
+            0.4989639762852928,
+            0.49999999999999906,
+            0.49999999999999906,
+            0.0010360237147105703
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040485e-10,
+            "initial_weak_plasma_proxy": 0.020086595683718695,
+            "initial_shortest_Debye_screening_length_m": 2.477980665835845e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 573.6207583304442,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            3.0007830076334576e-20,
+            3.282175874371627e-22,
+            3.282175874371627e-22,
+            3.5899558358279506e-24,
+            3.5899558358279506e-24,
+            4.482858289851354e-46,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            4.741236942692577e-22,
+            8.193623129136951e-26,
+            8.193623129136951e-26,
+            1.4159904006864793e-29,
+            1.4159904006864793e-29,
+            2.793722602547679e-53,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.4424906541753444e-15,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26,
+            1.3692820243362772e-28
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514218e-29,
+            "initial_weak_plasma_proxy": 2.0086595683718707e-09,
+            "initial_shortest_Debye_screening_length_m": 7836.06290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094772.09,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26,
+            1.3692820243362772e-28,
+            6.753305988689788e-50
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150097e-26,
+            1.3512603769150097e-26,
+            1.3692820243362772e-28,
+            5.372641890195024e-49
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20,
+            1.3692820243362765e-22
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514213e-23,
+            "initial_weak_plasma_proxy": 2.0086595683718706e-07,
+            "initial_shortest_Debye_screening_length_m": 7.836062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481094.77209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20,
+            1.3692820243362765e-22,
+            6.753305988689781e-38
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150091e-20,
+            1.3512603769150091e-20,
+            1.3692820243362765e-22,
+            5.372641890195019e-37
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14,
+            1.3692820243362758e-16
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514208e-17,
+            "initial_weak_plasma_proxy": 2.0086595683718698e-05,
+            "initial_shortest_Debye_screening_length_m": 0.007836062901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139481.09477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14,
+            1.3692820243362758e-16,
+            6.753305988689823e-26
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.3512603769150085e-14,
+            1.3512603769150085e-14,
+            1.3692820243362758e-16,
+            5.372641890195014e-25
+          ],
+          "max_relative_constituent_error": 2.708944180085382e-14,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999729747936,
+            0.9999999863504686,
+            0.9999999863504686,
+            1.3512603219528468e-08,
+            1.3512603219528468e-08,
+            1.36928198695616e-10
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514203e-11,
+            "initial_weak_plasma_proxy": 0.0020086595683718694,
+            "initial_shortest_Debye_screening_length_m": 7.83606290190186e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 18139.48109477209,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.999999972974726,
+            0.999999986350401,
+            0.999999986350401,
+            1.3512603219526645e-08,
+            1.3512603219526645e-08,
+            1.3692819869559752e-10,
+            6.753305621820032e-14
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999729742562,
+            0.9999999863499313,
+            0.9999999863499313,
+            1.351260321951397e-08,
+            1.351260321951397e-08,
+            1.369281986954686e-10,
+            5.372641598321495e-13
+          ],
+          "max_relative_constituent_error": 1.1102230246251565e-16,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30,
+            1.091991018314331e-30
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405375e-31,
+            "initial_weak_plasma_proxy": 2.0086595683718709e-10,
+            "initial_shortest_Debye_screening_length_m": 24779.80665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 351202859830750.1,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30,
+            1.091991018314331e-30,
+            3.659518100341462e-60
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734223e-30,
+            1.7283977003734223e-30,
+            1.091991018314331e-30,
+            4.502886976150353e-60
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24,
+            1.0919910183143305e-24
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040536e-25,
+            "initial_weak_plasma_proxy": 2.0086595683718705e-08,
+            "initial_shortest_Debye_screening_length_m": 24.77980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 351202859830.75006,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24,
+            1.0919910183143305e-24,
+            3.659518100341459e-48
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734215e-24,
+            1.7283977003734215e-24,
+            1.0919910183143305e-24,
+            4.5028869761503483e-48
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18,
+            1.09199101831433e-18
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040534e-19,
+            "initial_weak_plasma_proxy": 2.00865956837187e-06,
+            "initial_shortest_Debye_screening_length_m": 0.02477980665835845,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 351202859.83075005,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18,
+            1.09199101831433e-18,
+            3.659518100341455e-36
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.7283977003734208e-18,
+            1.7283977003734208e-18,
+            1.09199101831433e-18,
+            4.502886976150344e-36
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999965432,
+            0.9999999999971796,
+            0.9999999999971796,
+            1.7283977003625697e-12,
+            1.7283977003625697e-12,
+            1.0919910183081689e-12
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405327e-13,
+            "initial_weak_plasma_proxy": 0.00020086595683718695,
+            "initial_shortest_Debye_screening_length_m": 2.4779806658358455e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 351202.85983075015,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999999965432,
+            0.9999999999971796,
+            0.9999999999971796,
+            1.7283977003625697e-12,
+            1.7283977003625697e-12,
+            1.0919910183081689e-12,
+            3.6595181003081946e-24
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999999965432,
+            0.9999999999971796,
+            0.9999999999971796,
+            1.7283977003625697e-12,
+            1.7283977003625697e-12,
+            1.0919910183081689e-12,
+            4.502886976109386e-24
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32,
+            3.0087886506519797e-32
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751422e-32,
+            "initial_weak_plasma_proxy": 2.008659568371871e-11,
+            "initial_shortest_Debye_screening_length_m": 78360.62901901858,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1110600957830027.6,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32,
+            3.0087886506519797e-32,
+            6.867752675017031e-64
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790326e-32,
+            3.150171104790326e-32,
+            3.0087886506519797e-32,
+            7.011668277380179e-64
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26,
+            3.008788650651978e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514215e-26,
+            "initial_weak_plasma_proxy": 2.0086595683718702e-09,
+            "initial_shortest_Debye_screening_length_m": 78.36062901901859,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1110600957830.0276,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26,
+            3.008788650651978e-26,
+            6.867752675017122e-52
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790324e-26,
+            3.150171104790324e-26,
+            3.008788650651978e-26,
+            7.011668277380273e-52
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20,
+            3.0087886506519764e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751421e-20,
+            "initial_weak_plasma_proxy": 2.0086595683718698e-07,
+            "initial_shortest_Debye_screening_length_m": 0.0783606290190186,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1110600957.8300278,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20,
+            3.0087886506519764e-20,
+            6.867752675017116e-40
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790323e-20,
+            3.150171104790323e-20,
+            3.0087886506519764e-20,
+            7.011668277380266e-40
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14,
+            3.008788650651975e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514205e-14,
+            "initial_weak_plasma_proxy": 2.0086595683718695e-05,
+            "initial_shortest_Debye_screening_length_m": 7.836062901901858e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1110600.9578300277,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14,
+            3.008788650651975e-14,
+            6.867752675017109e-28
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.150171104790321e-14,
+            3.150171104790321e-14,
+            3.008788650651975e-14,
+            7.011668277380259e-28
+          ],
+          "max_relative_constituent_error": 6.306066779870889e-14,
+          "binding_interval_eV": [
+            185.89773710969615,
+            206.63646402523722
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "II_rank2_eta_1_canonical_c0",
+      "relative_abundance_order": [
+        "A",
+        "B",
+        "C",
+        "AB",
+        "AC",
+        "BC",
+        "ABC"
+      ],
+      "cases": [
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            1.8362683690036134e-160,
+            1.8362683690036134e-160,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404887e-25,
+            "initial_weak_plasma_proxy": 1.6738829736432255e-06,
+            "initial_shortest_Debye_screening_length_m": 262.8295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608416692.0672404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.000000000001819
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.8189894035458565e-12,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            1.8362683690037696e-157,
+            1.8362683690037696e-157,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404874e-19,
+            "initial_weak_plasma_proxy": 0.00016738829736432251,
+            "initial_shortest_Debye_screening_length_m": 0.2628295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608416.6920672404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            1.8362683690030908e-154,
+            1.8362683690030908e-154,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040486e-13,
+            "initial_weak_plasma_proxy": 0.01673882973643225,
+            "initial_shortest_Debye_screening_length_m": 0.00026282953986925234,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608.4166920672404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.999999999998181
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.8189894035458565e-12,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            1.836268369004082e-151,
+            1.836268369004082e-151,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040484e-07,
+            "initial_weak_plasma_proxy": 1.6738829736432244,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 0.6084166920672404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.522071455066448e-121,
+            6.522071455066448e-121,
+            2.9085631874782505e-28,
+            2.9085631874782505e-28,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751429e-26,
+            "initial_weak_plasma_proxy": 1.6738829736432256e-07,
+            "initial_shortest_Debye_screening_length_m": 831.1399823608709,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239825133.97778,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.545433617104973e-167,
+            6.260475891081055e-241,
+            6.260475891081055e-241,
+            1.269040895e-314,
+            1.269040895e-314,
+            9.213902020499698e-241,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.5655277891092718e-185,
+            2.1562187034597795e-259,
+            2.1562187034597795e-259,
+            0.0,
+            0.0,
+            1.0929857822219802e-277,
+            1.0
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.522071455066634e-124,
+            6.522071455066634e-124,
+            2.9085631874783324e-25,
+            2.9085631874783324e-25,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514286e-20,
+            "initial_weak_plasma_proxy": 1.6738829736432253e-05,
+            "initial_shortest_Debye_screening_length_m": 0.8311399823608709,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239825.133977782,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.545433617104888e-171,
+            6.260475891082006e-245,
+            6.260475891082006e-245,
+            1.2690409e-316,
+            1.2690409e-316,
+            9.213902020501968e-243,
+            1.0000000000002274
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.5655277891092427e-189,
+            2.1562187034598617e-263,
+            2.1562187034598617e-263,
+            0.0,
+            0.0,
+            1.092985782222001e-279,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.522071455066451e-127,
+            6.522071455066451e-127,
+            2.9085631874782494e-22,
+            2.9085631874782494e-22,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751428e-14,
+            "initial_weak_plasma_proxy": 0.0016738829736432249,
+            "initial_shortest_Debye_screening_length_m": 0.0008311399823608711,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239.825133977785,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.5454336171050614e-175,
+            6.260475891081533e-249,
+            6.260475891081533e-249,
+            1.26904e-318,
+            1.26904e-318,
+            9.213902020501097e-245,
+            1.0000000000002274
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.5655277891093024e-193,
+            2.1562187034596993e-267,
+            2.1562187034596993e-267,
+            0.0,
+            0.0,
+            1.0929857822218976e-281,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.522071455066267e-130,
+            6.522071455066267e-130,
+            2.908563187478166e-19,
+            2.908563187478166e-19,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514275e-08,
+            "initial_weak_plasma_proxy": 0.16738829736432242,
+            "initial_shortest_Debye_screening_length_m": 8.311399823608711e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19.239825133977785,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.5454336171052356e-179,
+            6.260475891081061e-253,
+            6.260475891081061e-253,
+            1.2693e-320,
+            1.2693e-320,
+            9.213902020500226e-247,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.5655277891093624e-197,
+            2.1562187034597815e-271,
+            2.1562187034597815e-271,
+            0.0,
+            0.0,
+            1.0929857822220428e-283,
+            1.0
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.999999999999999,
+            0.7788781346613542,
+            0.7788781346613542,
+            4.796987455773566e-16,
+            4.796987455773566e-16,
+            0.22112186533884307
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.31283039104049e-28,
+            "initial_weak_plasma_proxy": 1.6738829736432256e-08,
+            "initial_shortest_Debye_screening_length_m": 2628.295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608416692067.2404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            6.52933059854103e-06,
+            6.529315059293742e-06,
+            6.529315059293742e-06,
+            2.6256410552968837e-26,
+            2.6256410552968837e-26,
+            1.5539173485947807e-11,
+            0.9999934706693948
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            9.30202403618586e-08,
+            9.302023720796117e-08,
+            9.302023720796117e-08,
+            5.329101237977694e-30,
+            5.329101237977694e-30,
+            3.1538973222217963e-15,
+            0.9999999069797568
+          ],
+          "max_relative_constituent_error": 1.978417429882029e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999979614,
+            0.001654984742725251,
+            0.001654984742725251,
+            1.01927897279916e-12,
+            1.01927897279916e-12,
+            0.9983450152562562
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040488e-22,
+            "initial_weak_plasma_proxy": 1.6738829736432253e-06,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608416692.0672404,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            6.531853103038995e-10,
+            6.528075485261975e-10,
+            6.528075485261975e-10,
+            2.6261567666259796e-28,
+            2.6261567666259796e-28,
+            1.553327390005358e-13,
+            0.9999999993471107
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            9.688587123809813e-12,
+            9.114565432958994e-12,
+            9.114565432958994e-12,
+            5.43870479635283e-32,
+            5.43870479635283e-32,
+            3.02806085684144e-17,
+            0.9999999999912603
+          ],
+          "max_relative_constituent_error": 9.490186414495838e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999979597547,
+            1.6563545595818063e-06,
+            1.6563545595818063e-06,
+            1.0201226192941083e-09,
+            1.0201226192941083e-09,
+            0.9999983426253166
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404864e-16,
+            "initial_weak_plasma_proxy": 0.00016738829736432246,
+            "initial_shortest_Debye_screening_length_m": 0.0026282953986925236,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608416.6920672405,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0072788262971766e-14,
+            1.6623731659948528e-13,
+            1.6623731659948528e-13,
+            1.0312816622974755e-30,
+            1.0312816622974755e-30,
+            1.0072788262971837e-14,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.7128231498891734e-17,
+            6.855038993084825e-15,
+            6.855038993084825e-15,
+            7.23138566933687e-35,
+            7.23138566933687e-35,
+            1.7128231498891854e-17,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.7630341631047486e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999979597582714,
+            1.6563550859699743e-09,
+            1.6563550859699743e-09,
+            1.0201208642721655e-06,
+            1.0201208642721655e-06,
+            0.9999989782227805
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040485e-10,
+            "initial_weak_plasma_proxy": 0.016738829736432245,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608.4166920672403,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            5.481929504300449e-13,
+            2.2533914863212237e-20,
+            2.2533914863212237e-20,
+            7.607976565069402e-30,
+            7.607976565069402e-30,
+            1.8508275838109049e-22,
+            0.9999999999999858
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            7.809837409042605e-15,
+            3.2102968696120625e-22,
+            3.2102968696120625e-22,
+            1.544138525211546e-33,
+            1.544138525211546e-33,
+            3.756497080719635e-26,
+            1.0
+          ],
+          "max_relative_constituent_error": 5.340172748447003e-13,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124562e-28,
+            4.503183897124562e-28,
+            1.3512603769150097e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514218e-29,
+            "initial_weak_plasma_proxy": 1.6738829736432256e-09,
+            "initial_shortest_Debye_screening_length_m": 8311.39982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239825133977.785,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124562e-28,
+            4.503183897124562e-28,
+            1.3512603769150097e-26,
+            5.445171745225815e-51
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124562e-28,
+            4.503183897124562e-28,
+            1.3512603769150097e-26,
+            1.9493912774027027e-50
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.5031838971245595e-22,
+            4.5031838971245595e-22,
+            1.3512603769150091e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514213e-23,
+            "initial_weak_plasma_proxy": 1.6738829736432254e-07,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239825133.977783,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.5031838971245595e-22,
+            4.5031838971245595e-22,
+            1.3512603769150091e-20,
+            5.44517174522581e-39
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.5031838971245595e-22,
+            4.5031838971245595e-22,
+            1.3512603769150091e-20,
+            1.9493912774027008e-38
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124557e-16,
+            4.503183897124557e-16,
+            1.3512603769150085e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514208e-17,
+            "initial_weak_plasma_proxy": 1.6738829736432246e-05,
+            "initial_shortest_Debye_screening_length_m": 0.00831139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239825.133977782,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124557e-16,
+            4.503183897124557e-16,
+            1.3512603769150085e-14,
+            5.4451717452258046e-27
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.503183897124557e-16,
+            4.503183897124557e-16,
+            1.3512603769150085e-14,
+            1.949391277402699e-26
+          ],
+          "max_relative_constituent_error": 1.3988810110276972e-14,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999990993632,
+            0.9999999860370782,
+            0.9999999860370782,
+            4.5031838301912153e-10,
+            4.5031838301912153e-10,
+            1.3512603391799233e-08
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514203e-11,
+            "initial_weak_plasma_proxy": 0.0016738829736432244,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19239.825133977785,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999990993578,
+            0.9999999860370727,
+            0.9999999860370727,
+            4.503183830191167e-10,
+            4.503183830191167e-10,
+            1.3512603391799089e-08,
+            5.445171588260566e-15
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999990993438,
+            0.9999999860370588,
+            0.9999999860370588,
+            4.503183830191039e-10,
+            4.503183830191039e-10,
+            1.3512603391798705e-08,
+            1.949391221208497e-14
+          ],
+          "max_relative_constituent_error": 1.1102230246251565e-16,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284287e-30,
+            1.2300471069284287e-30,
+            1.7283977003734223e-30
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405375e-31,
+            "initial_weak_plasma_proxy": 1.6738829736432257e-10,
+            "initial_shortest_Debye_screening_length_m": 26282.953986925233,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496675847516863.8,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284287e-30,
+            1.2300471069284287e-30,
+            1.7283977003734223e-30,
+            2.84494198807098e-60
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284287e-30,
+            1.2300471069284287e-30,
+            1.7283977003734223e-30,
+            3.2319315833062047e-60
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284282e-24,
+            1.2300471069284282e-24,
+            1.7283977003734215e-24
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040536e-25,
+            "initial_weak_plasma_proxy": 1.6738829736432252e-08,
+            "initial_shortest_Debye_screening_length_m": 26.28295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496675847516.8638,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284282e-24,
+            1.2300471069284282e-24,
+            1.7283977003734215e-24,
+            2.844941988071018e-48
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284282e-24,
+            1.2300471069284282e-24,
+            1.7283977003734215e-24,
+            3.231931583306202e-48
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284276e-18,
+            1.2300471069284276e-18,
+            1.7283977003734208e-18
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040534e-19,
+            "initial_weak_plasma_proxy": 1.673882973643225e-06,
+            "initial_shortest_Debye_screening_length_m": 0.026282953986925234,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496675847.5168638,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284276e-18,
+            1.2300471069284276e-18,
+            1.7283977003734208e-18,
+            2.8449419880710148e-36
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.2300471069284276e-18,
+            1.2300471069284276e-18,
+            1.7283977003734208e-18,
+            3.2319315833061987e-36
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999975399,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2300471069217627e-12,
+            1.2300471069217627e-12,
+            1.728397700363196e-12
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405327e-13,
+            "initial_weak_plasma_proxy": 0.00016738829736432243,
+            "initial_shortest_Debye_screening_length_m": 2.6282953986925233e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496675.84751686384,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999999975399,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2300471069217627e-12,
+            1.2300471069217627e-12,
+            1.728397700363196e-12,
+            2.844941988047159e-24
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999999975399,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2300471069217627e-12,
+            1.2300471069217627e-12,
+            1.728397700363196e-12,
+            3.2319315832791204e-24
+          ],
+          "max_relative_constituent_error": 1.1102230246251565e-16,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085402e-32,
+            3.044822288085402e-32,
+            3.150171104790326e-32
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751422e-32,
+            "initial_weak_plasma_proxy": 1.6738829736432257e-11,
+            "initial_shortest_Debye_screening_length_m": 83113.9982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570626936947775.0,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085402e-32,
+            3.044822288085402e-32,
+            3.150171104790326e-32,
+            6.696989195646818e-64
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085402e-32,
+            3.044822288085402e-32,
+            3.150171104790326e-32,
+            6.782947765587727e-64
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880854e-26,
+            3.0448222880854e-26,
+            3.150171104790324e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514215e-26,
+            "initial_weak_plasma_proxy": 1.6738829736432252e-09,
+            "initial_shortest_Debye_screening_length_m": 83.1139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570626936947.775,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880854e-26,
+            3.0448222880854e-26,
+            3.150171104790324e-26,
+            6.696989195646717e-52
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880854e-26,
+            3.0448222880854e-26,
+            3.150171104790324e-26,
+            6.782947765587625e-52
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085399e-20,
+            3.044822288085399e-20,
+            3.150171104790323e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751421e-20,
+            "initial_weak_plasma_proxy": 1.6738829736432248e-07,
+            "initial_shortest_Debye_screening_length_m": 0.0831139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570626936.947775,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085399e-20,
+            3.044822288085399e-20,
+            3.150171104790323e-20,
+            6.696989195646711e-40
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.044822288085399e-20,
+            3.044822288085399e-20,
+            3.150171104790323e-20,
+            6.782947765587619e-40
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880853974e-14,
+            3.0448222880853974e-14,
+            3.150171104790321e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514205e-14,
+            "initial_weak_plasma_proxy": 1.6738829736432243e-05,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570626.9369477748,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880853974e-14,
+            3.0448222880853974e-14,
+            3.150171104790321e-14,
+            6.696989195646752e-28
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448222880853974e-14,
+            3.0448222880853974e-14,
+            3.150171104790321e-14,
+            6.782947765587612e-28
+          ],
+          "max_relative_constituent_error": 6.195044477408373e-14,
+          "binding_interval_eV": [
+            160.71885754600515,
+            173.4725870829152
+          ]
+        }
+      ]
+    },
+    {
+      "model_id": "stage6_matched_II_eta1_c0p01",
+      "relative_abundance_order": [
+        "A",
+        "B",
+        "C",
+        "AB",
+        "AC",
+        "BC",
+        "ABC"
+      ],
+      "cases": [
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            3.88092055799976e-160,
+            3.88092055799976e-160,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404887e-25,
+            "initial_weak_plasma_proxy": 1.6739164513026985e-06,
+            "initial_shortest_Debye_screening_length_m": 262.8295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608436973.2996838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.000000000001819
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.8189894035458565e-12,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            3.8809205580000896e-157,
+            3.8809205580000896e-157,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404874e-19,
+            "initial_weak_plasma_proxy": 0.0001673916451302698,
+            "initial_shortest_Debye_screening_length_m": 0.2628295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608436.9732996838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.000000000001819
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 1.8189894035458565e-12,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            3.880920557998655e-154,
+            3.880920557998655e-154,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040486e-13,
+            "initial_weak_plasma_proxy": 0.016739164513026976,
+            "initial_shortest_Debye_screening_length_m": 0.00026282953986925234,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608.4369732996839,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.999999999998181
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.999999999996362
+          ],
+          "max_relative_constituent_error": 3.637978807091713e-12,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.01,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            0.0,
+            0.0,
+            3.8809205580007495e-151,
+            3.8809205580007495e-151,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040484e-07,
+            "initial_weak_plasma_proxy": 1.6739164513026974,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 0.6084369732996838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.656542681195994e-121,
+            6.656542681195994e-121,
+            3.1345728171007065e-28,
+            3.1345728171007065e-28,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751429e-26,
+            "initial_weak_plasma_proxy": 1.6739164513026983e-07,
+            "initial_shortest_Debye_screening_length_m": 831.1399823608709,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240466482.860546,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.187628799585673e-167,
+            6.04897403010255e-241,
+            6.04897403010255e-241,
+            1.1928327104e-314,
+            1.1928327104e-314,
+            8.257831138823749e-241,
+            1.0000000000002274
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.3803869909421517e-185,
+            1.9939506244026752e-259,
+            1.9939506244026752e-259,
+            0.0,
+            0.0,
+            8.97286962608035e-278,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.656542681195806e-124,
+            6.656542681195806e-124,
+            3.134572817100617e-25,
+            3.134572817100617e-25,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514286e-20,
+            "initial_weak_plasma_proxy": 1.673916451302698e-05,
+            "initial_shortest_Debye_screening_length_m": 0.8311399823608709,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240466.482860547,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.187628799585834e-171,
+            6.0489740301020925e-245,
+            6.0489740301020925e-245,
+            1.1928327e-316,
+            1.1928327e-316,
+            8.257831138822969e-243,
+            0.9999999999997726
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.380386990942283e-189,
+            1.9939506244027513e-263,
+            1.9939506244027513e-263,
+            0.0,
+            0.0,
+            8.972869626081542e-280,
+            1.0
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.656542681195997e-127,
+            6.656542681195997e-127,
+            3.1345728171007053e-22,
+            3.1345728171007053e-22,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751428e-14,
+            "initial_weak_plasma_proxy": 0.0016739164513026976,
+            "initial_shortest_Debye_screening_length_m": 0.0008311399823608711,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240.46648286055,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.187628799585517e-175,
+            6.048974030102324e-249,
+            6.048974030102324e-249,
+            1.192833e-318,
+            1.192833e-318,
+            8.257831138823126e-245,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.3803869909422573e-193,
+            1.9939506244026007e-267,
+            1.9939506244026007e-267,
+            0.0,
+            0.0,
+            8.972869626079673e-282,
+            0.9999999999997726
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 0.1,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            6.656542681196188e-130,
+            6.656542681196188e-130,
+            3.1345728171007935e-19,
+            3.1345728171007935e-19,
+            1.0
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514275e-08,
+            "initial_weak_plasma_proxy": 0.16739164513026972,
+            "initial_shortest_Debye_screening_length_m": 8.311399823608711e-07,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19.24046648286055,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            4.187628799585677e-179,
+            6.048974030102555e-253,
+            6.048974030102555e-253,
+            1.1927e-320,
+            1.1927e-320,
+            8.257831138823284e-247,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.38038699094231e-197,
+            1.993950624402677e-271,
+            1.993950624402677e-271,
+            0.0,
+            0.0,
+            8.972869626079845e-284,
+            0.9999999999997726
+          ],
+          "max_relative_constituent_error": 2.2737367544323206e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            0.999999999999999,
+            0.7794534077797007,
+            0.7794534077797007,
+            4.826728824351871e-16,
+            4.826728824351871e-16,
+            0.22054659222049014
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.31283039104049e-28,
+            "initial_weak_plasma_proxy": 1.6739164513026986e-08,
+            "initial_shortest_Debye_screening_length_m": 2628.295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608436973299.6838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            6.496608719208467e-06,
+            6.496593397984682e-06,
+            6.496593397984682e-06,
+            2.613576020936862e-26,
+            2.613576020936862e-26,
+            1.532115140347424e-11,
+            0.9999935033912805
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            9.214891640969373e-08,
+            9.214891332721202e-08,
+            9.214891332721202e-08,
+            5.258273732157406e-30,
+            5.258273732157406e-30,
+            3.0824814210906693e-15,
+            0.9999999078510811
+          ],
+          "max_relative_constituent_error": 1.91402449445377e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999979461,
+            0.0016583629116487504,
+            0.0016583629116487504,
+            1.0269334878752659e-12,
+            1.0269334878752659e-12,
+            0.9983416370873242
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040488e-22,
+            "initial_weak_plasma_proxy": 1.673916451302698e-06,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608436973.2996838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            6.499147714937139e-10,
+            6.495345371883023e-10,
+            6.495345371883023e-10,
+            2.614095178690501e-28,
+            2.614095178690501e-28,
+            1.5315265438614847e-13,
+            0.9999999993503863
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            9.604170500843459e-12,
+            9.026209799748897e-12,
+            9.026209799748897e-12,
+            5.368191807981808e-32,
+            5.368191807981808e-32,
+            2.957541715380557e-17,
+            0.9999999999913598
+          ],
+          "max_relative_constituent_error": 9.63895629979561e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999979444296,
+            1.6597383298606157e-06,
+            1.6597383298606157e-06,
+            1.0277852070686826e-09,
+            1.0277852070686826e-09,
+            0.9999983392338839
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910404864e-16,
+            "initial_weak_plasma_proxy": 0.00016739164513026976,
+            "initial_shortest_Debye_screening_length_m": 0.0026282953986925236,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608436.9732996839,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            9.976781667636643e-15,
+            1.6578117689333352e-13,
+            1.6578117689333352e-13,
+            1.024208619445615e-30,
+            1.024208619445615e-30,
+            9.976781667636572e-15,
+            1.0
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.6853704310363804e-17,
+            6.813773131519754e-15,
+            6.813773131519754e-15,
+            7.111247258939603e-35,
+            7.111247258939603e-35,
+            1.6853704310363684e-17,
+            1.0000000000000142
+          ],
+          "max_relative_constituent_error": 1.758593271006248e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999979444331581,
+            1.6597388537768597e-09,
+            1.6597388537768597e-09,
+            1.027783420932187e-06,
+            1.027783420932187e-06,
+            0.9999989705568423
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040485e-10,
+            "initial_weak_plasma_proxy": 0.016739164513026972,
+            "initial_shortest_Debye_screening_length_m": 2.628295398692523e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 608.4369732996838,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            5.437167749202684e-13,
+            2.2456604294534337e-20,
+            2.2456604294534337e-20,
+            7.561005577201911e-30,
+            7.561005577201911e-30,
+            1.8306621578538692e-22,
+            0.9999999999999858
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            7.71215945166178e-15,
+            3.185278090559569e-22,
+            3.185278090559569e-22,
+            1.5211992211343466e-33,
+            1.5211992211343466e-33,
+            3.683110427909557e-26,
+            1.0
+          ],
+          "max_relative_constituent_error": 5.295763827461997e-13,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259115e-28,
+            4.505635444259115e-28,
+            1.3507089536308718e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514218e-29,
+            "initial_weak_plasma_proxy": 1.6739164513026983e-09,
+            "initial_shortest_Debye_screening_length_m": 8311.39982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240466482860.547,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259115e-28,
+            4.505635444259115e-28,
+            1.3507089536308718e-26,
+            5.453385088361952e-51
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259115e-28,
+            4.505635444259115e-28,
+            1.3507089536308718e-26,
+            1.9549028775808232e-50
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259112e-22,
+            4.505635444259112e-22,
+            1.350708953630871e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514213e-23,
+            "initial_weak_plasma_proxy": 1.673916451302698e-07,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240466482.860546,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259112e-22,
+            4.505635444259112e-22,
+            1.350708953630871e-20,
+            5.453385088361947e-39
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.505635444259112e-22,
+            4.505635444259112e-22,
+            1.350708953630871e-20,
+            1.9549028775808213e-38
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            4.50563544425911e-16,
+            4.50563544425911e-16,
+            1.3507089536308704e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514208e-17,
+            "initial_weak_plasma_proxy": 1.6739164513026974e-05,
+            "initial_shortest_Debye_screening_length_m": 0.00831139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240466.482860547,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            4.50563544425911e-16,
+            4.50563544425911e-16,
+            1.3507089536308704e-14,
+            5.4533850883619415e-27
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            4.50563544425911e-16,
+            4.50563544425911e-16,
+            1.3507089536308704e-14,
+            1.9549028775808195e-26
+          ],
+          "max_relative_constituent_error": 1.3988810110276972e-14,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 10.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999990988729,
+            0.9999999860423473,
+            0.9999999860423473,
+            4.5056353773108586e-10,
+            4.5056353773108586e-10,
+            1.350708915925417e-08
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514203e-11,
+            "initial_weak_plasma_proxy": 0.0016739164513026974,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871e-06,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 19240.46648286055,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999990988675,
+            0.9999999860423419,
+            0.9999999860423419,
+            4.5056353773108106e-10,
+            4.5056353773108106e-10,
+            1.3507089159254026e-08,
+            5.453384931214732e-15
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999990988534,
+            0.9999999860423278,
+            0.9999999860423278,
+            4.5056353773106823e-10,
+            4.5056353773106823e-10,
+            1.3507089159253642e-08,
+            1.954902821247385e-14
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711396e-30,
+            1.2301140546711396e-30,
+            1.7283271548429086e-30
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405375e-31,
+            "initial_weak_plasma_proxy": 1.6739164513026985e-10,
+            "initial_shortest_Debye_screening_length_m": 26282.953986925233,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496725515101615.5,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711396e-30,
+            1.2301140546711396e-30,
+            1.7283271548429086e-30,
+            2.845370820081693e-60
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711396e-30,
+            1.2301140546711396e-30,
+            1.7283271548429086e-30,
+            3.232844201090154e-60
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.230114054671139e-24,
+            1.230114054671139e-24,
+            1.728327154842908e-24
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040536e-25,
+            "initial_weak_plasma_proxy": 1.673916451302698e-08,
+            "initial_shortest_Debye_screening_length_m": 26.28295398692523,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496725515101.6154,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.230114054671139e-24,
+            1.230114054671139e-24,
+            1.728327154842908e-24,
+            2.8453708200816904e-48
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.230114054671139e-24,
+            1.230114054671139e-24,
+            1.728327154842908e-24,
+            3.2328442010901966e-48
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711386e-18,
+            1.2301140546711386e-18,
+            1.7283271548429069e-18
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.312830391040534e-19,
+            "initial_weak_plasma_proxy": 1.6739164513026976e-06,
+            "initial_shortest_Debye_screening_length_m": 0.026282953986925234,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496725515.1016155,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711386e-18,
+            1.2301140546711386e-18,
+            1.7283271548429069e-18,
+            2.8453708200816876e-36
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            1.2301140546711386e-18,
+            1.2301140546711386e-18,
+            1.7283271548429069e-18,
+            3.232844201090194e-36
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 100.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            0.9999999999975397,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2301140546644733e-12,
+            1.2301140546644733e-12,
+            1.7283271548326825e-12
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 3.3128303910405327e-13,
+            "initial_weak_plasma_proxy": 0.00016739164513026973,
+            "initial_shortest_Debye_screening_length_m": 2.6282953986925233e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 496725.51510161546,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            0.9999999999975397,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2301140546644733e-12,
+            1.2301140546644733e-12,
+            1.7283271548326825e-12,
+            2.8453708200578485e-24
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            0.9999999999975397,
+            0.9999999999970416,
+            0.9999999999970416,
+            1.2301140546644733e-12,
+            1.2301140546644733e-12,
+            1.7283271548326825e-12,
+            3.232844201063085e-24
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448388597260676e-32,
+            3.0448388597260676e-32,
+            3.1501582469524907e-32
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751422e-32,
+            "initial_weak_plasma_proxy": 1.6739164513026984e-11,
+            "initial_shortest_Debye_screening_length_m": 83113.9982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570783999641469.8,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448388597260676e-32,
+            3.0448388597260676e-32,
+            3.1501582469524907e-32,
+            6.697090135791342e-64
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.0448388597260676e-32,
+            3.0448388597260676e-32,
+            3.1501582469524907e-32,
+            6.783139274973067e-64
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726066e-26,
+            3.044838859726066e-26,
+            3.150158246952489e-26
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514215e-26,
+            "initial_weak_plasma_proxy": 1.673916451302698e-09,
+            "initial_shortest_Debye_screening_length_m": 83.1139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570783999641.4695,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726066e-26,
+            3.044838859726066e-26,
+            3.150158246952489e-26,
+            6.69709013579143e-52
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726066e-26,
+            3.044838859726066e-26,
+            3.150158246952489e-26,
+            6.78313927497306e-52
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1000000000000.0,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726065e-20,
+            3.044838859726065e-20,
+            3.1501582469524876e-20
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.047608953751421e-20,
+            "initial_weak_plasma_proxy": 1.6739164513026975e-07,
+            "initial_shortest_Debye_screening_length_m": 0.0831139982360871,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570783999.6414695,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726065e-20,
+            3.044838859726065e-20,
+            3.1501582469524876e-20,
+            6.697090135791424e-40
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726065e-20,
+            3.044838859726065e-20,
+            3.1501582469524876e-20,
+            6.783139274973054e-40
+          ],
+          "max_relative_constituent_error": 0.0,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        },
+        {
+          "T_eV": 1000.0,
+          "n0_per_constituent_m3": 1e+18,
+          "ground_dimer_only_relative_abundances": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726063e-14,
+            3.044838859726063e-14,
+            3.1501582469524865e-14
+          ],
+          "dilute_diagnostics": {
+            "initial_atomic_phase_space_density": 1.0476089537514205e-14,
+            "initial_weak_plasma_proxy": 1.673916451302697e-05,
+            "initial_shortest_Debye_screening_length_m": 8.31139982360871e-05,
+            "initial_Debye_over_largest_binary_radius_or_Coulomb_distance": 1570783.9996414694,
+            "explanatory_note": "Classical dilute-plasma proxy assuming free species at their given initial density. Does not calculate a plasma-screened spectrum, spin, higher Rydberg cutoff, or radiation opacity."
+          },
+          "cond_ABC_ground_level_equilibrium_at_variational_E_ABC_upper": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726063e-14,
+            3.044838859726063e-14,
+            3.1501582469524865e-14,
+            6.697090135791418e-28
+          ],
+          "cond_ABC_ground_level_equilibrium_at_HallPost_E_ABC_lower": [
+            1.0,
+            1.0,
+            1.0,
+            3.044838859726063e-14,
+            3.044838859726063e-14,
+            3.1501582469524865e-14,
+            6.783139274973047e-28
+          ],
+          "max_relative_constituent_error": 6.195044477408373e-14,
+          "binding_interval_eV": [
+            160.7339298988248,
+            173.50082063100646
+          ]
+        }
+      ]
+    }
+  ]
+}

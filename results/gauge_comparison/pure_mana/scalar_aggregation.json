@@ -1,0 +1,3453 @@
+{
+  "eom": "Linearized scalar+fluid: omega\u00b2=(k\u00b2/M)*(dPkin/dn+k\u00b2/(4M) for BEC)\u2212(n/M)*k\u00b2 sum q\u00b2/(k\u00b2+m\u00b2\u2212omega\u00b2). Physical growth evaluated at omega=i gamma. For ideal BEC quantum pressure term is retained; no short-distance contact coefficient specified.",
+  "finite_box": "Periodic cubic perturbations, uniform k=0 mode removed (N fixed). k=2pi |j|/L, j integer. Test physically resolved k\u22640.1/mean-spacing, then near-continuous-max allowed shells; not literal isolated boundary conditions.",
+  "fluid_vlasov_caveat": "Collision probabilities not established. Classical longwave candidates calculated with isothermal or adiabatic closure, supplemented by collisionless Maxwellian pole on stated diagnostic rows. The deliberately cold classical extrapolation is quantum-degenerate and explicitly invalid.",
+  "scalar_sign": "Identical-state q_i q_i positive, giving attraction; fields linear, canonical massive scalars. Bose instability alone omits known exterior dispersive attraction and all unknown contact, overlap, losses and exchanges.",
+  "classification": "Conditional linear density growth not stable matter or route to newly verified equilibrium. No formation or cooling assumed.",
+  "cases": [
+    {
+      "name": "Strict_1",
+      "source_parameters": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        1.2307143905418484e-14,
+        1.9839251673061842e-14
+      ],
+      "ABC_mass_eV": 15328.36068412936,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 1.0009177711802333e-07,
+        "nonretarded_upper_k0_eV_neg2": 1.0185347227604008e-07,
+        "omitted_tail_upper_eV_neg2": 1.2731684034505009e-14,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 1.9519866965835566e-20,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 5127687462891.416
+      },
+      "point_scalar_only_Bargmann_trace": 3.447918590721727e-21,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 1.3180340786087338e+19,
+      "longest_range_neighbors_order_volume": 101271221905.00943,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 1.2463595014625197e-21,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 4.69839116008903e-24,
+      "that_length_over_ell0": 8.878672513614054e-16,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 1.3180340786087338e+19,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.734955115901484e-18,
+            "degeneracy_parameter_per_spin": 3.824969020837783e+25,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -4.938412665133846e-22,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 1.4586229654363636e-21,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819431447,
+                "continuous_best_growth_per_s": 0.03385306926502751,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 0.03385306024102932,
+                "e_fold_time_s": 29.53942694929593,
+                "analogous_instantaneous_growth_per_s": 0.03385306024102932,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 0.00459761205564948
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999786,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666631,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 4.5219011852659854e-05,
+              "analytic_long_wave_margin_eV": -4.5219011852659854e-05,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659854e-05,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659854e-05,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659854e-05,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659854e-05,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659854e-05,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 1.976800779053397e-21,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.507130699674445e-09,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071306996710046e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071287468512858e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5069330439287894e-17,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -5.303299449569343e-22,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 13180340786087.338,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.7349551159014834e-24,
+            "degeneracy_parameter_per_spin": 3.824969020837783e+28,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": false,
+                "fluid_unstable_mode_found": false,
+                "reason": "Lowest mode lies outside declared coarse-graining range."
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 1.4586229654363634e-27,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819418653,
+                "continuous_best_growth_per_s": 3.385306926502752e-05,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 3.385306024102932e-05,
+                "e_fold_time_s": 29539.426949295932,
+                "analogous_instantaneous_growth_per_s": 3.385306024102932e-05,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 4.5976120556494795e-06
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999786,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666631,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 4.521901185265987e-09,
+              "analytic_long_wave_margin_eV": -4.521901185265987e-09,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901185265987e-09,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901185265987e-09,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901185265987e-09,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 1.9768007790533967e-27,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.507130699672493e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071306994767897e-17,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071287228736906e-21,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strict_2",
+      "source_parameters": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        5.200069383052342e-14,
+        8.382569181005352e-14
+      ],
+      "ABC_mass_eV": 15323.17508460911,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 4.690055968567911e-08,
+        "nonretarded_upper_k0_eV_neg2": 4.955071313997471e-08,
+        "omitted_tail_upper_eV_neg2": 6.193839142496839e-15,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 3.484821781904067e-19,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 134585246020.9692
+      },
+      "point_scalar_only_Bargmann_trace": 6.153380559764747e-20,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 1.1447335957806547e+20,
+      "longest_range_neighbors_order_volume": 879556696461.0793,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 4.573755847925921e-20,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 8.385055524356409e-23,
+      "that_length_over_ell0": 3.257097351053508e-14,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 1.1447335957806547e+20,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 8.892247291175824e-16,
+            "degeneracy_parameter_per_spin": 1.721487483099417e+23,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -7.657180528315608e-20,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.26164561903629e-19,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819428647,
+                "continuous_best_growth_per_s": 0.421611334307494,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 0.4216112219212317,
+                "e_fold_time_s": 2.3718533758260043,
+                "analogous_instantaneous_growth_per_s": 0.4216112219212317,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 0.057259368071925616
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999786,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666631,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0001911260456244491,
+              "analytic_long_wave_margin_eV": -0.0001911260456244488,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0001911260456244491,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0001911260456244491,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0001911260456244488,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0001911260456244488,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0001911260456244488,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.0650983342471534e-19,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.507979151492087e-09,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5079791509586046e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5076763594718837e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.4773319409494878e-17,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.040018504998595e-19,
+                  "cutoff_k_eV": 1.3706490107025302e-07,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 9.691952315323833e-08,
+                  "continuous_best_growth_per_s": 0.0004656700621029024,
+                  "near_optimal_allowed_shell_j_squared": 61,
+                  "allowed_mode_k_eV": 9.683475455555558e-08,
+                  "mode_wavelength_m": 12.8036879932896,
+                  "allowed_mode_growth_per_s": 0.00046566935030904234,
+                  "e_fold_time_s": 2147.44646461346,
+                  "analogous_instantaneous_growth_per_s": 0.00046566935030904234,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 114473359578065.47,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 8.892247291175824e-22,
+            "degeneracy_parameter_per_spin": 1.7214874830994167e+26,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": false,
+                "fluid_unstable_mode_found": false,
+                "reason": "Lowest mode lies outside declared coarse-graining range."
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.26164561903629e-25,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819449021,
+                "continuous_best_growth_per_s": 0.00042161133430749397,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 0.00042161122192123173,
+                "e_fold_time_s": 2371.853375826004,
+                "analogous_instantaneous_growth_per_s": 0.00042161122192123173,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 5.725936807192543e-05
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999786,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666631,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 1.9112604562444922e-08,
+              "analytic_long_wave_margin_eV": -1.9112604562444922e-08,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604562444922e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604562444922e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604562444922e-08,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.065098334247153e-25,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": false,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Lowest mode lies outside declared coarse-graining range."
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5079791511893513e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5079791208449328e-17,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5076726416624914e-21,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strict_3",
+      "source_parameters": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        2.0800277532209368e-13,
+        3.3530276724021406e-13
+      ],
+      "ABC_mass_eV": 1532969.6763384365,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 2.469008669633777e-11,
+        "nonretarded_upper_k0_eV_neg2": 2.4775356569987346e-11,
+        "omitted_tail_upper_eV_neg2": 3.0969195712484184e-18,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 5.575714851046507e-18,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 4428147.3059375845
+      },
+      "point_scalar_only_Bargmann_trace": 9.849599188684516e-17,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 9.157868766245242e+23,
+      "longest_range_neighbors_order_volume": 7036453571688638.0,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 1.4636018713362955e-15,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 1.3421798844980425e-19,
+      "that_length_over_ell0": 1.0427147521533959e-09,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 9.157868766245242e+23,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 1.1382076532705063e-10,
+            "degeneracy_parameter_per_spin": 3.00539598201605e+16,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -9.801191076243986e-15,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.894906392366453e-14,
+                "cutoff_k_eV": 0.00024111472167158147,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.0001358940881939256,
+                "continuous_best_growth_per_s": 15.080816734475842,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 15.08081271447807,
+                "e_fold_time_s": 0.06630942369836391,
+                "analogous_instantaneous_growth_per_s": 15.08081271447807,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 2.0481376233467556
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.02585199978596077,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785999995,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785999318,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785961245,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785960773,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978596077,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666630996077,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309999994,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630999932,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630996124,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309960775,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630996077,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0007641789411849678,
+              "analytic_long_wave_margin_eV": -0.0007641789411457345,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0007641789411849606,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0007641789411842848,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0007641789411462103,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0007641789411457394,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0007641789411457345,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.923325867836359e-14,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5069114751443138e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5000828933481204e-13,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.8732309471380385e-14,
+                  "cutoff_k_eV": 0.00024367966371470088,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0001565104365857236,
+                  "continuous_best_growth_per_s": 20.80860962946554,
+                  "near_optimal_allowed_shell_j_squared": 160,
+                  "allowed_mode_k_eV": 0.00015682898435554778,
+                  "mode_wavelength_m": 0.007905694150420948,
+                  "allowed_mode_growth_per_s": 20.808507107651046,
+                  "e_fold_time_s": 0.04805726786773241,
+                  "analogous_instantaneous_growth_per_s": 20.808507107651046,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.922817880337997e-14,
+                  "cutoff_k_eV": 0.00024367966371470088,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.00015651043600951577,
+                  "continuous_best_growth_per_s": 20.80860962946554,
+                  "near_optimal_allowed_shell_j_squared": 15936,
+                  "allowed_mode_k_eV": 0.0001565150120999793,
+                  "mode_wavelength_m": 0.007921553131555974,
+                  "allowed_mode_growth_per_s": 20.808609608333562,
+                  "e_fold_time_s": 0.048057031143470236,
+                  "analogous_instantaneous_growth_per_s": 20.808609608333562,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.923325817030391e-14,
+                  "cutoff_k_eV": 0.00024367966371470088,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0001565104458655266,
+                  "continuous_best_growth_per_s": 20.808609629465447,
+                  "near_optimal_allowed_shell_j_squared": 159350686,
+                  "allowed_mode_k_eV": 0.00015651043817263308,
+                  "mode_wavelength_m": 0.007921784634380426,
+                  "allowed_mode_growth_per_s": 20.80860962946554,
+                  "e_fold_time_s": 0.0480570310946664,
+                  "analogous_instantaneous_growth_per_s": 20.80860962946554,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 9.157868766245243e+17,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 1.1382076532705062e-16,
+            "degeneracy_parameter_per_spin": 3.005395982016051e+19,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -9.801191076243984e-21,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.8949063923664524e-20,
+                "cutoff_k_eV": 0.000241114721671638,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819364966,
+                "continuous_best_growth_per_s": 0.015080816734475843,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 0.015080812714478071,
+                "e_fold_time_s": 66.30942369836391,
+                "analogous_instantaneous_growth_per_s": 0.015080812714478071,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 0.0020481376233467564
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999786,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666631,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 7.641789411849683e-08,
+              "analytic_long_wave_margin_eV": -7.64178941184576e-08,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -7.641789411849681e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -7.641789411849614e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -7.641789411845808e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -7.64178941184576e-08,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -7.64178941184576e-08,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.9233258678363584e-20,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.506912187502936e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5069121806743545e-13,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5030364496443237e-17,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.114627892557662e-19,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.9208189073497994e-20,
+                  "cutoff_k_eV": 4.904782856085943e-07,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 3.4682052472892445e-07,
+                  "continuous_best_growth_per_s": 5.9605238610536876e-05,
+                  "near_optimal_allowed_shell_j_squared": 782,
+                  "allowed_mode_k_eV": 3.4671267211826715e-07,
+                  "mode_wavelength_m": 3.575992699260758,
+                  "allowed_mode_growth_per_s": 5.960522708643105e-05,
+                  "e_fold_time_s": 16777.05209561473,
+                  "analogous_instantaneous_growth_per_s": 5.960522708643105e-05,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strict_4",
+      "source_parameters": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        1.2307143905418485e-12,
+        1.983925167306184e-12
+      ],
+      "ABC_mass_eV": 1532836.0684129363,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 1.0009177711802328e-11,
+        "nonretarded_upper_k0_eV_neg2": 1.0185347227604003e-11,
+        "omitted_tail_upper_eV_neg2": 1.2731684034505004e-18,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 1.9519866965835567e-16,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 51276.87462891413
+      },
+      "point_scalar_only_Bargmann_trace": 3.4479185907217266e-15,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 1.3180340786087343e+25,
+      "longest_range_neighbors_order_volume": 1.0127122190500947e+17,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 1.2463595014625203e-13,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 4.698391160089031e-18,
+      "that_length_over_ell0": 8.878672513614057e-08,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 1.3180340786087343e+25,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.7349551159014865e-08,
+            "degeneracy_parameter_per_spin": 38249690208377.81,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -4.9384126651338486e-12,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 1.4586229654363634e-11,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819447815,
+                "continuous_best_growth_per_s": 338.53069265027517,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 338.53060241029317,
+                "e_fold_time_s": 0.002953942694929593,
+                "analogous_instantaneous_growth_per_s": 338.53060241029317,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 45.97612055649479
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 302.19130999212325,
+              "pressure_slope_eV": 0.026040832270824765,
+              "analytic_long_wave_margin_eV": -0.02604083225105676,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.026040832270821174,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.026040832270480666,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.026040832251296532,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02604083225105919,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02604083225105676,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 302.19130999212325,
+              "pressure_slope_eV": 0.04340138711804128,
+              "analytic_long_wave_margin_eV": -0.04340138709827327,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04340138711803769,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04340138711769718,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043401387098513045,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04340138709827571,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04340138709827327,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.004521901185265983,
+              "analytic_long_wave_margin_eV": -0.004521901165497976,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521901185262394,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521901184921883,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521901165737752,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0045219011655004086,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521901165497976,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 1.9768007790533978e-11,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.50677177142448e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 9.338666739335308e-14,
+                  "cutoff_k_eV": 0.001344044783916671,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0012398422120454913,
+                  "continuous_best_growth_per_s": 464.93767351972855,
+                  "near_optimal_allowed_shell_j_squared": 1,
+                  "allowed_mode_k_eV": 0.0012398419842361123,
+                  "mode_wavelength_m": 0.001,
+                  "allowed_mode_growth_per_s": 464.938119233414,
+                  "e_fold_time_s": 0.002150823859417661,
+                  "analogous_instantaneous_growth_per_s": 464.938119233414,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.9528206530690134e-11,
+                  "cutoff_k_eV": 0.0013440447839167496,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006560324908748502,
+                  "continuous_best_growth_per_s": 822.5899910745618,
+                  "near_optimal_allowed_shell_j_squared": 2801,
+                  "allowed_mode_k_eV": 0.0006561798546583542,
+                  "mode_wavelength_m": 0.001889484987133058,
+                  "allowed_mode_growth_per_s": 822.5899761718537,
+                  "e_fold_time_s": 0.001215672484429937,
+                  "analogous_instantaneous_growth_per_s": 822.5899761718537,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.9765574314911696e-11,
+                  "cutoff_k_eV": 0.0013440447839169287,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006560325094698171,
+                  "continuous_best_growth_per_s": 822.5899910745619,
+                  "near_optimal_allowed_shell_j_squared": 279974,
+                  "allowed_mode_k_eV": 0.0006560322502995403,
+                  "mode_wavelength_m": 0.001889910112909858,
+                  "allowed_mode_growth_per_s": 822.5899910745162,
+                  "e_fold_time_s": 0.0012156724624058947,
+                  "analogous_instantaneous_growth_per_s": 822.5899910745162,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.9768007547150048e-11,
+                  "cutoff_k_eV": 0.0013440447839167496,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006560325099318874,
+                  "continuous_best_growth_per_s": 822.5899910745619,
+                  "near_optimal_allowed_shell_j_squared": 2799742211,
+                  "allowed_mode_k_eV": 0.000656032509339133,
+                  "mode_wavelength_m": 0.0018899093666639951,
+                  "allowed_mode_growth_per_s": 822.589991074562,
+                  "e_fold_time_s": 0.0012156724624058268,
+                  "analogous_instantaneous_growth_per_s": 822.589991074562,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 1.3180340786087342e+19,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.734955115901485e-14,
+            "degeneracy_parameter_per_spin": 3.824969020837783e+16,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -4.938412665133846e-18,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 1.4586229654363637e-17,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.0001358940881943927,
+                "continuous_best_growth_per_s": 0.3385306926502751,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 0.3385306024102932,
+                "e_fold_time_s": 2.953942694929593,
+                "analogous_instantaneous_growth_per_s": 0.3385306024102932,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 0.04597612055649492
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.02585199978599998,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978599998,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978599998,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978599998,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666630999998,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630999998,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630999998,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630999998,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 4.5219011852659846e-07,
+              "analytic_long_wave_margin_eV": -4.5219011850683045e-07,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852659486e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011852625435e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901185070702e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901185068329e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5219011850683045e-07,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 1.9768007790533974e-17,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071306993155166e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071272586770717e-13,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -5.543075394747323e-18,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.951486149565732e-17,
+                  "cutoff_k_eV": 1.0956851423476612e-05,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 7.74755781349654e-06,
+                  "continuous_best_growth_per_s": 0.029889017253833444,
+                  "near_optimal_allowed_shell_j_squared": 40,
+                  "allowed_mode_k_eV": 7.841449217777388e-06,
+                  "mode_wavelength_m": 0.15811388300841897,
+                  "allowed_mode_growth_per_s": 0.02988013033759671,
+                  "e_fold_time_s": 33.467056157440815,
+                  "analogous_instantaneous_growth_per_s": 0.02988013033759671,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.9767982475868118e-17,
+                  "cutoff_k_eV": 1.095685142347669e-05,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 7.747557537991893e-06,
+                  "continuous_best_growth_per_s": 0.029889017253833375,
+                  "near_optimal_allowed_shell_j_squared": 390478,
+                  "allowed_mode_k_eV": 7.747554210102687e-06,
+                  "mode_wavelength_m": 0.1600301140996701,
+                  "allowed_mode_growth_per_s": 0.029889017253820604,
+                  "e_fold_time_s": 33.4571053811471,
+                  "analogous_instantaneous_growth_per_s": 0.029889017253820604,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strict_5",
+      "source_parameters": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        5.200069383052342e-12,
+        8.38256918100535e-12
+      ],
+      "ABC_mass_eV": 1532317.5084609112,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 4.690055968567911e-12,
+        "nonretarded_upper_k0_eV_neg2": 4.955071313997471e-12,
+        "omitted_tail_upper_eV_neg2": 6.193839142496839e-19,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 3.484821781904066e-15,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 1345.8524602096923
+      },
+      "point_scalar_only_Bargmann_trace": 6.153380559764745e-14,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 1.1447335957806552e+26,
+      "longest_range_neighbors_order_volume": 8.795566964610797e+17,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 4.573755847925922e-12,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 8.385055524356408e-17,
+      "that_length_over_ell0": 3.257097351053508e-06,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 1.1447335957806552e+26,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 8.892247291175825e-06,
+            "degeneracy_parameter_per_spin": 172148748309.9417,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -7.657180528315609e-10,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.2616456190362906e-09,
+                "cutoff_k_eV": 0.00024111472167156177,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.0001358940881944767,
+                "continuous_best_growth_per_s": 4216.11334307494,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 4216.1122192123175,
+                "e_fold_time_s": 0.00023718533758260038,
+                "analogous_instantaneous_growth_per_s": 4216.1122192123175,
+                "retarded_linear_EOM_relative_residual": 2.941618533029716e-16,
+                "collisionless_lowest_growth_per_s": 572.5936807192559
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 1277.264312830606,
+              "pressure_slope_eV": 0.11006612247320754,
+              "analytic_long_wave_margin_eV": -0.11006611940810922,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.11006612247265102,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.11006612241985368,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.11006611944528734,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.11006611940848648,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.11006611940810924,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 1277.264312830606,
+              "pressure_slope_eV": 0.18344353745534592,
+              "analytic_long_wave_margin_eV": -0.18344353439024758,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.1834435374547894,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.18344353740199207,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.18344353442742573,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.18344353439062486,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.18344353439024763,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.019112604562444905,
+              "analytic_long_wave_margin_eV": -0.01911260149734657,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.019112604561888374,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.019112604509091045,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.019112601534524702,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.01911260149772385,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.019112601497346608,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.0650983342471534e-09,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.452326078469397e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 5.3103062674915544e-11,
+                  "cutoff_k_eV": 0.004782274597734836,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.001597626434405136,
+                  "continuous_best_growth_per_s": 11136.066447290927,
+                  "near_optimal_allowed_shell_j_squared": 2,
+                  "allowed_mode_k_eV": 0.0017534013493062793,
+                  "mode_wavelength_m": 0.0007071067811865475,
+                  "allowed_mode_growth_per_s": 11128.200921375847,
+                  "e_fold_time_s": 8.986178512279809e-05,
+                  "analogous_instantaneous_growth_per_s": 11128.200921375847,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.0279201775182873e-09,
+                  "cutoff_k_eV": 0.00478227459773487,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0015976263893038435,
+                  "continuous_best_growth_per_s": 11136.066447290927,
+                  "near_optimal_allowed_shell_j_squared": 16605,
+                  "allowed_mode_k_eV": 0.0015976652109327143,
+                  "mode_wavelength_m": 0.000776033661966198,
+                  "allowed_mode_growth_per_s": 11136.066446793926,
+                  "e_fold_time_s": 8.979831476202265e-05,
+                  "analogous_instantaneous_growth_per_s": 11136.066446793926,
+                  "retarded_linear_EOM_relative_residual": 1.9780912944104345e-16,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.0647210540147257e-09,
+                  "cutoff_k_eV": 0.004782274597734899,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0015976264337592644,
+                  "continuous_best_growth_per_s": 11136.066447290927,
+                  "near_optimal_allowed_shell_j_squared": 1660419,
+                  "allowed_mode_k_eV": 0.0015976262430133206,
+                  "mode_wavelength_m": 0.0007760525903089932,
+                  "allowed_mode_growth_per_s": 11136.066447290914,
+                  "e_fold_time_s": 8.979831475801506e-05,
+                  "analogous_instantaneous_growth_per_s": 11136.066447290914,
+                  "retarded_linear_EOM_relative_residual": 1.9779972618355684e-16,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.065098296513491e-09,
+                  "cutoff_k_eV": 0.004782274597734394,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0015976264365321659,
+                  "continuous_best_growth_per_s": 11136.066447290927,
+                  "near_optimal_allowed_shell_j_squared": 16604194014,
+                  "allowed_mode_k_eV": 0.0015976264361233534,
+                  "mode_wavelength_m": 0.000776052496505124,
+                  "allowed_mode_growth_per_s": 11136.066447290928,
+                  "e_fold_time_s": 8.979831475801494e-05,
+                  "analogous_instantaneous_growth_per_s": 11136.066447290928,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 1.144733595780655e+20,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 8.892247291175824e-12,
+            "degeneracy_parameter_per_spin": 172148748309941.7,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -7.657180528315609e-16,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": true,
+                "lowest_mode_binding_minus_pressure_eV": 2.26164561903629e-15,
+                "cutoff_k_eV": 0.00024111472167163373,
+                "cutoff_set_by_coarse_graining": false,
+                "continuous_best_k_eV": 0.00013589408819388504,
+                "continuous_best_growth_per_s": 4.21611334307494,
+                "near_optimal_allowed_shell_j_squared": 120,
+                "allowed_mode_k_eV": 0.00013581788450161666,
+                "mode_wavelength_m": 0.009128709291752768,
+                "allowed_mode_growth_per_s": 4.2161122192123175,
+                "e_fold_time_s": 0.2371853375826004,
+                "analogous_instantaneous_growth_per_s": 4.2161122192123175,
+                "retarded_linear_EOM_relative_residual": 0.0,
+                "collisionless_lowest_growth_per_s": 0.5725936807192545
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851999785996938,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999786,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978599995,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785996973,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785996938,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785996938,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.043086666309996934,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666631,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309999945,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309996975,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309996934,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309996934,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 1.9112604562444918e-06,
+              "analytic_long_wave_margin_eV": -1.9112604531793934e-06,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604562439353e-06,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.911260456191138e-06,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604532165717e-06,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604531797707e-06,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -1.9112604531793934e-06,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 3.0650983342471533e-15,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5079790958390693e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5074456128862424e-13,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.002840411083157e-15,
+                  "cutoff_k_eV": 0.00010380616094346112,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 7.132618063647935e-05,
+                  "continuous_best_growth_per_s": 3.2711956337457724,
+                  "near_optimal_allowed_shell_j_squared": 33,
+                  "allowed_mode_k_eV": 7.122349950252362e-05,
+                  "mode_wavelength_m": 0.017407765595569787,
+                  "allowed_mode_growth_per_s": 3.2711838466874275,
+                  "e_fold_time_s": 0.30569972427953035,
+                  "analogous_instantaneous_growth_per_s": 3.2711838466874275,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.0644702563503743e-15,
+                  "cutoff_k_eV": 0.00010380616094353027,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 7.132617745807597e-05,
+                  "continuous_best_growth_per_s": 3.2711956337457493,
+                  "near_optimal_allowed_shell_j_squared": 3310,
+                  "allowed_mode_k_eV": 7.133133226601567e-05,
+                  "mode_wavelength_m": 0.017381449986274954,
+                  "allowed_mode_growth_per_s": 3.2711956040609356,
+                  "e_fold_time_s": 0.30569862552963134,
+                  "analogous_instantaneous_growth_per_s": 3.2711956040609356,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.0650982714337247e-15,
+                  "cutoff_k_eV": 0.00010380616094349726,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 7.132617993106305e-05,
+                  "continuous_best_growth_per_s": 3.271195633745769,
+                  "near_optimal_allowed_shell_j_squared": 33095221,
+                  "allowed_mode_k_eV": 7.132618264755107e-05,
+                  "mode_wavelength_m": 0.017382704894815807,
+                  "allowed_mode_growth_per_s": 3.2711956337457755,
+                  "e_fold_time_s": 0.30569862275553406,
+                  "analogous_instantaneous_growth_per_s": 3.2711956337457755,
+                  "retarded_linear_EOM_relative_residual": 1.7716265310366459e-16,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Common_StageVI_anchor_not_strict",
+      "source_parameters": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          1e-06,
+          3e-06
+        ],
+        "W_mana_scale": 1.0,
+        "W_ordinary_scale": 1.0
+      },
+      "dark_species_density_assumption": "Prepared neutral ABC composites; no formation or thermalization law assumed.",
+      "ABC_charge": [
+        1.2307143905418486e-10,
+        1.983925167306184e-10
+      ],
+      "ABC_mass_eV": 1532836.0684129363,
+      "C6_matching_scope": {
+        "dipole_tail_k0_integral_magnitude_eV_neg2": 1.0009177711802328e-11,
+        "nonretarded_upper_k0_eV_neg2": 1.0185347227604003e-11,
+        "omitted_tail_upper_eV_neg2": 1.2731684034505004e-18,
+        "scope": "Nonretarded envelope and sampled retarded continuum on R\u2265Rmatch only; not a measured scattering/contact coefficient.",
+        "scalar_k0_eV_neg2": 1.951986696583557e-08,
+        "retarded_dipole_exterior_to_scalar_k0_ratio": 0.0005127687462891412
+      },
+      "point_scalar_only_Bargmann_trace": 3.447918590721728e-09,
+      "point_scalar_only_no_two_body_bound_certified": true,
+      "dilute_ceiling_n_m_neg3": 1.3180340786087343e+25,
+      "longest_range_neighbors_order_volume": 1.012712219050095e+23,
+      "uniform_scalar_field_Wilson_argument_dilute_ceiling": 1.2463595014625205e-05,
+      "scattering_length_sufficient_to_cancel_scalar_attraction_long_wave_m": 4.698391160089032e-10,
+      "that_length_over_ell0": 8.878672513614058,
+      "density_modes": [
+        {
+          "density_relative_dilute_ceiling": 1.0,
+          "n_m_neg3": 1.3180340786087343e+25,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.734955115901488,
+            "degeneracy_parameter_per_spin": 38.24969020837781,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -0.0004942001588547044,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -0.00045979022102726974,
+                "collisionless_lowest_growth_per_s": 0.0
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 302.19130999212325,
+              "pressure_slope_eV": 0.026040832270824765,
+              "analytic_long_wave_margin_eV": -0.024064031491771366,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02604083223491612,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.026040828679975928,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.026006422297088685,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025057987186539454,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.024064274814262286,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 302.19130999212325,
+              "pressure_slope_eV": 0.04340138711804128,
+              "analytic_long_wave_margin_eV": -0.04142458633898788,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043401387082132634,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043401383527192444,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0433669771443052,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04241854203375597,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0414248296614788,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.004521901185265983,
+              "analytic_long_wave_margin_eV": -0.002545100406212585,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521901149357338,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.004521897594417146,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0044874912115299035,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0035390561009806722,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.0025453437287035058,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 0.001976800779053398,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.0837338094926003e-11,
+                  "cutoff_k_eV": 0.013563502454606557,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.012398421409307418,
+                  "continuous_best_growth_per_s": 50085.70289801598,
+                  "near_optimal_allowed_shell_j_squared": 1,
+                  "allowed_mode_k_eV": 0.012398419842361123,
+                  "mode_wavelength_m": 0.0001,
+                  "allowed_mode_growth_per_s": 50085.73218578858,
+                  "e_fold_time_s": 1.996576582509743e-05,
+                  "analogous_instantaneous_growth_per_s": 50085.73218578858,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.5905981238887166e-09,
+                  "cutoff_k_eV": 0.013563502454607955,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.001239842161751882,
+                  "continuous_best_growth_per_s": 91166.67498560334,
+                  "near_optimal_allowed_shell_j_squared": 1,
+                  "allowed_mode_k_eV": 0.0012398419842361123,
+                  "mode_wavelength_m": 0.001,
+                  "allowed_mode_growth_per_s": 91166.67498736862,
+                  "e_fold_time_s": 1.0968920388272936e-05,
+                  "analogous_instantaneous_growth_per_s": 91166.67498736862,
+                  "retarded_linear_EOM_relative_residual": 2.4187585794235215e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.4409973736054694e-05,
+                  "cutoff_k_eV": 0.013563502454608136,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006970201461669232,
+                  "continuous_best_growth_per_s": 91169.10497278611,
+                  "near_optimal_allowed_shell_j_squared": 3161,
+                  "allowed_mode_k_eV": 0.0006970735218834109,
+                  "mode_wavelength_m": 0.0017786387594901105,
+                  "allowed_mode_growth_per_s": 91169.10497276398,
+                  "e_fold_time_s": 1.096862802699162e-05,
+                  "analogous_instantaneous_growth_per_s": 91169.10497276446,
+                  "retarded_linear_EOM_relative_residual": 3.0583075180235333e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 0.0009828450842853107,
+                  "cutoff_k_eV": 0.013563502454608172,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006970194785729228,
+                  "continuous_best_growth_per_s": 91169.10497278611,
+                  "near_optimal_allowed_shell_j_squared": 316052,
+                  "allowed_mode_k_eV": 0.0006970205943298521,
+                  "mode_wavelength_m": 0.0017787738186246188,
+                  "allowed_mode_growth_per_s": 91169.10497278611,
+                  "e_fold_time_s": 1.0968628026988957e-05,
+                  "analogous_instantaneous_growth_per_s": 91169.10497278658,
+                  "retarded_linear_EOM_relative_residual": 2.912231541355807e-15,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 0.0019765574565624774,
+                  "cutoff_k_eV": 0.013563502454608245,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 0.0006970204981506363,
+                  "continuous_best_growth_per_s": 91169.10497278611,
+                  "near_optimal_allowed_shell_j_squared": 3160519112,
+                  "allowed_mode_k_eV": 0.0006970204964101535,
+                  "mode_wavelength_m": 0.0017787740685125306,
+                  "allowed_mode_growth_per_s": 91169.10497278611,
+                  "e_fold_time_s": 1.0968628026988957e-05,
+                  "analogous_instantaneous_growth_per_s": 91169.10497278658,
+                  "retarded_linear_EOM_relative_residual": 3.057842259284337e-15,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "density_relative_dilute_ceiling": 1e-06,
+          "n_m_neg3": 1.3180340786087342e+19,
+          "classical_inapplicable_cold_limit_probe": {
+            "T_K": 5.734955115901487e-06,
+            "degeneracy_parameter_per_spin": 38249.69020837781,
+            "boxes": [
+              {
+                "box_m": 0.0001,
+                "lowest_mode_k_eV": 0.012398419842361123,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -4.942001588547043e-10,
+                "collisionless_lowest_growth_per_s": 0.0
+              },
+              {
+                "box_m": 0.1,
+                "lowest_mode_k_eV": 1.2398419842361124e-05,
+                "valid_hydrodynamic_modes": true,
+                "fluid_unstable_mode_found": false,
+                "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                "lowest_mode_binding_minus_pressure_eV": -4.597902210272697e-10,
+                "collisionless_lowest_growth_per_s": 0.0
+              }
+            ]
+          },
+          "modes": [
+            {
+              "mode": "classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.025851999786,
+              "analytic_long_wave_margin_eV": -0.025851997809199223,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999785999967,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199978599641,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851999751590027,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.02585199880315492,
+                  "collisionless_lowest_growth_per_s": 0.0
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.025851997809442546,
+                  "collisionless_lowest_growth_per_s": 0.0
+                }
+              ]
+            },
+            {
+              "mode": "adiabatic_classical",
+              "temperature_K": 300.0,
+              "pressure_slope_eV": 0.04308666631,
+              "analytic_long_wave_margin_eV": -0.04308666433319922,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666309999966,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666630999641,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.043086666275590026,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666532715492,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -0.04308666433344254,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_degenerate_fermion",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 4.5219011852659846e-07,
+              "analytic_long_wave_margin_eV": -4.502133177475451e-07,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901184906898e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.521901149357496e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5215570855286236e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.512072734423131e-07,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -4.5021356107003597e-07,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            },
+            {
+              "mode": "ideal_BEC",
+              "temperature_K": 0.0,
+              "pressure_slope_eV": 0.0,
+              "analytic_long_wave_margin_eV": 1.976800779053398e-09,
+              "boxes": [
+                {
+                  "box_m": 0.0001,
+                  "lowest_mode_k_eV": 0.012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.5071271088099356e-11,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.001,
+                  "lowest_mode_k_eV": 0.0012398419842361123,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": false,
+                  "reason": "Monotone static instability condition already nonpositive at first allowed shell.",
+                  "lowest_mode_binding_minus_pressure_eV": -2.4712222113048583e-13,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 0.1,
+                  "lowest_mode_k_eV": 1.2398419842361124e-05,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 3.440994866477277e-11,
+                  "cutoff_k_eV": 0.0004289116620475907,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 6.966099385552954e-05,
+                  "continuous_best_growth_per_s": 91.07474429528475,
+                  "near_optimal_allowed_shell_j_squared": 32,
+                  "allowed_mode_k_eV": 7.013605397225117e-05,
+                  "mode_wavelength_m": 0.017677669529663688,
+                  "allowed_mode_growth_per_s": 91.07472663584755,
+                  "e_fold_time_s": 0.010979994526894292,
+                  "analogous_instantaneous_growth_per_s": 91.07472663584755,
+                  "retarded_linear_EOM_relative_residual": 0.0,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 1.0,
+                  "lowest_mode_k_eV": 1.2398419842361124e-06,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 9.828450840345978e-10,
+                  "cutoff_k_eV": 0.0004289116620475797,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 6.966099903164802e-05,
+                  "continuous_best_growth_per_s": 91.07474429528475,
+                  "near_optimal_allowed_shell_j_squared": 3157,
+                  "allowed_mode_k_eV": 6.966323360658708e-05,
+                  "mode_wavelength_m": 0.017797651932695783,
+                  "allowed_mode_growth_per_s": 91.07474429488994,
+                  "e_fold_time_s": 0.010979992397915615,
+                  "analogous_instantaneous_growth_per_s": 91.07474429488994,
+                  "retarded_linear_EOM_relative_residual": 1.7779590417849975e-16,
+                  "collisionless_lowest_growth_per_s": null
+                },
+                {
+                  "box_m": 100.0,
+                  "lowest_mode_k_eV": 1.2398419842361123e-08,
+                  "valid_hydrodynamic_modes": true,
+                  "fluid_unstable_mode_found": true,
+                  "lowest_mode_binding_minus_pressure_eV": 1.976557456562452e-09,
+                  "cutoff_k_eV": 0.00042891166204759185,
+                  "cutoff_set_by_coarse_graining": false,
+                  "continuous_best_k_eV": 6.966098129113175e-05,
+                  "continuous_best_growth_per_s": 91.07474429528475,
+                  "near_optimal_allowed_shell_j_squared": 31567955,
+                  "allowed_mode_k_eV": 6.966097729331746e-05,
+                  "mode_wavelength_m": 0.017798228397163898,
+                  "allowed_mode_growth_per_s": 91.07474429528475,
+                  "e_fold_time_s": 0.010979992397868015,
+                  "analogous_instantaneous_growth_per_s": 91.07474429528475,
+                  "retarded_linear_EOM_relative_residual": 1.777844031968626e-16,
+                  "collisionless_lowest_growth_per_s": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

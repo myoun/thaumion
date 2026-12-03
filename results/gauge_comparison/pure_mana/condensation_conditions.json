@@ -1,0 +1,358 @@
+{
+  "tracked_stage6_witness_inputs": {
+    "file": "parameter_space/feasibility_scan.json",
+    "sha256": "298a337aff204c68abf8d68d64eb1f27dd99d3301734d54e51e6c8397267f09e",
+    "raw_count": 14400,
+    "strict_flags": [
+      "NR_velocity_proxy_lt_point1",
+      "dissociation_floor_gt_10kT_300K",
+      "partial_E1_survival_99pct_during_pulse",
+      "ordinary_bulk_scalar_energy_lt_0p01eV_per_atom",
+      "mana_local_Wilson_argument_lt_point01",
+      "ordinary_1kg_test_anomalous_acc_lt_point01_m_s2",
+      "ground_state_detectable_if_pure_1kg_source",
+      "QCD_threshold_proxy_no_enhancement_over_input_mass_squared",
+      "mana_threshold_proxy_no_enhancement_over_input_mass_squared",
+      "ordinary_1kg_test_anomalous_acc_lt_1pct_Newtonian"
+    ],
+    "strict_count": 10,
+    "distinct_scalar_points_ignoring_c_tag": 5,
+    "not_certified_joint_physical_domains": true,
+    "note": "At leading c^0 the two c variants for each tuple have the same scalar and pure gas/cluster dynamics."
+  },
+  "externally_applied_pressure_vs_self_bound": "BEC refers to occupation of quantum states, not p=0 self-bound material. No bulk EOS, vapor pressure, liquid-solid boundary or critical temperature of interactions established.",
+  "proposed_valid_dilute_ceiling": "n*Rmatch^3<=10^-3; criterion imposed only for exterior trimer description, not a universal definition.",
+  "composite_statistics": "In three dimensions a stable composite of odd number of ordinary fermionic constituents is fermionic; even number is bosonic, absent extra topological charges. This is independent of armchair treatment of internal exchange or saturating Pauli pressure of overlapping trimers.",
+  "cases": [
+    {
+      "name": "Strict_1",
+      "source_knobs": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "ground_trimer_kg": 2.732528491257556e-32,
+      "matching_radius_m": 4.2334176897591686e-08,
+      "maximum_tail_dilute_n_m_neg3": 1.3180340786087338e+19,
+      "tail_dilute_mass_density_ceiling_kg_m3": 3.601565672246766e-13,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.659614174927717e+34,
+        "spacing_over_ell0": 0.0005691854194147196,
+        "n_Rmatch_cubed": 2776570222517.0576,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 10763430022.393581,
+          "ideal_spin_half_TF_K": 15549337102.93377,
+          "lowest_MB_T_for_D_le_0p1_K": 59697261959.84134
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 0.5448516249645952,
+        "ideal_spin_half_TF_K": 0.7871172637374295,
+        "lowest_MB_T_for_D_le_0p1_K": 3.0219130999212336
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 2.2939820463605935e-17,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 7.591158218349781e-18,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 4.37161427917651e-17,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 3.961019941832244e-05,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.00022810816004281668,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 1.5776153811641962e+68,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 2.4893427192032287e-18,
+        "halfspace_upper_force_N": 2.489342719203229e-21,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 2.4893427192032286e-15,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 3.6015656722467664e-16,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": 2.1324356849426644e-18,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    },
+    {
+      "name": "Strict_2",
+      "source_knobs": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "ground_trimer_kg": 2.731604074177e-32,
+      "matching_radius_m": 2.0595160956166725e-08,
+      "maximum_tail_dilute_n_m_neg3": 1.1447335957806547e+20,
+      "tail_dilute_mass_density_ceiling_kg_m3": 3.126958954081723e-12,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.660852644984022e+34,
+        "spacing_over_ell0": 0.0011698514396052202,
+        "n_Rmatch_cubed": 319799528770.4902,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 10769501559.266861,
+          "ideal_spin_half_TF_K": 15558108319.30059,
+          "lowest_MB_T_for_D_le_0p1_K": 59730936553.02111
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 2.3029104853252793,
+        "ideal_spin_half_TF_K": 3.32688848997974,
+        "lowest_MB_T_for_D_le_0p1_K": 12.772643128306061
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 3.5568989164703295e-15,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 2.7847790631429426e-16,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 1.6037052010534883e-15,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 3.959679924910793e-05,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.00022803099082911236,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 2.7754334339901845e+64,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 9.135121773523037e-17,
+        "halfspace_upper_force_N": 9.135121773523037e-20,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 9.135121773523037e-14,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 3.126958954081723e-15,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": 7.825382783127701e-17,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    },
+    {
+      "name": "Strict_3",
+      "source_knobs": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "ground_trimer_kg": 2.7327666690187735e-30,
+      "matching_radius_m": 1.0297580478083361e-09,
+      "maximum_tail_dilute_n_m_neg3": 9.157868766245242e+23,
+      "tail_dilute_mass_density_ceiling_kg_m3": 2.5026318523643075e-06,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.659295216591103e+32,
+        "spacing_over_ell0": 0.10861479234901668,
+        "n_Rmatch_cubed": 399579.34646091535,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 4995215.968646145,
+          "ideal_spin_half_TF_K": 7216314.579723901,
+          "lowest_MB_T_for_D_le_0p1_K": 27704989.54383849
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 9.207723052972073,
+        "ideal_spin_half_TF_K": 13.301892556855972,
+        "lowest_MB_T_for_D_le_0p1_K": 51.06883716467053
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 4.552830613082025e-10,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 8.915085727136308e-12,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 5.134040806924993e-11,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 3.9613660911717323e-05,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.00022812809417344226,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 6.767316165375015e+54,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 2.9232389675273737e-12,
+        "halfspace_upper_force_N": 2.923238967527374e-15,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 2.9232389675273736e-09,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 2.502631852364308e-09,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": 2.504122490600867e-12,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    },
+    {
+      "name": "Strict_4",
+      "source_knobs": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "ground_trimer_kg": 2.7325284912575564e-30,
+      "matching_radius_m": 4.2334176897591683e-10,
+      "maximum_tail_dilute_n_m_neg3": 1.3180340786087343e+25,
+      "tail_dilute_mass_density_ceiling_kg_m3": 3.601565672246768e-05,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.659614174927717e+32,
+        "spacing_over_ell0": 0.26419246870105684,
+        "n_Rmatch_cubed": 27765.702225170564,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 4995941.660331458,
+          "ideal_spin_half_TF_K": 7217362.946705826,
+          "lowest_MB_T_for_D_le_0p1_K": 27709014.451005645
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 54.48516249645949,
+        "ideal_spin_half_TF_K": 78.71172637374292,
+        "lowest_MB_T_for_D_le_0p1_K": 302.19130999212325
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 2.2939820463605946e-07,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 7.591158218349788e-10,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 4.371614279176514e-09,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 3.9610958534136695e-05,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.00022811253165705222,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 1.5776153811641921e+50,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 2.48934271920323e-10,
+        "halfspace_upper_force_N": 2.48934271920323e-13,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 2.48934271920323e-07,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 3.601565672246768e-08,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": 2.1324356849426655e-10,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    },
+    {
+      "name": "Strict_5",
+      "source_knobs": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15
+      },
+      "ground_trimer_kg": 2.731604074177e-30,
+      "matching_radius_m": 2.0595160956166723e-10,
+      "maximum_tail_dilute_n_m_neg3": 1.1447335957806552e+26,
+      "tail_dilute_mass_density_ceiling_kg_m3": 0.00031269589540817245,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.6608526449840215e+32,
+        "spacing_over_ell0": 0.5429969379057424,
+        "n_Rmatch_cubed": 3197.9952877049004,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 4998759.818106849,
+          "ideal_spin_half_TF_K": 7221434.184700369,
+          "lowest_MB_T_for_D_le_0p1_K": 27724644.81257361
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 230.29104853252787,
+        "ideal_spin_half_TF_K": 332.6888489979739,
+        "lowest_MB_T_for_D_le_0p1_K": 1277.264312830606
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 3.55689891647033e-05,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 2.784779063142943e-08,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 1.6037052010534888e-07,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 3.96246470394609e-05,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.00022819136134761414,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 2.775433433990183e+46,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 9.135121773523042e-09,
+        "halfspace_upper_force_N": 9.135121773523043e-12,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 9.135121773523041e-06,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 3.1269589540817244e-07,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": 7.825382783127704e-09,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    },
+    {
+      "name": "Common_StageVI_anchor_not_strict",
+      "source_knobs": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          1e-06,
+          3e-06
+        ],
+        "W_mana_scale": 1.0,
+        "W_ordinary_scale": 1.0
+      },
+      "ground_trimer_kg": 2.7325284912575564e-30,
+      "matching_radius_m": 4.2334176897591683e-10,
+      "maximum_tail_dilute_n_m_neg3": 1.3180340786087343e+25,
+      "tail_dilute_mass_density_ceiling_kg_m3": 3.601565672246768e-05,
+      "density_1000_cloud_counterfactual": {
+        "n_m_neg3": 3.659614174927717e+32,
+        "spacing_over_ell0": 0.26419246870105684,
+        "n_Rmatch_cubed": 27765.702225170564,
+        "stats_T_scales_if_field_assumptions_continued": {
+          "ideal_BEC_Tc_K": 4995941.660331458,
+          "ideal_spin_half_TF_K": 7217362.946705826,
+          "lowest_MB_T_for_D_le_0p1_K": 27709014.451005645
+        },
+        "dilute_tail_model_valid": false
+      },
+      "scales_at_dilute_ceiling": {
+        "ideal_BEC_Tc_K": 54.48516249645949,
+        "ideal_spin_half_TF_K": 78.71172637374292,
+        "lowest_MB_T_for_D_le_0p1_K": 302.19130999212325
+      },
+      "Jeans_T_infinite_classical_ceiling_K": 22.93982046360595,
+      "scalar_Jeans_T_to_MB_criterion_T_at_max_dilute": 0.07591158218349789,
+      "scalar_attraction_to_ideal_T0_Fermi_derivative_at_ceiling": 0.4371614279176515,
+      "scalar_plus_exterior_dispersion_bound_to_MB_derivative": 0.0759511923829162,
+      "scalar_plus_exterior_dispersion_bound_to_T0_Fermi_derivative": 0.4373895360776943,
+      "exterior_dispersion_fluid_caveat": "Upper magnitude bound on a tail-only Hartree integral. It does not upper-bound full microscopic scattering or contact/overlap terms.",
+      "scalar_only_Fermi_uniform_spinodal_density_m_neg3": 1.577615381164192e+26,
+      "statement_lower_density_ratio": "Weakening density reduces ratio nA/T_MB and nA/(dP_F/dn) as n^(1/3); finite k further suppresses attraction.",
+      "dilute_source_visibility_screen": {
+        "test_mass_kg": 0.001,
+        "test_composition_stage6_H_like": true,
+        "standoff_m": 0.01,
+        "halfspace_at_max_audited_dilute_density_upper_acc_m_s2": 1586364656668.6963,
+        "halfspace_upper_force_N": 1586364656.6686964,
+        "required_acceleration_stage6_m_s2": 0.001,
+        "relative_to_required_stage6_detection": 1586364656668696.2,
+        "fixed_original_sphere_mass_at_dilute_ceiling_kg": 3.601565672246768e-08,
+        "fixed_original_sphere_acceleration_at_dilute_ceiling_m_s2": null,
+        "assumptions": "Same Stage VI H-like point test scalar charges, uniform max density of one prepared trimer species beneath a plane, linear unscreened scalar equation. Not a universal force bound on dense unknown phases or on other standoffs/geometries."
+      },
+      "ideal_BEC_possible_only_if_cold_and_equilibrated": true,
+      "BEC_not_self_bound": true
+    }
+  ]
+}

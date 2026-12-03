@@ -1,0 +1,1809 @@
+{
+  "method": "Exact linear Yukawa convolution over finite ordinary homogeneous sphere. Source density 1000 kg/m^3 uses same hydrogen-mass proxy as Stage VI, not an assumed material equation of state. Finite sphere recoil reduced mass included for a single ABC. Gravity, surfaces, polarization, and scalar nonlinearities are not included.",
+  "definition": "r-range Green function solved with regular center and decaying far field. Ground-state sufficiency uses an explicit compact radial sine trial; no-state Bargmann and independent zero-energy slope, with FD box checks when resolved.",
+  "classification": "Conditional zero-temperature single-particle trapping in a fixed host at sufficiently large size. No ambient-temperature storage or formation claim.",
+  "witness_c_dedup": "One c=.01 tag per physical row; Stage VI leading scalar source is explicitly c^0.",
+  "strict_witness_count": 5,
+  "wide_proxy_count": 166,
+  "widest_prior_screen_max_saturated_depth_witness": {
+    "m0_eV": 5109.9895,
+    "alpha0": 0.0072973525643314245,
+    "mphi_eV": [
+      1e-08,
+      3.0000000000000004e-08
+    ],
+    "W_mana_scale": 0.01,
+    "W_ordinary_scale": 1e-13,
+    "kinetic_cross_c": 0.01,
+    "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 5.011856396237682e-08
+  },
+  "widest_prior_screen_max_saturated_depth": {
+    "mABC_eV": 15328.36068412936,
+    "source_density_kg_m3": 1000.0,
+    "source_density_H_numbers_m3": 5.975383197761143e+29,
+    "scalar_ranges_m": [
+      19.732698044404106,
+      6.577566014801368
+    ],
+    "Q_ordinary": [
+      1.3073978592639411e-17,
+      8.675247487138415e-17
+    ],
+    "Q_mana_ABC": [
+      1.2307143905418488e-14,
+      1.983925167306184e-14
+    ],
+    "infinite_medium_depth_eV": 1.616728139915924e-05,
+    "infinite_medium_depth_temperature_K": 0.18761350997274684,
+    "minimum_model_density_to_reach_depth_kT_300_kg_m3": 1599031.9675996609,
+    "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411335e-08,
+    "maximum_local_mana_Wilson_argument_saturated": 6.002510684504555e-06
+  },
+  "scope_capacity": "For a dilute thermal test at fixed external chemical potential, local equilibrium enrichment is at most exp(depth/kT). No flux or many-ABC chemical potential/occupancy relation is supplied by this one-probe model.",
+  "cases": [
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "field": {
+        "mABC_eV": 15328.36068412936,
+        "source_density_kg_m3": 1000.0,
+        "source_density_H_numbers_m3": 5.975383197761143e+29,
+        "scalar_ranges_m": [
+          0.0019732698044404107,
+          0.0006577566014801369
+        ],
+        "Q_ordinary": [
+          1.307397859263941e-19,
+          8.675247487138415e-19
+        ],
+        "Q_mana_ABC": [
+          1.2307143905418488e-14,
+          1.983925167306184e-14
+        ],
+        "infinite_medium_depth_eV": 1.616728139915924e-15,
+        "infinite_medium_depth_temperature_K": 1.8761350997274685e-11,
+        "minimum_model_density_to_reach_depth_kT_300_kg_m3": 1.5990319675996608e+16,
+        "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411336e-20,
+        "maximum_local_mana_Wilson_argument_saturated": 6.002510684504557e-16
+      },
+      "critical_size": {
+        "r_below_which_no_s_state_Bargmann_m": 0.03968954544531363,
+        "r_above_which_s_state_certified_sine_Ritz_m": 0.09349842777301037,
+        "r_first_zero_slope_m": 0.0441135630015197,
+        "mass_first_zero_slope_kg": 0.3595878584520107,
+        "r_critical_shooting_to_Bargmann_ratio": 1.1114655637037143,
+        "r_Ritz_to_shooting_ratio": 2.119493901904713
+      },
+      "fixed_sphere_samples": [
+        {
+          "radius_m": 0.0006203504908994003,
+          "host_mass_kg": 1.0000000000000014e-06,
+          "center_depth_eV": 2.433287210550566e-16,
+          "surface_depth_eV": 1.286280159838639e-16,
+          "Bargmann_s_upper": 8.114535448449537e-05,
+          "sine_variational_upper_eV": 3.290219285793689e-11,
+          "no_state_certified_in_this_fixed_host": true,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 2.823712552977067e-12,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.0360346919747083e-12,
+            "77.0": 3.6671591597104774e-14,
+            "273.15": 1.0337589430631769e-14,
+            "300.0": 9.412375176590224e-15,
+            "1000.0": 2.8237125529770674e-15
+          }
+        },
+        {
+          "radius_m": 0.062035049089940016,
+          "host_mass_kg": 1.0000000000000007,
+          "center_depth_eV": 1.6167281399153916e-15,
+          "surface_depth_eV": 7.919601761939908e-16,
+          "Bargmann_s_upper": 2.44669134462555,
+          "sine_variational_upper_eV": 2.0379056347987545e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.8761350997268507e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395989179e-12,
+            "77.0": 2.4365390905543516e-13,
+            "273.15": 6.868515832790961e-14,
+            "300.0": 6.253783665756169e-14,
+            "1000.0": 1.8761350997268506e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.7269161955000017e-16,
+              "rms_radius_m": 0.06562112875995986,
+              "inside_probability": 0.6094577649789235
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.851959622677687e-16,
+              "rms_radius_m": 0.07278203028057409,
+              "inside_probability": 0.5756027924169891
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.851959622677687e-16
+        },
+        {
+          "radius_m": 0.6203504908994001,
+          "host_mass_kg": 1000.0000000000003,
+          "center_depth_eV": 1.616728139915924e-15,
+          "surface_depth_eV": 8.06723680581565e-16,
+          "Bargmann_s_upper": 244.9229504129548,
+          "sine_variational_upper_eV": -1.5823231261139744e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274685e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-12,
+            "77.0": 2.436539090555154e-13,
+            "273.15": 6.868515832793223e-14,
+            "300.0": 6.253783665758229e-14,
+            "1000.0": 1.8761350997274684e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.5869071998981891e-15,
+              "rms_radius_m": 0.3448298318129635,
+              "inside_probability": 0.9992130109998645
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.5869064307120259e-15,
+              "rms_radius_m": 0.3448256858918415,
+              "inside_probability": 0.9992203325760165
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.5869064307120259e-15
+        },
+        {
+          "radius_m": 6.203504908994,
+          "host_mass_kg": 999999.9999999999,
+          "center_depth_eV": 1.616728139915924e-15,
+          "surface_depth_eV": 8.082000310203224e-16,
+          "Bargmann_s_upper": 24492.548857245874,
+          "sine_variational_upper_eV": -1.61639906133286e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274685e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-12,
+            "77.0": 2.436539090555154e-13,
+            "273.15": 6.868515832793223e-14,
+            "300.0": 6.253783665758229e-14,
+            "1000.0": 1.8761350997274684e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6164056554358361e-15,
+              "rms_radius_m": 3.3148210045194646,
+              "inside_probability": 0.9999991554753359
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6164056651656122e-15,
+              "rms_radius_m": 3.3148736922315556,
+              "inside_probability": 0.9999991896730073
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6164056651656122e-15
+        },
+        {
+          "radius_m": 62.03504908993999,
+          "host_mass_kg": 999999999.9999994,
+          "center_depth_eV": 1.616728139915924e-15,
+          "surface_depth_eV": 8.083476660641982e-16,
+          "Bargmann_s_upper": 2449255.139540537,
+          "sine_variational_upper_eV": -1.6167248496836564e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274685e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-12,
+            "77.0": 2.436539090555154e-13,
+            "273.15": 6.868515832793223e-14,
+            "300.0": 6.253783665758229e-14,
+            "1000.0": 1.8761350997274684e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6167248938557104e-15,
+              "rms_radius_m": 33.03969716017446,
+              "inside_probability": 0.999999999691938
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6167248939495549e-15,
+              "rms_radius_m": 33.04020054324918,
+              "inside_probability": 0.9999999996395408
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6167248939495549e-15
+        },
+        {
+          "radius_m": 620.3504908993998,
+          "host_mass_kg": 999999999999.9989,
+          "center_depth_eV": 1.616728139915924e-15,
+          "surface_depth_eV": 8.083624295685856e-16,
+          "Bargmann_s_upper": 244925514.2078696,
+          "sine_variational_upper_eV": -1.6167281070136015e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274685e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-12,
+            "77.0": 2.436539090555154e-13,
+            "273.15": 6.868515832793223e-14,
+            "300.0": 6.253783665758229e-14,
+            "1000.0": 1.8761350997274684e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6167281074502405e-15,
+              "rms_radius_m": 330.3711155784782,
+              "inside_probability": 0.9999999999999671
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6167281074502454e-15,
+              "rms_radius_m": 330.3713980518061,
+              "inside_probability": 0.9999999999999611
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6167281074502454e-15
+        }
+      ],
+      "critical_size_controls": [
+        {
+          "radius_m": 0.043231291741489306,
+          "host_mass_kg": 0.33844121567216484,
+          "center_depth_eV": 1.6167281347426545e-15,
+          "surface_depth_eV": 7.8482518610968e-16,
+          "Bargmann_s_upper": 1.18691359667348,
+          "sine_variational_upper_eV": 5.748918272284572e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.8761350937241383e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636373964919e-12,
+            "77.0": 2.4365390827586216e-13,
+            "273.15": 6.868515810815078e-14,
+            "300.0": 6.253783645747128e-14,
+            "1000.0": 1.8761350937241385e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": 2.935305453407117e-16,
+              "rms_radius_m": 0.05825177689712424,
+              "inside_probability": 0.3811526391121224
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": 9.705430263426694e-17,
+              "rms_radius_m": 0.09058496757440954,
+              "inside_probability": 0.20715343578540255
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.052936275601823644,
+          "host_mass_kg": 0.6213678194050747,
+          "center_depth_eV": 1.6167281398699753e-15,
+          "surface_depth_eV": 7.891406481485317e-16,
+          "Bargmann_s_upper": 1.7809091799853567,
+          "sine_variational_upper_eV": 3.3532213320956794e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.876135099674147e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395795807e-12,
+            "77.0": 2.4365390904859057e-13,
+            "273.15": 6.868515832598013e-14,
+            "300.0": 6.25378366558049e-14,
+            "1000.0": 1.876135099674147e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -4.0093413199241275e-17,
+              "rms_radius_m": 0.06359335634092109,
+              "inside_probability": 0.4953324375350582
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -9.535690242897978e-17,
+              "rms_radius_m": 0.0835239166090388,
+              "inside_probability": 0.3942300384092462
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 9.535690242897978e-17
+        },
+        {
+          "radius_m": 0.0882271260030394,
+          "host_mass_kg": 2.8767028676160855,
+          "center_depth_eV": 1.616728139915924e-15,
+          "surface_depth_eV": 7.968300168723039e-16,
+          "Bargmann_s_upper": 4.951527806587889,
+          "sine_variational_upper_eV": 1.9891679087654464e-16,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.8761350997274685e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-12,
+            "77.0": 2.436539090555154e-13,
+            "273.15": 6.868515832793223e-14,
+            "300.0": 6.253783665758229e-14,
+            "1000.0": 1.8761350997274684e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -7.401607847946497e-16,
+              "rms_radius_m": 0.07033485211583784,
+              "inside_probability": 0.8278221211458425
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -7.402619949908413e-16,
+              "rms_radius_m": 0.07045895546727386,
+              "inside_probability": 0.8275197698210851
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 7.402619949908413e-16
+        }
+      ]
+    },
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "field": {
+        "mABC_eV": 15323.175084609114,
+        "source_density_kg_m3": 1000.0,
+        "source_density_H_numbers_m3": 5.975383197761143e+29,
+        "scalar_ranges_m": [
+          0.0019732698044404107,
+          0.0006577566014801369
+        ],
+        "Q_ordinary": [
+          1.307397859263941e-19,
+          8.675247487138415e-19
+        ],
+        "Q_mana_ABC": [
+          5.200069383052343e-14,
+          8.382569181005349e-14
+        ],
+        "infinite_medium_depth_eV": 6.8310719088890744e-15,
+        "infinite_medium_depth_temperature_K": 7.927129775631661e-11,
+        "minimum_model_density_to_reach_depth_kT_300_kg_m3": 3784471914692414.0,
+        "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411336e-20,
+        "maximum_local_mana_Wilson_argument_saturated": 6.002510684504557e-16
+      },
+      "critical_size": {
+        "r_below_which_no_s_state_Bargmann_m": 0.019391227733889415,
+        "r_above_which_s_state_certified_sine_Ritz_m": 0.04711143219908974,
+        "r_first_zero_slope_m": 0.02158678428134104,
+        "mass_first_zero_slope_kg": 0.042135918381746705,
+        "r_critical_shooting_to_Bargmann_ratio": 1.1132242154845369,
+        "r_Ritz_to_shooting_ratio": 2.1824201133937042
+      },
+      "fixed_sphere_samples": [
+        {
+          "radius_m": 0.0006203504908994003,
+          "host_mass_kg": 1.0000000000000014e-06,
+          "center_depth_eV": 1.0281233746024504e-15,
+          "surface_depth_eV": 5.43484835198824e-16,
+          "Bargmann_s_upper": 0.0003427429846366544,
+          "sine_variational_upper_eV": 3.2912908818675274e-11,
+          "no_state_certified_in_this_fixed_host": true,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.1930876331763606e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 4.377500029999489e-12,
+            "77.0": 1.5494644586705983e-13,
+            "273.15": 4.3678844341071235e-14,
+            "300.0": 3.976958777254535e-14,
+            "1000.0": 1.1930876331763607e-14
+          }
+        },
+        {
+          "radius_m": 0.062035049089940016,
+          "host_mass_kg": 1.0000000000000007,
+          "center_depth_eV": 6.831071908886824e-15,
+          "surface_depth_eV": 3.346225490229266e-15,
+          "Bargmann_s_upper": 10.33437218025661,
+          "sine_variational_upper_eV": -2.874915967644009e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775629049e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791704458e-11,
+            "77.0": 1.0294973734583182e-12,
+            "273.15": 2.902115971308457e-13,
+            "300.0": 2.6423765918763496e-13,
+            "1000.0": 7.92712977562905e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -4.672921185814025e-15,
+              "rms_radius_m": 0.04195483084994783,
+              "inside_probability": 0.9346956592212039
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -4.672918493273078e-15,
+              "rms_radius_m": 0.041954942863956644,
+              "inside_probability": 0.9347962555993079
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 4.672918493273078e-15
+        },
+        {
+          "radius_m": 0.6203504908994001,
+          "host_mass_kg": 1000.0000000000003,
+          "center_depth_eV": 6.8310719088890744e-15,
+          "surface_depth_eV": 3.40860490802301e-15,
+          "Bargmann_s_upper": 1034.5092897042073,
+          "sine_variational_upper_eV": -6.795702295840134e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631661e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714042e-11,
+            "77.0": 1.0294973734586573e-12,
+            "273.15": 2.902115971309413e-13,
+            "300.0": 2.6423765918772205e-13,
+            "1000.0": 7.927129775631662e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.799850171922977e-15,
+              "rms_radius_m": 0.33696024304329647,
+              "inside_probability": 0.999906929335079
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.7998491580477385e-15,
+              "rms_radius_m": 0.33695505007511933,
+              "inside_probability": 0.9999086787338023
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.7998491580477385e-15
+        },
+        {
+          "radius_m": 6.203504908994,
+          "host_mass_kg": 999999.9999999999,
+          "center_depth_eV": 6.8310719088890744e-15,
+          "surface_depth_eV": 3.4148428498023844e-15,
+          "Bargmann_s_upper": 103452.00104209923,
+          "sine_variational_upper_eV": -6.830742540421829e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631661e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714042e-11,
+            "77.0": 1.0294973734586573e-12,
+            "273.15": 2.902115971309413e-13,
+            "300.0": 2.6423765918772205e-13,
+            "1000.0": 7.927129775631662e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.830747892811401e-15,
+              "rms_radius_m": 3.307535775229457,
+              "inside_probability": 0.9999999151048289
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.8307478370355794e-15,
+              "rms_radius_m": 3.307253760153371,
+              "inside_probability": 0.9999999222894704
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.8307478370355794e-15
+        },
+        {
+          "radius_m": 62.03504908993999,
+          "host_mass_kg": 999999999.9999994,
+          "center_depth_eV": 6.8310719088890744e-15,
+          "surface_depth_eV": 3.4154666439803224e-15,
+          "Bargmann_s_upper": 10345201.1762816,
+          "sine_variational_upper_eV": -6.8310686175433414e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631661e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714042e-11,
+            "77.0": 1.0294973734586573e-12,
+            "273.15": 2.902115971309413e-13,
+            "300.0": 2.6423765918772205e-13,
+            "1000.0": 7.927129775631662e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.831068661341252e-15,
+              "rms_radius_m": 33.03771788576617,
+              "inside_probability": 0.9999999999819121
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.831068661364448e-15,
+              "rms_radius_m": 33.03786163798961,
+              "inside_probability": 0.9999999999784474
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.831068661364448e-15
+        },
+        {
+          "radius_m": 620.3504908993998,
+          "host_mass_kg": 999999999999.9989,
+          "center_depth_eV": 6.8310719088890744e-15,
+          "surface_depth_eV": 3.4155290233981153e-15,
+          "Bargmann_s_upper": 1034520118.7002313,
+          "sine_variational_upper_eV": -6.831071875975617e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631661e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714042e-11,
+            "77.0": 1.0294973734586573e-12,
+            "273.15": 2.902115971309413e-13,
+            "300.0": 2.6423765918772205e-13,
+            "1000.0": 7.927129775631662e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.831071876412363e-15,
+              "rms_radius_m": 330.370909937009,
+              "inside_probability": 0.9999999999999982
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.8310718764123604e-15,
+              "rms_radius_m": 330.371151425793,
+              "inside_probability": 0.9999999999999977
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.8310718764123604e-15
+        }
+      ],
+      "critical_size_controls": [
+        {
+          "radius_m": 0.021155048595714217,
+          "host_mass_kg": 0.03965798929355294,
+          "center_depth_eV": 6.830264094664712e-15,
+          "surface_depth_eV": 3.212290000506466e-15,
+          "Bargmann_s_upper": 1.1922485599139478,
+          "sine_variational_upper_eV": 2.473303131139524e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 7.926192346151115e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9081608314625266e-11,
+            "77.0": 1.0293756293702748e-12,
+            "273.15": 2.9017727791144485e-13,
+            "300.0": 2.6420641153837047e-13,
+            "1000.0": 7.926192346151115e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.331913580241283,
+              "energy_eV": 9.70925055497666e-16,
+              "rms_radius_m": 0.03116044458789981,
+              "inside_probability": 0.3339641897361889
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": 4.063754986193463e-16,
+              "rms_radius_m": 0.04437936010183331,
+              "inside_probability": 0.20557212633122274
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.025904141137609245,
+          "host_mass_kg": 0.07281086696365831,
+          "center_depth_eV": 6.830984168806151e-15,
+          "surface_depth_eV": 3.249551758055718e-15,
+          "Bargmann_s_upper": 1.7930322899439979,
+          "sine_variational_upper_eV": 1.4806154690362316e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 7.927027957493434e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9084674215716142e-11,
+            "77.0": 1.0294841503238226e-12,
+            "273.15": 2.9020786957691506e-13,
+            "300.0": 2.642342652497811e-13,
+            "1000.0": 7.927027957493434e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.7137380614389307e-16,
+              "rms_radius_m": 0.031135032208008333,
+              "inside_probability": 0.4943393575797968
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -4.0208929202626824e-16,
+              "rms_radius_m": 0.040862627091595966,
+              "inside_probability": 0.39357756497401986
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 4.0208929202626824e-16
+        },
+        {
+          "radius_m": 0.04317356856268208,
+          "host_mass_kg": 0.33708734705397364,
+          "center_depth_eV": 6.831071886410628e-15,
+          "surface_depth_eV": 3.3159454366072566e-15,
+          "Bargmann_s_upper": 4.999896070733433,
+          "sine_variational_upper_eV": 1.2828245319767464e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 7.927129749546508e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.908504769600627e-11,
+            "77.0": 1.029497370070975e-12,
+            "273.15": 2.902115961759659e-13,
+            "300.0": 2.642376583182169e-13,
+            "1000.0": 7.927129749546508e-14
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -3.131851213484626e-15,
+              "rms_radius_m": 0.034310872520659695,
+              "inside_probability": 0.8295455491352929
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -3.1322537780975046e-15,
+              "rms_radius_m": 0.03436846285903683,
+              "inside_probability": 0.8292655115235806
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 3.1322537780975046e-15
+        }
+      ]
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.9994047263094541
+      },
+      "field": {
+        "mABC_eV": 1532969.6763384365,
+        "source_density_kg_m3": 1000.0,
+        "source_density_H_numbers_m3": 5.975383197761143e+29,
+        "scalar_ranges_m": [
+          0.0019732698044404107,
+          0.0006577566014801369
+        ],
+        "Q_ordinary": [
+          1.307397859263941e-19,
+          8.675247487138415e-19
+        ],
+        "Q_mana_ABC": [
+          2.080027753220937e-13,
+          3.3530276724021396e-13
+        ],
+        "infinite_medium_depth_eV": 2.7324287635556298e-14,
+        "infinite_medium_depth_temperature_K": 3.1708519102526645e-10,
+        "minimum_model_density_to_reach_depth_kT_300_kg_m3": 946117978673103.5,
+        "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411336e-20,
+        "maximum_local_mana_Wilson_argument_saturated": 6.002510684504557e-16
+      },
+      "critical_size": {
+        "r_below_which_no_s_state_Bargmann_m": 0.001310904739841599,
+        "r_above_which_s_state_certified_sine_Ritz_m": 0.003473999373338065,
+        "r_first_zero_slope_m": 0.001494674951330359,
+        "mass_first_zero_slope_kg": 1.3987138605340306e-05,
+        "r_critical_shooting_to_Bargmann_ratio": 1.1401857861242959,
+        "r_Ritz_to_shooting_ratio": 2.3242507477936774
+      },
+      "fixed_sphere_samples": [
+        {
+          "radius_m": 0.0006203504908994003,
+          "host_mass_kg": 1.0000000000000014e-06,
+          "center_depth_eV": 4.112493498409802e-15,
+          "surface_depth_eV": 2.173939340795296e-15,
+          "Bargmann_s_upper": 0.1371555436323267,
+          "sine_variational_upper_eV": 3.268005017424877e-13,
+          "no_state_certified_in_this_fixed_host": true,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 4.7723505327054424e-11,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.7510000119997957e-11,
+            "77.0": 6.197857834682393e-13,
+            "273.15": 1.7471537736428494e-13,
+            "300.0": 1.590783510901814e-13,
+            "1000.0": 4.772350532705443e-14
+          }
+        },
+        {
+          "radius_m": 0.062035049089940016,
+          "host_mass_kg": 1.0000000000000007,
+          "center_depth_eV": 2.7324287635547295e-14,
+          "surface_depth_eV": 1.3384901960917063e-14,
+          "Bargmann_s_upper": 4135.508232165591,
+          "sine_variational_upper_eV": -2.7263430597310296e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 3.1708519102516197e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.1634019116681783e-10,
+            "77.0": 4.117989493833273e-12,
+            "273.15": 1.1608463885233827e-12,
+            "300.0": 1.0569506367505399e-12,
+            "1000.0": 3.17085191025162e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.7287247985293698e-14,
+              "rms_radius_m": 0.031010503417417297,
+              "inside_probability": 0.9999996492616404
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.728724785797399e-14,
+              "rms_radius_m": 0.03101048270395013,
+              "inside_probability": 0.9999996598799945
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.728724785797399e-14
+        },
+        {
+          "radius_m": 0.6203504908994001,
+          "host_mass_kg": 1000.0000000000003,
+          "center_depth_eV": 2.7324287635556298e-14,
+          "surface_depth_eV": 1.363441963209204e-14,
+          "Bargmann_s_upper": 413979.83440125105,
+          "sine_variational_upper_eV": -2.7323920273694526e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 3.1708519102526645e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.1634019116685617e-10,
+            "77.0": 4.117989493834629e-12,
+            "273.15": 1.1608463885237652e-12,
+            "300.0": 1.0569506367508882e-12,
+            "1000.0": 3.1708519102526647e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.732395808835399e-14,
+              "rms_radius_m": 0.3278971598578074,
+              "inside_probability": 0.9999999998775873
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.732395808170114e-14,
+              "rms_radius_m": 0.3278941146845302,
+              "inside_probability": 0.999999999901312
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.732395808170114e-14
+        },
+        {
+          "radius_m": 6.203504908994,
+          "host_mass_kg": 999999.9999999999,
+          "center_depth_eV": 2.7324287635556298e-14,
+          "surface_depth_eV": 1.3659371399209538e-14,
+          "Bargmann_s_upper": 41398412.451309785,
+          "sine_variational_upper_eV": -2.7324284224902088e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 3.1708519102526645e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.1634019116685617e-10,
+            "77.0": 4.117989493834629e-12,
+            "273.15": 1.1608463885237652e-12,
+            "300.0": 1.0569506367508882e-12,
+            "1000.0": 3.1708519102526647e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.7324284374632687e-14,
+              "rms_radius_m": 3.296287608919414,
+              "inside_probability": 0.999999999999988
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.7324284375810797e-14,
+              "rms_radius_m": 3.296885813847995,
+              "inside_probability": 0.999999999999998
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.7324284375810797e-14
+        },
+        {
+          "radius_m": 62.03504908993999,
+          "host_mass_kg": 999999999.9999994,
+          "center_depth_eV": 2.7324287635556298e-14,
+          "surface_depth_eV": 1.366186657592129e-14,
+          "Bargmann_s_upper": 4139841674.142163,
+          "sine_variational_upper_eV": -2.7324287602656844e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 3.1708519102526645e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.1634019116685617e-10,
+            "77.0": 4.117989493834629e-12,
+            "273.15": 1.1608463885237652e-12,
+            "300.0": 1.0569506367508882e-12,
+            "1000.0": 3.1708519102526647e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.7324287603093397e-14,
+              "rms_radius_m": 33.03708620326391,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.732428760309115e-14,
+              "rms_radius_m": 33.035968333109636,
+              "inside_probability": 0.9999999999999997
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.732428760309115e-14
+        },
+        {
+          "radius_m": 620.3504908993998,
+          "host_mass_kg": 999999999999.9989,
+          "center_depth_eV": 2.7324287635556298e-14,
+          "surface_depth_eV": 1.3662116093592461e-14,
+          "Bargmann_s_upper": 413984167843.2273,
+          "sine_variational_upper_eV": -2.7324287635227302e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 3.1708519102526645e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.1634019116685617e-10,
+            "77.0": 4.117989493834629e-12,
+            "273.15": 1.1608463885237652e-12,
+            "300.0": 1.0569506367508882e-12,
+            "1000.0": 3.1708519102526647e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -2.7324287635231672e-14,
+              "rms_radius_m": 330.37084628737733,
+              "inside_probability": 0.9999999999999999
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -2.7324287635231672e-14,
+              "rms_radius_m": 330.3710750797945,
+              "inside_probability": 0.9999999999999999
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 2.7324287635231672e-14
+        }
+      ],
+      "critical_size_controls": [
+        {
+          "radius_m": 0.0014647814523037518,
+          "host_mass_kg": 1.3164582958237453e-05,
+          "center_depth_eV": 1.180467171842555e-14,
+          "surface_depth_eV": 5.36580367922237e-15,
+          "Bargmann_s_upper": 1.3253479395322814,
+          "sine_variational_upper_eV": 5.356539549139299e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.3698752687542185e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 5.026142978368075e-11,
+            "77.0": 1.7790587905898944e-12,
+            "273.15": 5.015102576438656e-13,
+            "300.0": 4.566250895847395e-13,
+            "1000.0": 1.3698752687542188e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 34.67857029690211,
+              "energy_eV": 2.3185641663435664e-17,
+              "rms_radius_m": 0.021207167016491325,
+              "inside_probability": 0.009774667283200993
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 34.67857029690211,
+              "energy_eV": 2.3193144352634655e-17,
+              "rms_radius_m": 0.021208857945277746,
+              "inside_probability": 0.009946206329865554
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.0017936099415964306,
+          "host_mass_kg": 2.4169775510028043e-05,
+          "center_depth_eV": 1.4102334431532467e-14,
+          "surface_depth_eV": 6.245389779328393e-15,
+          "Bargmann_s_upper": 2.194993969099326,
+          "sine_variational_upper_eV": 3.300807179114136e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.6365079546688157e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.004432047950159e-11,
+            "77.0": 2.125335006063397e-12,
+            "273.15": 5.991242740870642e-13,
+            "300.0": 5.455026515562718e-13,
+            "1000.0": 1.636507954668816e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 28.504165742470057,
+              "energy_eV": -7.444181227136148e-16,
+              "rms_radius_m": 0.003961976296642178,
+              "inside_probability": 0.2632253499515402
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 28.504165742470057,
+              "energy_eV": -7.441703592115346e-16,
+              "rms_radius_m": 0.003962597837118156,
+              "inside_probability": 0.26043820667868306
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 7.441703592115346e-16
+        },
+        {
+          "radius_m": 0.002989349902660718,
+          "host_mass_kg": 0.00011189710884272245,
+          "center_depth_eV": 1.9547807621050412e-14,
+          "surface_depth_eV": 8.410633729605593e-15,
+          "Bargmann_s_upper": 7.425671530403337,
+          "sine_variational_upper_eV": 5.360399612388372e-15,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 2.26842887775059e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 8.322982490370904e-11,
+            "77.0": 2.946011529546221e-12,
+            "273.15": 8.304700266339339e-13,
+            "300.0": 7.561429592501966e-13,
+            "1000.0": 2.26842887775059e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 17.502499445482034,
+              "energy_eV": -8.754047490844697e-15,
+              "rms_radius_m": 0.0022684392298391964,
+              "inside_probability": 0.8492198041242
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 17.502499445482034,
+              "energy_eV": -8.75352360503028e-15,
+              "rms_radius_m": 0.0022685576186496086,
+              "inside_probability": 0.8517523800076449
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 8.75352360503028e-15
+        }
+      ]
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "field": {
+        "mABC_eV": 1532836.0684129363,
+        "source_density_kg_m3": 1000.0,
+        "source_density_H_numbers_m3": 5.975383197761143e+29,
+        "scalar_ranges_m": [
+          0.0019732698044404107,
+          0.0006577566014801369
+        ],
+        "Q_ordinary": [
+          1.307397859263941e-19,
+          8.675247487138415e-19
+        ],
+        "Q_mana_ABC": [
+          1.2307143905418487e-12,
+          1.983925167306184e-12
+        ],
+        "infinite_medium_depth_eV": 1.6167281399159243e-13,
+        "infinite_medium_depth_temperature_K": 1.8761350997274686e-09,
+        "minimum_model_density_to_reach_depth_kT_300_kg_m3": 159903196759966.06,
+        "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411336e-20,
+        "maximum_local_mana_Wilson_argument_saturated": 6.002510684504557e-16
+      },
+      "critical_size": {
+        "r_below_which_no_s_state_Bargmann_m": 0.0006695468628761674,
+        "r_above_which_s_state_certified_sine_Ritz_m": 0.0017956219692635029,
+        "r_first_zero_slope_m": 0.0007711802742797398,
+        "mass_first_zero_slope_kg": 1.9211281976129565e-06,
+        "r_critical_shooting_to_Bargmann_ratio": 1.1517943209635642,
+        "r_Ritz_to_shooting_ratio": 2.3284075450977557
+      },
+      "fixed_sphere_samples": [
+        {
+          "radius_m": 0.0006203504908994003,
+          "host_mass_kg": 1.0000000000000014e-06,
+          "center_depth_eV": 2.4332872105505665e-14,
+          "surface_depth_eV": 1.2862801598386392e-14,
+          "Bargmann_s_upper": 0.811453544844954,
+          "sine_variational_upper_eV": 3.1604144248714886e-13,
+          "no_state_certified_in_this_fixed_host": true,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 2.8237125529770684e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.0360346919747087e-10,
+            "77.0": 3.667159159710479e-12,
+            "273.15": 1.0337589430631772e-12,
+            "300.0": 9.412375176590226e-13,
+            "1000.0": 2.823712552977068e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 80.52237619653982,
+              "energy_eV": 4.658930188566658e-17,
+              "rms_radius_m": 0.02580587123871739,
+              "inside_probability": 7.350130139691567e-05
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 80.52237619653982,
+              "energy_eV": 4.6589675400426534e-17,
+              "rms_radius_m": 0.025805948823556798,
+              "inside_probability": 7.71662536756847e-05
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.062035049089940016,
+          "host_mass_kg": 1.0000000000000007,
+          "center_depth_eV": 1.616728139915392e-13,
+          "surface_depth_eV": 7.919601761939909e-14,
+          "Bargmann_s_upper": 24466.913446255505,
+          "sine_variational_upper_eV": -1.6160230424247376e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.876135099726851e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395989181e-10,
+            "77.0": 2.436539090554352e-11,
+            "273.15": 6.868515832790961e-12,
+            "300.0": 6.2537836657561696e-12,
+            "1000.0": 1.876135099726851e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6163073474720152e-13,
+              "rms_radius_m": 0.02911383033017888,
+              "inside_probability": 0.9999999999920868
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6163073459433285e-13,
+              "rms_radius_m": 0.02911381289135419,
+              "inside_probability": 0.9999999999926132
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6163073459433285e-13
+        },
+        {
+          "radius_m": 0.6203504908994001,
+          "host_mass_kg": 1000.0000000000003,
+          "center_depth_eV": 1.6167281399159243e-13,
+          "surface_depth_eV": 8.06723680581565e-14,
+          "Bargmann_s_upper": 2449229.5041295486,
+          "sine_variational_upper_eV": -1.6167244623880497e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274686e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-10,
+            "77.0": 2.4365390905551543e-11,
+            "273.15": 6.868515832793223e-12,
+            "300.0": 6.253783665758229e-12,
+            "1000.0": 1.8761350997274687e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.616724806729301e-13,
+              "rms_radius_m": 0.32605106610373996,
+              "inside_probability": 0.9999999999999978
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6167248066679821e-13,
+              "rms_radius_m": 0.32604833366270464,
+              "inside_probability": 0.9999999999999989
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6167248066679821e-13
+        },
+        {
+          "radius_m": 6.203504908994,
+          "host_mass_kg": 999999.9999999999,
+          "center_depth_eV": 1.6167281399159243e-13,
+          "surface_depth_eV": 8.082000310203224e-14,
+          "Bargmann_s_upper": 244925488.5724588,
+          "sine_variational_upper_eV": -1.6167281058064092e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274686e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-10,
+            "77.0": 2.4365390905551543e-11,
+            "273.15": 6.868515832793223e-12,
+            "300.0": 6.253783665758229e-12,
+            "1000.0": 1.8761350997274687e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.616728107287468e-13,
+              "rms_radius_m": 3.295460238643221,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.616728107293754e-13,
+              "rms_radius_m": 3.2957803163918906,
+              "inside_probability": 0.9999999999999999
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.616728107293754e-13
+        },
+        {
+          "radius_m": 62.03504908993999,
+          "host_mass_kg": 999999999.9999994,
+          "center_depth_eV": 1.6167281399159243e-13,
+          "surface_depth_eV": 8.083476660641983e-14,
+          "Bargmann_s_upper": 24492551395.405376,
+          "sine_variational_upper_eV": -1.616728139586901e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274686e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-10,
+            "77.0": 2.4365390905551543e-11,
+            "273.15": 6.868515832793223e-12,
+            "300.0": 6.253783665758229e-12,
+            "1000.0": 1.8761350997274687e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6167281395912667e-13,
+              "rms_radius_m": 33.03708485766511,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.616728139591144e-13,
+              "rms_radius_m": 33.030866899433505,
+              "inside_probability": 1.0
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.616728139591144e-13
+        },
+        {
+          "radius_m": 620.3504908993998,
+          "host_mass_kg": 999999999999.9989,
+          "center_depth_eV": 1.6167281399159243e-13,
+          "surface_depth_eV": 8.083624295685857e-14,
+          "Bargmann_s_upper": 2449255142078.6963,
+          "sine_variational_upper_eV": -1.616728139912634e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 1.8761350997274686e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 6.883636395991447e-10,
+            "77.0": 2.4365390905551543e-11,
+            "273.15": 6.868515832793223e-12,
+            "300.0": 6.253783665758229e-12,
+            "1000.0": 1.8761350997274687e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -1.6167281399126774e-13,
+              "rms_radius_m": 330.3708461547997,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -1.6167281399126782e-13,
+              "rms_radius_m": 330.37107492088285,
+              "inside_probability": 1.0
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.6167281399126782e-13
+        }
+      ],
+      "critical_size_controls": [
+        {
+          "radius_m": 0.000755756668794145,
+          "host_mass_kg": 1.8081504905677334e-06,
+          "center_depth_eV": 3.221057284568124e-14,
+          "surface_depth_eV": 1.6440144488772142e-14,
+          "Bargmann_s_upper": 1.389463396885766,
+          "sine_variational_upper_eV": 2.0507856438323782e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 3.7378817629322466e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.371448087665473e-10,
+            "77.0": 4.854391899912009e-12,
+            "273.15": 1.3684355712730172e-12,
+            "300.0": 1.2459605876440821e-12,
+            "1000.0": 3.7378817629322466e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 66.27464083078753,
+              "energy_eV": 2.6474337973163397e-17,
+              "rms_radius_m": 0.021424257900055484,
+              "inside_probability": 0.0026414459972354328
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 66.27464083078753,
+              "energy_eV": 2.64926577961565e-17,
+              "rms_radius_m": 0.021428319668721222,
+              "inside_probability": 0.0025512614552257408
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.0009254163291356876,
+          "host_mass_kg": 3.319709525475188e-06,
+          "center_depth_eV": 4.202628606238805e-14,
+          "surface_depth_eV": 2.0664768149012973e-14,
+          "Bargmann_s_upper": 2.3894114170678797,
+          "sine_variational_upper_eV": 1.2695531968910215e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 4.876947981924398e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 1.789377355319904e-10,
+            "77.0": 6.333698677823894e-12,
+            "273.15": 1.7854468174718648e-12,
+            "300.0": 1.6256493273081327e-12,
+            "1000.0": 4.876947981924399e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 54.307623345143156,
+              "energy_eV": -1.8730111797334548e-15,
+              "rms_radius_m": 0.002550338780360141,
+              "inside_probability": 0.17538473246417843
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 54.307623345143156,
+              "energy_eV": -1.8714732055532307e-15,
+              "rms_radius_m": 0.0025513477702697397,
+              "inside_probability": 0.17131006242913124
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 1.8714732055532307e-15
+        },
+        {
+          "radius_m": 0.0015423605485594795,
+          "host_mass_kg": 1.5369025580903652e-05,
+          "center_depth_eV": 7.32860419405765e-14,
+          "surface_depth_eV": 3.306855190838903e-14,
+          "Bargmann_s_upper": 8.927304298943337,
+          "sine_variational_upper_eV": 1.9664493402324382e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 8.504492017561169e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 3.12034196204776e-10,
+            "77.0": 1.1044794828001518e-11,
+            "273.15": 3.113487833630302e-12,
+            "300.0": 2.8348306725203895e-12,
+            "1000.0": 8.504492017561169e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 32.9845740070859,
+              "energy_eV": -3.166156788407425e-14,
+              "rms_radius_m": 0.001214945014490314,
+              "inside_probability": 0.8250428644044537
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 32.9845740070859,
+              "energy_eV": -3.165533058592319e-14,
+              "rms_radius_m": 0.001215176025577088,
+              "inside_probability": 0.8204770336740277
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 3.165533058592319e-14
+        }
+      ]
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "field": {
+        "mABC_eV": 1532317.5084609117,
+        "source_density_kg_m3": 1000.0,
+        "source_density_H_numbers_m3": 5.975383197761143e+29,
+        "scalar_ranges_m": [
+          0.0019732698044404107,
+          0.0006577566014801369
+        ],
+        "Q_ordinary": [
+          1.307397859263941e-19,
+          8.675247487138415e-19
+        ],
+        "Q_mana_ABC": [
+          5.200069383052342e-12,
+          8.38256918100535e-12
+        ],
+        "infinite_medium_depth_eV": 6.831071908889075e-13,
+        "infinite_medium_depth_temperature_K": 7.927129775631662e-09,
+        "minimum_model_density_to_reach_depth_kT_300_kg_m3": 37844719146924.14,
+        "ordinary_self_shift_inf_eV_per_H_linear_proxy": 4.624017105411336e-20,
+        "maximum_local_mana_Wilson_argument_saturated": 6.002510684504557e-16
+      },
+      "critical_size": {
+        "r_below_which_no_s_state_Bargmann_m": 0.0003988058972030883,
+        "r_above_which_s_state_certified_sine_Ritz_m": 0.0010946808580671267,
+        "r_first_zero_slope_m": 0.0004634409791554823,
+        "mass_first_zero_slope_kg": 4.16938412519594e-07,
+        "r_critical_shooting_to_Bargmann_ratio": 1.162071530049314,
+        "r_Ritz_to_shooting_ratio": 2.362071778939226
+      },
+      "fixed_sphere_samples": [
+        {
+          "radius_m": 0.0006203504908994003,
+          "host_mass_kg": 1.0000000000000014e-06,
+          "center_depth_eV": 1.0281233746024505e-13,
+          "surface_depth_eV": 5.4348483519882414e-14,
+          "Bargmann_s_upper": 3.427429846366544,
+          "sine_variational_upper_eV": 2.742833588899888e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.1930876331763606e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 4.377500029999489e-10,
+            "77.0": 1.5494644586705985e-11,
+            "273.15": 4.367884434107124e-12,
+            "300.0": 3.976958777254535e-12,
+            "1000.0": 1.1930876331763606e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 80.52237619653982,
+              "energy_eV": -9.539317773781953e-15,
+              "rms_radius_m": 0.0013326418889961738,
+              "inside_probability": 0.2073083215803214
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 80.52237619653982,
+              "energy_eV": -9.52888675352296e-15,
+              "rms_radius_m": 0.0013334683417765354,
+              "inside_probability": 0.21479290443449756
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 9.52888675352296e-15
+        },
+        {
+          "radius_m": 0.062035049089940016,
+          "host_mass_kg": 1.0000000000000007,
+          "center_depth_eV": 6.831071908886824e-13,
+          "surface_depth_eV": 3.3462254902292663e-13,
+          "Bargmann_s_upper": 103343.72180256611,
+          "sine_variational_upper_eV": -6.830269468559038e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.92712977562905e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.908504779170446e-09,
+            "77.0": 1.0294973734583182e-10,
+            "273.15": 2.902115971308457e-11,
+            "300.0": 2.6423765918763497e-11,
+            "1000.0": 7.92712977562905e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.830601484549295e-13,
+              "rms_radius_m": 0.027555146877680417,
+              "inside_probability": 0.9999999999999998
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.830601482701007e-13,
+              "rms_radius_m": 0.027555130531620144,
+              "inside_probability": 0.9999999999999998
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.830601482701007e-13
+        },
+        {
+          "radius_m": 0.6203504908994001,
+          "host_mass_kg": 1000.0000000000003,
+          "center_depth_eV": 6.831071908889075e-13,
+          "surface_depth_eV": 3.4086049080230105e-13,
+          "Bargmann_s_upper": 10345092.897042075,
+          "sine_variational_upper_eV": -6.831068216188037e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631662e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714043e-09,
+            "77.0": 1.0294973734586573e-10,
+            "273.15": 2.9021159713094134e-11,
+            "300.0": 2.6423765918772205e-11,
+            "1000.0": 7.927129775631663e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.831068543364725e-13,
+              "rms_radius_m": 0.32453575544330343,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.831068543302576e-13,
+              "rms_radius_m": 0.32453302686836827,
+              "inside_probability": 0.9999999999999996
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.831068543302576e-13
+        },
+        {
+          "radius_m": 6.203504908994,
+          "host_mass_kg": 999999.9999999999,
+          "center_depth_eV": 6.831071908889075e-13,
+          "surface_depth_eV": 3.4148428498023845e-13,
+          "Bargmann_s_upper": 1034520010.4209927,
+          "sine_variational_upper_eV": -6.831071874768017e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631662e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714043e-09,
+            "77.0": 1.0294973734586573e-10,
+            "273.15": 2.9021159713094134e-11,
+            "300.0": 2.6423765918772205e-11,
+            "1000.0": 7.927129775631663e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.83107187623774e-13,
+              "rms_radius_m": 3.2948628638358968,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.831071876216254e-13,
+              "rms_radius_m": 3.293781929234156,
+              "inside_probability": 1.0
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.831071876216254e-13
+        },
+        {
+          "radius_m": 62.03504908993999,
+          "host_mass_kg": 999999999.9999994,
+          "center_depth_eV": 6.831071908889075e-13,
+          "surface_depth_eV": 3.4154666439803224e-13,
+          "Bargmann_s_upper": 103452011762.81601,
+          "sine_variational_upper_eV": -6.83107190855994e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631662e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714043e-09,
+            "77.0": 1.0294973734586573e-10,
+            "273.15": 2.9021159713094134e-11,
+            "300.0": 2.6423765918772205e-11,
+            "1000.0": 7.927129775631663e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.83107190856431e-13,
+              "rms_radius_m": 33.03708457241079,
+              "inside_probability": 1.0
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.831071908563907e-13,
+              "rms_radius_m": 33.016719334318736,
+              "inside_probability": 1.0
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.831071908563907e-13
+        },
+        {
+          "radius_m": 620.3504908993998,
+          "host_mass_kg": 999999999999.9989,
+          "center_depth_eV": 6.831071908889075e-13,
+          "surface_depth_eV": 3.415529023398116e-13,
+          "Bargmann_s_upper": 10345201187002.314,
+          "sine_variational_upper_eV": -6.831071908885783e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": true,
+          "deepest_temperature_K": 7.927129775631662e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.9085047791714043e-09,
+            "77.0": 1.0294973734586573e-10,
+            "273.15": 2.9021159713094134e-11,
+            "300.0": 2.6423765918772205e-11,
+            "1000.0": 7.927129775631663e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 3.0,
+              "energy_eV": -6.831071908885826e-13,
+              "rms_radius_m": 330.37084613428016,
+              "inside_probability": 0.9999999999999998
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 5.0,
+              "energy_eV": -6.831071908885826e-13,
+              "rms_radius_m": 330.37107489614135,
+              "inside_probability": 0.9999999999999999
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 6.831071908885826e-13
+        }
+      ],
+      "critical_size_controls": [
+        {
+          "radius_m": 0.00045417215957237265,
+          "host_mass_kg": 3.9241909835614165e-07,
+          "center_depth_eV": 6.3677217106901e-14,
+          "surface_depth_eV": 3.539191874905122e-14,
+          "Bargmann_s_upper": 1.4420504564603664,
+          "sine_variational_upper_eV": 5.78374107305057e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 7.389434198469269e-10,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 2.711221500080451e-10,
+            "77.0": 9.59666779021983e-12,
+            "273.15": 2.7052660437376054e-12,
+            "300.0": 2.4631447328230896e-12,
+            "1000.0": 7.38943419846927e-13
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 109.61904251783892,
+              "energy_eV": 2.819874676101056e-17,
+              "rms_radius_m": 0.021581325763156106,
+              "inside_probability": 0.0006858301169032818
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 109.61904251783892,
+              "energy_eV": 2.822531148766569e-17,
+              "rms_radius_m": 0.02158717797918154,
+              "inside_probability": 0.0007297774515291964
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 0.0
+        },
+        {
+          "radius_m": 0.0005561291749865788,
+          "host_mass_kg": 7.204695768338582e-07,
+          "center_depth_eV": 8.732677387422478e-14,
+          "surface_depth_eV": 4.702063831425015e-14,
+          "Bargmann_s_upper": 2.5357959544513573,
+          "sine_variational_upper_eV": 3.621044399511306e-13,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 1.0133851299199686e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 3.718162281856425e-10,
+            "77.0": 1.3160845843116476e-11,
+            "273.15": 3.70999498414779e-12,
+            "300.0": 3.377950433066562e-12,
+            "1000.0": 1.0133851299199687e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 89.70555138956846,
+              "energy_eV": -3.110967414586676e-15,
+              "rms_radius_m": 0.0020014970586670557,
+              "inside_probability": 0.09966446968104133
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 89.70555138956846,
+              "energy_eV": -3.106318811367942e-15,
+              "rms_radius_m": 0.002002953347355993,
+              "inside_probability": 0.09535382785007991
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 3.106318811367942e-15
+        },
+        {
+          "radius_m": 0.0009268819583109646,
+          "host_mass_kg": 3.335507300156752e-06,
+          "center_depth_eV": 1.7792410725969514e-13,
+          "surface_depth_eV": 8.746160750544332e-14,
+          "Bargmann_s_upper": 10.13486128971005,
+          "sine_variational_upper_eV": 5.899148168146763e-14,
+          "no_state_certified_in_this_fixed_host": false,
+          "bound_certified_in_this_fixed_host": false,
+          "deepest_temperature_K": 2.0647235269557955e-09,
+          "max_log_equilibrium_enrichment_at_fixed_chemical_potential": {
+            "2.7255": 7.575577057258469e-10,
+            "77.0": 2.6814591259166177e-11,
+            "273.15": 7.55893658047152e-12,
+            "300.0": 6.8824117565193175e-12,
+            "1000.0": 2.0647235269557956e-12
+          },
+          "independent_box_eigenvalue_controls": [
+            {
+              "grid_points": 1200,
+              "outer_R_over_host_R": 54.223330833741066,
+              "energy_eV": -7.332611611182952e-14,
+              "rms_radius_m": 0.0007942513301770062,
+              "inside_probability": 0.7748585827261124
+            },
+            {
+              "grid_points": 2400,
+              "outer_R_over_host_R": 54.223330833741066,
+              "energy_eV": -7.329132590486519e-14,
+              "rms_radius_m": 0.0007946322784289842,
+              "inside_probability": 0.7663295293663177
+            }
+          ],
+          "FD_binding_eV_noncertain_if_near_zero": 7.329132590486519e-14
+        }
+      ]
+    }
+  ]
+}

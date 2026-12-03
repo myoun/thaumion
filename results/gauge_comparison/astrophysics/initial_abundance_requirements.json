@@ -1,0 +1,845 @@
+{
+  "data": [
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206390920.95879465,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 206390920.95879465,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.1069294661769437e-31,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61921779.13945345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 61921779.13945345,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.035567845093954e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20653788.216638498,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 20653788.216638498,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.1047187428875496e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241164.983142131,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.0274396456596163e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113987.1902820661,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.756278343882128e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690846.0788289804,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.7924329240091263e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10914159.39113188,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.8753222387360975e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503627664751224.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 7503627664751224.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.545760297922983e-39,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251088353118215.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2251088353118215.8,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.8485866980299767e-38,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750362941714421.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 750362329714987.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.545758302151386e-38,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488446e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225109419442819.97,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 161337583251216.03,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.8485793063011187e-37,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370195e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22516783254265.688,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 270962327103.44534,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.847840327089331e-36,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521328586394.798,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 6713827842.724406,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.525648447778327e-36,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153028840396.9392,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.561370291982663e-35,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2063210.9870690722,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.019466835258744e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9367472508474737e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 619008.3094056803,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.45535471237999e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206468.01019737625,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9353691660535545e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 62390.53590879819,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.404686462327424e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.045907723930889e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11136.103273181438,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.588255343094306e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 16902.740639347674,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.364065267511874e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101577e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 109104.6712025772,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.6624629936375624e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75010891801200.03,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780292078207633e-18,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327117317461891e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22503268077106.85,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.068828946504075e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757057301332502e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952036e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7501090931920.16,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8713121406117334e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327116073370193e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2250332647044.548,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 4.867285475125035e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757011223973167e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225091658043.08246,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7752404695333096e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75187841135.24345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.314580318826692e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11526387696.043207,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.466756725956782e-12,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206321098.70690724,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.634671654360092e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9367472508474736e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61900830.94056802,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.5043426372687485e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.455354712379989e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20646801.019737627,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.017903695897497e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9353691660535543e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6239053.59087982,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.404686462327423e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308888e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113610.327318144,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.588255343094305e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.8597466103201e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690274.0639347672,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.3640652675118745e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101587e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10910467.120257722,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.662462993637562e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7501089180120002.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780974604299495e-14,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327117317461891e-18,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2250326807710685.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.070844584095143e-16,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757057301332503e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750109093192016.2,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780300724670087e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.3271160733701916e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488436e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225033264704454.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.068822630671402e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757011223973166e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22509165804308.25,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 4.866680005664083e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7752404695333092e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599954e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7518784113524.348,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.1989052782900555e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.3145803188266905e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417418e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1152638769604.321,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.466756725956781e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2063909.2095879458,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.8117199269289743e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.183230942321777e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 619217.7913945344,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.727545290326107e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206537.88216638492,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.177408196931635e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1605256109563054e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 62411.6498314213,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7061367151265286e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.045907723930889e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11139.871902820658,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5161256658405999e-05,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320103e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 16908.4607882898,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.98875410217114e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 109141.59391131879,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5474802136173861e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878596e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75036276647512.22,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0519585518043316e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.250837389677826e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22510883531182.152,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.839252229971099e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502791119969877e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952036e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503629417144.217,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0481973292451076e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508368640186474e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251094194428.199,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.7263979399031682e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502771651158317e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225167832542.65683,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.500825280113378e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75213285863.94797,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.245540201048255e-12,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417419e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11530288403.96939,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.464789527747514e-11,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206390920.95879465,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.156203932616507e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.183230942321774e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61921779.13945345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.426454231028562e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7275452903261065e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20653788.216638498,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.8108442659678037e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.177408196931632e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241164.983142131,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7061367151265282e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113987.1902820661,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5161256658405993e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690846.0788289804,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.988754102171138e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10914159.39113188,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5474802136173858e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503627664751224.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.051996769860296e-15,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508373896778253e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251088353118215.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.840380886460445e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502791119969876e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750362941714421.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0519590359214624e-18,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508368640186473e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488446e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225109419442819.97,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.839248692171139e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502771651158315e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370195e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22516783254265.688,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.726058782367701e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.500825280113376e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521328586394.798,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 6.716826137894671e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.245540201048255e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153028840396.9392,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.4647895277475139e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206408910.7904274,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 9.015478876867768e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.8418681271186835e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1627760716754522e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61927176.48142928,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.406960908316086e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.613838678094997e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20655588.480772547,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.029068599405556e-26,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.8384229151338856e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1605256109563054e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241708.987242299,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.6011716155818559e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1114084.2897179385,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.970638357735762e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.8597466103201e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690993.4595186627,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.910163168779685e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101587e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10915110.711514326,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.156157484093902e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878596e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7504281709985853.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.004955937157197e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.3317793293654725e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251284566693284.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.113351348410922e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.4392643253331246e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750428346253159.2,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.00484816213691e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.331779018342548e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225129040851242.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.110117594759488e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.43925280599329e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22518745904259.074,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 7.786826541642161e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.4381011738332733e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599958e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521984174510.28,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.918709254523515e-26,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.3286450797066725e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417419e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153129342854.1702,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.66689181489195e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    }
+  ],
+  "interpretation": "Inverse conditional ambient supply only; initial cosmological abundance and spectrum are unknown."
+}

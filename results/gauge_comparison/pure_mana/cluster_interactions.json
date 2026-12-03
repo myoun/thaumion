@@ -1,0 +1,982 @@
+{
+  "scope": "Only massless-gauge electric dipole dispersion at R at least matching radius. Core exchange, Pauli constraints, overlap, collective screening, rearrangement, absorption and genuine many-body forces unresolved; not a global effective potential.",
+  "Rmin_rule": "Max(8 ell0, 4 times largest prior RMS constituent pair distance). This is a conservative audit convention, not a proof all higher multipoles are negligible.",
+  "C6": "Same-gauge and cross-gauge fluctuation response is tr[alpha(i xi)^2] in the equal-cluster Casimir-Polder formula.",
+  "scattering": "As an inverse problem, the unknown elastic core is represented by all Robin log derivatives on the exterior. A Dirichlet exterior is only a diagnostic showing the tail alone need not bind; no repulsion added to the Hamiltonian.",
+  "nonretarded_robin_approximation_note": "Zero-energy diagnostics solve the R^-6 tail with nonretarded continuation. Retardation weakens the far tail; near a scattering-length pole this cannot be treated as controlled accuracy.",
+  "true_total_scattering_length_and_effective_range_known": false,
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "C6": 8.34808368087037,
+      "alpha0_atomic": [
+        [
+          2.790198047198643
+        ]
+      ],
+      "rms_CM_ell0": 0.8962040879994597,
+      "max_rms_pair_ell0": 1.8304004780228575,
+      "conservative_exterior_inner_R_ell0": 8.0,
+      "certified_binding_gap_lower_E0": 1.0563328450940732,
+      "brightest_low_D_gap_Ritz_E0": 0.9321127877032622,
+      "estimated_retardation_crossover_R_ell0": 147.01654240218983,
+      "stage2_C6_last_fractional_change": 0.00014305863357177984,
+      "C6_independent_imaginary_frequency_integral": 8.348083680870355,
+      "dipole_dispersion_at_large_R": [
+        {
+          "R_ell0": 8.0,
+          "effective_C6": 8.32351237107078,
+          "relative_quad_difference": 1.1097545306697372e-14,
+          "potential_E0": -3.1751679882319566e-05,
+          "ratio_to_nonretarded_abs": 0.9970566526715712,
+          "asymptotic_retarded_C7": 1952.6423467694174
+        },
+        {
+          "R_ell0": 16.0,
+          "effective_C6": 8.262652731169515,
+          "relative_quad_difference": 1.0749313187877616e-14,
+          "potential_E0": -4.924924809437701e-07,
+          "ratio_to_nonretarded_abs": 0.9897663999347993,
+          "asymptotic_retarded_C7": 1952.6423467694174
+        },
+        {
+          "R_ell0": 96.0,
+          "effective_C6": 7.0747389422451015,
+          "relative_quad_difference": 9.290124143711881e-15,
+          "potential_E0": -9.038222340773792e-12,
+          "ratio_to_nonretarded_abs": 0.847468618271863,
+          "asymptotic_retarded_C7": 1952.6423467694174
+        },
+        {
+          "R_ell0": 640.0,
+          "effective_C6": 2.7008907985777215,
+          "relative_quad_difference": 1.4140398444549299e-14,
+          "potential_E0": -3.930313394197905e-17,
+          "ratio_to_nonretarded_abs": 0.32353422675515475,
+          "asymptotic_retarded_C7": 1952.6423467694174
+        },
+        {
+          "R_ell0": 9600.0,
+          "effective_C6": 0.20325302700450631,
+          "relative_quad_difference": 1.5021244026301934e-14,
+          "potential_E0": -2.5966273307026916e-25,
+          "ratio_to_nonretarded_abs": 0.024347267561567514,
+          "asymptotic_retarded_C7": 1952.6423467694174
+        }
+      ],
+      "core_sensitivity": [
+        {
+          "matching_R_ell0": 8.0,
+          "theta_at_scattering_length_pole": 1.5695732973978913,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 0.0003057159551099989,
+          "conventional_vdw_length_ell0": 2.237056804785572,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 7.998369253755214,
+              "integration_check_ell0": 7.998369253883993
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 4.1292791804470435,
+              "integration_check_ell0": 4.1292791805763045
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -4.4923050726793585,
+              "integration_check_ell0": -4.492305072550607
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -106.86294357642348,
+              "integration_check_ell0": -106.86294357638053
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -828.1339169577618,
+              "integration_check_ell0": -828.1339169621015
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 399.83684022044,
+              "integration_check_ell0": 399.83684021957015
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 69.03430604922698,
+              "integration_check_ell0": 69.03430604932919
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 21.65694563302592,
+              "integration_check_ell0": 21.656945633154464
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 11.780316905765002,
+              "integration_check_ell0": 11.780316905894324
+            },
+            {
+              "theta": 1.5690732973978914,
+              "scattering_length_ell0": -16001.753126024398,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5700732973978913,
+              "scattering_length_ell0": 16017.769444952288,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        },
+        {
+          "matching_R_ell0": 12.8,
+          "theta_at_scattering_length_pole": 1.570609728717468,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 4.664855272064192e-05,
+          "conventional_vdw_length_ell0": 2.237056804785572,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 12.79960192262305,
+              "integration_check_ell0": 12.799601922752117
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 6.615362754376609,
+              "integration_check_ell0": 6.615362754504986
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -7.142872388214495,
+              "integration_check_ell0": -7.142872388086744
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -168.191656232832,
+              "integration_check_ell0": -168.1916562328006
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -1193.7051534298632,
+              "integration_check_ell0": -1193.7051534341117
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 672.9056712800973,
+              "integration_check_ell0": 672.9056712788729
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 111.18400429363126,
+              "integration_check_ell0": 111.18400429372468
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 34.68069843886299,
+              "integration_check_ell0": 34.68069843899002
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 18.8505463858381,
+              "integration_check_ell0": 18.850546385966027
+            },
+            {
+              "theta": 1.5701097287174681,
+              "scattering_length_ell0": -25589.583526508795,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.571109728717468,
+              "scattering_length_ell0": 25615.187507699273,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        }
+      ],
+      "exterior_band_dispersion_negative_C6_does_not_fix_short_range": true
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "eta": 0.25,
+      "C6": 3.4296049648646587,
+      "alpha0_atomic": [
+        [
+          1.0476019933247513,
+          0.0005099248904349658
+        ],
+        [
+          0.0005099248904349697,
+          1.0268079786238415
+        ]
+      ],
+      "rms_CM_ell0": 0.6648621400401433,
+      "max_rms_pair_ell0": 1.3020124711739196,
+      "conservative_exterior_inner_R_ell0": 8.0,
+      "certified_binding_gap_lower_E0": 2.512578882400227,
+      "brightest_low_D_gap_Ritz_E0": 1.545566649060873,
+      "estimated_retardation_crossover_R_ell0": 88.66392093816638,
+      "stage2_C6_last_fractional_change": 0.001026501814584302,
+      "C6_independent_imaginary_frequency_integral": 3.429604964864651,
+      "dipole_dispersion_at_large_R": [
+        {
+          "R_ell0": 8.0,
+          "effective_C6": 3.4101234074894204,
+          "relative_quad_difference": 1.3804033056611113e-14,
+          "potential_E0": -1.30085884379937e-05,
+          "ratio_to_nonretarded_abs": 0.9943195914471721,
+          "asymptotic_retarded_C7": 539.7039187840974
+        },
+        {
+          "R_ell0": 16.0,
+          "effective_C6": 3.3643103886735126,
+          "relative_quad_difference": 1.3992007515890209e-14,
+          "potential_E0": -2.005285256310411e-07,
+          "ratio_to_nonretarded_abs": 0.9809614877339896,
+          "asymptotic_retarded_C7": 539.7039187840974
+        },
+        {
+          "R_ell0": 96.0,
+          "effective_C6": 2.626936499655339,
+          "relative_quad_difference": 1.2340805468007455e-14,
+          "potential_E0": -3.356001734170622e-12,
+          "ratio_to_nonretarded_abs": 0.76595891555079,
+          "asymptotic_retarded_C7": 539.7039187840974
+        },
+        {
+          "R_ell0": 640.0,
+          "effective_C6": 0.7931082129644083,
+          "relative_quad_difference": 1.4698299132463343e-14,
+          "potential_E0": -1.1541243481979592e-17,
+          "ratio_to_nonretarded_abs": 0.23125351785105852,
+          "asymptotic_retarded_C7": 539.7039187840974
+        },
+        {
+          "R_ell0": 9600.0,
+          "effective_C6": 0.056201317947153266,
+          "relative_quad_difference": 1.5186191024615165e-14,
+          "potential_E0": -7.179911677273783e-26,
+          "ratio_to_nonretarded_abs": 0.01638711120461978,
+          "asymptotic_retarded_C7": 539.7039187840974
+        }
+      ],
+      "core_sensitivity": [
+        {
+          "matching_R_ell0": 8.0,
+          "theta_at_scattering_length_pole": 1.570293915251979,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 0.00012559588494377412,
+          "conventional_vdw_length_ell0": 1.7909824842424944,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 7.999330111208862,
+              "integration_check_ell0": 7.999330111262225
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 4.132980387661529,
+              "integration_check_ell0": 4.132980387712905
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -4.472820785780794,
+              "integration_check_ell0": -4.472820785730619
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -105.64551262248621,
+              "integration_check_ell0": -105.64551262251462
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -769.3223785768704,
+              "integration_check_ell0": -769.3223785802402
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 414.0186544341642,
+              "integration_check_ell0": 414.0186544332778
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 69.35038013729474,
+              "integration_check_ell0": 69.35038013732583
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 21.669795408724923,
+              "integration_check_ell0": 21.669795408777645
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 11.781203042860591,
+              "integration_check_ell0": 11.781203042914967
+            },
+            {
+              "theta": 1.569793915251979,
+              "scattering_length_ell0": -15996.010961573611,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.570793915251979,
+              "scattering_length_ell0": 16012.017662402448,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        },
+        {
+          "matching_R_ell0": 12.8,
+          "theta_at_scattering_length_pole": 1.570719668497487,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 1.9164411154750686e-05,
+          "conventional_vdw_length_ell0": 1.7909824842424944,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 12.799836462049775,
+              "integration_check_ell0": 12.799836462102576
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 6.61626564674578,
+              "integration_check_ell0": 6.616265646798183
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -7.138126867608482,
+              "integration_check_ell0": -7.138126867556821
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -167.90059281626569,
+              "integration_check_ell0": -167.9005928163033
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -1181.2659799058265,
+              "integration_check_ell0": -1181.265979909549
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 676.6329925195338,
+              "integration_check_ell0": 676.6329925184036
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 111.26202643643903,
+              "integration_check_ell0": 111.26202643646366
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 34.68384267426154,
+              "integration_check_ell0": 34.68384267431111
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 18.850762767931112,
+              "integration_check_ell0": 18.85076276798327
+            },
+            {
+              "theta": 1.570219668497487,
+              "scattering_length_ell0": -25588.178139255037,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5712196684974868,
+              "scattering_length_ell0": 25613.779774702343,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        }
+      ],
+      "exterior_band_dispersion_negative_C6_does_not_fix_short_range": true
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "C6": 1.7420038192745126,
+      "alpha0_atomic": [
+        [
+          0.5505630497105111,
+          0.00014664765419992356
+        ],
+        [
+          0.0001466476541999239,
+          0.6415549743944111
+        ]
+      ],
+      "rms_CM_ell0": 0.5251903135792914,
+      "max_rms_pair_ell0": 0.9729495240515653,
+      "conservative_exterior_inner_R_ell0": 8.0,
+      "certified_binding_gap_lower_E0": 4.580847184890219,
+      "brightest_low_D_gap_Ritz_E0": 2.7279361400893727,
+      "estimated_retardation_crossover_R_ell0": 50.234313466190756,
+      "stage2_C6_last_fractional_change": 0.00031263994726016264,
+      "C6_independent_imaginary_frequency_integral": 1.7420038192745073,
+      "dipole_dispersion_at_large_R": [
+        {
+          "R_ell0": 8.0,
+          "effective_C6": 1.723501679236957,
+          "relative_quad_difference": 1.6104176717667917e-14,
+          "potential_E0": -6.574637143085316e-06,
+          "ratio_to_nonretarded_abs": 0.9893788177541074,
+          "asymptotic_retarded_C7": 179.26025936188844
+        },
+        {
+          "R_ell0": 16.0,
+          "effective_C6": 1.682458092366309,
+          "relative_quad_difference": 1.5705180477283586e-14,
+          "potential_E0": -1.002823169449752e-07,
+          "ratio_to_nonretarded_abs": 0.965817682918168,
+          "asymptotic_retarded_C7": 179.26025936188844
+        },
+        {
+          "R_ell0": 96.0,
+          "effective_C6": 1.148597724211203,
+          "relative_quad_difference": 1.4112213369270938e-14,
+          "potential_E0": -1.4673730997391728e-12,
+          "ratio_to_nonretarded_abs": 0.6593543088152105,
+          "asymptotic_retarded_C7": 179.26025936188844
+        },
+        {
+          "R_ell0": 640.0,
+          "effective_C6": 0.2730957953542822,
+          "relative_quad_difference": 1.4431901935020262e-14,
+          "potential_E0": -3.9740668632189364e-18,
+          "ratio_to_nonretarded_abs": 0.15677106578791405,
+          "asymptotic_retarded_C7": 179.26025936188844
+        },
+        {
+          "R_ell0": 9600.0,
+          "effective_C6": 0.018670718228465076,
+          "relative_quad_difference": 1.523747756133263e-14,
+          "potential_E0": -2.385248473313339e-26,
+          "ratio_to_nonretarded_abs": 0.010717954818400351,
+          "asymptotic_retarded_C7": 179.26025936188844
+        }
+      ],
+      "core_sensitivity": [
+        {
+          "matching_R_ell0": 8.0,
+          "theta_at_scattering_length_pole": 1.570541143224441,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 6.379408517850999e-05,
+          "conventional_vdw_length_ell0": 1.5119679642844548,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 7.999659753509304,
+              "integration_check_ell0": 7.999659753538708
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 4.134249652948051,
+              "integration_check_ell0": 4.13424965297645
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -4.466146043379533,
+              "integration_check_ell0": -4.466146043354456
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -105.23355850243733,
+              "integration_check_ell0": -105.23355850248208
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -750.9979387906405,
+              "integration_check_ell0": -750.9979387935809
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 419.12607925683875,
+              "integration_check_ell0": 419.12607925599787
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 69.45962322134055,
+              "integration_check_ell0": 69.45962322134619
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 21.67421093716999,
+              "integration_check_ell0": 21.674210937192584
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 11.781507126535704,
+              "integration_check_ell0": 11.781507126561792
+            },
+            {
+              "theta": 1.570041143224441,
+              "scattering_length_ell0": -15994.037492888836,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5710411432244409,
+              "scattering_length_ell0": 16010.040895854385,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        },
+        {
+          "matching_R_ell0": 12.8,
+          "theta_at_scattering_length_pole": 1.5707573898068947,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 9.734204891740413e-06,
+          "conventional_vdw_length_ell0": 1.5119679642844548,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 12.799916934361365,
+              "integration_check_ell0": 12.79991693438842
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 6.616575417145133,
+              "integration_check_ell0": 6.616575417173408
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -7.1364990045938,
+              "integration_check_ell0": -7.136499004568577
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -167.80093437872827,
+              "integration_check_ell0": -167.80093437878168
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -1177.0565714184709,
+              "integration_check_ell0": -1177.0565714218073
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 677.9216815279218,
+              "integration_check_ell0": 677.9216815268906
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 111.28882689871017,
+              "integration_check_ell0": 111.28882689870989
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 34.68492175283571,
+              "integration_check_ell0": 34.68492175286201
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 18.85083701314312,
+              "integration_check_ell0": 18.850837013168984
+            },
+            {
+              "theta": 1.5702573898068948,
+              "scattering_length_ell0": -25587.695809689223,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5712573898068947,
+              "scattering_length_ell0": 25613.296640379886,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        }
+      ],
+      "exterior_band_dispersion_negative_C6_does_not_fix_short_range": true
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "C6": 2.372261362737942,
+      "alpha0_atomic": [
+        [
+          0.8456358053138633,
+          4.381806159998416e-05
+        ],
+        [
+          4.381806159998361e-05,
+          0.6467667822342823
+        ]
+      ],
+      "rms_CM_ell0": 0.563047807946031,
+      "max_rms_pair_ell0": 1.0089657442003281,
+      "conservative_exterior_inner_R_ell0": 8.0,
+      "certified_binding_gap_lower_E0": 3.655714940484489,
+      "brightest_low_D_gap_Ritz_E0": 2.340690630392934,
+      "estimated_retardation_crossover_R_ell0": 58.54511373593855,
+      "stage2_C6_last_fractional_change": 0.00011886535619609617,
+      "C6_independent_imaginary_frequency_integral": 2.372261362737937,
+      "dipole_dispersion_at_large_R": [
+        {
+          "R_ell0": 8.0,
+          "effective_C6": 2.3530670127060866,
+          "relative_quad_difference": 1.547568131764644e-14,
+          "potential_E0": -8.976238299202296e-06,
+          "ratio_to_nonretarded_abs": 0.991908838404845,
+          "asymptotic_retarded_C7": 284.27495925265487
+        },
+        {
+          "R_ell0": 16.0,
+          "effective_C6": 2.3090361169192715,
+          "relative_quad_difference": 1.557845965867725e-14,
+          "potential_E0": -1.376292775225205e-07,
+          "ratio_to_nonretarded_abs": 0.9733481112950813,
+          "asymptotic_retarded_C7": 284.27495925265487
+        },
+        {
+          "R_ell0": 96.0,
+          "effective_C6": 1.670745535975098,
+          "relative_quad_difference": 1.3954658573138998e-14,
+          "potential_E0": -2.1344348890146035e-12,
+          "ratio_to_nonretarded_abs": 0.7042839217542243,
+          "asymptotic_retarded_C7": 284.27495925265487
+        },
+        {
+          "R_ell0": 640.0,
+          "effective_C6": 0.4294637635969325,
+          "relative_quad_difference": 1.4864542559139307e-14,
+          "potential_E0": -6.249520281517944e-18,
+          "ratio_to_nonretarded_abs": 0.18103560187030468,
+          "asymptotic_retarded_C7": 284.27495925265487
+        },
+        {
+          "R_ell0": 9600.0,
+          "effective_C6": 0.029607187254193965,
+          "relative_quad_difference": 1.4999371809193472e-14,
+          "potential_E0": -3.7824200083262694e-26,
+          "ratio_to_nonretarded_abs": 0.012480575588864657,
+          "asymptotic_retarded_C7": 284.27495925265487
+        }
+      ],
+      "core_sensitivity": [
+        {
+          "matching_R_ell0": 8.0,
+          "theta_at_scattering_length_pole": 1.5704488141678095,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 8.687480576432893e-05,
+          "conventional_vdw_length_ell0": 1.6333187496065746,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 7.999536646617104,
+              "integration_check_ell0": 7.999536646653269
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 4.1337756687791,
+              "integration_check_ell0": 4.133775668814906
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -4.468638183910258,
+              "integration_check_ell0": -4.468638183877829
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -105.38706811928026,
+              "integration_check_ell0": -105.38706811931934
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -757.7398862820717,
+              "integration_check_ell0": -757.7398862851933
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 417.2035653581858,
+              "integration_check_ell0": 417.2035653573216
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 69.41877716405837,
+              "integration_check_ell0": 69.41877716407271
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 21.67256150401594,
+              "integration_check_ell0": 21.672561504052283
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 11.781393560135447,
+              "integration_check_ell0": 11.781393560172546
+            },
+            {
+              "theta": 1.5699488141678095,
+              "scattering_length_ell0": -15994.774705620124,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5709488141678094,
+              "scattering_length_ell0": 16010.779340084304,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        },
+        {
+          "matching_R_ell0": 12.8,
+          "theta_at_scattering_length_pole": 1.570743302309107,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 1.3256043360035538e-05,
+          "conventional_vdw_length_ell0": 1.6333187496065746,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 12.799886880977839,
+              "integration_check_ell0": 12.799886881014118
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 6.616459730682542,
+              "integration_check_ell0": 6.6164597307179065
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -7.137106928593398,
+              "integration_check_ell0": -7.137106928561479
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -167.83814066754894,
+              "integration_check_ell0": -167.83814066759896
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -1178.6251698496053,
+              "integration_check_ell0": -1178.6251698530841
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 677.439813812651,
+              "integration_check_ell0": 677.4398138115785
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 111.27881611115859,
+              "integration_check_ell0": 111.27881611116845
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 34.684518741596996,
+              "integration_check_ell0": 34.68451874163293
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 18.850809285178425,
+              "integration_check_ell0": 18.850809285213472
+            },
+            {
+              "theta": 1.5702433023091071,
+              "scattering_length_ell0": -25587.87594944997,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.571243302309107,
+              "scattering_length_ell0": 25613.477080657944,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        }
+      ],
+      "exterior_band_dispersion_negative_C6_does_not_fix_short_range": true
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "eta": 2.0,
+      "C6": 16.889409282090856,
+      "alpha0_atomic": [
+        [
+          5.489359097721571,
+          -0.00018425277068008728
+        ],
+        [
+          -0.0001842527706800875,
+          1.2392966344118856
+        ]
+      ],
+      "rms_CM_ell0": 0.9494383964297592,
+      "max_rms_pair_ell0": 1.8577832332918152,
+      "conservative_exterior_inner_R_ell0": 8.0,
+      "certified_binding_gap_lower_E0": 0.8189938164549435,
+      "brightest_low_D_gap_Ritz_E0": 0.5816449937615662,
+      "estimated_retardation_crossover_R_ell0": 235.6007541486297,
+      "stage2_C6_last_fractional_change": 0.00041950869739482144,
+      "C6_independent_imaginary_frequency_integral": 16.889409282090867,
+      "dipole_dispersion_at_large_R": [
+        {
+          "R_ell0": 8.0,
+          "effective_C6": 16.870002525159553,
+          "relative_quad_difference": 1.895341927869816e-15,
+          "potential_E0": -6.435395250381299e-05,
+          "ratio_to_nonretarded_abs": 0.9988509511133772,
+          "asymptotic_retarded_C7": 7943.024261788451
+        },
+        {
+          "R_ell0": 16.0,
+          "effective_C6": 16.820590423175926,
+          "relative_quad_difference": 1.6896974907161256e-15,
+          "potential_E0": -1.0025853170857385e-06,
+          "ratio_to_nonretarded_abs": 0.9959253246951684,
+          "asymptotic_retarded_C7": 7943.024261788451
+        },
+        {
+          "R_ell0": 96.0,
+          "effective_C6": 15.710389773172542,
+          "relative_quad_difference": 4.522756889033022e-16,
+          "potential_E0": -2.007056330831788e-11,
+          "ratio_to_nonretarded_abs": 0.9301917853238053,
+          "asymptotic_retarded_C7": 7943.024261788451
+        },
+        {
+          "R_ell0": 640.0,
+          "effective_C6": 8.893626442583091,
+          "relative_quad_difference": 1.3182423633071627e-14,
+          "potential_E0": -1.2941929806523099e-16,
+          "ratio_to_nonretarded_abs": 0.5265800771382626,
+          "asymptotic_retarded_C7": 7943.024261788451
+        },
+        {
+          "R_ell0": 9600.0,
+          "effective_C6": 0.825059580001031,
+          "relative_quad_difference": 1.493646746496056e-14,
+          "potential_E0": -1.0540419921230803e-24,
+          "ratio_to_nonretarded_abs": 0.04885070674886808,
+          "asymptotic_retarded_C7": 7943.024261788451
+        }
+      ],
+      "core_sensitivity": [
+        {
+          "matching_R_ell0": 8.0,
+          "theta_at_scattering_length_pole": 1.5683216169308922,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 0.0006185086407015695,
+          "conventional_vdw_length_ell0": 2.6679883490330774,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 7.996700218116312,
+              "integration_check_ell0": 7.996700218378919
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 4.122844799421762,
+              "integration_check_ell0": 4.122844799685026
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -4.526250767286849,
+              "integration_check_ell0": -4.526250767025886
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -109.03849091331124,
+              "integration_check_ell0": -109.03849091314623
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -954.497102508692,
+              "integration_check_ell0": -954.4971025149143
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 377.4444337650838,
+              "integration_check_ell0": 377.44443376435356
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 68.4934659735246,
+              "integration_check_ell0": 68.49346597375734
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 21.63469864712862,
+              "integration_check_ell0": 21.634698647386813
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 11.778778442399807,
+              "integration_check_ell0": 11.77877844266277
+            },
+            {
+              "theta": 1.5678216169308923,
+              "scattering_length_ell0": -16011.691282263228,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5688216169308922,
+              "scattering_length_ell0": 16027.724326907271,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        },
+        {
+          "matching_R_ell0": 12.8,
+          "theta_at_scattering_length_pole": 1.5704188032619646,
+          "exterior_Dirichlet_Birman_Schwinger_trace_upper": 9.437692881798848e-05,
+          "conventional_vdw_length_ell0": 2.6679883490330774,
+          "conditional_scattering_examples": [
+            {
+              "theta": 0.0,
+              "scattering_length_ell0": 12.799194610392155,
+              "integration_check_ell0": 12.799194610652648
+            },
+            {
+              "theta": 0.45,
+              "scattering_length_ell0": 6.613794552573015,
+              "integration_check_ell0": 6.613794552832587
+            },
+            {
+              "theta": 1.0,
+              "scattering_length_ell0": -7.151117420672958,
+              "integration_check_ell0": -7.151117420412902
+            },
+            {
+              "theta": 1.5,
+              "scattering_length_ell0": -168.69928295646196,
+              "integration_check_ell0": -168.69928295630598
+            },
+            {
+              "theta": 1.56,
+              "scattering_length_ell0": -1215.931263355154,
+              "integration_check_ell0": -1215.931263359881
+            },
+            {
+              "theta": 1.59,
+              "scattering_length_ell0": 666.5321111989709,
+              "integration_check_ell0": 666.5321111977323
+            },
+            {
+              "theta": 1.7,
+              "scattering_length_ell0": 111.0488206261792,
+              "integration_check_ell0": 111.04882062639945
+            },
+            {
+              "theta": 2.1,
+              "scattering_length_ell0": 34.67524076148381,
+              "integration_check_ell0": 34.67524076174186
+            },
+            {
+              "theta": 2.7,
+              "scattering_length_ell0": 18.850170635605398,
+              "integration_check_ell0": 18.850170635869745
+            },
+            {
+              "theta": 1.5699188032619646,
+              "scattering_length_ell0": -25592.022845322044,
+              "near_unknown_core_resonance": true
+            },
+            {
+              "theta": 1.5709188032619645,
+              "scattering_length_ell0": 25617.63090098319,
+              "near_unknown_core_resonance": true
+            }
+          ]
+        }
+      ],
+      "exterior_band_dispersion_negative_C6_does_not_fix_short_range": true
+    }
+  ],
+  "independently_sourced_previous_paths": [
+    "emergent_properties/trimer_response.json",
+    "few_body/neutral_trimer.json",
+    "chemistry/trimer_interactions.json",
+    "chemistry/pinned_relaxation.json",
+    "many_body/fermionic_aggregation.json"
+  ]
+}

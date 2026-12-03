@@ -1,0 +1,1631 @@
+{
+  "computed": "Computed E1 populations and escaping power in conditional LTE, with independently varied escape fraction.",
+  "data": [
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.607697126325587e+18,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.607697126325587e+19,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.6076971263255873e+21,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.6078543874966833e-10,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.607854387496683e-09,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.6078543874966827e-07,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553147e-12,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553146e-11,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553147e-09,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_anchor_not_bulk_valid",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        1.2792029756705691e-45,
+        1.0512615643961482e-58
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.033390802618932e-34,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.2783713738935428e+32,
+      "dissociation_floor_over_kBT": 162.71403532935636,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        1.2792029756705691e-45,
+        1.0512615643961482e-58
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.033390802618932e-34,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.2783713738935426e+33,
+      "dissociation_floor_over_kBT": 162.71403532935636,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        1.2792029756705691e-45,
+        1.0512615643961482e-58
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.033390802618932e-34,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.2783713738935426e+35,
+      "dissociation_floor_over_kBT": 162.71403532935636,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        7.346267133233131e-14,
+        8.719631150065062e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.017425614512433116,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 7.41781581577932,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        7.346267133233131e-14,
+        8.719631150065062e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.017425614512433116,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 74.17815815779319,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        7.346267133233131e-14,
+        8.719631150065062e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.017425614512433116,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 7417.81581577932,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144857,
+        0.04469742636628457
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 53415804022.61008,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.4198830532493016e-11,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144857,
+        0.04469742636628457
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 53415804022.61008,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.4198830532493015e-10,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144857,
+        0.04469742636628457
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 53415804022.61008,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.4198830532493015e-08,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42201199428783187,
+        0.38553970301529233
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 335069425665.13416,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.857707956296241e-11,
+      "dissociation_floor_over_kBT": 0.4881421059880691,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42201199428783187,
+        0.38553970301529233
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 335069425665.13416,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.857707956296241e-10,
+      "dissociation_floor_over_kBT": 0.4881421059880691,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42201199428783187,
+        0.38553970301529233
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 335069425665.13416,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.8577079562962407e-08,
+      "dissociation_floor_over_kBT": 0.4881421059880691,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.428275171194921,
+        0.4244214539038746
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 360254129171.9004,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.588022689070185e-10,
+      "dissociation_floor_over_kBT": 0.04881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.428275171194921,
+        0.4244214539038746
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 360254129171.9004,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.5880226890701853e-09,
+      "dissociation_floor_over_kBT": 0.04881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.428275171194921,
+        0.4244214539038746
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 360254129171.9004,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.5880226890701853e-07,
+      "dissociation_floor_over_kBT": 0.04881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_1",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.78028378505265e-10,
+        1.751696945373662e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 16271.40353293564,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 16271.40353293564,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 16271.40353293564,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 4881.421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 4881.421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 4881.421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        2.325818783178929e-136,
+        1.2908918217932038e-175
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 5.515244601235765e-121,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.3436856980203115e+120,
+      "dissociation_floor_over_kBT": 488.1421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        2.325818783178929e-136,
+        1.2908918217932038e-175
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 5.515244601235765e-121,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.3436856980203116e+121,
+      "dissociation_floor_over_kBT": 488.1421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        2.325818783178929e-136,
+        1.2908918217932038e-175
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 5.515244601235765e-121,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.3436856980203114e+123,
+      "dissociation_floor_over_kBT": 488.1421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        7.34626713323308e-14,
+        8.719631150065e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 174.25614512433,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 0.07417815815779369,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        7.34626713323308e-14,
+        8.719631150065e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 174.25614512433,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 0.7417815815779368,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        7.34626713323308e-14,
+        8.719631150065e-18
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 174.25614512433,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 74.17815815779367,
+      "dissociation_floor_over_kBT": 48.814210598806916,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144856,
+        0.044697426366284536
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 534158040226100.56,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.4198830532493025e-13,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144856,
+        0.044697426366284536
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 534158040226100.56,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.419883053249302e-12,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.1103670356144856,
+        0.044697426366284536
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 534158040226100.56,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.4198830532493025e-10,
+      "dissociation_floor_over_kBT": 4.881421059880692,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_2",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        8.780283785052652e-08,
+        1.751696945373662e-07
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        5.485780741030152e-11,
+        4.388561839418101e-14
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.08406940395862413,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 0.4612617415259077,
+      "dissociation_floor_over_kBT": 38.50996786228034,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        5.485780741030152e-11,
+        4.388561839418101e-14
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.08406940395862413,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.612617415259077,
+      "dissociation_floor_over_kBT": 38.50996786228034,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        5.485780741030152e-11,
+        4.388561839418101e-14
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.08406940395862413,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 461.26174152590767,
+      "dissociation_floor_over_kBT": 38.50996786228034,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797618,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3582738.798382809,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.60785438749668e-08,
+      "dissociation_floor_over_kBT": 11.552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797618,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3582738.798382809,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.60785438749668e-07,
+      "dissociation_floor_over_kBT": 11.552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797618,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3582738.798382809,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.60785438749668e-05,
+      "dissociation_floor_over_kBT": 11.552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.39883960908273053,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 1875875999.3544414,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.89064730155315e-10,
+      "dissociation_floor_over_kBT": 1.1552990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.39883960908273053,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 1875875999.3544414,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.8906473015531494e-09,
+      "dissociation_floor_over_kBT": 1.1552990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        0.39883960908273053,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 1875875999.3544414,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.89064730155315e-07,
+      "dissociation_floor_over_kBT": 1.1552990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42774659315445746,
+        0.4186931064774845
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2300091603.6981773,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.6197761307493455e-09,
+      "dissociation_floor_over_kBT": 0.11552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42774659315445746,
+        0.4186931064774845
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2300091603.6981773,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.619776130749346e-08,
+      "dissociation_floor_over_kBT": 0.11552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.42774659315445746,
+        0.4186931064774845
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2300091603.6981773,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.619776130749346e-06,
+      "dissociation_floor_over_kBT": 0.11552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4285081267648785,
+        0.4275924103300873
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2336240142.2553225,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.532821587647965e-08,
+      "dissociation_floor_over_kBT": 0.011552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4285081267648785,
+        0.4275924103300873
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2336240142.2553225,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.532821587647964e-07,
+      "dissociation_floor_over_kBT": 0.011552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4285081267648785,
+        0.4275924103300873
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2336240142.2553225,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 5.5328215876479645e-05,
+      "dissociation_floor_over_kBT": 0.011552990358684102,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_3",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979593e-11,
+        4.7734164309172305e-11
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        0.0,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 0.0,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 3850.9967862280346,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        2.2e-322,
+        0.0
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.40020081223084e-309,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": null,
+      "dissociation_floor_over_kBT": 1155.2990358684103,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.607697126325587e+18,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.607697126325587e+19,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.8343103943510192e-32,
+        9.391266347431424e-42
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 2.805305891124804e-19,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.6076971263255873e+21,
+      "dissociation_floor_over_kBT": 115.52990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.6078543874966833e-10,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.607854387496683e-09,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.0017983844817797588,
+        0.00021174232597499925
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 35827387983.82806,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.6078543874966827e-07,
+      "dissociation_floor_over_kBT": 11.552990358684104,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553147e-12,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553146e-11,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.3988396090827305,
+        0.32202589447632507
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 18758759993544.42,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 6.890647301553147e-09,
+      "dissociation_floor_over_kBT": 1.1552990358684105,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_4",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.3926485113979594e-09,
+        4.7734164309172315e-09
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        9.917314361043294e-182,
+        4.523549853481596e-234
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.010183383659449e-171,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.288227152189578e+169,
+      "dissociation_floor_over_kBT": 650.8561413174257,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        9.917314361043294e-182,
+        4.523549853481596e-234
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.010183383659449e-171,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.288227152189578e+170,
+      "dissociation_floor_over_kBT": 650.8561413174257,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 300.0,
+      "boltzmann_projected_excited_populations": [
+        9.917314361043294e-182,
+        4.523549853481596e-234
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.010183383659449e-171,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 1.288227152189578e+172,
+      "dissociation_floor_over_kBT": 650.8561413174257,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0787060195347282e-54,
+        2.141059283585079e-70
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.2741756665614787e-44,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.947863892890883e+42,
+      "dissociation_floor_over_kBT": 195.2568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0787060195347282e-54,
+        2.141059283585079e-70
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.2741756665614787e-44,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.9478638928908826e+43,
+      "dissociation_floor_over_kBT": 195.2568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0787060195347282e-54,
+        2.141059283585079e-70
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 3.2741756665614787e-44,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.947863892890883e+45,
+      "dissociation_floor_over_kBT": 195.2568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0781883402484016e-05,
+        2.9004620668590746e-07
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 349889.7134832401,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.6943069186911554e-06,
+      "dissociation_floor_over_kBT": 19.52568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0781883402484016e-05,
+        2.9004620668590746e-07
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 349889.7134832401,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 3.694306918691155e-05,
+      "dissociation_floor_over_kBT": 19.52568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 10000.0,
+      "boltzmann_projected_excited_populations": [
+        1.0781883402484016e-05,
+        2.9004620668590746e-07
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 349889.7134832401,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 0.0036943069186911558,
+      "dissociation_floor_over_kBT": 19.52568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": false,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.34913004877743997,
+        0.24320051205393334
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 29571473934.695602,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.371104369550613e-10,
+      "dissociation_floor_over_kBT": 1.952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.34913004877743997,
+        0.24320051205393334
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 29571473934.695602,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.371104369550612e-09,
+      "dissociation_floor_over_kBT": 1.952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 100000.0,
+      "boltzmann_projected_excited_populations": [
+        0.34913004877743997,
+        0.24320051205393334
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 29571473934.695602,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 4.371104369550613e-07,
+      "dissociation_floor_over_kBT": 1.952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4269229444296984,
+        0.4117629072861279
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 45083870434.705765,
+      "assumed_escape_fraction": 1.0,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.867100754297596e-09,
+      "dissociation_floor_over_kBT": 0.1952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4269229444296984,
+        0.4117629072861279
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 45083870434.705765,
+      "assumed_escape_fraction": 0.1,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.8671007542975963e-08,
+      "dissociation_floor_over_kBT": 0.1952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    },
+    {
+      "temperature_K": 1000000.0,
+      "boltzmann_projected_excited_populations": [
+        0.4269229444296984,
+        0.4117629072861279
+      ],
+      "computed_partial_E1_LTE_emissivity_eV_s_per_trimer": 45083870434.705765,
+      "assumed_escape_fraction": 0.001,
+      "cooling_time_s_if_LTE_if_Q_from_thermal_bath": 2.867100754297596e-06,
+      "dissociation_floor_over_kBT": 0.1952568423952277,
+      "intact_trimer_uncontrolled_if_floor_not_large": true,
+      "thermal_excitation_not_proven": true,
+      "identifier": "VI_strict_5",
+      "collisional_coefficient_m3_s_needed_for_LTE_at_trimer_density_1e20": [
+        2.8096908112168493e-11,
+        5.605430225195721e-11
+      ]
+    }
+  ],
+  "not_computed": [
+    "actual collisional excitation",
+    "optical depth",
+    "continuum/bremsstrahlung",
+    "real cosmic cooling history"
+  ]
+}

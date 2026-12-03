@@ -1,0 +1,1263 @@
+{
+  "assumptions": "Pure mana point-Coulomb, one constituent of each species, scalar long-range correction omitted in these binary Coulomb rates; one Stage VI matched vector benchmark distinct from three unmixed canonical comparisons. Bare masses fixed and massless gauge channels. No new forces or ad hoc stabilizers.",
+  "limits": "Exact dimer binding in this leading Coulomb NR problem. Bound ABC thresholds are derived using rigorous lower and variational upper intervals; channel kinematics and partial unitarity do not compute the actual second-step matrix element.",
+  "models": [
+    {
+      "model_id": "I_rank1_matched_canonical_c0",
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "stage6_anchor": false,
+      "mass_eV": 510998.95,
+      "alpha_EM": 0.0072973525643314245,
+      "bare_charge_vectors": [
+        [
+          2.449489742783178
+        ],
+        [
+          -1.224744871391589
+        ],
+        [
+          -1.224744871391589
+        ]
+      ],
+      "K_inverse": [
+        [
+          1.0
+        ]
+      ],
+      "electrostatic_Gram": [
+        [
+          6.0,
+          -3.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          1.5,
+          1.5
+        ],
+        [
+          -3.0,
+          1.5,
+          1.5
+        ]
+      ],
+      "ABC_ground_interval_in_m0_alpha2": [
+        -6.75,
+        -3.3095188142673497
+      ],
+      "ABC_interval_source": "fragmentation_thresholds.json",
+      "channels": [
+        {
+          "pair": "AB",
+          "labels": [
+            0,
+            1,
+            2
+          ],
+          "coeff_G": -3.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22561897044066,
+          "alpha_bind": 0.021892057692994273,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.024628564904618556,
+          "projected_relative_dipole_contraction": 3.3749999999999996,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527848074799307e-11,
+          "charge_raw_vector": [
+            1.224744871391589
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AB",
+              "C"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              28.83097565082037,
+              122.45123794088133
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 1.4999999999999998,
+            "outer_Coulomb_attraction_over_alpha_EM": 1.4999999999999998,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 0.6666666666666665,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 4.459018648640189e-112
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.4148068655213396e-13,
+                "reverse_photoionization_upper_s_inverse": 218.49524295558444
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.478842225223303e-13,
+                "reverse_photoionization_upper_s_inverse": 430003894481150.3
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 1.7626047110311623e-13,
+                "reverse_photoionization_upper_s_inverse": 2.1707384555233462e+17
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 4.912447197878349e-13,
+                "reverse_photoionization_upper_s_inverse": 2.479937133022907e+19
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "AC",
+          "labels": [
+            0,
+            2,
+            1
+          ],
+          "coeff_G": -3.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22561897044066,
+          "alpha_bind": 0.021892057692994273,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.024628564904618556,
+          "projected_relative_dipole_contraction": 3.3749999999999996,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527848074799307e-11,
+          "charge_raw_vector": [
+            1.224744871391589
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AC",
+              "B"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              28.83097565082037,
+              122.45123794088133
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 1.4999999999999998,
+            "outer_Coulomb_attraction_over_alpha_EM": 1.4999999999999998,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 0.6666666666666665,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 4.459018648640189e-112
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.4148068655213396e-13,
+                "reverse_photoionization_upper_s_inverse": 218.49524295558444
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.478842225223303e-13,
+                "reverse_photoionization_upper_s_inverse": 430003894481150.3
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 1.7626047110311623e-13,
+                "reverse_photoionization_upper_s_inverse": 2.1707384555233462e+17
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 4.912447197878349e-13,
+                "reverse_photoionization_upper_s_inverse": 2.479937133022907e+19
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "BC",
+          "coeff_G": 1.5,
+          "supported_Coulomb_dimer": false,
+          "reason": "non-attractive point Coulomb channel; no separate attraction added"
+        }
+      ]
+    },
+    {
+      "model_id": "II_rank2_eta_0.5_canonical_c0",
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "stage6_anchor": false,
+      "mass_eV": 510998.95,
+      "alpha_EM": 0.0072973525643314245,
+      "bare_charge_vectors": [
+        [
+          2.449489742783178,
+          0.0
+        ],
+        [
+          -1.224744871391589,
+          1.7320508075688772
+        ],
+        [
+          -1.224744871391589,
+          -1.7320508075688772
+        ]
+      ],
+      "K_inverse": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "electrostatic_Gram": [
+        [
+          6.0,
+          -3.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          4.5,
+          -1.5
+        ],
+        [
+          -3.0,
+          -1.5,
+          4.5
+        ]
+      ],
+      "ABC_ground_interval_in_m0_alpha2": [
+        -7.59375,
+        -6.83161584203427
+      ],
+      "ABC_interval_source": "fragmentation_thresholds.json",
+      "channels": [
+        {
+          "pair": "AB",
+          "labels": [
+            0,
+            1,
+            2
+          ],
+          "coeff_G": -3.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22561897044066,
+          "alpha_bind": 0.021892057692994273,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.03010157932786712,
+          "projected_relative_dipole_contraction": 4.124999999999999,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527848074799307e-11,
+          "charge_raw_vector": [
+            1.224744871391589,
+            1.7320508075688772
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AB",
+              "C"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              124.6721181392555,
+              145.41084505479657
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 4.499999999999998,
+            "outer_Coulomb_attraction_over_alpha_EM": 4.499999999999999,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 1.9999999999999993,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 5.201907963015566e-40
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960898886379643e-13,
+                "reverse_photoionization_upper_s_inverse": 27934184417.048508
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 6.19574829272973e-14,
+                "reverse_photoionization_upper_s_inverse": 2.9262642806021656e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.1910592098831547e-13,
+                "reverse_photoionization_upper_s_inverse": 5.463272317183354e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "AC",
+          "labels": [
+            0,
+            2,
+            1
+          ],
+          "coeff_G": -3.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22561897044066,
+          "alpha_bind": 0.021892057692994273,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.03010157932786712,
+          "projected_relative_dipole_contraction": 4.124999999999999,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527848074799307e-11,
+          "charge_raw_vector": [
+            1.224744871391589,
+            -1.7320508075688772
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AC",
+              "B"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              124.6721181392555,
+              145.41084505479657
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 4.499999999999998,
+            "outer_Coulomb_attraction_over_alpha_EM": 4.499999999999999,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 1.9999999999999993,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 5.201907963015566e-40
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960898886379643e-13,
+                "reverse_photoionization_upper_s_inverse": 27934184417.048508
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 6.19574829272973e-14,
+                "reverse_photoionization_upper_s_inverse": 2.9262642806021656e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.1910592098831547e-13,
+                "reverse_photoionization_upper_s_inverse": 5.463272317183354e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "BC",
+          "labels": [
+            1,
+            2,
+            0
+          ],
+          "coeff_G": -1.5,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 15.306404742610164,
+          "alpha_bind": 0.010946028846497136,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.02189205769299427,
+          "projected_relative_dipole_contraction": 2.9999999999999996,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 7.055696149598614e-11,
+          "charge_raw_vector": [
+            -2.449489742783178,
+            0.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "BC",
+              "A"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              170.59133236708598,
+              191.33005928262705
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 5.999999999999999,
+            "outer_Coulomb_attraction_over_alpha_EM": 5.999999999999999,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 5.333333333333332,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 5.938835713327298e-60
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960845669575853e-13,
+                "reverse_photoionization_upper_s_inverse": 283066324.13663334
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 5.394479023252004e-14,
+                "reverse_photoionization_upper_s_inverse": 1.6096990041739432e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 8.901674411521003e-14,
+                "reverse_photoionization_upper_s_inverse": 3.899857523788413e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "II_rank2_eta_1_canonical_c0",
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "stage6_anchor": false,
+      "mass_eV": 510998.95,
+      "alpha_EM": 0.0072973525643314245,
+      "bare_charge_vectors": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          2.0
+        ],
+        [
+          -1.0,
+          -2.0
+        ]
+      ],
+      "K_inverse": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "electrostatic_Gram": [
+        [
+          4.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          5.0,
+          -3.0
+        ],
+        [
+          -2.0,
+          -3.0,
+          5.0
+        ]
+      ],
+      "ABC_ground_interval_in_m0_alpha2": [
+        -6.375,
+        -5.906309083671302
+      ],
+      "ABC_interval_source": "fragmentation_thresholds.json",
+      "channels": [
+        {
+          "pair": "AB",
+          "labels": [
+            0,
+            1,
+            2
+          ],
+          "coeff_G": -2.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 27.211386209084736,
+          "alpha_bind": 0.014594705128662849,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.023716395834077128,
+          "projected_relative_dipole_contraction": 3.25,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 5.2917721121989604e-11,
+          "charge_raw_vector": [
+            1.0,
+            2.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AB",
+              "C"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              133.50747133692045,
+              146.26120087383046
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 5.0,
+            "outer_Coulomb_attraction_over_alpha_EM": 5.0,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 3.3333333333333335,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 7.568634352250641e-44
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960867345433332e-13,
+                "reverse_photoionization_upper_s_inverse": 11545706170.786873
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 5.991366021880703e-14,
+                "reverse_photoionization_upper_s_inverse": 2.5904438377530692e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.1170546619214522e-13,
+                "reverse_photoionization_upper_s_inverse": 5.078749318931301e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "AC",
+          "labels": [
+            0,
+            2,
+            1
+          ],
+          "coeff_G": -2.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 27.211386209084736,
+          "alpha_bind": 0.014594705128662849,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.023716395834077128,
+          "projected_relative_dipole_contraction": 3.25,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 5.2917721121989604e-11,
+          "charge_raw_vector": [
+            1.0,
+            -2.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AC",
+              "B"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              133.50747133692045,
+              146.26120087383046
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 5.0,
+            "outer_Coulomb_attraction_over_alpha_EM": 5.0,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 3.3333333333333335,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 7.568634352250641e-44
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960867345433332e-13,
+                "reverse_photoionization_upper_s_inverse": 11545706170.786873
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 5.991366021880703e-14,
+                "reverse_photoionization_upper_s_inverse": 2.5904438377530692e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.1170546619214522e-13,
+                "reverse_photoionization_upper_s_inverse": 5.078749318931301e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "BC",
+          "labels": [
+            1,
+            2,
+            0
+          ],
+          "coeff_G": -3.0,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22561897044066,
+          "alpha_bind": 0.021892057692994273,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.029189410257325698,
+          "projected_relative_dipole_contraction": 4.0,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527848074799307e-11,
+          "charge_raw_vector": [
+            -2.0,
+            0.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "BC",
+              "A"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              99.49323857556453,
+              112.24696811247455
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 4.0,
+            "outer_Coulomb_attraction_over_alpha_EM": 4.0,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 1.7777777777777777,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 4.479309992400387e-29
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3961511925422116e-13,
+                "reverse_photoionization_upper_s_inverse": 346465433035.98193
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 7.004832948391064e-14,
+                "reverse_photoionization_upper_s_inverse": 4.2556710155302696e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.4741569080801874e-13,
+                "reverse_photoionization_upper_s_inverse": 6.934230234057873e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "stage6_matched_II_eta1_c0p01",
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "stage6_anchor": true,
+      "mass_eV": 510998.95,
+      "alpha_EM": 0.0072973525643314245,
+      "bare_charge_vectors": [
+        [
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          2.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -2.0
+        ]
+      ],
+      "K_inverse": [
+        [
+          1.0001,
+          -0.010000499987500626,
+          0.0
+        ],
+        [
+          -0.010000499987500626,
+          1.0001,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "electrostatic_Gram": [
+        [
+          4.0004,
+          -2.0002,
+          -2.0002
+        ],
+        [
+          -2.0002,
+          5.0001,
+          -2.9999
+        ],
+        [
+          -2.0002,
+          -2.9999,
+          5.0001
+        ]
+      ],
+      "ABC_ground_interval_in_m0_alpha2": [
+        -6.376037563756375,
+        -5.906862982421767
+      ],
+      "ABC_interval_source": "fragmentation_thresholds.json Coulomb dilation/pair perturbation lower; Stage VI radiative_channels.json Ritz upper",
+      "channels": [
+        {
+          "pair": "AB",
+          "labels": [
+            0,
+            1,
+            2
+          ],
+          "coeff_G": -2.0002,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 27.21682875844041,
+          "alpha_bind": 0.014596164599175714,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.023718037738404106,
+          "projected_relative_dipole_contraction": 3.2502250000000004,
+          "E1_ordinary_current_projection_fraction": 6.922597666315408e-05,
+          "dimer_radius_parameter_m": 5.291242987900171e-11,
+          "charge_raw_vector": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AB",
+              "C"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              133.5171011403844,
+              146.28399187256605
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 5.0001,
+            "outer_Coulomb_attraction_over_alpha_EM": 5.0001,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 3.333066693330667,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 7.496099698706429e-44
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960867324045556e-13,
+                "reverse_photoionization_upper_s_inverse": 11534593216.616903
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 5.991160003488692e-14,
+                "reverse_photoionization_upper_s_inverse": 2.590105329000072e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.11697935383087e-13,
+                "reverse_photoionization_upper_s_inverse": 5.078358022807211e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "AC",
+          "labels": [
+            0,
+            2,
+            1
+          ],
+          "coeff_G": -2.0002,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 27.21682875844041,
+          "alpha_bind": 0.014596164599175714,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.023718037738404106,
+          "projected_relative_dipole_contraction": 3.2502250000000004,
+          "E1_ordinary_current_projection_fraction": 6.922597666315408e-05,
+          "dimer_radius_parameter_m": 5.291242987900171e-11,
+          "charge_raw_vector": [
+            0.0,
+            1.0,
+            -2.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "AC",
+              "B"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              133.5171011403844,
+              146.28399187256605
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 5.0001,
+            "outer_Coulomb_attraction_over_alpha_EM": 5.0001,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 3.333066693330667,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 7.496099698706429e-44
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3960867324045556e-13,
+                "reverse_photoionization_upper_s_inverse": 11534593216.616903
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 5.991160003488692e-14,
+                "reverse_photoionization_upper_s_inverse": 2.590105329000072e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.11697935383087e-13,
+                "reverse_photoionization_upper_s_inverse": 5.078358022807211e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        },
+        {
+          "pair": "BC",
+          "labels": [
+            1,
+            2,
+            0
+          ],
+          "coeff_G": -2.9999,
+          "supported_Coulomb_dimer": true,
+          "B_exact_NR_1s_eV": 61.22153733053775,
+          "alpha_bind": 0.02189132795773784,
+          "relative_reduced_mass_eV": 255499.475,
+          "alpha_E1_radiation": 0.029189410257325698,
+          "projected_relative_dipole_contraction": 4.0,
+          "E1_ordinary_current_projection_fraction": 0.0,
+          "dimer_radius_parameter_m": 3.527965673655096e-11,
+          "charge_raw_vector": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "ABC_second_step": {
+            "entrance": [
+              "BC",
+              "A"
+            ],
+            "exit": [
+              "ABC",
+              "massless_vector"
+            ],
+            "dimer_plus_spectator_total_gauge_charge": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Q_release_interval_eV_at_zero_collision": [
+              99.51239256828705,
+              112.2792833004687
+            ],
+            "scalar_phase_space_condition": "At a given collision energy, the emitted rest mass must be below actual Q+E_kin. A strict massless opening follows from positive lower Q, not the transition amplitude.",
+            "L_incoming": 1,
+            "restriction": "Leading E1 from ground dimer s internal and relative p, into spinless S=0 orbital ABC ground only.",
+            "relative_dipole_squared_long_range": 4.0004,
+            "outer_Coulomb_attraction_over_alpha_EM": 4.0004,
+            "relative_reduced_mass_eV": 340665.9666666667,
+            "internal_dimer_Bohr_over_outer_relative_Bohr": 1.7780148227163128,
+            "controlled_ABC_rate": false,
+            "status": "Open massless kinematics; no certified continuum overlap or point-composite ground-capture approximation. Three-body rearrangement and competing fragment channels not constructed.",
+            "thermal_E1_reaction_unitarity_upper_m3_s": [
+              {
+                "T_eV": 0.01,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-12,
+                "blackbody_stimulated_upper": 4.41480686552001e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 0.1,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-12,
+                "blackbody_stimulated_upper": 1.3960845124791915e-12,
+                "reverse_photoionization_upper_s_inverse": 0.0
+              },
+              {
+                "T_eV": 1.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-13,
+                "blackbody_stimulated_upper": 4.41480686552001e-13,
+                "reverse_photoionization_upper_s_inverse": 4.394329774719858e-29
+              },
+              {
+                "T_eV": 10.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791915e-13,
+                "blackbody_stimulated_upper": 1.3961510649394234e-13,
+                "reverse_photoionization_upper_s_inverse": 345802416935.3884
+              },
+              {
+                "T_eV": 100.0,
+                "lower": 0.0,
+                "upper": 4.41480686552001e-14,
+                "blackbody_stimulated_upper": 7.004045976640491e-14,
+                "reverse_photoionization_upper_s_inverse": 4.254377942502479e+16
+              },
+              {
+                "T_eV": 1000.0,
+                "lower": 0.0,
+                "upper": 1.3960845124791916e-14,
+                "blackbody_stimulated_upper": 1.47388704591603e-13,
+                "reverse_photoionization_upper_s_inverse": 6.93282804714728e+18
+              }
+            ],
+            "inverse_constraint": "Reverse is conditional detailed balance for the same ground channel. Upper rate uses k_sp\u2264unitarity, 1+n\u03b3\u22641/(1\u2212exp(\u2212Qlo/T)), and Q\u2265Qlo. No realizable saturation inferred."
+          }
+        }
+      ]
+    }
+  ]
+}

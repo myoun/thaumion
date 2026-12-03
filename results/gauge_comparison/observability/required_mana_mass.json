@@ -1,0 +1,545 @@
+{
+  "data": [
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 4.6085099182266314e-26,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 4.608509918226631e-23,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 4.6085099182266316e-21,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.412420338782757e-26,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.412420338782755e-23,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.412420338782756e-21,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.973905800705145e-25,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.973905800705145e-22,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.973905800705145e-20,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": false
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 1.5862419101426116e-07,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.00015862419101426113,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.015862419101426113,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 3.99591820712433e-05,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.03995918207124329,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 3.9959182071243298,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5864222809347481.0,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5.864222809347481e+18,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_1",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5.864222809347481e+20,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 1.5862419101426116e-07,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.00015862419101426113,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.015862419101426113,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 3.99591820712433e-05,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.03995918207124329,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 3.9959182071243298,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5864222809347481.0,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5.864222809347481e+18,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_2",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 5.864222809347481e+20,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.704528278441298e-07,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.0006704528278441297,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.06704528278441298,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.00016889445706042965,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.16889445706042963,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 16.889445706042967,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.4786161180683892e+16,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.478616118068389e+19,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_3",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.478616118068389e+21,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 6.704528278441298e-07,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.0006704528278441298,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.06704528278441299,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.00016889445706042965,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.16889445706042963,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 16.889445706042967,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.4786161180683892e+16,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.478616118068389e+19,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_4",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 2.478616118068389e+21,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 3.967292571805482e-06,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.003967292571805481,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.001,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.3967292571805482,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.0009994047263094546,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 0.9994047263094544,
+      "possible_even_if_full_sphere_is_mana": true,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.01,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 99.94047263094545,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-09,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 1.4666796686039446e+17,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 1e-06,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 1.4666796686039443e+20,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    },
+    {
+      "identifier": "VI_strict_5",
+      "force_threshold_N": 0.0001,
+      "gap_m": 0.1,
+      "radius_m": 0.06203504908994,
+      "minimum_kg_at_fixed_geometry": 1.4666796686039444e+22,
+      "possible_even_if_full_sphere_is_mana": false,
+      "ordinary_background_is_subtracted": true,
+      "physically_predictive": "conditional"
+    }
+  ],
+  "capacity_model": "fixed density and fixed size; no special material assumed existent; ordinary subtraction assumed"
+}

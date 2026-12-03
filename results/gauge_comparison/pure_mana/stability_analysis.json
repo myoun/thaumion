@@ -1,0 +1,278 @@
+{
+  "ideal_pressure_plus_scalar_Hartree": "P=Pkin\u2212(A(0)/2)*n\u00b2. P=0 at finite n is not enough. Classical or ideal Fermi pressure has effective power <2, so all finite zero-pressure roots of this approximation have K<0. Ideal uniform condensate Pkin=0, attraction remains.",
+  "scalar_two_body_bound_note": "Pure point-Yukawa exterior model can be certified not to dimer-bind when 2mu\u222br|V|dr<1. Combined physical core and dispersive interaction not bounded by this criterion.",
+  "prior_fermion_bounds": "Prior Coulomb fermionic stability does not cover added scalar charges. No scalar-interacting bulk bound or EOS proven.",
+  "interpretation": "Dense 1000 kg/m\u00b3 trial geometry in Stage VI is not a realized phase. Cold mean-field instability may just concentrate until invalid core densities; it does not imply bounded finite-density equilibrium.",
+  "zero_pressure_analysis": [
+    {
+      "name": "Strict_1",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 3.447369818869674e+38,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 1.427882307891723e+18,
+        "scalar_pressure_Pa": -1.4278823078917228e+18,
+        "total_partial_pressure_Pa": 166.81725480064932,
+        "bulk_modulus_Pa": -1.4278823078917228e+18
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 2.7261193786517302e+68,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 8.929073588559146e+77,
+        "scalar_pressure_Pa": -8.929073588559183e+77,
+        "total_partial_pressure_Pa": -3.618877407903123e+63,
+        "bulk_modulus_Pa": -2.97635786285312e+77
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 0.054592272976992366,
+          "scalar_pressure_Pa": -2.0872282346539515e-21,
+          "total_partial_pressure_Pa": 0.054592272976992366,
+          "bulk_modulus_Pa": 0.054592272976992366
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 5.729402736914273e-05,
+          "scalar_pressure_Pa": -2.0872282346539515e-21,
+          "total_partial_pressure_Pa": 5.729402736914273e-05,
+          "bulk_modulus_Pa": 9.54900456152379e-05
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -2.0872282346539515e-21,
+          "total_partial_pressure_Pa": -2.0872282346539515e-21,
+          "bulk_modulus_Pa": -4.174456469307902e-21
+        }
+      },
+      "physical_eos_unverified": true
+    },
+    {
+      "name": "Strict_2",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 1.931008368801144e+37,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 7.998134319996046e+16,
+        "scalar_pressure_Pa": -7.998134319996046e+16,
+        "total_partial_pressure_Pa": 0.0,
+        "bulk_modulus_Pa": -7.998134319996046e+16
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 4.795948973935038e+64,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 4.933663089807953e+71,
+        "scalar_pressure_Pa": -4.93366308980797e+71,
+        "total_partial_pressure_Pa": -1.7256152190700163e+57,
+        "bulk_modulus_Pa": -1.6445543632693522e+71
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 0.4741425882763015,
+          "scalar_pressure_Pa": -2.810795430820691e-18,
+          "total_partial_pressure_Pa": 0.4741425882763015,
+          "bulk_modulus_Pa": 0.4741425882763015
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 0.0021032260260608403,
+          "scalar_pressure_Pa": -2.810795430820691e-18,
+          "total_partial_pressure_Pa": 0.0021032260260608377,
+          "bulk_modulus_Pa": 0.0035053767101013954
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -2.810795430820691e-18,
+          "total_partial_pressure_Pa": -2.810795430820691e-18,
+          "bulk_modulus_Pa": -5.621590861641382e-18
+        }
+      },
+      "physical_eos_unverified": true
+    },
+    {
+      "name": "Strict_3",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 1.206880230500715e+36,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 4998833949997529.0,
+        "scalar_pressure_Pa": -4998833949997529.0,
+        "total_partial_pressure_Pa": 0.0,
+        "bulk_modulus_Pa": -4998833949997529.0
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 1.1693922333768024e+55,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 4.693110439713373e+53,
+        "scalar_pressure_Pa": -4.693110439713385e+53,
+        "total_partial_pressure_Pa": -1.1641253676202959e+39,
+        "bulk_modulus_Pa": -1.5643701465711456e+53
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 3793.140706210415,
+          "scalar_pressure_Pa": -2.878254521160391e-09,
+          "total_partial_pressure_Pa": 3793.1407062075364,
+          "bulk_modulus_Pa": 3793.1407062046583
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 67.27460016939695,
+          "scalar_pressure_Pa": -2.878254521160391e-09,
+          "total_partial_pressure_Pa": 67.2746001665187,
+          "bulk_modulus_Pa": 112.12433360990507
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -2.878254521160391e-09,
+          "total_partial_pressure_Pa": -2.878254521160391e-09,
+          "bulk_modulus_Pa": -5.7565090423207825e-09
+        }
+      },
+      "physical_eos_unverified": true
+    },
+    {
+      "name": "Strict_4",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 3.447369818869674e+34,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 142788230789172.3,
+        "scalar_pressure_Pa": -142788230789172.3,
+        "total_partial_pressure_Pa": -0.020363434423907388,
+        "bulk_modulus_Pa": -142788230789172.3
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 2.7261193786517236e+50,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 8.92907358855912e+45,
+        "scalar_pressure_Pa": -8.929073588559138e+45,
+        "total_partial_pressure_Pa": -1.817285878860277e+31,
+        "bulk_modulus_Pa": -2.976357862853074e+45
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 54592.27297699238,
+          "scalar_pressure_Pa": -2.0872282346539526e-05,
+          "total_partial_pressure_Pa": 54592.2729561201,
+          "bulk_modulus_Pa": 54592.27293524783
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 5729.402736914272,
+          "scalar_pressure_Pa": -2.0872282346539526e-05,
+          "total_partial_pressure_Pa": 5729.40271604199,
+          "bulk_modulus_Pa": 9549.004519779224
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -2.0872282346539526e-05,
+          "total_partial_pressure_Pa": -2.0872282346539526e-05,
+          "bulk_modulus_Pa": -4.174456469307905e-05
+        }
+      },
+      "physical_eos_unverified": true
+    },
+    {
+      "name": "Strict_5",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 1.9310083688011447e+33,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 7998134319996.049,
+        "scalar_pressure_Pa": -7998134319996.049,
+        "total_partial_pressure_Pa": 0.0,
+        "bulk_modulus_Pa": -7998134319996.049
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 4.795948973935036e+46,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 4.933663089807955e+39,
+        "scalar_pressure_Pa": -4.9336630898079636e+39,
+        "total_partial_pressure_Pa": -8.665494341184029e+24,
+        "bulk_modulus_Pa": -1.644554363269335e+39
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 474142.58827630174,
+          "scalar_pressure_Pa": -0.028107954308206926,
+          "total_partial_pressure_Pa": 474142.5601683474,
+          "bulk_modulus_Pa": 474142.53206039313
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 210322.60260608405,
+          "scalar_pressure_Pa": -0.028107954308206926,
+          "total_partial_pressure_Pa": 210322.57449812978,
+          "bulk_modulus_Pa": 350537.61479423154
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -0.028107954308206926,
+          "total_partial_pressure_Pa": -0.028107954308206926,
+          "bulk_modulus_Pa": -0.05621590861641385
+        }
+      },
+      "physical_eos_unverified": true
+    },
+    {
+      "name": "Common_StageVI_anchor_not_strict",
+      "fixed_model": "Ideal pressure plus scalar Hartree only",
+      "ideal_classical_T300_nonzero_P0_n_m_neg3": 3.447369818869673e+26,
+      "classical_at_P0": {
+        "kinetic_pressure_Pa": 1427882.3078917225,
+        "scalar_pressure_Pa": -1427882.307891723,
+        "total_partial_pressure_Pa": -3.034388188109903e-10,
+        "bulk_modulus_Pa": -1427882.3078917225
+      },
+      "classical_nonzero_P0_within_dilute": false,
+      "classical_isothermal_bulk_modulus_sign_at_P0": "negative",
+      "classical_adiabatic_bulk_modulus_sign_at_same_P0": "negative (gamma=5/3<2)",
+      "ideal_fermion_nonzero_P0_n_m_neg3": 2.7261193786517235e+26,
+      "fermi_at_P0": {
+        "kinetic_pressure_Pa": 892907.3588559137,
+        "scalar_pressure_Pa": -892907.3588559137,
+        "total_partial_pressure_Pa": 0.0,
+        "bulk_modulus_Pa": -297635.78628530446
+      },
+      "ideal_fermion_nonzero_P0_within_dilute": false,
+      "degeneracy_bulk_modulus_sign_at_P0": "negative",
+      "ideal_BEC_has_no_finite_density_P0": true,
+      "pressure_at_max_tail_dilute": {
+        "classical_300": {
+          "kinetic_pressure_Pa": 54592.27297699238,
+          "scalar_pressure_Pa": -2087.228234653953,
+          "total_partial_pressure_Pa": 52505.04474233844,
+          "bulk_modulus_Pa": 50417.81650768448
+        },
+        "fermion_T0": {
+          "kinetic_pressure_Pa": 5729.402736914272,
+          "scalar_pressure_Pa": -2087.228234653953,
+          "total_partial_pressure_Pa": 3642.1745022603186,
+          "bulk_modulus_Pa": 5374.548092215882
+        },
+        "ideal_condensate_T0": {
+          "kinetic_pressure_Pa": 0.0,
+          "scalar_pressure_Pa": -2087.228234653953,
+          "total_partial_pressure_Pa": -2087.228234653953,
+          "bulk_modulus_Pa": -4174.456469307906
+        }
+      },
+      "physical_eos_unverified": true
+    }
+  ]
+}

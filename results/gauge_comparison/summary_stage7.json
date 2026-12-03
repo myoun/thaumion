@@ -1,0 +1,53 @@
+{
+  "stage": 7,
+  "report": "results/gauge_comparison/report_stage7.md",
+  "recombination_evidence_path": "results/gauge_comparison/natural_formation/reaction_channels.json",
+  "formal_reaction_table_nonempty": true,
+  "natural_routes": [
+    {
+      "route": "independent_pure_mana",
+      "classification": "unresolved",
+      "established_substeps": [
+        "small charged dimer stability",
+        "computed binary radiative mechanism",
+        "attractive neutral tails"
+      ],
+      "unresolved": [
+        "quantitative second step",
+        "many-body core and EOS",
+        "cooling and source"
+      ]
+    },
+    {
+      "route": "mixed_matter",
+      "classification": "limited_exclusion_and_unresolved",
+      "established_substeps": [
+        "projected zero-temperature individual bound levels",
+        "extremely weak room-temperature ideal enrichment"
+      ],
+      "unresolved": [
+        "real mixed host storage capacity",
+        "nonelastic capture",
+        "other chemical structures"
+      ]
+    },
+    {
+      "route": "natural_astrophysical_environments",
+      "classification": "conditional_with_limited_exclusions",
+      "established_substeps": [
+        "exact no static conservative capture for positive incident energy",
+        "conditional finite-speed dissipative transport proxy and supply inversion"
+      ],
+      "unresolved": [
+        "natural supply",
+        "coupled dense environment and surface localization",
+        "net radiative cooling"
+      ]
+    }
+  ],
+  "max_strict_homogeneous_host_scalar_depth_eV": 6.831071908889075e-13,
+  "minimum_fixed_1kg_1cm_required_mana_kg": 0.039959182071243285,
+  "minimum_fixed_1kg_1mm_required_mana_kg": 0.00015862419101426113,
+  "certified_natural_sources": 0,
+  "adoption_recommendation": "Additional core verification; no final model choice. Separate benchmark utility from natural-material requirement."
+}

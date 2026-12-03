@@ -1,0 +1,167 @@
+{
+  "meaning": "No assumed sites per host atom. Conditional bound orbital count for noninteracting single-spin fermionic ABC in the same fixed spherical scalar field. For each l, n_l < I/(2l+1) and l(l+1) exceeding sup r^2 U rules out binding; spin degeneracy, host back-reaction and ABC self-interactions are not inferred.",
+  "room_temperature_reservoir_note": "Exp(depth/kT) is only an ideal dilute equilibrium bound at fixed external chemical potential. The notional density needed to hit the Stage VI same-volume readout target is tested against n lambda_T^3, so an invalid classical approximation is not promoted to capacity.",
+  "target_note": "Assumes independent calibrated background, same-volume density regime and the prior fixed-density linear readout only; neither a natural abundance nor an available occupancy.",
+  "cases": [
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "radius_m": 0.062035049089940016,
+      "ordinary_host_mass_kg": 1.0000000000000007,
+      "capacity_if_noninteracting_single_spin_fermions_in_this_fixed_field_only": {
+        "orbital_upper": 2,
+        "max_l_upper_for_count": 2,
+        "Bargmann_moment": 2.4466913446279968,
+        "max_r2_2mu_V_over_hbarc2_upper": 4.8985102842070605,
+        "ABC_mass_kg_upper_one_per_orbital": 5.465056982515112e-32
+      },
+      "one_site_assumption_used": false,
+      "target_mana_mass_kg_if_same_volume_linear_readout": 0.16889445706042971,
+      "minimum_mean_ABC_number_density_for_target_m3": 6.180885491250688e+33,
+      "notional_room_temp_MB_reservoir_density_lower_m3": 6.180885491250302e+33,
+      "room_temp_thermal_wavelength_m": 2.4847430073508526e-08,
+      "notional_required_phase_space_density_at_room_temp": 94818947220.53308,
+      "MB_valid_at_target": false,
+      "ratio_conditional_fermion_orbital_mass_upper_to_target": 3.2357823208844196e-31,
+      "boson_note": "No Pauli occupancy cap in an ideal external well; this is not a physical bosonic capacity. Chemical potential, self-interaction, condensation, and back-reaction remain uncomputed."
+    },
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "radius_m": 0.062035049089940016,
+      "ordinary_host_mass_kg": 1.0000000000000007,
+      "capacity_if_noninteracting_single_spin_fermions_in_this_fixed_field_only": {
+        "orbital_upper": 45,
+        "max_l_upper_for_count": 5,
+        "Bargmann_moment": 10.334372180266945,
+        "max_r2_2mu_V_over_hbarc2_upper": 20.69040237421442,
+        "ABC_mass_kg_upper_one_per_orbital": 1.2292218333796501e-30
+      },
+      "one_site_assumption_used": false,
+      "target_mana_mass_kg_if_same_volume_linear_readout": 0.03995918207124331,
+      "minimum_mean_ABC_number_density_for_target_m3": 1.4628467737690907e+33,
+      "notional_room_temp_MB_reservoir_density_lower_m3": 1.4628467737687042e+33,
+      "room_temp_thermal_wavelength_m": 2.4851634095243338e-08,
+      "notional_required_phase_space_density_at_room_temp": 22452447527.747173,
+      "MB_valid_at_target": false,
+      "ratio_conditional_fermion_orbital_mass_upper_to_target": 3.0761936798107323e-29,
+      "boson_note": "No Pauli occupancy cap in an ideal external well; this is not a physical bosonic capacity. Chemical potential, self-interaction, condensation, and back-reaction remain uncomputed."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.9994047263094541
+      },
+      "radius_m": 0.062035049089940016,
+      "ordinary_host_mass_kg": 1.0000000000000007,
+      "capacity_if_noninteracting_single_spin_fermions_in_this_fixed_field_only": {
+        "orbital_upper": 376401,
+        "max_l_upper_for_count": 91,
+        "Bargmann_moment": 4135.508232169726,
+        "max_r2_2mu_V_over_hbarc2_upper": 8279.683356948499,
+        "ABC_mass_kg_upper_one_per_orbital": 1.0286161069853354e-24
+      },
+      "one_site_assumption_used": false,
+      "target_mana_mass_kg_if_same_volume_linear_readout": 0.9994047263094548,
+      "minimum_mean_ABC_number_density_for_target_m3": 3.657116934422725e+32,
+      "notional_room_temp_MB_reservoir_density_lower_m3": 3.65711693441886e+32,
+      "room_temp_thermal_wavelength_m": 2.4846347245199468e-09,
+      "notional_required_phase_space_density_at_room_temp": 5609530.302383212,
+      "MB_valid_at_target": false,
+      "ratio_conditional_fermion_orbital_mass_upper_to_target": 1.029228779799502e-24,
+      "boson_note": "No Pauli occupancy cap in an ideal external well; this is not a physical bosonic capacity. Chemical potential, self-interaction, condensation, and back-reaction remain uncomputed."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "radius_m": 0.062035049089940016,
+      "ordinary_host_mass_kg": 1.0000000000000007,
+      "capacity_if_noninteracting_single_spin_fermions_in_this_fixed_field_only": {
+        "orbital_upper": 5406436,
+        "max_l_upper_for_count": 221,
+        "Bargmann_moment": 24466.913446279974,
+        "max_r2_2mu_V_over_hbarc2_upper": 48985.10284207061,
+        "ABC_mass_kg_upper_one_per_orbital": 1.477324040616054e-23
+      },
+      "one_site_assumption_used": false,
+      "target_mana_mass_kg_if_same_volume_linear_readout": 0.16889445706042971,
+      "minimum_mean_ABC_number_density_for_target_m3": 6.180885491250688e+31,
+      "notional_room_temp_MB_reservoir_density_lower_m3": 6.180885491212034e+31,
+      "room_temp_thermal_wavelength_m": 2.484743007350852e-09,
+      "notional_required_phase_space_density_at_room_temp": 948189.4721994599,
+      "MB_valid_at_target": false,
+      "ratio_conditional_fermion_orbital_mass_upper_to_target": 8.747025013896541e-23,
+      "boson_note": "No Pauli occupancy cap in an ideal external well; this is not a physical bosonic capacity. Chemical potential, self-interaction, condensation, and back-reaction remain uncomputed."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "radius_m": 0.062035049089940016,
+      "ordinary_host_mass_kg": 1.0000000000000007,
+      "capacity_if_noninteracting_single_spin_fermions_in_this_fixed_field_only": {
+        "orbital_upper": 47023044,
+        "max_l_upper_for_count": 455,
+        "Bargmann_moment": 103343.72180266946,
+        "max_r2_2mu_V_over_hbarc2_upper": 206904.0237421442,
+        "ABC_mass_kg_upper_one_per_orbital": 1.284483385706044e-22
+      },
+      "one_site_assumption_used": false,
+      "target_mana_mass_kg_if_same_volume_linear_readout": 0.03995918207124331,
+      "minimum_mean_ABC_number_density_for_target_m3": 1.4628467737690903e+31,
+      "notional_room_temp_MB_reservoir_density_lower_m3": 1.4628467737304363e+31,
+      "room_temp_thermal_wavelength_m": 2.4851634095243333e-09,
+      "notional_required_phase_space_density_at_room_temp": 224524.4752715981,
+      "MB_valid_at_target": false,
+      "ratio_conditional_fermion_orbital_mass_upper_to_target": 3.214488683516934e-21,
+      "boson_note": "No Pauli occupancy cap in an ideal external well; this is not a physical bosonic capacity. Chemical potential, self-interaction, condensation, and back-reaction remain uncomputed."
+    }
+  ]
+}

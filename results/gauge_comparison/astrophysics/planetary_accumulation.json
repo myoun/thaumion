@@ -1,0 +1,1857 @@
+{
+  "transit_supply_bounds": [
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206390920.95879465,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 206390920.95879465,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.1069294661769437e-31,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61921779.13945345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 61921779.13945345,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.035567845093954e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20653788.216638498,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 20653788.216638498,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.1047187428875496e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241164.983142131,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.0274396456596163e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113987.1902820661,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.756278343882128e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690846.0788289804,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.7924329240091263e-29,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10914159.39113188,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.8753222387360975e-30,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503627664751224.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 7503627664751224.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.545760297922983e-39,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251088353118215.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2251088353118215.8,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.8485866980299767e-38,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750362941714421.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 750362329714987.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.545758302151386e-38,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488446e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225109419442819.97,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 161337583251216.03,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.8485793063011187e-37,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370195e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22516783254265.688,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 270962327103.44534,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.847840327089331e-36,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521328586394.798,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 6713827842.724406,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.525648447778327e-36,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153028840396.9392,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.561370291982663e-35,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2063210.9870690722,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.019466835258744e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9367472508474737e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 619008.3094056803,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.45535471237999e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206468.01019737625,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9353691660535545e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 62390.53590879819,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.404686462327424e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.045907723930889e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11136.103273181438,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.588255343094306e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 16902.740639347674,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.364065267511874e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101577e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 109104.6712025772,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.6624629936375624e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75010891801200.03,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780292078207633e-18,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327117317461891e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22503268077106.85,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.068828946504075e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757057301332502e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952036e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7501090931920.16,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8713121406117334e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327116073370193e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2250332647044.548,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 4.867285475125035e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757011223973167e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225091658043.08246,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7752404695333096e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75187841135.24345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.314580318826692e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11526387696.043207,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.466756725956782e-12,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206321098.70690724,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.634671654360092e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9367472508474736e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61900830.94056802,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.5043426372687485e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.455354712379989e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20646801.019737627,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.017903695897497e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.9353691660535543e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6239053.59087982,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 6.404686462327423e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308888e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113610.327318144,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.588255343094305e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.8597466103201e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690274.0639347672,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.3640652675118745e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101587e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10910467.120257722,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.662462993637562e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7501089180120002.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780974604299495e-14,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.327117317461891e-18,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2250326807710685.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.070844584095143e-16,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757057301332503e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750109093192016.2,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.8780300724670087e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.3271160733701916e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488436e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225033264704454.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 5.068822630671402e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7757011223973166e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22509165804308.25,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 4.866680005664083e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.7752404695333092e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599954e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7518784113524.348,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.1989052782900555e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.3145803188266905e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417418e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1152638769604.321,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 3.466756725956781e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2063909.2095879458,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.8117199269289743e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.183230942321777e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 619217.7913945344,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.727545290326107e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206537.88216638492,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.177408196931635e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1605256109563054e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 62411.6498314213,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7061367151265286e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.045907723930889e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11139.871902820658,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5161256658405999e-05,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320103e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 16908.4607882898,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.98875410217114e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 109141.59391131879,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5474802136173861e-06,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878596e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75036276647512.22,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0519585518043316e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.250837389677826e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22510883531182.152,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.839252229971099e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502791119969877e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952036e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503629417144.217,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0481973292451076e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508368640186474e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251094194428.199,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.7263979399031682e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502771651158317e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225167832542.65683,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.500825280113378e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 75213285863.94797,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.245540201048255e-12,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417419e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 11530288403.96939,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.464789527747514e-11,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206390920.95879465,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.156203932616507e-21,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.183230942321774e-10,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.162776071675452e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61921779.13945345,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.426454231028562e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7275452903261065e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0541820265684583e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20653788.216638498,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.8108442659678037e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.177408196931632e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.160525610956305e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241164.983142131,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.7061367151265282e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1113987.1902820661,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5161256658405993e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.859746610320101e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690846.0788289804,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.988754102171138e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.860601354510158e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10914159.39113188,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.5474802136173858e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878598e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7503627664751224.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.051996769860296e-15,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508373896778253e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390863070183e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251088353118215.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.840380886460445e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502791119969876e-17,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750362941714421.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.0519590359214624e-18,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.2508368640186473e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963901866488446e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225109419442819.97,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.839248692171139e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.502771651158315e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370195e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22516783254265.688,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.726058782367701e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 7.500825280113376e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599956e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521328586394.798,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 6.716826137894671e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 2.245540201048255e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8895744094174194e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153028840396.9392,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.4647895277475139e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469499e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 206408910.7904274,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 9.015478876867768e-23,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.8418681271186835e-09,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1627760716754522e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 61927176.48142928,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 2.406960908316086e-24,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.613838678094997e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.054182026568458e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 20655588.480772547,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.029068599405556e-26,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.8384229151338856e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.1605256109563054e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 6241708.987242299,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.6011716155818559e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.0459077239308891e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1114084.2897179385,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.970638357735762e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.8597466103201e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1690993.4595186627,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 5.910163168779685e-07,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 3.8606013545101587e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 10915110.711514326,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 9.156157484093902e-08,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 5.980930301878596e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 30.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7504281709985853.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.004955937157197e-17,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.3317793293654725e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.8963908630701834e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 100.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 2251284566693284.8,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.113351348410922e-19,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.4392643253331246e-16,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654635979952037e-17,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 300.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 750428346253159.2,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 3.00484816213691e-20,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.331779018342548e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.896390186648844e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 1000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 225129040851242.0,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 8.110117594759488e-22,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.43925280599329e-15,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.654610927370193e-16,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 10000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 22518745904259.074,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 7.786826541642161e-25,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 4.4381011738332733e-14,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 9.652106325599958e-15,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 30000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 7521984174510.28,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 1.918709254523515e-26,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 1.3286450797066725e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 2.889574409417419e-14,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "v_infty_m_s": 220000.0,
+      "all_intercepted_kg_per_ambient_number_m3_max_no_loss": 1153129342854.1702,
+      "single_scatter_kg_per_ambient_number_m3_no_loss": 0.0,
+      "incoming_density_m3_min_for_required_sample_if_all_intercepted_and_delivered": 8.66689181489195e-13,
+      "ambient_mass_density_kg_m3_for_whole_body_mean_4pct_if_all_retained": 1.8848998261469496e-13,
+      "coformation": "No determined disk co-transport or cooling/radial distribution; these are transit-supply ceilings on the static-body route only."
+    }
+  ],
+  "bulk_scalar_tests": [
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -891373905.3035231,
+      "scalar_depth_over_kBT": 34479882124.48622,
+      "ordinary_local_mass_log_shift": -2715670.658904394,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_anchor_not_bulk_valid",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -227921939.86771396,
+      "scalar_depth_over_kBT": 458233590.0100995,
+      "ordinary_local_mass_log_shift": -694389.773961982,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -3.766272816376103e-14,
+      "scalar_depth_over_kBT": 1.456859371635809e-12,
+      "ordinary_local_mass_log_shift": -2.7156706589043936e-28,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_1",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -9.63025954957902e-15,
+      "scalar_depth_over_kBT": 1.936149020447041e-14,
+      "ordinary_local_mass_log_shift": -6.943897739619817e-29,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -3.766272816376103e-12,
+      "scalar_depth_over_kBT": 1.456859371635809e-10,
+      "ordinary_local_mass_log_shift": -2.7156706589043936e-28,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_2",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -9.63025954957902e-13,
+      "scalar_depth_over_kBT": 1.936149020447041e-12,
+      "ordinary_local_mass_log_shift": -6.943897739619817e-29,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -8.91373905303523e-15,
+      "scalar_depth_over_kBT": 3.447988212448622e-13,
+      "ordinary_local_mass_log_shift": -2.7156706589043936e-28,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_3",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -2.2792193986771387e-15,
+      "scalar_depth_over_kBT": 4.582335900100993e-15,
+      "ordinary_local_mass_log_shift": -6.943897739619817e-29,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -8.91373905303523e-13,
+      "scalar_depth_over_kBT": 3.447988212448622e-11,
+      "ordinary_local_mass_log_shift": -2.7156706589043936e-28,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_4",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -2.279219398677139e-13,
+      "scalar_depth_over_kBT": 4.582335900100994e-13,
+      "ordinary_local_mass_log_shift": -6.943897739619817e-29,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Earth_like",
+      "uniform_mean_density_kg_m3": 5513.443375519388,
+      "scalar_well_center_eV": -1.5065091265504415e-13,
+      "scalar_depth_over_kBT": 5.8274374865432374e-12,
+      "ordinary_local_mass_log_shift": -2.7156706589043936e-28,
+      "hydrostatic_or_real_material_eos": false
+    },
+    {
+      "identifier": "VI_strict_5",
+      "body": "Sun_like",
+      "uniform_mean_density_kg_m3": 1409.772825996378,
+      "scalar_well_center_eV": -3.8521038198316084e-14,
+      "scalar_depth_over_kBT": 7.744596081788166e-14,
+      "ordinary_local_mass_log_shift": -6.943897739619817e-29,
+      "hydrostatic_or_real_material_eos": false
+    }
+  ],
+  "conditional_dilute_drag": [
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 9.22742272627361e-31,
+      "conditional_stopping_time_s": 1.083726225257525e+27,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.184592889299644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 9.22742272627361e-31,
+      "conditional_stopping_time_s": 1.083726225257525e+25,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218.4592889299643,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 9.22742272627361e-31,
+      "conditional_stopping_time_s": 1.0837262252575252e+24,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184.59288929964,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 9.22742272627361e-31,
+      "conditional_stopping_time_s": 1.083726225257525e+21,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184592.889299642,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 9.22742272627361e-31,
+      "conditional_stopping_time_s": 1.083726225257525e+16,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459288929.9644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 3.1135757538608134e-32,
+      "conditional_stopping_time_s": 3.21174135159553e+28,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.184592889299644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 3.1135757538608134e-32,
+      "conditional_stopping_time_s": 3.21174135159553e+26,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218.4592889299643,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 3.1135757538608134e-32,
+      "conditional_stopping_time_s": 3.2117413515955298e+25,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184.59288929964,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 3.1135757538608134e-32,
+      "conditional_stopping_time_s": 3.2117413515955303e+22,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184592.889299642,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 3.1135757538608134e-32,
+      "conditional_stopping_time_s": 3.2117413515955296e+17,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459288929.9644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.04645593644403e-33,
+      "conditional_stopping_time_s": 9.556064093803201e+29,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.184592889299644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.04645593644403e-33,
+      "conditional_stopping_time_s": 9.556064093803201e+27,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218.4592889299643,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.04645593644403e-33,
+      "conditional_stopping_time_s": 9.5560640938032e+26,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184.59288929964,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.04645593644403e-33,
+      "conditional_stopping_time_s": 9.5560640938032e+23,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32184592.889299642,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.04645593644403e-33,
+      "conditional_stopping_time_s": 9.5560640938032e+18,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459288929.9644,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_anchor_not_bulk_valid"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 9.857803366481624e-67,
+      "conditional_stopping_time_s": 1.0144247788510238e+63,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 9.857803366481624e-67,
+      "conditional_stopping_time_s": 1.0144247788510239e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 9.857803366481624e-67,
+      "conditional_stopping_time_s": 1.014424778851024e+60,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 9.857803366481624e-67,
+      "conditional_stopping_time_s": 1.0144247788510239e+57,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 9.857803366481624e-67,
+      "conditional_stopping_time_s": 1.0144247788510239e+52,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 3.466866092748285e-68,
+      "conditional_stopping_time_s": 2.884449451600454e+64,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 3.466866092748285e-68,
+      "conditional_stopping_time_s": 2.8844494516004537e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 3.466866092748285e-68,
+      "conditional_stopping_time_s": 2.884449451600454e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 3.466866092748285e-68,
+      "conditional_stopping_time_s": 2.884449451600454e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 3.466866092748285e-68,
+      "conditional_stopping_time_s": 2.884449451600454e+53,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.206858760238786e-69,
+      "conditional_stopping_time_s": 8.285973743954452e+65,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.206858760238786e-69,
+      "conditional_stopping_time_s": 8.285973743954452e+63,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.206858760238786e-69,
+      "conditional_stopping_time_s": 8.28597374395445e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.206858760238786e-69,
+      "conditional_stopping_time_s": 8.285973743954451e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.206858760238786e-69,
+      "conditional_stopping_time_s": 8.28597374395445e+54,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_1"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.2058074167729615e-63,
+      "conditional_stopping_time_s": 8.293198284318461e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.2058074167729615e-63,
+      "conditional_stopping_time_s": 8.29319828431846e+57,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.2058074167729615e-63,
+      "conditional_stopping_time_s": 8.293198284318461e+56,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.2058074167729615e-63,
+      "conditional_stopping_time_s": 8.293198284318461e+53,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.2058074167729615e-63,
+      "conditional_stopping_time_s": 8.29319828431846e+48,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 4.162372983205371e-65,
+      "conditional_stopping_time_s": 2.402475712856269e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 4.162372983205371e-65,
+      "conditional_stopping_time_s": 2.4024757128562695e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 4.162372983205371e-65,
+      "conditional_stopping_time_s": 2.4024757128562692e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 4.162372983205371e-65,
+      "conditional_stopping_time_s": 2.402475712856269e+55,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 4.162372983205371e-65,
+      "conditional_stopping_time_s": 2.4024757128562695e+50,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.4267075312885755e-66,
+      "conditional_stopping_time_s": 7.0091450284615715e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.4267075312885755e-66,
+      "conditional_stopping_time_s": 7.009145028461571e+60,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.4267075312885755e-66,
+      "conditional_stopping_time_s": 7.0091450284615705e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.4267075312885755e-66,
+      "conditional_stopping_time_s": 7.009145028461571e+56,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.4267075312885755e-66,
+      "conditional_stopping_time_s": 7.009145028461571e+51,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_2"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 5.520902952689803e-68,
+      "conditional_stopping_time_s": 1.811297913709562e+64,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 5.520902952689803e-68,
+      "conditional_stopping_time_s": 1.811297913709562e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 5.520902952689803e-68,
+      "conditional_stopping_time_s": 1.811297913709562e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 5.520902952689803e-68,
+      "conditional_stopping_time_s": 1.8112979137095618e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 5.520902952689803e-68,
+      "conditional_stopping_time_s": 1.8112979137095622e+53,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.9416292594495274e-69,
+      "conditional_stopping_time_s": 5.150313815746219e+65,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.9416292594495274e-69,
+      "conditional_stopping_time_s": 5.1503138157462184e+63,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.9416292594495274e-69,
+      "conditional_stopping_time_s": 5.150313815746219e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.9416292594495274e-69,
+      "conditional_stopping_time_s": 5.150313815746219e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.9416292594495274e-69,
+      "conditional_stopping_time_s": 5.150313815746219e+54,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 6.759041273824913e-71,
+      "conditional_stopping_time_s": 1.4794997685139214e+67,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 6.759041273824913e-71,
+      "conditional_stopping_time_s": 1.4794997685139215e+65,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 6.759041273824913e-71,
+      "conditional_stopping_time_s": 1.4794997685139215e+64,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 6.759041273824913e-71,
+      "conditional_stopping_time_s": 1.4794997685139214e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 6.759041273824913e-71,
+      "conditional_stopping_time_s": 1.4794997685139214e+56,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_3"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 6.75315121539502e-65,
+      "conditional_stopping_time_s": 1.4807901794355214e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 6.75315121539502e-65,
+      "conditional_stopping_time_s": 1.4807901794355213e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 6.75315121539502e-65,
+      "conditional_stopping_time_s": 1.4807901794355214e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 6.75315121539502e-65,
+      "conditional_stopping_time_s": 1.4807901794355215e+55,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 6.75315121539502e-65,
+      "conditional_stopping_time_s": 1.4807901794355214e+50,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 2.3311436040732108e-66,
+      "conditional_stopping_time_s": 4.289740015384288e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 2.3311436040732108e-66,
+      "conditional_stopping_time_s": 4.289740015384288e+60,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 2.3311436040732108e-66,
+      "conditional_stopping_time_s": 4.289740015384288e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 2.3311436040732108e-66,
+      "conditional_stopping_time_s": 4.289740015384288e+56,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 2.3311436040732108e-66,
+      "conditional_stopping_time_s": 4.289740015384288e+51,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 7.990290586603206e-68,
+      "conditional_stopping_time_s": 1.2515189393445015e+64,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 7.990290586603206e-68,
+      "conditional_stopping_time_s": 1.2515189393445016e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 7.990290586603206e-68,
+      "conditional_stopping_time_s": 1.2515189393445016e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 7.990290586603206e-68,
+      "conditional_stopping_time_s": 1.2515189393445018e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 7.990290586603206e-68,
+      "conditional_stopping_time_s": 1.2515189393445016e+53,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_4"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 1.9289133649707533e-66,
+      "conditional_stopping_time_s": 5.184266012979605e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 1.9289133649707533e-66,
+      "conditional_stopping_time_s": 5.1842660129796045e+60,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 1.9289133649707533e-66,
+      "conditional_stopping_time_s": 5.184266012979604e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 1.9289133649707533e-66,
+      "conditional_stopping_time_s": 5.1842660129796044e+56,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 30.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 1.9289133649707533e-66,
+      "conditional_stopping_time_s": 5.184266012979604e+51,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 6.65848076552152e-68,
+      "conditional_stopping_time_s": 1.501844092090992e+64,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 6.65848076552152e-68,
+      "conditional_stopping_time_s": 1.5018440920909917e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 6.65848076552152e-68,
+      "conditional_stopping_time_s": 1.5018440920909918e+61,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 6.65848076552152e-68,
+      "conditional_stopping_time_s": 1.5018440920909917e+58,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 300.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 6.65848076552152e-68,
+      "conditional_stopping_time_s": 1.5018440920909919e+53,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000.0,
+      "linear_drag_coefficient_m3_s": 2.2822782357472078e-69,
+      "conditional_stopping_time_s": 4.381586716014949e+65,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3.2184592889299635e-05,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000.0,
+      "linear_drag_coefficient_m3_s": 2.2822782357472078e-69,
+      "conditional_stopping_time_s": 4.381586716014949e+63,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.003218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000.0,
+      "linear_drag_coefficient_m3_s": 2.2822782357472078e-69,
+      "conditional_stopping_time_s": 4.381586716014949e+62,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 0.03218459288929963,
+      "dilute_range_screen_lt_point1": true,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 1000000000.0,
+      "linear_drag_coefficient_m3_s": 2.2822782357472078e-69,
+      "conditional_stopping_time_s": 4.381586716014949e+59,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 32.18459288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    },
+    {
+      "temperature_K": 3000.0,
+      "ordinary_gas_density_m3": 100000000000000.0,
+      "linear_drag_coefficient_m3_s": 2.2822782357472078e-69,
+      "conditional_stopping_time_s": 4.381586716014949e+54,
+      "comparison_time_s_1Myr": 31557600000000.0,
+      "targets_per_force_range_sphere": 3218459.288929963,
+      "dilute_range_screen_lt_point1": false,
+      "identifier": "VI_strict_5"
+    }
+  ],
+  "limits": "gravity/scalar benchmark only; no solved protoplanetary drag, angular-momentum loss, segregation, cloud chemistry or surface transport"
+}

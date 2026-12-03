@@ -1,0 +1,586 @@
+{
+  "model": "Exact charged Coulomb dimers and bare charge neutrality at the same rank-II stage-VI witness points. No external confinement or new stabilizing potential.",
+  "result": "Neutral stoichiometric assembly is allowed but energetically open rearrangement toward ordinary H and separated mana exists. No implication of a stable neutral bound complex, selectivity, reaction rate, or storage site.",
+  "cases": [
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "ordinary_and_mana_masses_eV": [
+        938272088.16,
+        510998.95069,
+        5109.9895,
+        5109.9895,
+        5109.9895
+      ],
+      "K": [
+        [
+          1.0,
+          0.009999500037496877,
+          0.0
+        ],
+        [
+          0.009999500037496877,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "visible_alpha_calibrated_exact_pair": "1",
+      "exact_coulomb_charged_mixed_dimers": {
+        "pA": {
+          "net_bare_gauge_charge": [
+            1,
+            2,
+            0
+          ],
+          "binding_energy_eV": 5.442247602410152e-05,
+          "bohr_radius_m": 2.6459004660453114e-07,
+          "E_b_over_kT_300": 0.0021051553641377465
+        },
+        "eB": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            2
+          ],
+          "binding_energy_eV": 1.3470983272004221e-05,
+          "bohr_radius_m": 5.344689833249495e-07,
+          "E_b_over_kT_300": 0.0005210808983169141
+        },
+        "eC": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            -2
+          ],
+          "binding_energy_eV": 1.3470983272004221e-05,
+          "bohr_radius_m": 5.344689833249495e-07,
+          "E_b_over_kT_300": 0.0005210808983169141
+        }
+      },
+      "energetic_growth_channels": [
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eB",
+            "C"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -6.789345929610574e-05,
+          "competing_H_plus_ABC_threshold_upper_eV": -14.210502637502284,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 14.210434744042988,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        },
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eC",
+            "B"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -6.789345929610574e-05,
+          "competing_H_plus_ABC_threshold_upper_eV": -14.210502637502284,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 14.210434744042988,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        }
+      ],
+      "adding_electron_to_pA_only": {
+        "remaining_bare_gauge_charge": [
+          0,
+          2,
+          0
+        ],
+        "claim": "Ordinary neutralization alone leaves mana charge."
+      },
+      "charge_constraints_for_rank2": "Using these five constituents, zero total charge under all three massless fields requires N_p=N_e, N_A=N_B=N_C. The criterion is unchanged by invertible kinetic mixing."
+    },
+    {
+      "witness": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "ordinary_and_mana_masses_eV": [
+        938272088.16,
+        510998.95069,
+        5109.9895,
+        5109.9895,
+        5109.9895
+      ],
+      "K": [
+        [
+          1.0,
+          0.006974715082626086,
+          0.0
+        ],
+        [
+          0.006974715082626086,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "visible_alpha_calibrated_exact_pair": "1",
+      "exact_coulomb_charged_mixed_dimers": {
+        "pA": {
+          "net_bare_gauge_charge": [
+            1,
+            2,
+            0
+          ],
+          "binding_energy_eV": 5.442247602410152e-05,
+          "bohr_radius_m": 2.6459004660453114e-07,
+          "E_b_over_kT_300": 0.0021051553641377465
+        },
+        "eB": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            2
+          ],
+          "binding_energy_eV": 1.3470983272004221e-05,
+          "bohr_radius_m": 5.344689833249495e-07,
+          "E_b_over_kT_300": 0.0005210808983169141
+        },
+        "eC": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            -2
+          ],
+          "binding_energy_eV": 1.3470983272004221e-05,
+          "bohr_radius_m": 5.344689833249495e-07,
+          "E_b_over_kT_300": 0.0005210808983169141
+        }
+      },
+      "energetic_growth_channels": [
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eB",
+            "C"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -6.789345929610574e-05,
+          "competing_H_plus_ABC_threshold_upper_eV": -16.185135548113482,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 16.185067654654187,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        },
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eC",
+            "B"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -6.789345929610574e-05,
+          "competing_H_plus_ABC_threshold_upper_eV": -16.185135548113482,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 16.185067654654187,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        }
+      ],
+      "adding_electron_to_pA_only": {
+        "remaining_bare_gauge_charge": [
+          0,
+          2,
+          0
+        ],
+        "claim": "Ordinary neutralization alone leaves mana charge."
+      },
+      "charge_constraints_for_rank2": "Using these five constituents, zero total charge under all three massless fields requires N_p=N_e, N_A=N_B=N_C. The criterion is unchanged by invertible kinetic mixing."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.9994047263094541
+      },
+      "ordinary_and_mana_masses_eV": [
+        938272088.16,
+        510998.95069,
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "K": [
+        [
+          1.0,
+          0.015594419889658352,
+          0.0
+        ],
+        [
+          0.015594419889658352,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "visible_alpha_calibrated_exact_pair": "1",
+      "exact_coulomb_charged_mixed_dimers": {
+        "pA": {
+          "net_bare_gauge_charge": [
+            1,
+            2,
+            0
+          ],
+          "binding_energy_eV": 0.005439314898338073,
+          "bohr_radius_m": 2.6473270506825523e-09,
+          "E_b_over_kT_300": 0.21040209435527604
+        },
+        "eB": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        },
+        "eC": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            -2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        }
+      },
+      "energetic_growth_channels": [
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eB",
+            "C"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -23.944338046951202,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 23.938218447397176,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        },
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eC",
+            "B"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -23.944338046951202,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 23.938218447397176,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        }
+      ],
+      "adding_electron_to_pA_only": {
+        "remaining_bare_gauge_charge": [
+          0,
+          2,
+          0
+        ],
+        "claim": "Ordinary neutralization alone leaves mana charge."
+      },
+      "charge_constraints_for_rank2": "Using these five constituents, zero total charge under all three massless fields requires N_p=N_e, N_A=N_B=N_C. The criterion is unchanged by invertible kinetic mixing."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.1688944570604296
+      },
+      "ordinary_and_mana_masses_eV": [
+        938272088.16,
+        510998.95069,
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "K": [
+        [
+          1.0,
+          0.009999500037496877,
+          0.0
+        ],
+        [
+          0.009999500037496877,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "visible_alpha_calibrated_exact_pair": "1",
+      "exact_coulomb_charged_mixed_dimers": {
+        "pA": {
+          "net_bare_gauge_charge": [
+            1,
+            2,
+            0
+          ],
+          "binding_energy_eV": 0.005439314898338073,
+          "bohr_radius_m": 2.6473270506825523e-09,
+          "E_b_over_kT_300": 0.21040209435527604
+        },
+        "eB": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        },
+        "eC": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            -2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        }
+      },
+      "energetic_growth_channels": [
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eB",
+            "C"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -74.81982459473465,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 74.81370499518063,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        },
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eC",
+            "B"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -74.81982459473465,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 74.81370499518063,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        }
+      ],
+      "adding_electron_to_pA_only": {
+        "remaining_bare_gauge_charge": [
+          0,
+          2,
+          0
+        ],
+        "claim": "Ordinary neutralization alone leaves mana charge."
+      },
+      "charge_constraints_for_rank2": "Using these five constituents, zero total charge under all three massless fields requires N_p=N_e, N_A=N_B=N_C. The criterion is unchanged by invertible kinetic mixing."
+    },
+    {
+      "witness": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01,
+        "min_mass_fraction_if_mana_added_to_independent_calibrated_background": 0.039959182071243285
+      },
+      "ordinary_and_mana_masses_eV": [
+        938272088.16,
+        510998.95069,
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "K": [
+        [
+          1.0,
+          0.006974715082626086,
+          0.0
+        ],
+        [
+          0.006974715082626086,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "visible_alpha_calibrated_exact_pair": "1",
+      "exact_coulomb_charged_mixed_dimers": {
+        "pA": {
+          "net_bare_gauge_charge": [
+            1,
+            2,
+            0
+          ],
+          "binding_energy_eV": 0.005439314898338073,
+          "bohr_radius_m": 2.6473270506825523e-09,
+          "E_b_over_kT_300": 0.21040209435527604
+        },
+        "eB": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        },
+        "eC": {
+          "net_bare_gauge_charge": [
+            -1,
+            -1,
+            -2
+          ],
+          "binding_energy_eV": 0.0006802846556864113,
+          "bohr_radius_m": 1.0583544217252459e-08,
+          "E_b_over_kT_300": 0.0263145853824186
+        }
+      },
+      "energetic_growth_channels": [
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eB",
+            "C"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -272.28311565585454,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 272.2769960563005,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        },
+        {
+          "projected_initial_parts": [
+            "pA",
+            "eC",
+            "B"
+          ],
+          "total_bare_gauge_charge": [
+            0,
+            0,
+            0
+          ],
+          "exact_asymptotic_two_dimer_plus_single_energy_eV": -0.006119599554024484,
+          "competing_H_plus_ABC_threshold_upper_eV": -272.28311565585454,
+          "lower_bound_on_exothermicity_to_separated_ordinary_mana_eV": 272.2769960563005,
+          "competing_channel_directly_certifiable": "At minimum H + strongest mana dimer + remaining mono is lower; a bound ABC, where certified separately, only lowers it.",
+          "warning": "Energetically open only, not a transition matrix element or capture probability."
+        }
+      ],
+      "adding_electron_to_pA_only": {
+        "remaining_bare_gauge_charge": [
+          0,
+          2,
+          0
+        ],
+        "claim": "Ordinary neutralization alone leaves mana charge."
+      },
+      "charge_constraints_for_rank2": "Using these five constituents, zero total charge under all three massless fields requires N_p=N_e, N_A=N_B=N_C. The criterion is unchanged by invertible kinetic mixing."
+    }
+  ]
+}

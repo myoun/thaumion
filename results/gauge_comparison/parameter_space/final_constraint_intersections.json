@@ -1,0 +1,133 @@
+{
+  "point_count": 5,
+  "table": [
+    {
+      "identifier": "VI_strict_1",
+      "inputs_reused_without_retuning": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01
+      },
+      "fixed_1kg_sphere_required_kg_at_1cm": 0.039959182071243285,
+      "fixed_1kg_sphere_required_kg_at_1mm": 0.00015862419101426113,
+      "one_site_overfill_at_1cm": 2448.122112598888,
+      "dilute_tail_model_mass_density_ceiling_kg_m3": 3.126958954081723e-12,
+      "pure_bulk_EOS_demonstrated": false,
+      "scalar_saturated_ordinary_material_depth_eV": 6.8310719088890744e-15,
+      "conditional_noninteracting_single_spin_fermion_mass_upper_to_required_ratio": 3.0761936798107323e-29,
+      "actual_neutral_storage_and_capacity_demonstrated": false,
+      "Earth_220_km_s_single_collision_capture_in_surface_models": false,
+      "real_natural_supply_known": false,
+      "naturally_detectable_complete_chain": false
+    },
+    {
+      "identifier": "VI_strict_2",
+      "inputs_reused_without_retuning": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.015,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01
+      },
+      "fixed_1kg_sphere_required_kg_at_1cm": 0.039959182071243285,
+      "fixed_1kg_sphere_required_kg_at_1mm": 0.00015862419101426113,
+      "one_site_overfill_at_1cm": 24.481221125988878,
+      "dilute_tail_model_mass_density_ceiling_kg_m3": 0.00031269589540817245,
+      "pure_bulk_EOS_demonstrated": false,
+      "scalar_saturated_ordinary_material_depth_eV": 6.831071908889075e-13,
+      "conditional_noninteracting_single_spin_fermion_mass_upper_to_required_ratio": 3.214488683516934e-21,
+      "actual_neutral_storage_and_capacity_demonstrated": false,
+      "Earth_220_km_s_single_collision_capture_in_surface_models": false,
+      "real_natural_supply_known": false,
+      "naturally_detectable_complete_chain": false
+    },
+    {
+      "identifier": "VI_strict_3",
+      "inputs_reused_without_retuning": {
+        "m0_eV": 5109.9895,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01
+      },
+      "fixed_1kg_sphere_required_kg_at_1cm": 0.1688944570604296,
+      "fixed_1kg_sphere_required_kg_at_1mm": 0.0006704528278441297,
+      "one_site_overfill_at_1cm": 10343.914836401693,
+      "dilute_tail_model_mass_density_ceiling_kg_m3": 3.601565672246766e-13,
+      "pure_bulk_EOS_demonstrated": false,
+      "scalar_saturated_ordinary_material_depth_eV": 1.616728139915924e-15,
+      "conditional_noninteracting_single_spin_fermion_mass_upper_to_required_ratio": 3.2357823208844196e-31,
+      "actual_neutral_storage_and_capacity_demonstrated": false,
+      "Earth_220_km_s_single_collision_capture_in_surface_models": false,
+      "real_natural_supply_known": false,
+      "naturally_detectable_complete_chain": false
+    },
+    {
+      "identifier": "VI_strict_4",
+      "inputs_reused_without_retuning": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.0072973525643314245,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01
+      },
+      "fixed_1kg_sphere_required_kg_at_1cm": 0.1688944570604296,
+      "fixed_1kg_sphere_required_kg_at_1mm": 0.0006704528278441298,
+      "one_site_overfill_at_1cm": 103.43914836401692,
+      "dilute_tail_model_mass_density_ceiling_kg_m3": 3.601565672246768e-05,
+      "pure_bulk_EOS_demonstrated": false,
+      "scalar_saturated_ordinary_material_depth_eV": 1.6167281399159243e-13,
+      "conditional_noninteracting_single_spin_fermion_mass_upper_to_required_ratio": 8.747025013896541e-23,
+      "actual_neutral_storage_and_capacity_demonstrated": false,
+      "Earth_220_km_s_single_collision_capture_in_surface_models": false,
+      "real_natural_supply_known": false,
+      "naturally_detectable_complete_chain": false
+    },
+    {
+      "identifier": "VI_strict_5",
+      "inputs_reused_without_retuning": {
+        "m0_eV": 510998.95,
+        "alpha0": 0.003,
+        "mphi_eV": [
+          0.0001,
+          0.00030000000000000003
+        ],
+        "W_mana_scale": 0.01,
+        "W_ordinary_scale": 1e-15,
+        "kinetic_cross_c": 0.01
+      },
+      "fixed_1kg_sphere_required_kg_at_1cm": 0.9994047263094541,
+      "fixed_1kg_sphere_required_kg_at_1mm": 0.003967292571805481,
+      "one_site_overfill_at_1cm": 612.0305281497218,
+      "dilute_tail_model_mass_density_ceiling_kg_m3": 2.5026318523643075e-06,
+      "pure_bulk_EOS_demonstrated": false,
+      "scalar_saturated_ordinary_material_depth_eV": 2.7324287635556298e-14,
+      "conditional_noninteracting_single_spin_fermion_mass_upper_to_required_ratio": 1.029228779799502e-24,
+      "actual_neutral_storage_and_capacity_demonstrated": false,
+      "Earth_220_km_s_single_collision_capture_in_surface_models": false,
+      "real_natural_supply_known": false,
+      "naturally_detectable_complete_chain": false
+    }
+  ],
+  "certified_complete_points": 0,
+  "anchor_excluded_from_bulk_proxies": "Stage VI strong common anchor has a nonperturbative ordinary background.",
+  "certifies_global_nonexistence": false
+}
