@@ -1,0 +1,6 @@
+Python 3.13.5
+NumPy 2.5.5
+SciPy 1.18.1
+Matplotlib 3.11.2
+Backend Agg
+Glyph warnings 0
