@@ -1,0 +1,2113 @@
+{
+  "stage": 3,
+  "status": "completed_requested_numerical_studies_with_explicit_unverified_gates",
+  "previous_stage_unchanged": true,
+  "final_model_selected": false,
+  "model": {
+    "equal_species_masses": true,
+    "geometry": "free space 3D, Coulomb, exact charge labels, no portals",
+    "normalization": "peak pair attraction = 3"
+  },
+  "environmental_versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "stage2_energy_trimer": -3.3063328450941256,
+      "normalizations": {
+        "max_unlike_pair": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -3.3063328450941256,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                2.7903669248042604
+              ],
+              [
+                2.791303681071794
+              ]
+            ],
+            "6": [
+              [
+                3.4818914881038503
+              ],
+              [
+                3.3616119933209316
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1039495284968615,
+              "rms_radius": 1.3003437299638168
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2161550210398417,
+              "rms_radius": 1.6411143155345693
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3319218354562317,
+              "rms_radius": 1.6483073336296266
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4232519775779717,
+              "rms_radius": 1.6745138115831795
+            }
+          ]
+        },
+        "total_attraction": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -3.3063328450941256,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                2.7903669248042604
+              ],
+              [
+                2.791303681071794
+              ]
+            ],
+            "6": [
+              [
+                3.4818914881038503
+              ],
+              [
+                3.3616119933209316
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1039495284968615,
+              "rms_radius": 1.3003437299638168
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2161550210398417,
+              "rms_radius": 1.6411143155345693
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3319218354562317,
+              "rms_radius": 1.6483073336296266
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4232519775779717,
+              "rms_radius": 1.6745138115831795
+            }
+          ]
+        },
+        "match_rank1_trimer_energy": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -3.3063328450941256,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                2.7903669248042604
+              ],
+              [
+                2.791303681071794
+              ]
+            ],
+            "6": [
+              [
+                3.4818914881038503
+              ],
+              [
+                3.3616119933209316
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1039495284968615,
+              "rms_radius": 1.3003437299638168
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2161550210398417,
+              "rms_radius": 1.6411143155345693
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3319218354562317,
+              "rms_radius": 1.6483073336296266
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4232519775779717,
+              "rms_radius": 1.6745138115831795
+            }
+          ]
+        }
+      },
+      "numerical_static_R6": [
+        0.6239128369019245
+      ],
+      "certified_bound_ABC_transitions": [
+        {
+          "Ritz_gap": 0.9301507679314955,
+          "oscillator_weight": [
+            0.6749898511656867
+          ]
+        }
+      ],
+      "breakup": {
+        "threshold_lower": -21.042133126636397,
+        "threshold_upper": -6.6190376285346995,
+        "threshold_upper_parts": [
+          "AC2",
+          "AB2"
+        ],
+        "lowest_charged_upper": -5.941259362938777,
+        "lowest_charged_upper_parts": [
+          "C",
+          "A2B2C"
+        ],
+        "hexamer_stage2_upper": -7.021293498919299,
+        "numerical_margin_to_threshold_upper": 0.4022558703845993,
+        "rigorous_stability_certified": false,
+        "stage2_threshold_lower": -33.75
+      },
+      "cluster": [
+        {
+          "n": 3,
+          "energy_mixed": -3.3118485854905844,
+          "energy_per_particle": -1.1039495284968615,
+          "rms_radius_mixed": 1.3003437299638168,
+          "energy_envelope": 0.013545784720997498,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 6,
+          "energy_mixed": -7.29693012623905,
+          "energy_per_particle": -1.2161550210398417,
+          "rms_radius_mixed": 1.6411143155345693,
+          "energy_envelope": 0.0695178455732961,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 9,
+          "energy_mixed": -11.987296519106085,
+          "energy_per_particle": -1.3319218354562317,
+          "rms_radius_mixed": 1.6483073336296266,
+          "energy_envelope": 0.11968275899249292,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 12,
+          "energy_mixed": -17.07902373093566,
+          "energy_per_particle": -1.4232519775779717,
+          "rms_radius_mixed": 1.6745138115831795,
+          "energy_envelope": 0.9312624472474376,
+          "is_exploratory_pilot": false
+        }
+      ],
+      "matching_R_pair": {
+        "3": 2.0424708985009223,
+        "6": 1.9425723090112772,
+        "9": 1.7283681140169658,
+        "12": 1.6165808723959403
+      },
+      "approximate_bosonic_negative_correlation_coefficient": 2.2680457001301813
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "stage2_energy_trimer": -4.762808650544489,
+      "normalizations": {
+        "max_unlike_pair": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -4.762808650544489,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.0245317896900128,
+                1.0449274801748427
+              ],
+              [
+                1.0240872904608713,
+                1.0445208895112494
+              ]
+            ],
+            "6": [
+              [
+                1.510059542820579,
+                1.5890038691118697
+              ],
+              [
+                1.442352032813277,
+                1.5610803824859347
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.5903852879714766,
+              "rms_radius": 0.9586510362330801
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.74421862805005,
+              "rms_radius": 1.2790603655072765
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.909572225713889,
+              "rms_radius": 1.3089718027703448
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.0308016267464635,
+              "rms_radius": 1.3436579590211726
+            }
+          ]
+        },
+        "total_attraction": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -4.762808650544489,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.0245317896900128,
+                1.0449274801748427
+              ],
+              [
+                1.0240872904608713,
+                1.0445208895112494
+              ]
+            ],
+            "6": [
+              [
+                1.510059542820579,
+                1.5890038691118697
+              ],
+              [
+                1.442352032813277,
+                1.5610803824859347
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.5903852879714766,
+              "rms_radius": 0.9586510362330801
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.74421862805005,
+              "rms_radius": 1.2790603655072765
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.909572225713889,
+              "rms_radius": 1.3089718027703448
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.0308016267464635,
+              "rms_radius": 1.3436579590211726
+            }
+          ]
+        },
+        "match_rank1_trimer_energy": {
+          "coulomb_scale": 0.8331855298380975,
+          "trimer_internal_energy": -3.3063328450941256,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.771333278725477,
+                1.8065957914770772
+              ],
+              [
+                1.7705647752150253,
+                1.8058928288355178
+              ]
+            ],
+            "6": [
+              [
+                2.6107718159378703,
+                2.747260223358235
+              ],
+              [
+                2.493710962480254,
+                2.6989827549416328
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1040424883274353,
+              "rms_radius": 1.1505853161172432
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.210833304900378,
+              "rms_radius": 1.5351447183148037
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.325621462713086,
+              "rms_radius": 1.5710448104213968
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4097786858631838,
+              "rms_radius": 1.6126755817306007
+            }
+          ]
+        }
+      },
+      "numerical_static_R6": [
+        0.7603416979932375,
+        0.7369510434017229
+      ],
+      "certified_bound_ABC_transitions": [
+        {
+          "Ritz_gap": 1.5469071501377787,
+          "oscillator_weight": [
+            0.0,
+            2.2294973435424694
+          ]
+        },
+        {
+          "Ritz_gap": 2.027947223112288,
+          "oscillator_weight": [
+            1.646622705956338,
+            0.0
+          ]
+        },
+        {
+          "Ritz_gap": 2.287377807003727,
+          "oscillator_weight": [
+            0.0,
+            0.33634068593367217
+          ]
+        }
+      ],
+      "breakup": {
+        "threshold_lower": -21.042133126636397,
+        "threshold_upper": -9.533393729777005,
+        "threshold_upper_parts": [
+          "ABC",
+          "ABC"
+        ],
+        "lowest_charged_upper": -7.617921657570111,
+        "lowest_charged_upper_parts": [
+          "C",
+          "A2B2C"
+        ],
+        "hexamer_stage2_upper": -10.142075845185737,
+        "numerical_margin_to_threshold_upper": 0.6086821154087314,
+        "rigorous_stability_certified": false,
+        "stage2_threshold_lower": -33.75
+      },
+      "cluster": [
+        {
+          "n": 3,
+          "energy_mixed": -4.77115586391443,
+          "energy_per_particle": -1.5903852879714766,
+          "rms_radius_mixed": 0.9586510362330801,
+          "energy_envelope": 0.04669853837830917,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 6,
+          "energy_mixed": -10.4653117683003,
+          "energy_per_particle": -1.74421862805005,
+          "rms_radius_mixed": 1.2790603655072765,
+          "energy_envelope": 0.09699591275463071,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 9,
+          "energy_mixed": -17.186150031425,
+          "energy_per_particle": -1.909572225713889,
+          "rms_radius_mixed": 1.3089718027703448,
+          "energy_envelope": 0.12110438269623458,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 12,
+          "energy_mixed": -24.369619520957563,
+          "energy_per_particle": -2.0308016267464635,
+          "rms_radius_mixed": 1.3436579590211726,
+          "energy_envelope": 0.5073955787740765,
+          "is_exploratory_pilot": false
+        }
+      ],
+      "matching_R_pair": {
+        "3": 1.5301108593819985,
+        "6": 1.4000919804048872,
+        "9": 1.2792575837589835,
+        "12": 1.2111329893689993
+      },
+      "approximate_bosonic_negative_correlation_coefficient": 2.8424930533460353
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "stage2_energy_trimer": -6.831615910350429,
+      "normalizations": {
+        "max_unlike_pair": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -6.831615910350429,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                0.5486876421401846,
+                0.6399052155093928
+              ],
+              [
+                0.5485283881969057,
+                0.6399126427039494
+              ]
+            ],
+            "6": [
+              [
+                0.8483927493667592,
+                0.938566168367669
+              ],
+              [
+                0.8379035957070481,
+                0.9217545522901373
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.2888475738270726,
+              "rms_radius": 0.7354968525289047
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.5205093207994347,
+              "rms_radius": 1.0328508837656847
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.7687289908214896,
+              "rms_radius": 1.0624218886991128
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.9609412368834263,
+              "rms_radius": 1.088998920254746
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -3.2628921998026152,
+              "rms_radius": 1.1195831372586122
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -3.4276331885740423,
+              "rms_radius": 1.1891491336672373
+            }
+          ]
+        },
+        "total_attraction": {
+          "coulomb_scale": 0.8,
+          "trimer_internal_energy": -4.3722341826242745,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.0716555510550478,
+                1.2498148740417825
+              ],
+              [
+                1.0713445081970814,
+                1.2498293802811509
+              ]
+            ],
+            "6": [
+              [
+                1.6570170886069513,
+                1.8331370475931033
+              ],
+              [
+                1.636530460365328,
+                1.8003018599416738
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4648624472493266,
+              "rms_radius": 0.9193710656611309
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.6131259653116385,
+              "rms_radius": 1.2910636047071058
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.7719865541257533,
+              "rms_radius": 1.3280273608738908
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.895002391605393,
+              "rms_radius": 1.3612486503184325
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -2.0882510078736742,
+              "rms_radius": 1.3994789215732653
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -2.1936852406873872,
+              "rms_radius": 1.4864364170840465
+            }
+          ]
+        },
+        "match_rank1_trimer_energy": {
+          "coulomb_scale": 0.6956832789951084,
+          "trimer_internal_energy": -3.3063328450941265,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.6296355260408393,
+                1.9005572431436266
+              ],
+              [
+                1.6291625321847776,
+                1.9005793023612556
+              ]
+            ],
+            "6": [
+              [
+                2.519777844842182,
+                2.7875983602364474
+              ],
+              [
+                2.488624423242795,
+                2.737666842363651
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1077455187860916,
+              "rms_radius": 1.0572294530225101
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2198640648252694,
+              "rms_radius": 1.4846567611307315
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3399962353925472,
+              "rms_radius": 1.5271631801094117
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4330222003653492,
+              "rms_radius": 1.5653659547887497
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -1.579158985484509,
+              "rms_radius": 1.6093288009966449
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -1.658889542538076,
+              "rms_radius": 1.7093254496283483
+            }
+          ]
+        }
+      },
+      "numerical_static_R6": [
+        0.773335316477924,
+        0.7333549188853027
+      ],
+      "certified_bound_ABC_transitions": [
+        {
+          "Ritz_gap": 2.7313787533962275,
+          "oscillator_weight": [
+            0.0,
+            4.2311869334647
+          ]
+        },
+        {
+          "Ritz_gap": 3.343926683959712,
+          "oscillator_weight": [
+            4.177391815597455,
+            0.0
+          ]
+        },
+        {
+          "Ritz_gap": 3.9624761172570158,
+          "oscillator_weight": [
+            0.0,
+            0.7404870714793759
+          ]
+        },
+        {
+          "Ritz_gap": 4.104554363521561,
+          "oscillator_weight": [
+            1.7053262437554753,
+            0.0
+          ]
+        },
+        {
+          "Ritz_gap": 4.421123282811663,
+          "oscillator_weight": [
+            0.018539897320540785,
+            0.0
+          ]
+        },
+        {
+          "Ritz_gap": 4.4217318910705545,
+          "oscillator_weight": [
+            0.0,
+            0.005357312098108315
+          ]
+        }
+      ],
+      "breakup": {
+        "threshold_lower": -28.059393723484828,
+        "threshold_upper": -13.672000030844684,
+        "threshold_upper_parts": [
+          "ABC",
+          "ABC"
+        ],
+        "lowest_charged_upper": -10.090582192410066,
+        "lowest_charged_upper_parts": [
+          "C",
+          "A2B2C"
+        ],
+        "hexamer_stage2_upper": -14.7053676651143,
+        "numerical_margin_to_threshold_upper": 1.0333676342696165,
+        "rigorous_stability_certified": false,
+        "stage2_threshold_lower": -36.5625
+      },
+      "cluster": [
+        {
+          "n": 3,
+          "energy_mixed": -6.866542721481218,
+          "energy_per_particle": -2.2888475738270726,
+          "rms_radius_mixed": 0.7354968525289047,
+          "energy_envelope": 0.02575482771491977,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 6,
+          "energy_mixed": -15.123055924796608,
+          "energy_per_particle": -2.5205093207994347,
+          "rms_radius_mixed": 1.0328508837656847,
+          "energy_envelope": 0.17108835763276176,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 9,
+          "energy_mixed": -24.918560917393407,
+          "energy_per_particle": -2.7687289908214896,
+          "rms_radius_mixed": 1.0624218886991128,
+          "energy_envelope": 0.6106970128658702,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 12,
+          "energy_mixed": -35.53129484260111,
+          "energy_per_particle": -2.9609412368834263,
+          "rms_radius_mixed": 1.088998920254746,
+          "energy_envelope": 1.9806649866129717,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 18,
+          "energy_mixed": -58.73205959644707,
+          "energy_per_particle": -3.2628921998026152,
+          "rms_radius_mixed": 1.1195831372586122,
+          "energy_envelope": 1.549497273731454,
+          "is_exploratory_pilot": true
+        },
+        {
+          "n": 24,
+          "energy_mixed": -82.26319652577702,
+          "energy_per_particle": -3.4276331885740423,
+          "rms_radius_mixed": 1.1891491336672373,
+          "energy_envelope": 3.500293840177065,
+          "is_exploratory_pilot": true
+        }
+      ],
+      "matching_R_pair": {
+        "3": 1.1642711347999315,
+        "6": 1.097160847102857,
+        "9": 1.0033895970038658,
+        "12": 0.9457353768477916
+      },
+      "approximate_bosonic_negative_correlation_coefficient": 3.6343194594077315
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "stage2_energy_trimer": -5.9063091427343934,
+      "normalizations": {
+        "max_unlike_pair": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -5.9063091427343934,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                0.6447473625233004,
+                0.8432590535958727
+              ],
+              [
+                0.6447305491390816,
+                0.8440106024733202
+              ]
+            ],
+            "6": [
+              [
+                1.0264260305939303,
+                1.2128516410948342
+              ],
+              [
+                1.0180115384371482,
+                1.2201735651241699
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.982228434362246,
+              "rms_radius": 0.7924175213735745
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.1789638307642774,
+              "rms_radius": 1.1052409445715012
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.3885989379838963,
+              "rms_radius": 1.1434042698978681
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.5761331734315775,
+              "rms_radius": 1.1538614466577057
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -2.836437463028885,
+              "rms_radius": 1.1862702844213608
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -3.0089035883829656,
+              "rms_radius": 1.2386162322431342
+            }
+          ]
+        },
+        "total_attraction": {
+          "coulomb_scale": 0.8571428571428571,
+          "trimer_internal_energy": -4.339329166090574,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.023834932155056,
+                1.3390641452934462
+              ],
+              [
+                1.0238082331236342,
+                1.340257577075689
+              ]
+            ],
+            "6": [
+              [
+                1.6299265208042506,
+                1.9259634856274452
+              ],
+              [
+                1.6165646189071383,
+                1.9375904298036588
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4563310946334869,
+              "rms_radius": 0.9244871082691702
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.6008713858676322,
+              "rms_radius": 1.2894477686667516
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.754889015661638,
+              "rms_radius": 1.3339716482141797
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.8926692702762609,
+              "rms_radius": 1.3461716877673235
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -2.0839132381436705,
+              "rms_radius": 1.3839819984915878
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -2.21062304452626,
+              "rms_radius": 1.4450522709503233
+            }
+          ]
+        },
+        "match_rank1_trimer_energy": {
+          "coulomb_scale": 0.7481956835604611,
+          "trimer_internal_energy": -3.3063328450941256,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.539373404794919,
+                2.013332098603363
+              ],
+              [
+                1.5393332618210729,
+                2.0151264670980527
+              ]
+            ],
+            "6": [
+              [
+                2.4506543575483195,
+                2.8957568014801884
+              ],
+              [
+                2.430564247539474,
+                2.9132383388665173
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1096450965614701,
+              "rms_radius": 1.0591046417197618
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2197769381561185,
+              "rms_radius": 1.4772083946167107
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3371299963409744,
+              "rms_radius": 1.528215539090945
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.4421110576528486,
+              "rms_radius": 1.542192065539313
+            },
+            {
+              "N": 18,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -1.5878285610234937,
+              "rms_radius": 1.5855080568979243
+            },
+            {
+              "N": 24,
+              "is_exploratory_pilot": true,
+              "energy_per_particle": -1.6843745428107462,
+              "rms_radius": 1.65547096763362
+            }
+          ]
+        }
+      },
+      "numerical_static_R6": [
+        0.7228425576340675,
+        0.7894860417243408
+      ],
+      "certified_bound_ABC_transitions": [
+        {
+          "Ritz_gap": 2.344704645792486,
+          "oscillator_weight": [
+            3.9637557482496186,
+            0.0
+          ]
+        },
+        {
+          "Ritz_gap": 3.024566010760642,
+          "oscillator_weight": [
+            0.0,
+            4.815217269795606
+          ]
+        },
+        {
+          "Ritz_gap": 3.2971128736454207,
+          "oscillator_weight": [
+            0.9229421483861504,
+            0.0
+          ]
+        }
+      ],
+      "breakup": {
+        "threshold_lower": -25.358840439296074,
+        "threshold_upper": -11.819080798830768,
+        "threshold_upper_parts": [
+          "ABC",
+          "ABC"
+        ],
+        "lowest_charged_upper": -9.006485984948425,
+        "lowest_charged_upper_parts": [
+          "A",
+          "AB2C2"
+        ],
+        "hexamer_stage2_upper": -12.728200101122686,
+        "numerical_margin_to_threshold_upper": 0.9091193022919182,
+        "rigorous_stability_certified": false,
+        "stage2_threshold_lower": -32.5
+      },
+      "cluster": [
+        {
+          "n": 3,
+          "energy_mixed": -5.946685303086738,
+          "energy_per_particle": -1.982228434362246,
+          "rms_radius_mixed": 0.7924175213735745,
+          "energy_envelope": 0.04741322277123938,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 6,
+          "energy_mixed": -13.073782984585664,
+          "energy_per_particle": -2.1789638307642774,
+          "rms_radius_mixed": 1.1052409445715012,
+          "energy_envelope": 0.1335911960320928,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 9,
+          "energy_mixed": -21.497390441855067,
+          "energy_per_particle": -2.3885989379838963,
+          "rms_radius_mixed": 1.1434042698978681,
+          "energy_envelope": 0.3922989337829321,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 12,
+          "energy_mixed": -30.91359808117893,
+          "energy_per_particle": -2.5761331734315775,
+          "rms_radius_mixed": 1.1538614466577057,
+          "energy_envelope": 0.8651508274220809,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 18,
+          "energy_mixed": -51.055874334519935,
+          "energy_per_particle": -2.836437463028885,
+          "rms_radius_mixed": 1.1862702844213608,
+          "energy_envelope": 0.9766859481827055,
+          "is_exploratory_pilot": true
+        },
+        {
+          "n": 24,
+          "energy_mixed": -72.21368612119117,
+          "energy_per_particle": -3.0089035883829656,
+          "rms_radius_mixed": 1.2386162322431342,
+          "energy_envelope": 2.7350821775462038,
+          "is_exploratory_pilot": true
+        }
+      ],
+      "matching_R_pair": {
+        "3": 1.252295819376127,
+        "6": 1.1851439052731858,
+        "9": 1.0942175703506842,
+        "12": 1.0128628163046036
+      },
+      "approximate_bosonic_negative_correlation_coefficient": 3.323816026423111
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "stage2_energy_trimer": -3.069607814248558,
+      "normalizations": {
+        "max_unlike_pair": {
+          "coulomb_scale": 1.0,
+          "trimer_internal_energy": -3.069607814248558,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.2357258750441218,
+                5.52897069189055
+              ],
+              [
+                1.235185118252838,
+                5.51459091077115
+              ]
+            ],
+            "6": [
+              [
+                2.28223000927522,
+                5.524507702270362
+              ],
+              [
+                2.407851748198752,
+                5.126122395266706
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.0187001749779085,
+              "rms_radius": 1.3434843634482114
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.1027318838767384,
+              "rms_radius": 1.678217883140826
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.177999126371118,
+              "rms_radius": 1.723950154282937
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2636963605724707,
+              "rms_radius": 1.7175390999395401
+            }
+          ]
+        },
+        "total_attraction": {
+          "coulomb_scale": 1.2727272727272727,
+          "trimer_internal_energy": -4.972257285890226,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                0.5993991033832822,
+                2.6818731745285436
+              ],
+              [
+                0.5991368048085013,
+                2.674898142214432
+              ]
+            ],
+            "6": [
+              [
+                1.1070146291345913,
+                2.679708364330121
+              ],
+              [
+                1.16794849739524,
+                2.486468260969383
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.6501259032700004,
+              "rms_radius": 1.0555948569950233
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.7862433821474442,
+              "rms_radius": 1.3185997653249348
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.908163874121811,
+              "rms_radius": 1.3545322640794506
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -2.046979228695903,
+              "rms_radius": 1.349495007095353
+            }
+          ]
+        },
+        "match_rank1_trimer_energy": {
+          "coulomb_scale": 1.0378434286293183,
+          "trimer_internal_energy": -3.306332845094126,
+          "static_susceptibility_eigenvalues_seedwise": {
+            "3": [
+              [
+                1.105418226415935,
+                4.945939143596158
+              ],
+              [
+                1.1049344925836866,
+                4.933075714528049
+              ]
+            ],
+            "6": [
+              [
+                2.041568198963349,
+                4.941946777513927
+              ],
+              [
+                2.153943089418061,
+                4.585571315615935
+              ]
+            ]
+          },
+          "cluster_values": [
+            {
+              "N": 3,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.0972612957910133,
+              "rms_radius": 1.294496189297603
+            },
+            {
+              "N": 6,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.187773444565173,
+              "rms_radius": 1.617024145306052
+            },
+            {
+              "N": 9,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.2688452202049392,
+              "rms_radius": 1.661088856687912
+            },
+            {
+              "N": 12,
+              "is_exploratory_pilot": false,
+              "energy_per_particle": -1.3611513378980291,
+              "rms_radius": 1.6549115719775738
+            }
+          ]
+        }
+      },
+      "numerical_static_R6": [
+        0.46477812028216964,
+        0.9746926645313878
+      ],
+      "certified_bound_ABC_transitions": [
+        {
+          "Ritz_gap": 0.5825138143963069,
+          "oscillator_weight": [
+            1.5194922383175669,
+            0.0
+          ]
+        }
+      ],
+      "breakup": {
+        "threshold_lower": -15.768067488747942,
+        "threshold_upper": -6.143410649377802,
+        "threshold_upper_parts": [
+          "ABC",
+          "ABC"
+        ],
+        "lowest_charged_upper": -5.56555804610547,
+        "lowest_charged_upper_parts": [
+          "A",
+          "AB2C2"
+        ],
+        "hexamer_stage2_upper": -6.459293895777592,
+        "numerical_margin_to_threshold_upper": 0.3158832463997907,
+        "rigorous_stability_certified": false,
+        "stage2_threshold_lower": -23.510251113866598
+      },
+      "cluster": [
+        {
+          "n": 3,
+          "energy_mixed": -3.0561005249337256,
+          "energy_per_particle": -1.0187001749779085,
+          "rms_radius_mixed": 1.3434843634482114,
+          "energy_envelope": 0.0457472992156025,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 6,
+          "energy_mixed": -6.61639130326043,
+          "energy_per_particle": -1.1027318838767384,
+          "rms_radius_mixed": 1.678217883140826,
+          "energy_envelope": 0.031966903597468906,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 9,
+          "energy_mixed": -10.601992137340062,
+          "energy_per_particle": -1.177999126371118,
+          "rms_radius_mixed": 1.723950154282937,
+          "energy_envelope": 0.15878140573984645,
+          "is_exploratory_pilot": false
+        },
+        {
+          "n": 12,
+          "energy_mixed": -15.164356326869648,
+          "energy_per_particle": -1.2636963605724707,
+          "rms_radius_mixed": 1.7175390999395401,
+          "energy_envelope": 0.47722908853797286,
+          "is_exploratory_pilot": false
+        }
+      ],
+      "matching_R_pair": {
+        "3": 2.1190028721912473,
+        "6": 1.8551380908689445,
+        "9": 1.7155876758004758,
+        "12": 1.5550327634702485
+      },
+      "approximate_bosonic_negative_correlation_coefficient": 2.088230496780484
+    }
+  ],
+  "fermion_and_boson_variational_monte_carlo": [
+    {
+      "candidate": "I_rank1_matched",
+      "N": 6,
+      "sector": "boson_or_distinguishable",
+      "E": -7.016535262087032,
+      "seed_span": [
+        -7.02149508816707,
+        -7.009641409401473
+      ],
+      "largest_block_stderr": 0.011187123190122121,
+      "R_rms": 1.049559400146708,
+      "accepted_fraction": [
+        0.49671875,
+        0.5055240885416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 6,
+      "sector": "spin_1_2_min_polarization",
+      "E": -7.016535262087032,
+      "seed_span": [
+        -7.02149508816707,
+        -7.009641409401473
+      ],
+      "largest_block_stderr": 0.011187123190122121,
+      "R_rms": 1.049559400146708,
+      "accepted_fraction": [
+        0.49671875,
+        0.5055240885416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 6,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -5.321116018189251,
+      "seed_span": [
+        -5.332358828756724,
+        -5.301510197430677
+      ],
+      "largest_block_stderr": 0.016559217163916565,
+      "R_rms": 1.5362677494922945,
+      "accepted_fraction": [
+        0.5000748697916667,
+        0.5049088541666666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 6,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -7.016535262087032,
+      "seed_span": [
+        -7.02149508816707,
+        -7.009641409401473
+      ],
+      "largest_block_stderr": 0.011187123190122121,
+      "R_rms": 1.049559400146708,
+      "accepted_fraction": [
+        0.49671875,
+        0.5055240885416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 9,
+      "sector": "boson_or_distinguishable",
+      "E": -11.388591887552408,
+      "seed_span": [
+        -11.405861049308424,
+        -11.377108951854284
+      ],
+      "largest_block_stderr": 0.015992884377841122,
+      "R_rms": 1.1823464630316225,
+      "accepted_fraction": [
+        0.49304036458333333,
+        0.5018229166666667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 9,
+      "sector": "spin_1_2_min_polarization",
+      "E": -9.273477811092233,
+      "seed_span": [
+        -9.285961468226573,
+        -9.25562218173894
+      ],
+      "largest_block_stderr": 0.02441528255605369,
+      "R_rms": 1.5110527441548747,
+      "accepted_fraction": [
+        0.49505533854166667,
+        0.50017578125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 9,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -7.52136964752074,
+      "seed_span": [
+        -7.541086805814476,
+        -7.510350664082828
+      ],
+      "largest_block_stderr": 0.0208780819754089,
+      "R_rms": 1.6895937403129186,
+      "accepted_fraction": [
+        0.4900130208333333,
+        0.4993977864583333
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 9,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -9.614347398300163,
+      "seed_span": [
+        -9.630665962892886,
+        -9.597297264392957
+      ],
+      "largest_block_stderr": 0.01903471954558374,
+      "R_rms": 1.4770954463034152,
+      "accepted_fraction": [
+        0.498623046875,
+        0.5044759114583334
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 12,
+      "sector": "boson_or_distinguishable",
+      "E": -16.407189409132545,
+      "seed_span": [
+        -16.445193618689476,
+        -16.379643730976355
+      ],
+      "largest_block_stderr": 0.025581036622310826,
+      "R_rms": 1.0043787188031406,
+      "accepted_fraction": [
+        0.499501953125,
+        0.5041178385416667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 12,
+      "sector": "spin_1_2_min_polarization",
+      "E": -11.852151720702567,
+      "seed_span": [
+        -11.868216876544507,
+        -11.830359962102952
+      ],
+      "largest_block_stderr": 0.023639395827420057,
+      "R_rms": 1.742823716599089,
+      "accepted_fraction": [
+        0.500068359375,
+        0.5048763020833333
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 12,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -10.15270765948827,
+      "seed_span": [
+        -10.16517324776276,
+        -10.13685263079517
+      ],
+      "largest_block_stderr": 0.02615698596655762,
+      "R_rms": 2.295491701344082,
+      "accepted_fraction": [
+        0.4940266927083333,
+        0.49809895833333334
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": 12,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -12.648659828008308,
+      "seed_span": [
+        -12.65957379531844,
+        -12.642095215944648
+      ],
+      "largest_block_stderr": 0.02291268075105989,
+      "R_rms": 1.755322124089789,
+      "accepted_fraction": [
+        0.495009765625,
+        0.5037890625
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p25",
+      "N": 12,
+      "sector": "boson_or_distinguishable",
+      "E": -23.513778950225856,
+      "seed_span": [
+        -23.52836855890528,
+        -23.506295258774607
+      ],
+      "largest_block_stderr": 0.034830214902576824,
+      "R_rms": 0.7344844872600779,
+      "accepted_fraction": [
+        0.49552734375,
+        0.5014680989583333
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p25",
+      "N": 12,
+      "sector": "spin_1_2_min_polarization",
+      "E": -16.772265230374174,
+      "seed_span": [
+        -16.7937828390118,
+        -16.75320285674687
+      ],
+      "largest_block_stderr": 0.04998072545186893,
+      "R_rms": 1.2279009993705443,
+      "accepted_fraction": [
+        0.49212565104166667,
+        0.50861328125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p25",
+      "N": 12,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -14.776451132331113,
+      "seed_span": [
+        -14.794226212423489,
+        -14.749688024494883
+      ],
+      "largest_block_stderr": 0.044897494672391576,
+      "R_rms": 1.4601577812301028,
+      "accepted_fraction": [
+        0.4776204427083333,
+        0.492353515625
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p25",
+      "N": 12,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -18.230055831832214,
+      "seed_span": [
+        -18.246596781802303,
+        -18.20113750304551
+      ],
+      "largest_block_stderr": 0.04553277317687564,
+      "R_rms": 1.2031524510676184,
+      "accepted_fraction": [
+        0.497626953125,
+        0.5028841145833334
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 6,
+      "sector": "boson_or_distinguishable",
+      "E": -14.629717109620819,
+      "seed_span": [
+        -14.643674200574297,
+        -14.618681781950427
+      ],
+      "largest_block_stderr": 0.020998199588899178,
+      "R_rms": 0.6369133940775772,
+      "accepted_fraction": [
+        0.49173177083333336,
+        0.50380859375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 6,
+      "sector": "spin_1_2_min_polarization",
+      "E": -14.629717109620819,
+      "seed_span": [
+        -14.643674200574297,
+        -14.618681781950427
+      ],
+      "largest_block_stderr": 0.020998199588899178,
+      "R_rms": 0.6369133940775772,
+      "accepted_fraction": [
+        0.49173177083333336,
+        0.50380859375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 6,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -11.56624477732617,
+      "seed_span": [
+        -11.62759295478324,
+        -11.531679736364673
+      ],
+      "largest_block_stderr": 0.030636513317428105,
+      "R_rms": 1.0922502888217887,
+      "accepted_fraction": [
+        0.496904296875,
+        0.5104296875
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 6,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -14.629717109620819,
+      "seed_span": [
+        -14.643674200574297,
+        -14.618681781950427
+      ],
+      "largest_block_stderr": 0.020998199588899178,
+      "R_rms": 0.6369133940775772,
+      "accepted_fraction": [
+        0.49173177083333336,
+        0.50380859375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 9,
+      "sector": "boson_or_distinguishable",
+      "E": -24.184735600014104,
+      "seed_span": [
+        -24.20722614535595,
+        -24.16042383276817
+      ],
+      "largest_block_stderr": 0.023262936706691995,
+      "R_rms": 0.7135458837289121,
+      "accepted_fraction": [
+        0.49364583333333334,
+        0.5027018229166667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 9,
+      "sector": "spin_1_2_min_polarization",
+      "E": -19.149445117419788,
+      "seed_span": [
+        -19.235790346252276,
+        -19.100655706154182
+      ],
+      "largest_block_stderr": 0.03466063781649839,
+      "R_rms": 0.9274134000180699,
+      "accepted_fraction": [
+        0.48958984375,
+        0.4978971354166667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 9,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -16.41833188288909,
+      "seed_span": [
+        -16.48528994352468,
+        -16.373951456576048
+      ],
+      "largest_block_stderr": 0.04285201821381952,
+      "R_rms": 1.1210613215572072,
+      "accepted_fraction": [
+        0.481416015625,
+        0.48798828125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 9,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -20.227624806944913,
+      "seed_span": [
+        -20.24208497853216,
+        -20.21590187756058
+      ],
+      "largest_block_stderr": 0.03564708788712935,
+      "R_rms": 0.8779711752360702,
+      "accepted_fraction": [
+        0.49055338541666665,
+        0.50701171875
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 12,
+      "sector": "boson_or_distinguishable",
+      "E": -34.81938716979115,
+      "seed_span": [
+        -34.83025571090173,
+        -34.81154869879537
+      ],
+      "largest_block_stderr": 0.04734232663568789,
+      "R_rms": 0.7511029605858793,
+      "accepted_fraction": [
+        0.496552734375,
+        0.509619140625
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 12,
+      "sector": "spin_1_2_min_polarization",
+      "E": -23.47472562738648,
+      "seed_span": [
+        -23.539927302305042,
+        -23.432399854572846
+      ],
+      "largest_block_stderr": 0.089173929617574,
+      "R_rms": 0.9414778065495635,
+      "accepted_fraction": [
+        0.498310546875,
+        0.500126953125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 12,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -20.311513840230855,
+      "seed_span": [
+        -20.35601361844168,
+        -20.22462679229833
+      ],
+      "largest_block_stderr": 0.0999968666954771,
+      "R_rms": 1.0151606448835055,
+      "accepted_fraction": [
+        0.477666015625,
+        0.4781087239583333
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "N": 12,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -26.767679436076918,
+      "seed_span": [
+        -26.774673923479003,
+        -26.76287701895169
+      ],
+      "largest_block_stderr": 0.042627024331852864,
+      "R_rms": 1.0154057370796241,
+      "accepted_fraction": [
+        0.4995930989583333,
+        0.5057194010416667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 6,
+      "sector": "boson_or_distinguishable",
+      "E": -12.623249373681404,
+      "seed_span": [
+        -12.62921009443161,
+        -12.619106545628034
+      ],
+      "largest_block_stderr": 0.01810340991900432,
+      "R_rms": 0.6862064617296563,
+      "accepted_fraction": [
+        0.492666015625,
+        0.5049381510416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 6,
+      "sector": "spin_1_2_min_polarization",
+      "E": -12.623249373681404,
+      "seed_span": [
+        -12.62921009443161,
+        -12.619106545628034
+      ],
+      "largest_block_stderr": 0.01810340991900432,
+      "R_rms": 0.6862064617296563,
+      "accepted_fraction": [
+        0.492666015625,
+        0.5049381510416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 6,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -9.936780269149713,
+      "seed_span": [
+        -9.985606106103566,
+        -9.90192345685097
+      ],
+      "largest_block_stderr": 0.02309076364136358,
+      "R_rms": 1.1951216832291847,
+      "accepted_fraction": [
+        0.4933626302083333,
+        0.5000032552083333
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 6,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -12.623249373681404,
+      "seed_span": [
+        -12.62921009443161,
+        -12.619106545628034
+      ],
+      "largest_block_stderr": 0.01810340991900432,
+      "R_rms": 0.6862064617296563,
+      "accepted_fraction": [
+        0.492666015625,
+        0.5049381510416666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 9,
+      "sector": "boson_or_distinguishable",
+      "E": -20.8898704517029,
+      "seed_span": [
+        -20.897597199970118,
+        -20.88428386203196
+      ],
+      "largest_block_stderr": 0.0308117496869692,
+      "R_rms": 0.7691719252403351,
+      "accepted_fraction": [
+        0.4961393229166667,
+        0.5049641927083334
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 9,
+      "sector": "spin_1_2_min_polarization",
+      "E": -16.185979859374402,
+      "seed_span": [
+        -16.194589065385667,
+        -16.17566364260522
+      ],
+      "largest_block_stderr": 0.045881050457060785,
+      "R_rms": 0.889680690468066,
+      "accepted_fraction": [
+        0.494189453125,
+        0.5071484375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 9,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -14.289859741140523,
+      "seed_span": [
+        -14.302110808822862,
+        -14.26749678386935
+      ],
+      "largest_block_stderr": 0.031051585214080926,
+      "R_rms": 1.240795426838103,
+      "accepted_fraction": [
+        0.492607421875,
+        0.4964453125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 9,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -17.390161385725037,
+      "seed_span": [
+        -17.428729921755085,
+        -17.366063914999806
+      ],
+      "largest_block_stderr": 0.036296998600697176,
+      "R_rms": 0.9340841829297902,
+      "accepted_fraction": [
+        0.49459635416666664,
+        0.504833984375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 12,
+      "sector": "boson_or_distinguishable",
+      "E": -30.080825922530764,
+      "seed_span": [
+        -30.106408482350734,
+        -30.06534612715135
+      ],
+      "largest_block_stderr": 0.03005870252178913,
+      "R_rms": 0.8103580388729258,
+      "accepted_fraction": [
+        0.49808919270833335,
+        0.50328125
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 12,
+      "sector": "spin_1_2_min_polarization",
+      "E": -21.097880153938537,
+      "seed_span": [
+        -21.160418620796655,
+        -21.05364781560091
+      ],
+      "largest_block_stderr": 0.0450700505517135,
+      "R_rms": 1.1714774019923493,
+      "accepted_fraction": [
+        0.49736653645833334,
+        0.5025455729166667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 12,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -18.09864775965463,
+      "seed_span": [
+        -18.159921814899388,
+        -17.996861530553886
+      ],
+      "largest_block_stderr": 0.07538508259531225,
+      "R_rms": 1.1329185945440587,
+      "accepted_fraction": [
+        0.47675455729166666,
+        0.4825
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": 12,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -22.523063438413185,
+      "seed_span": [
+        -22.605242082084132,
+        -22.46744325451477
+      ],
+      "largest_block_stderr": 0.06035909807135128,
+      "R_rms": 0.945919277505177,
+      "accepted_fraction": [
+        0.50048828125,
+        0.5043033854166666
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "N": 12,
+      "sector": "boson_or_distinguishable",
+      "E": -14.653288433578659,
+      "seed_span": [
+        -14.66374235647122,
+        -14.639980786533181
+      ],
+      "largest_block_stderr": 0.018222243426625147,
+      "R_rms": 1.1656838138696044,
+      "accepted_fraction": [
+        0.50126953125,
+        0.5075260416666667
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "N": 12,
+      "sector": "spin_1_2_min_polarization",
+      "E": -11.229772157754946,
+      "seed_span": [
+        -11.268797449226478,
+        -11.198501384421524
+      ],
+      "largest_block_stderr": 0.02748896133844396,
+      "R_rms": 1.6410221318709446,
+      "accepted_fraction": [
+        0.49562174479166665,
+        0.505244140625
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "N": 12,
+      "sector": "spin_1_2_fully_polarized",
+      "E": -9.46126035881202,
+      "seed_span": [
+        -9.4749187332667,
+        -9.443602795429962
+      ],
+      "largest_block_stderr": 0.021196938938000988,
+      "R_rms": 2.1275600169182325,
+      "accepted_fraction": [
+        0.49408528645833333,
+        0.496748046875
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "N": 12,
+      "sector": "A_bosonic_BC_spin_1_2_min_polarization",
+      "E": -11.422541362914108,
+      "seed_span": [
+        -11.446223845117492,
+        -11.386327201062253
+      ],
+      "largest_block_stderr": 0.024137908287749168,
+      "R_rms": 1.4626025611931397,
+      "accepted_fraction": [
+        0.498994140625,
+        0.5071484375
+      ],
+      "sampling": "3 independent production seeds, mean and min-max; no variational bias estimate"
+    }
+  ],
+  "files": [
+    "emergent_properties/collective_modes.json",
+    "emergent_properties/dynamic_response.json",
+    "emergent_properties/energy_storage.json",
+    "emergent_properties/nonlinear_response.json",
+    "emergent_properties/static_response.json",
+    "few_body/charged_fragment_dmc.json",
+    "few_body/refined_thresholds.json",
+    "few_body/refinement_trials.json",
+    "many_body/bosonic_high_density_model.json",
+    "many_body/cluster_dmc_raw.json",
+    "many_body/cluster_scaling.json",
+    "many_body/statistics_comparison.json",
+    "many_body/statistics_vmc.json",
+    "many_body/statistics_vmc_audit.json",
+    "many_body/structural_correlations.json"
+  ],
+  "strict_unverified": [
+    "all-channel finite multibody stability",
+    "bulk free-space equilibrium density and EOS",
+    "molecular hierarchy and metastable structural isomers",
+    "macroscopic selective control",
+    "thermodynamic limit of these bosonic models",
+    "relativistic extension and portals"
+  ]
+}

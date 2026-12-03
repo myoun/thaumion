@@ -1,0 +1,438 @@
+{
+  "interpretation": "Weak dipole-addressed bound Ritz states are possible energy levels of this Coulomb model. The listed E1 coefficient is a conditional leading-order direct ground-state decay channel only; no absolute alpha0 is chosen, no total rate nor guaranteed useful extraction.",
+  "formula": "For canonical V=alpha0 Q_i Q_j/r, Gamma_ground/(m0 alpha0^5)=(4/3) Delta^3 sum_a |d_a,z|^2 (single magnetic sublevel in an isotropic sample).",
+  "gaps_are_not_exact": "Variational gaps are differences of Ritz values and are estimates, not certified interval endpoints.",
+  "rows": [
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "composition": "ABC",
+      "gap_Ritz": 1.5469071501377787,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.9697896599426308,
+      "dipole_z": [
+        0.0,
+        -0.8488996574736164
+      ],
+      "oscillator_weight": [
+        0.0,
+        2.2294973435424694
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 3.5566750952654265
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "composition": "ABC",
+      "gap_Ritz": 2.027947223112288,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.48874958696812154,
+      "dipole_z": [
+        -0.6371676646524814,
+        0.0
+      ],
+      "oscillator_weight": [
+        1.646622705956338,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 4.514567361727331
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "composition": "ABC",
+      "gap_Ritz": 2.287377807003727,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.2293190030766823,
+      "dipole_z": [
+        0.0,
+        0.2711475929184086
+      ],
+      "oscillator_weight": [
+        0.0,
+        0.33634068593367217
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 1.1731781145823512
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 2.7313787533962275,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 1.8548014672049247,
+      "dipole_z": [
+        0.0,
+        0.8800860662298285
+      ],
+      "oscillator_weight": [
+        0.0,
+        4.2311869334647
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 21.044315658437434
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 3.343926683959712,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 1.24225353664144,
+      "dipole_z": [
+        0.7903313956392389,
+        0.0
+      ],
+      "oscillator_weight": [
+        4.177391815597455,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 31.140633717009763
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 3.9624761172570158,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.6237041033441364,
+      "dipole_z": [
+        0.0,
+        0.3056753467495828
+      ],
+      "oscillator_weight": [
+        0.0,
+        0.7404870714793759
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 7.751032120038814
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 4.104554363521561,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.4816258570795915,
+      "dipole_z": [
+        -0.455780493076875,
+        0.0
+      ],
+      "oscillator_weight": [
+        1.7053262437554753,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 19.153504180010994
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 4.421123282811663,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.1650569377894895,
+      "dipole_z": [
+        -0.04579018010970977,
+        0.0
+      ],
+      "oscillator_weight": [
+        0.018539897320540785,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 0.24159131416681734
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "composition": "ABC",
+      "gap_Ritz": 4.4217318910705545,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.16444832953059763,
+      "dipole_z": [
+        0.0,
+        -0.024612870859730684
+      ],
+      "oscillator_weight": [
+        0.0,
+        0.005357312098108315
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 0.06982975209757446
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "composition": "ABC",
+      "gap_Ritz": 2.344704645792486,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 1.3152178623645594,
+      "dipole_z": [
+        -0.9193785618600625,
+        0.0
+      ],
+      "oscillator_weight": [
+        3.9637557482496186,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 14.527534440203166
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "composition": "ABC",
+      "gap_Ritz": 3.024566010760642,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.6353564973964034,
+      "dipole_z": [
+        0.0,
+        0.8921983432327829
+      ],
+      "oscillator_weight": [
+        0.0,
+        4.815217269795606
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 29.366403622565276
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "composition": "ABC",
+      "gap_Ritz": 3.2971128736454207,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.3628096345116245,
+      "dipole_z": [
+        -0.3741151834720126,
+        0.0
+      ],
+      "oscillator_weight": [
+        0.9229421483861504,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 6.688840663430527
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "composition": "ABC",
+      "gap_Ritz": 0.5825138143963069,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.23915073671129727,
+      "dipole_z": [
+        -1.1420395141151123,
+        0.0
+      ],
+      "oscillator_weight": [
+        1.5194922383175669,
+        0.0
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 0.34373177862586385
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "composition": "ABC",
+      "gap_Ritz": 0.9301507679314955,
+      "ritz_excited_stability_status": "certified_bound_L1_sector",
+      "gap_to_fragmentation_from_excited_Ritz_upper": 0.1292329805045731,
+      "dipole_z": [
+        -0.6023611436879257
+      ],
+      "oscillator_weight": [
+        0.6749898511656867
+      ],
+      "direct_to_ground_E1_rate_divided_by_m0_alpha0_power5": 0.3893253492722318
+    }
+  ],
+  "projected_pulse_demonstration": {
+    "candidate": "II_rank2_eta_0.5",
+    "composition": "ABC",
+    "seed": 1171,
+    "duration": 80.0,
+    "target_frequency_Ritz": 3.343926683959712,
+    "target_channel": 0,
+    "target_dipole": [
+      0.7903313956392389,
+      0.0
+    ],
+    "retained_poles": 284,
+    "cutoff": 19.857106591679916,
+    "runs": [
+      {
+        "channel": 0,
+        "pulse_area_reference_channel": 0.02,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.0012652920098045405,
+        "max_excited_pop": 0.0003999468163105458,
+        "final_ground_pop": 0.9996000531836835,
+        "norm_error": 1.0325074129013956e-14,
+        "work": 0.0013363960948862912,
+        "internal_energy": 0.001337392840180804,
+        "target_population": 0.00039994680459738474,
+        "bound_population": 0.0003999468162713042,
+        "bound_deposited_energy": 0.0013373928399778184,
+        "pseudostate_population": 3.9241570083217625e-14,
+        "pseudostate_projected_energy": 2.029858878047846e-13,
+        "work_relative_error": 0.0007452898389810846
+      },
+      {
+        "channel": 0,
+        "pulse_area_reference_channel": 0.08,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.005061168039218162,
+        "max_excited_pop": 0.0063863475228064836,
+        "final_ground_pop": 0.993613652477189,
+        "norm_error": 6.439293542825908e-15,
+        "work": 0.02133956197144126,
+        "internal_energy": 0.021355478037399792,
+        "target_population": 0.006386347335975404,
+        "bound_population": 0.006386347522179414,
+        "bound_deposited_energy": 0.021355478034150905,
+        "pseudostate_population": 6.270698933657336e-13,
+        "pseudostate_projected_energy": 3.2488894065307367e-12,
+        "work_relative_error": 0.0007452919541607908,
+        "dt_half_internal_energy": 0.02135547802000388,
+        "dt_half_target_population": 0.006386347330773163,
+        "dt_half_energy_relative_change": 8.145877645168637e-10
+      },
+      {
+        "channel": 0,
+        "pulse_area_reference_channel": 0.32,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.02024467215687265,
+        "max_excited_pop": 0.09894877444388434,
+        "final_ground_pop": 0.9010512255560711,
+        "norm_error": 4.463096558993129e-14,
+        "work": 0.33063083782516894,
+        "internal_energy": 0.33087744941118163,
+        "target_population": 0.0989487715949977,
+        "bound_population": 0.09894877443006919,
+        "bound_deposited_energy": 0.3308774493192163,
+        "pseudostate_population": 1.3815138863106309e-11,
+        "pseudostate_projected_energy": 9.196534382946994e-11,
+        "work_relative_error": 0.0007453260609073002
+      },
+      {
+        "channel": 0,
+        "pulse_area_reference_channel": 1.0,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.06326460049022702,
+        "max_excited_pop": 0.7078901278089433,
+        "final_ground_pop": 0.292109872190832,
+        "norm_error": 2.2470914018413168e-13,
+        "work": 2.3653676208622985,
+        "internal_energy": 2.3671327244253257,
+        "target_population": 0.7078901066157858,
+        "bound_population": 0.7078901242495943,
+        "bound_deposited_energy": 2.36713268920866,
+        "pseudostate_population": 3.5593490004994068e-09,
+        "pseudostate_projected_energy": 3.521666591810678e-08,
+        "work_relative_error": 0.0007456715649333942
+      },
+      {
+        "channel": 0,
+        "pulse_area_reference_channel": 1.5707963267948966,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.09937580206619522,
+        "max_excited_pop": 0.9997316256294594,
+        "final_ground_pop": 0.000270334274502879,
+        "norm_error": 3.681499549657019e-13,
+        "work": 3.3405278673761645,
+        "internal_energy": 3.3430230084178842,
+        "target_population": 0.9997295980932858,
+        "bound_population": 0.9997296229015479,
+        "bound_deposited_energy": 3.343022581645016,
+        "pseudostate_population": 4.2823581066702464e-08,
+        "pseudostate_projected_energy": 4.267728692682029e-07,
+        "work_relative_error": 0.0007463726798879021,
+        "dt_half_internal_energy": 3.343022028420992,
+        "dt_half_target_population": 0.9997293047420406,
+        "dt_half_energy_relative_change": 2.931470040428747e-07
+      },
+      {
+        "channel": 1,
+        "pulse_area_reference_channel": 0.02,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.0012652920098045405,
+        "max_excited_pop": 1.1186184108762495e-06,
+        "final_ground_pop": 0.9999999999156086,
+        "norm_error": 2.7644553313166398e-14,
+        "work": 2.350344907439494e-10,
+        "internal_energy": 2.3515980696228454e-10,
+        "target_population": 0.0,
+        "bound_population": 8.435547708166749e-11,
+        "bound_deposited_energy": 2.351018880210324e-10,
+        "pseudostate_population": 1.1291084139333647e-14,
+        "pseudostate_projected_energy": 5.791894125220676e-14,
+        "work_relative_error": 0.0005328981170461518
+      },
+      {
+        "channel": 1,
+        "pulse_area_reference_channel": 0.08,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.005061168039218162,
+        "max_excited_pop": 1.7897427321986225e-05,
+        "final_ground_pop": 0.9999999986507602,
+        "norm_error": 1.3766765505351941e-14,
+        "work": 3.758826948954397e-09,
+        "internal_energy": 3.760831194943704e-09,
+        "target_population": 0.0,
+        "bound_population": 1.3490465118310701e-09,
+        "bound_deposited_energy": 3.7599044708592124e-09,
+        "pseudostate_population": 1.8066145198582916e-13,
+        "pseudostate_projected_energy": 9.267240844916463e-13,
+        "work_relative_error": 0.0005329263360722528,
+        "dt_half_internal_energy": 3.760831403472682e-09,
+        "dt_half_target_population": 0.0,
+        "dt_half_energy_relative_change": 5.544757397961422e-08
+      },
+      {
+        "channel": 1,
+        "pulse_area_reference_channel": 0.32,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.02024467215687265,
+        "max_excited_pop": 0.0002862392764532244,
+        "final_ground_pop": 0.9999999785762784,
+        "norm_error": 9.547918011776346e-15,
+        "work": 5.970021835174328e-08,
+        "internal_energy": 5.973207842404793e-08,
+        "target_population": 0.0,
+        "bound_population": 2.142082076109364e-08,
+        "bound_deposited_energy": 5.971724544699367e-08,
+        "pseudostate_population": 2.891634500752108e-12,
+        "pseudostate_projected_energy": 1.483297705428231e-11,
+        "work_relative_error": 0.000533382951761303
+      },
+      {
+        "channel": 1,
+        "pulse_area_reference_channel": 1.0,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.06326460049022702,
+        "max_excited_pop": 0.0027844377736701746,
+        "final_ground_pop": 0.9999998055610894,
+        "norm_error": 8.326672684688674e-15,
+        "work": 5.432673513642305e-07,
+        "internal_energy": 5.43559775201957e-07,
+        "target_population": 0.0,
+        "bound_population": 1.9441057740759975e-07,
+        "bound_deposited_energy": 5.434144208821323e-07,
+        "pseudostate_population": 2.8334809400920828e-11,
+        "pseudostate_projected_energy": 1.4535431982488877e-10,
+        "work_relative_error": 0.0005379791718726822
+      },
+      {
+        "channel": 1,
+        "pulse_area_reference_channel": 1.5707963267948966,
+        "dt": 0.02,
+        "nsteps": 4000,
+        "pulse_amp": 0.09937580206619522,
+        "max_excited_pop": 0.006826951654019712,
+        "final_ground_pop": 0.999999577803521,
+        "norm_error": 5.218048215738236e-15,
+        "work": 1.1857805007174703e-06,
+        "internal_energy": 1.1864294513020274e-06,
+        "target_population": 0.0,
+        "bound_population": 4.2212617686324916e-07,
+        "bound_deposited_energy": 1.1860686909972264e-06,
+        "pseudostate_population": 7.030399289489492e-11,
+        "pseudostate_projected_energy": 3.607603048006246e-10,
+        "work_relative_error": 0.0005469778113185711,
+        "dt_half_internal_energy": 1.1864592554531888e-06,
+        "dt_half_target_population": 0.0,
+        "dt_half_energy_relative_change": 2.5120248356123207e-05
+      }
+    ],
+    "method": "Finite smooth pulse in projected ground + L=1 Ritz space only. No L=2, other even states, fragmentation dynamics, or backreaction; high pulse strength is not a full-H result."
+  }
+}

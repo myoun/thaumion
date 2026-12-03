@@ -1,0 +1,152 @@
+{
+  "method": "High-density quadratic Bose-gas benchmark, NOT a bulk equation of state.\n\nEqual species masses, uniform neutral mixture, rank-positive Coulomb Gram.\nA continuum local-density extrapolation in free space is approximate.",
+  "modal_dispersion": "omega(k)^2 = k^4/4 + (4 pi rho / 3) lambda for each nonzero Gram eigenvalue lambda",
+  "correlation_energy_density": "-C * rho^(5/4); uses only the quadratic Bogoliubov correction about a uniform condensate.",
+  "free_local_density_functional": "3 N/(4 L^2) - A N^(5/4)/L^(3/4); minimizing formal Gaussian scale gives L ~ N^(-1/5), E ~ -N^(7/5).",
+  "validity": "No rigorous extension of the equal/opposite unit-charge Dyson result is claimed. This calculation is neither an all-N variational proof nor a prediction of actual bulk pressure or saturation density. It does not apply to finite N clusters or to the relativistic regime.",
+  "checks": {
+    "quadrature_estimated_abs_error": 1.2625839990060403e-13,
+    "quadrature_independent_absolute_delta": 2.220446049250313e-16
+  },
+  "candidates": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 0.0,
+      "gram": [
+        [
+          6.0,
+          -3.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          1.5,
+          1.5
+        ],
+        [
+          -3.0,
+          1.5,
+          1.5
+        ]
+      ],
+      "charge_modes": [
+        9.0
+      ],
+      "bulk_quadratic_correlation_energy_per_particle_minus_c_times_rho_quarter": 2.2680457001301813,
+      "gaussian_envelope_radius_coefficient_L_times_N_one_fifth": 1.6662475852117244,
+      "gaussian_envelope_energy_coefficient_E_over_N_seven_fifths": -0.45022638937011794
+    },
+    {
+      "candidate": "II_rank2_eta_0p25",
+      "eta": 0.25,
+      "gram": [
+        [
+          6.0,
+          -3.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          3.0,
+          0.0
+        ],
+        [
+          -3.0,
+          0.0,
+          3.0
+        ]
+      ],
+      "charge_modes": [
+        3.0,
+        9.0
+      ],
+      "bulk_quadratic_correlation_energy_per_particle_minus_c_times_rho_quarter": 2.8424930533460353,
+      "gaussian_envelope_radius_coefficient_L_times_N_one_fifth": 1.3909177339769705,
+      "gaussian_envelope_energy_coefficient_E_over_N_seven_fifths": -0.6461109842004509
+    },
+    {
+      "candidate": "II_rank2_eta_0p5",
+      "eta": 0.5,
+      "gram": [
+        [
+          6.0,
+          -3.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          4.5,
+          -1.5
+        ],
+        [
+          -3.0,
+          -1.5,
+          4.5
+        ]
+      ],
+      "charge_modes": [
+        6.0,
+        9.0
+      ],
+      "bulk_quadratic_correlation_energy_per_particle_minus_c_times_rho_quarter": 3.6343194594077315,
+      "gaussian_envelope_radius_coefficient_L_times_N_one_fifth": 1.1426743911675374,
+      "gaussian_envelope_energy_coefficient_E_over_N_seven_fifths": -0.9573373968173056
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "gram": [
+        [
+          4.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          5.0,
+          -3.0
+        ],
+        [
+          -2.0,
+          -3.0,
+          5.0
+        ]
+      ],
+      "charge_modes": [
+        6.0,
+        8.0
+      ],
+      "bulk_quadratic_correlation_energy_per_particle_minus_c_times_rho_quarter": 3.323816026423111,
+      "gaussian_envelope_radius_coefficient_L_times_N_one_fifth": 1.2273018586553792,
+      "gaussian_envelope_energy_coefficient_E_over_N_seven_fifths": -0.8298645811209583
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "eta": 2.0,
+      "gram": [
+        [
+          1.7142857142857142,
+          -0.8571428571428571,
+          -0.8571428571428571
+        ],
+        [
+          -0.8571428571428571,
+          3.8571428571428568,
+          -3.0
+        ],
+        [
+          -0.8571428571428571,
+          -3.0,
+          3.8571428571428568
+        ]
+      ],
+      "charge_modes": [
+        2.571428571428571,
+        6.857142857142857
+      ],
+      "bulk_quadratic_correlation_energy_per_particle_minus_c_times_rho_quarter": 2.088230496780484,
+      "gaussian_envelope_radius_coefficient_L_times_N_one_fifth": 1.7800746964031058,
+      "gaussian_envelope_energy_coefficient_E_over_N_seven_fifths": -0.39448778434694537
+    }
+  ]
+}

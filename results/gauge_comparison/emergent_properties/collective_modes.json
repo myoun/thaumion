@@ -1,0 +1,200 @@
+{
+  "comparison": "Matched gauge channel and same microscopic couplings, relative to two independent triangular trimers.",
+  "attribution": "Nonadditivity in the projected few-body dipole response may suggest correlations. It does not alone identify a lifetime, a propagating collective mode, an extra gauge degree of freedom, or bulk material order.",
+  "rows": [
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "static_R6": [
+        0.7603416979932375,
+        0.7369510434017229
+      ],
+      "imaginary_frequency_omega_over_trimer_binding": [
+        0.0,
+        0.19999999999999998,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "imaginary_frequency_R6": [
+        [
+          0.7603416979932378,
+          0.7369510434017225
+        ],
+        [
+          0.7686480396089037,
+          0.7561685176679311
+        ],
+        [
+          0.8022421523358411,
+          0.8235543166764879
+        ],
+        [
+          0.8612517321362867,
+          0.9114661450950466
+        ],
+        [
+          0.9249668092362724,
+          0.9771461164178558
+        ]
+      ],
+      "estimated_ground_below_fragmentation_upper": true,
+      "certified_ground_below_all_fragmentation": false,
+      "qualifies_as_provisional_numerical": true,
+      "physical_interpretation": "Numerical comparison of finite Ritz assemblies; not an experimentally or mathematically established stable hexamer response."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "static_R6": [
+        0.773335316477924,
+        0.7333549188853027
+      ],
+      "imaginary_frequency_omega_over_trimer_binding": [
+        0.0,
+        0.2,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "imaginary_frequency_R6": [
+        [
+          0.7733353164779243,
+          0.7333549188853039
+        ],
+        [
+          0.7829300897244676,
+          0.7513088937946649
+        ],
+        [
+          0.8195553620293864,
+          0.8129260836111845
+        ],
+        [
+          0.8773770424267585,
+          0.8929260495911003
+        ],
+        [
+          0.9339249547790722,
+          0.9573042492258157
+        ]
+      ],
+      "estimated_ground_below_fragmentation_upper": true,
+      "certified_ground_below_all_fragmentation": false,
+      "qualifies_as_provisional_numerical": true,
+      "physical_interpretation": "Numerical comparison of finite Ritz assemblies; not an experimentally or mathematically established stable hexamer response."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "static_R6": [
+        0.7228425576340675,
+        0.7894860417243408
+      ],
+      "imaginary_frequency_omega_over_trimer_binding": [
+        0.0,
+        0.2,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "imaginary_frequency_R6": [
+        [
+          0.7228425576340667,
+          0.7894860417243389
+        ],
+        [
+          0.7395379620806412,
+          0.7971483194199175
+        ],
+        [
+          0.799773161384802,
+          0.8280091804586163
+        ],
+        [
+          0.8839643581135885,
+          0.8813842982591005
+        ],
+        [
+          0.9545268182138951,
+          0.9370328734293825
+        ]
+      ],
+      "estimated_ground_below_fragmentation_upper": true,
+      "certified_ground_below_all_fragmentation": false,
+      "qualifies_as_provisional_numerical": true,
+      "physical_interpretation": "Numerical comparison of finite Ritz assemblies; not an experimentally or mathematically established stable hexamer response."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "static_R6": [
+        0.46477812028216964,
+        0.9746926645313878
+      ],
+      "imaginary_frequency_omega_over_trimer_binding": [
+        0.0,
+        0.20000000000000004,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "imaginary_frequency_R6": [
+        [
+          0.46477812028216886,
+          0.9746926645313898
+        ],
+        [
+          0.4819680834510718,
+          0.9748053003962693
+        ],
+        [
+          0.5542260670932359,
+          0.9753626269736659
+        ],
+        [
+          0.69054669435198,
+          0.97697846221609
+        ],
+        [
+          0.8400958262412875,
+          0.9805704664873381
+        ]
+      ],
+      "estimated_ground_below_fragmentation_upper": true,
+      "certified_ground_below_all_fragmentation": false,
+      "qualifies_as_provisional_numerical": true,
+      "physical_interpretation": "Numerical comparison of finite Ritz assemblies; not an experimentally or mathematically established stable hexamer response."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "static_R6": [
+        0.6239128369019245
+      ],
+      "imaginary_frequency_omega_over_trimer_binding": [
+        0.0,
+        0.2,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "imaginary_frequency_R6": [
+        [
+          0.6239128369019248
+        ],
+        [
+          0.6328319358006931
+        ],
+        [
+          0.6720363402372136
+        ],
+        [
+          0.7544111044398257
+        ],
+        [
+          0.8580269892894521
+        ]
+      ],
+      "estimated_ground_below_fragmentation_upper": true,
+      "certified_ground_below_all_fragmentation": false,
+      "qualifies_as_provisional_numerical": true,
+      "physical_interpretation": "Numerical comparison of finite Ritz assemblies; not an experimentally or mathematically established stable hexamer response."
+    }
+  ]
+}

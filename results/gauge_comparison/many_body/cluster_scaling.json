@@ -1,0 +1,1498 @@
+{
+  "units": "length 1/(m0 alpha0), energy m0 alpha0^2; equal species masses m0; strongest unlike coefficient -3",
+  "hamiltonian": "Full three-component unconfined pairwise Coulomb NR model, free space, COM removed.",
+  "method": "Positive Coulomb-cusp guide, unconfined exact potential, MH-corrected Gaussian drift, systematic resampling; discrete-time finite-population DMC.",
+  "caution": "Guide radial exponential is importance sampling, not a potential. No fixed fermion nodes, no rigorous energy or fragmentation bounds, no bulk inference.",
+  "progress": {
+    "completed": 119,
+    "planned": 119,
+    "primary_N_at_most_12": 99,
+    "exploratory_N_above_12": 20
+  },
+  "analytic_checks": {
+    "exact_dimer_energy": -2.25,
+    "max_local_energy_error": 8.881784197001252e-16,
+    "backend_comparison": "C versus NumPy logs/drifts/local energies"
+  },
+  "scaling": [
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "n": 3,
+      "energy_mixed": -4.77115586391443,
+      "energy_per_particle": -1.5903852879714766,
+      "rms_radius_mixed": 0.9586510362330801,
+      "energy_envelope": 0.04669853837830917,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.983005974360372,
+      "relative_empirical_energy_envelope": 0.00978767822939995,
+      "checks": {
+        "reference": [
+          {
+            "energy": -4.747806594725275,
+            "radius": 0.9655721345528995,
+            "seed": 23071,
+            "min_effective_walkers": 503.77273315957365,
+            "drift_acceptance": 0.9948687065972223
+          },
+          {
+            "energy": -4.794505133103584,
+            "radius": 0.9516796054957118,
+            "seed": 39119,
+            "min_effective_walkers": 503.6852039093772,
+            "drift_acceptance": 0.9947347005208333
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -4.7878432506289315,
+            "radius": 0.9552260912551106,
+            "seed": 23071,
+            "min_effective_walkers": 503.7466572640453,
+            "drift_acceptance": 0.9868912760416667
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -4.761234521157296,
+            "radius": 0.9608937556629601,
+            "seed": 23071,
+            "min_effective_walkers": 503.29905887251044,
+            "drift_acceptance": 0.9980227322048612
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds"
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "n": 6,
+      "energy_mixed": -10.4653117683003,
+      "energy_per_particle": -1.74421862805005,
+      "rms_radius_mixed": 1.2790603655072765,
+      "energy_envelope": 0.09699591275463071,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.953294031961513,
+      "relative_empirical_energy_envelope": 0.00926832519681199,
+      "checks": {
+        "initial": [
+          {
+            "energy": -10.437582432970132,
+            "radius": 1.2851426849929113,
+            "seed": 23071,
+            "min_effective_walkers": 492.4852129711472,
+            "drift_acceptance": 0.9882831101190476
+          }
+        ],
+        "population": [
+          {
+            "energy": -10.439436201117685,
+            "radius": 1.2780582467903516,
+            "seed": 23071,
+            "min_effective_walkers": 987.1084506681837,
+            "drift_acceptance": 0.9879356553819445
+          }
+        ],
+        "reference": [
+          {
+            "energy": -10.424774307028795,
+            "radius": 1.292462461684924,
+            "seed": 23071,
+            "min_effective_walkers": 492.94787742898,
+            "drift_acceptance": 0.9879877387152778
+          },
+          {
+            "energy": -10.505849229571805,
+            "radius": 1.2655163461443562,
+            "seed": 39119,
+            "min_effective_walkers": 490.8573457783251,
+            "drift_acceptance": 0.9878971354166667
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -10.56230768105493,
+            "radius": 1.2507608332531386,
+            "seed": 23071,
+            "min_effective_walkers": 488.08654436429464,
+            "drift_acceptance": 0.9686414930555556
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 0.9230000404714396,
+      "add_trimer_combined_empirical_envelope": 0.19039298951124906
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "n": 9,
+      "energy_mixed": -17.186150031425,
+      "energy_per_particle": -1.909572225713889,
+      "rms_radius_mixed": 1.3089718027703448,
+      "energy_envelope": 0.12110438269623458,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9137548547098644,
+      "relative_empirical_energy_envelope": 0.007046626642662512,
+      "checks": {
+        "reference": [
+          {
+            "energy": -17.139424113571653,
+            "radius": 1.3181712180329384,
+            "seed": 23071,
+            "min_effective_walkers": 473.95212627197617,
+            "drift_acceptance": 0.9794037543402778
+          },
+          {
+            "energy": -17.23287594927835,
+            "radius": 1.2997072750605239,
+            "seed": 39119,
+            "min_effective_walkers": 467.84248561145057,
+            "drift_acceptance": 0.9788785807291667
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -17.307254414121235,
+            "radius": 1.2998134248438076,
+            "seed": 23071,
+            "min_effective_walkers": 472.78500412645394,
+            "drift_acceptance": 0.9487131076388889
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.9496823992102712,
+      "add_trimer_combined_empirical_envelope": 0.26479883382917446
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "n": 12,
+      "energy_mixed": -24.369619520957563,
+      "energy_per_particle": -2.0308016267464635,
+      "rms_radius_mixed": 1.3436579590211726,
+      "energy_envelope": 0.5073955787740765,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.787387894389993,
+      "relative_empirical_energy_envelope": 0.020820824811717834,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -24.05673943410477,
+            "radius": 1.4591806521082573,
+            "seed": 23071,
+            "min_effective_walkers": 442.22835797404855,
+            "drift_acceptance": 0.9744168526785715
+          }
+        ],
+        "initial": [
+          {
+            "energy": -24.655601951680158,
+            "radius": 1.309707158159443,
+            "seed": 23071,
+            "min_effective_walkers": 420.85928323313107,
+            "drift_acceptance": 0.971850353422619
+          }
+        ],
+        "population": [
+          {
+            "energy": -24.609630327626927,
+            "radius": 1.3124357113242813,
+            "seed": 23071,
+            "min_effective_walkers": 876.8957034515197,
+            "drift_acceptance": 0.9704519314236111
+          }
+        ],
+        "reference": [
+          {
+            "energy": -24.155810347507607,
+            "radius": 1.3637348578174344,
+            "seed": 23071,
+            "min_effective_walkers": 427.0433987588665,
+            "drift_acceptance": 0.9716384548611111
+          },
+          {
+            "energy": -24.58342869440752,
+            "radius": 1.323276486323077,
+            "seed": 39119,
+            "min_effective_walkers": 403.1426019276764,
+            "drift_acceptance": 0.9707476128472222
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -24.87701509973164,
+            "radius": 1.302102786187867,
+            "seed": 23071,
+            "min_effective_walkers": 424.18660359333444,
+            "drift_acceptance": 0.9272319878472223
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -24.298227178942405,
+            "radius": 1.3463714326355702,
+            "seed": 23071,
+            "min_effective_walkers": 445.8370007513429,
+            "drift_acceptance": 0.9885443793402777
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 2.4123136256181326,
+      "add_trimer_combined_empirical_envelope": 0.6751984998486202
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 3,
+      "energy_mixed": -6.866542721481218,
+      "energy_per_particle": -2.2888475738270726,
+      "rms_radius_mixed": 0.7354968525289047,
+      "energy_envelope": 0.02575482771491977,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9710965258361355,
+      "relative_empirical_energy_envelope": 0.003750770767703614,
+      "checks": {
+        "reference": [
+          {
+            "energy": -6.853665307623758,
+            "radius": 0.7352380780467852,
+            "seed": 23071,
+            "min_effective_walkers": 497.66606292245984,
+            "drift_acceptance": 0.9925075954861111
+          },
+          {
+            "energy": -6.879420135338678,
+            "radius": 0.7357555359967877,
+            "seed": 39119,
+            "min_effective_walkers": 497.4574088356724,
+            "drift_acceptance": 0.9924620225694445
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -6.871837952425891,
+            "radius": 0.7371735796391944,
+            "seed": 23071,
+            "min_effective_walkers": 497.20142122810137,
+            "drift_acceptance": 0.9808875868055555
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -6.860796968658774,
+            "radius": 0.7379080034484085,
+            "seed": 23071,
+            "min_effective_walkers": 498.0834417465446,
+            "drift_acceptance": 0.9970114474826389
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds"
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "energy_mixed": -15.123055924796608,
+      "energy_per_particle": -2.5205093207994347,
+      "rms_radius_mixed": 1.0328508837656847,
+      "energy_envelope": 0.17108835763276176,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9141458717929177,
+      "relative_empirical_energy_envelope": 0.01131308106533123,
+      "checks": {
+        "initial": [
+          {
+            "energy": -15.056385687809136,
+            "radius": 1.0441178496717751,
+            "seed": 23071,
+            "min_effective_walkers": 475.1464777566042,
+            "drift_acceptance": 0.9828152901785714
+          }
+        ],
+        "population": [
+          {
+            "energy": -15.14446704859507,
+            "radius": 1.0248051113213565,
+            "seed": 23071,
+            "min_effective_walkers": 953.2833190855847,
+            "drift_acceptance": 0.9820958116319445
+          }
+        ],
+        "reference": [
+          {
+            "energy": -15.160211906722203,
+            "radius": 1.0292916597714894,
+            "seed": 23071,
+            "min_effective_walkers": 468.6650056669195,
+            "drift_acceptance": 0.9823518880208333
+          },
+          {
+            "energy": -15.085899942871013,
+            "radius": 1.0363978846543271,
+            "seed": 39119,
+            "min_effective_walkers": 468.7220016339513,
+            "drift_acceptance": 0.9822943793402777
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -15.29414428242937,
+            "radius": 1.015305763751835,
+            "seed": 23071,
+            "min_effective_walkers": 468.0426863579739,
+            "drift_acceptance": 0.9550303819444445
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.3899704818341725,
+      "add_trimer_combined_empirical_envelope": 0.2225980130626013
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "energy_mixed": -24.918560917393407,
+      "energy_per_particle": -2.7687289908214896,
+      "rms_radius_mixed": 1.0624218886991128,
+      "energy_envelope": 0.6106970128658702,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.7656651643627269,
+      "relative_empirical_energy_envelope": 0.02450771595078741,
+      "checks": {
+        "reference": [
+          {
+            "energy": -25.04543818374753,
+            "radius": 1.052646191520932,
+            "seed": 23071,
+            "min_effective_walkers": 412.5301732654844,
+            "drift_acceptance": 0.9698784722222222
+          },
+          {
+            "energy": -24.791683651039286,
+            "radius": 1.0721084528397569,
+            "seed": 39119,
+            "min_effective_walkers": 434.2481514754813,
+            "drift_acceptance": 0.9705881076388889
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -25.529257930259277,
+            "radius": 1.0260756769910753,
+            "seed": 23071,
+            "min_effective_walkers": 392.0205641537162,
+            "drift_acceptance": 0.923671875
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 2.92896227111558,
+      "add_trimer_combined_empirical_envelope": 0.8075401982135517
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "energy_mixed": -35.53129484260111,
+      "energy_per_particle": -2.9609412368834263,
+      "rms_radius_mixed": 1.088998920254746,
+      "energy_envelope": 1.9806649866129717,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.49288798717657223,
+      "relative_empirical_energy_envelope": 0.05574423885723988,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -35.16941414838839,
+            "radius": 1.159565688910429,
+            "seed": 23071,
+            "min_effective_walkers": 332.76259512553804,
+            "drift_acceptance": 0.9620986793154762
+          }
+        ],
+        "initial": [
+          {
+            "energy": -35.816748795962404,
+            "radius": 1.0670628982611972,
+            "seed": 23071,
+            "min_effective_walkers": 356.69330909366744,
+            "drift_acceptance": 0.9592680431547619
+          }
+        ],
+        "population": [
+          {
+            "energy": -36.25064283828523,
+            "radius": 1.04800038071742,
+            "seed": 23071,
+            "min_effective_walkers": 504.71729886880996,
+            "drift_acceptance": 0.9566544596354166
+          }
+        ],
+        "reference": [
+          {
+            "energy": -35.33474627565338,
+            "radius": 1.0967808346626078,
+            "seed": 23071,
+            "min_effective_walkers": 348.4305276832676,
+            "drift_acceptance": 0.9592035590277778
+          },
+          {
+            "energy": -35.72784340954885,
+            "radius": 1.0811609951107184,
+            "seed": 39119,
+            "min_effective_walkers": 317.1386161499121,
+            "drift_acceptance": 0.9571489800347223
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -37.511959829214085,
+            "radius": 1.0789575353315901,
+            "seed": 23071,
+            "min_effective_walkers": 290.7898579818278,
+            "drift_acceptance": 0.8736848958333333
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -35.146140413314704,
+            "radius": 1.1070564237711,
+            "seed": 23071,
+            "min_effective_walkers": 262.10911169983405,
+            "drift_acceptance": 0.9835823567708334
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 3.7461912037264895,
+      "add_trimer_combined_empirical_envelope": 2.6171168271937617
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 18,
+      "energy_mixed": -58.73205959644707,
+      "energy_per_particle": -3.2628921998026152,
+      "rms_radius_mixed": 1.1195831372586122,
+      "energy_envelope": 1.549497273731454,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.1823693849825614,
+      "relative_empirical_energy_envelope": 0.02638247806016306,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -58.40487691137864,
+            "radius": 1.182540302691176,
+            "seed": 23071,
+            "min_effective_walkers": 140.05968766660715,
+            "drift_acceptance": 0.9409963896780303
+          }
+        ],
+        "population": [
+          {
+            "energy": -59.73212115062659,
+            "radius": 1.0911753631390366,
+            "seed": 23071,
+            "min_effective_walkers": 359.5889814647686,
+            "drift_acceptance": 0.931953125
+          }
+        ],
+        "reference": [
+          {
+            "energy": -58.10831189122471,
+            "radius": 1.1347350345600806,
+            "seed": 23071,
+            "min_effective_walkers": 129.6595681536021,
+            "drift_acceptance": 0.9345482113486843
+          },
+          {
+            "energy": -59.35580730166944,
+            "radius": 1.1042233486979005,
+            "seed": 39119,
+            "min_effective_walkers": 95.45246593576645,
+            "drift_acceptance": 0.9329116981907895
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -57.18256232271562,
+            "radius": 1.1706823863023954,
+            "seed": 23071,
+            "min_effective_walkers": 130.51288959970108,
+            "drift_acceptance": 0.9744865337171053
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "scope": "exploratory extension; no triplet matching above N=12",
+      "add_two_neutral_trimer_energy": 9.467679310883526,
+      "add_two_trimer_combined_empirical_envelope": 3.5816719157742654
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 24,
+      "energy_mixed": -82.26319652577702,
+      "energy_per_particle": -3.4276331885740423,
+      "rms_radius_mixed": 1.1891491336672373,
+      "energy_envelope": 3.500293840177065,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.04937272517022112,
+      "relative_empirical_energy_envelope": 0.042549937128692226,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -81.38121812247049,
+            "radius": 1.2501506875650794,
+            "seed": 23071,
+            "min_effective_walkers": 226.20971593079074,
+            "drift_acceptance": 0.923095703125
+          }
+        ],
+        "population": [
+          {
+            "energy": -85.76349036595408,
+            "radius": 1.1019545468509164,
+            "seed": 23071,
+            "min_effective_walkers": 50.55767057430643,
+            "drift_acceptance": 0.9064920847039474
+          }
+        ],
+        "reference": [
+          {
+            "energy": -82.54941828023577,
+            "radius": 1.1783324849738375,
+            "seed": 23071,
+            "min_effective_walkers": 83.68791956199723,
+            "drift_acceptance": 0.9138101356907895
+          },
+          {
+            "energy": -81.97697477131827,
+            "radius": 1.1998682757113228,
+            "seed": 39119,
+            "min_effective_walkers": 115.73510037617434,
+            "drift_acceptance": 0.9134657689144737
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -79.73361673613556,
+            "radius": 1.2357522320095755,
+            "seed": 23071,
+            "min_effective_walkers": 140.60663904005415,
+            "drift_acceptance": 0.9660318153782895
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "scope": "exploratory extension; no triplet matching above N=12",
+      "add_two_neutral_trimer_energy": 9.798051486367513,
+      "add_two_trimer_combined_empirical_envelope": 5.1013007693383585
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 3,
+      "energy_mixed": -5.946685303086738,
+      "energy_per_particle": -1.982228434362246,
+      "rms_radius_mixed": 0.7924175213735745,
+      "energy_envelope": 0.04741322277123938,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.976862211823093,
+      "relative_empirical_energy_envelope": 0.007973050591163561,
+      "checks": {
+        "reference": [
+          {
+            "energy": -5.922978691701118,
+            "radius": 0.7970019081404056,
+            "seed": 23071,
+            "min_effective_walkers": 500.4009347353495,
+            "drift_acceptance": 0.9940413411458333
+          },
+          {
+            "energy": -5.970391914472358,
+            "radius": 0.7878064576913741,
+            "seed": 39119,
+            "min_effective_walkers": 500.44029292374285,
+            "drift_acceptance": 0.9939610460069445
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -5.945747423187287,
+            "radius": 0.7964173356144272,
+            "seed": 23071,
+            "min_effective_walkers": 500.1534524534236,
+            "drift_acceptance": 0.9844184027777778
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -5.901908763444383,
+            "radius": 0.8023885678692618,
+            "seed": 23071,
+            "min_effective_walkers": 500.36890611126194,
+            "drift_acceptance": 0.9976532660590278
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "energy_mixed": -13.073782984585664,
+      "energy_per_particle": -2.1789638307642774,
+      "rms_radius_mixed": 1.1052409445715012,
+      "energy_envelope": 0.1335911960320928,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9386219378934397,
+      "relative_empirical_energy_envelope": 0.010218250998169417,
+      "checks": {
+        "initial": [
+          {
+            "energy": -13.068373017674142,
+            "radius": 1.0955528725630228,
+            "seed": 23071,
+            "min_effective_walkers": 483.71718013713723,
+            "drift_acceptance": 0.9860337611607143
+          }
+        ],
+        "population": [
+          {
+            "energy": -13.086576018178658,
+            "radius": 1.0960968771351896,
+            "seed": 23071,
+            "min_effective_walkers": 971.3376741469366,
+            "drift_acceptance": 0.9858439127604167
+          }
+        ],
+        "reference": [
+          {
+            "energy": -13.031219098331169,
+            "radius": 1.109941105563225,
+            "seed": 23071,
+            "min_effective_walkers": 484.08740349451153,
+            "drift_acceptance": 0.9859592013888889
+          },
+          {
+            "energy": -13.11634687084016,
+            "radius": 1.1005207100712346,
+            "seed": 39119,
+            "min_effective_walkers": 480.57443220144114,
+            "drift_acceptance": 0.9859130859375
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -13.207374180617757,
+            "radius": 1.0858150957015045,
+            "seed": 23071,
+            "min_effective_walkers": 481.12372077589157,
+            "drift_acceptance": 0.9636100260416667
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -13.013981510580678,
+            "radius": 1.1092208661316414,
+            "seed": 23071,
+            "min_effective_walkers": 481.6108424115663,
+            "drift_acceptance": 0.9945098198784722
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.1804123784121874,
+      "add_trimer_combined_empirical_envelope": 0.22841764157457156
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "energy_mixed": -21.497390441855067,
+      "energy_per_particle": -2.3885989379838963,
+      "rms_radius_mixed": 1.1434042698978681,
+      "energy_envelope": 0.3922989337829321,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.8623638853559312,
+      "relative_empirical_energy_envelope": 0.018248676965885707,
+      "checks": {
+        "reference": [
+          {
+            "energy": -21.48425000889925,
+            "radius": 1.1403362988807368,
+            "seed": 23071,
+            "min_effective_walkers": 449.09252771085477,
+            "drift_acceptance": 0.9760622829861111
+          },
+          {
+            "energy": -21.51053087481089,
+            "radius": 1.1464640309649214,
+            "seed": 39119,
+            "min_effective_walkers": 453.93837944789493,
+            "drift_acceptance": 0.9762657335069445
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -21.889689375638,
+            "radius": 1.1079215945826497,
+            "seed": 23071,
+            "min_effective_walkers": 441.5303093022368,
+            "drift_acceptance": 0.9386404079861111
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -21.55875621264544,
+            "radius": 1.1371276852756405,
+            "seed": 23071,
+            "min_effective_walkers": 448.8397217701893,
+            "drift_acceptance": 0.9905691189236111
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 2.4769221541826667,
+      "add_trimer_combined_empirical_envelope": 0.5733033525862643
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "energy_mixed": -30.91359808117893,
+      "energy_per_particle": -2.5761331734315775,
+      "rms_radius_mixed": 1.1538614466577057,
+      "energy_envelope": 0.8651508274220809,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.6338273873801419,
+      "relative_empirical_energy_envelope": 0.027986092888644017,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -30.824736861132436,
+            "radius": 1.2205537264347661,
+            "seed": 23071,
+            "min_effective_walkers": 347.235972340832,
+            "drift_acceptance": 0.9693229166666667
+          }
+        ],
+        "initial": [
+          {
+            "energy": -30.969063137207012,
+            "radius": 1.1491969676534513,
+            "seed": 23071,
+            "min_effective_walkers": 354.7008523971159,
+            "drift_acceptance": 0.9666987537202381
+          }
+        ],
+        "population": [
+          {
+            "energy": -31.023289434674904,
+            "radius": 1.144683800337779,
+            "seed": 23071,
+            "min_effective_walkers": 654.853248432829,
+            "drift_acceptance": 0.9651958550347223
+          }
+        ],
+        "reference": [
+          {
+            "energy": -31.124155335860948,
+            "radius": 1.1428349516782321,
+            "seed": 23071,
+            "min_effective_walkers": 394.2824034409148,
+            "drift_acceptance": 0.9651486545138889
+          },
+          {
+            "energy": -30.70304082649691,
+            "radius": 1.1647835633235213,
+            "seed": 39119,
+            "min_effective_walkers": 407.19752662254064,
+            "drift_acceptance": 0.9655078125
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -31.77874890860101,
+            "radius": 1.1010574114197953,
+            "seed": 23071,
+            "min_effective_walkers": 324.51962233863264,
+            "drift_acceptance": 0.9130392795138889
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -30.272046114863368,
+            "radius": 1.1942066910275373,
+            "seed": 23071,
+            "min_effective_walkers": 401.749859680965,
+            "drift_acceptance": 0.9866059027777778
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 3.469522336237123,
+      "add_trimer_combined_empirical_envelope": 1.3048629839762524
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 18,
+      "energy_mixed": -51.055874334519935,
+      "energy_per_particle": -2.836437463028885,
+      "rms_radius_mixed": 1.1862702844213608,
+      "energy_envelope": 0.9766859481827055,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.26493808540692093,
+      "relative_empirical_energy_envelope": 0.019129746790416787,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -51.00261245414133,
+            "radius": 1.2482351029322516,
+            "seed": 23071,
+            "min_effective_walkers": 344.78401514292295,
+            "drift_acceptance": 0.9503820430871213
+          }
+        ],
+        "population": [
+          {
+            "energy": -51.80212259792627,
+            "radius": 1.1587999668695776,
+            "seed": 23071,
+            "min_effective_walkers": 537.725428281563,
+            "drift_acceptance": 0.9437320106907895
+          }
+        ],
+        "reference": [
+          {
+            "energy": -51.54421730861129,
+            "radius": 1.1707541153253151,
+            "seed": 23071,
+            "min_effective_walkers": 245.23931691236928,
+            "drift_acceptance": 0.9450215871710527
+          },
+          {
+            "energy": -50.56753136042858,
+            "radius": 1.201586108795833,
+            "seed": 39119,
+            "min_effective_walkers": 179.35509854017468,
+            "drift_acceptance": 0.9463820929276315
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -50.73598133847207,
+            "radius": 1.1999656008335202,
+            "seed": 23071,
+            "min_effective_walkers": 135.64829972834352,
+            "drift_acceptance": 0.9779895662006579
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "scope": "exploratory extension; no triplet matching above N=12",
+      "add_two_neutral_trimer_energy": 8.248905647167526,
+      "add_two_trimer_combined_empirical_envelope": 1.9366632211472652
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 24,
+      "energy_mixed": -72.21368612119117,
+      "energy_per_particle": -3.0089035883829656,
+      "rms_radius_mixed": 1.2386162322431342,
+      "energy_envelope": 2.7350821775462038,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.043425238090690654,
+      "relative_empirical_energy_envelope": 0.0378748451222405,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -70.92729762559702,
+            "radius": 1.3288693356670342,
+            "seed": 23071,
+            "min_effective_walkers": 33.35058285365042,
+            "drift_acceptance": 0.9338725142045454
+          }
+        ],
+        "population": [
+          {
+            "energy": -74.11316409914339,
+            "radius": 1.1826036158490318,
+            "seed": 23071,
+            "min_effective_walkers": 145.52127984302888,
+            "drift_acceptance": 0.9241123560855263
+          }
+        ],
+        "reference": [
+          {
+            "energy": -71.2359491616422,
+            "radius": 1.2653195122989487,
+            "seed": 23071,
+            "min_effective_walkers": 187.93486761721218,
+            "drift_acceptance": 0.9286765008223684
+          },
+          {
+            "energy": -73.19142308074015,
+            "radius": 1.211324429435775,
+            "seed": 39119,
+            "min_effective_walkers": 121.49749114289858,
+            "drift_acceptance": 0.9249609375
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -69.47860394364497,
+            "radius": 1.3074964975141845,
+            "seed": 23071,
+            "min_effective_walkers": 235.14511573121226,
+            "drift_acceptance": 0.9718325966282895
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "scope": "exploratory extension; no triplet matching above N=12",
+      "add_two_neutral_trimer_energy": 9.264441180497762,
+      "add_two_trimer_combined_empirical_envelope": 3.806594571271388
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "n": 3,
+      "energy_mixed": -3.0561005249337256,
+      "energy_per_particle": -1.0187001749779085,
+      "rms_radius_mixed": 1.3434843634482114,
+      "energy_envelope": 0.0457472992156025,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9906226580591764,
+      "relative_empirical_energy_envelope": 0.014969173573436224,
+      "checks": {
+        "reference": [
+          {
+            "energy": -3.0662061195427412,
+            "radius": 1.3396485312372368,
+            "seed": 23071,
+            "min_effective_walkers": 507.1988009262983,
+            "drift_acceptance": 0.9970041232638889
+          },
+          {
+            "energy": -3.0459949303247105,
+            "radius": 1.3473092749675575,
+            "seed": 39119,
+            "min_effective_walkers": 507.42540834714697,
+            "drift_acceptance": 0.9972390407986111
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -3.101847824149328,
+            "radius": 1.3281221832803312,
+            "seed": 23071,
+            "min_effective_walkers": 507.32570712476735,
+            "drift_acceptance": 0.9926399739583334
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -3.093529516429776,
+            "radius": 1.3243877313491028,
+            "seed": 23071,
+            "min_effective_walkers": 507.3549117372888,
+            "drift_acceptance": 0.9988623046875
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "n": 6,
+      "energy_mixed": -6.61639130326043,
+      "energy_per_particle": -1.1027318838767384,
+      "rms_radius_mixed": 1.678217883140826,
+      "energy_envelope": 0.031966903597468906,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9787269031215977,
+      "relative_empirical_energy_envelope": 0.004831471134682773,
+      "checks": {
+        "initial": [
+          {
+            "energy": -6.6412614684360625,
+            "radius": 1.6635417318343417,
+            "seed": 23071,
+            "min_effective_walkers": 502.23940164352507,
+            "drift_acceptance": 0.9936839657738096
+          }
+        ],
+        "population": [
+          {
+            "energy": -6.599285424181867,
+            "radius": 1.6856760423240056,
+            "seed": 23071,
+            "min_effective_walkers": 1005.0499629653114,
+            "drift_acceptance": 0.9935782877604167
+          }
+        ],
+        "reference": [
+          {
+            "energy": -6.605858120016294,
+            "radius": 1.688682115337643,
+            "seed": 23071,
+            "min_effective_walkers": 502.34482095978206,
+            "drift_acceptance": 0.9934526909722222
+          },
+          {
+            "energy": -6.626924486504565,
+            "radius": 1.6676879923793102,
+            "seed": 39119,
+            "min_effective_walkers": 501.6312655491611,
+            "drift_acceptance": 0.9935340711805556
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -6.607421032483462,
+            "radius": 1.6870362960503444,
+            "seed": 23071,
+            "min_effective_walkers": 501.10817439825803,
+            "drift_acceptance": 0.9833387586805555
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 0.504190253392979,
+      "add_trimer_combined_empirical_envelope": 0.1234615020286739
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "n": 9,
+      "energy_mixed": -10.601992137340062,
+      "energy_per_particle": -1.177999126371118,
+      "rms_radius_mixed": 1.723950154282937,
+      "energy_envelope": 0.15878140573984645,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9631907017047179,
+      "relative_empirical_energy_envelope": 0.014976563242357127,
+      "checks": {
+        "reference": [
+          {
+            "energy": -10.52260143447014,
+            "radius": 1.7403367227145228,
+            "seed": 23071,
+            "min_effective_walkers": 496.9248676934549,
+            "drift_acceptance": 0.9892909071180556
+          },
+          {
+            "energy": -10.681382840209986,
+            "radius": 1.70740632553461,
+            "seed": 39119,
+            "min_effective_walkers": 496.6130330109107,
+            "drift_acceptance": 0.9890787760416667
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -10.74384495609649,
+            "radius": 1.6945934541052892,
+            "seed": 23071,
+            "min_effective_walkers": 493.15363927281555,
+            "drift_acceptance": 0.9720616319444444
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 0.9295003091459062,
+      "add_trimer_combined_empirical_envelope": 0.23649560855291785
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "n": 12,
+      "energy_mixed": -15.164356326869648,
+      "energy_per_particle": -1.2636963605724707,
+      "rms_radius_mixed": 1.7175390999395401,
+      "energy_envelope": 0.47722908853797286,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9307306303391285,
+      "relative_empirical_energy_envelope": 0.0314704480857109,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -14.798159875158442,
+            "radius": 1.963702002610621,
+            "seed": 23071,
+            "min_effective_walkers": 487.45095419899275,
+            "drift_acceptance": 0.9868963913690476
+          }
+        ],
+        "initial": [
+          {
+            "energy": -15.083184577861097,
+            "radius": 1.7263426188505726,
+            "seed": 23071,
+            "min_effective_walkers": 487.2326086774187,
+            "drift_acceptance": 0.9849767485119048
+          }
+        ],
+        "population": [
+          {
+            "energy": -15.28066777488346,
+            "radius": 1.6876068917336,
+            "seed": 23071,
+            "min_effective_walkers": 978.8329695038902,
+            "drift_acceptance": 0.9841753472222222
+          }
+        ],
+        "reference": [
+          {
+            "energy": -14.925741782600662,
+            "radius": 1.7733661605055724,
+            "seed": 23071,
+            "min_effective_walkers": 486.68246757199114,
+            "drift_acceptance": 0.9846690538194445
+          },
+          {
+            "energy": -15.402970871138635,
+            "radius": 1.65983540762811,
+            "seed": 39119,
+            "min_effective_walkers": 485.3908788647775,
+            "drift_acceptance": 0.9838894314236111
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -15.380049334721825,
+            "radius": 1.6890412225325298,
+            "seed": 23071,
+            "min_effective_walkers": 485.2505809219368,
+            "drift_acceptance": 0.9598426649305556
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -15.128016172867946,
+            "radius": 1.7092156404928243,
+            "seed": 23071,
+            "min_effective_walkers": 476.5340827336338,
+            "drift_acceptance": 0.9939336480034722
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.5062636645958598,
+      "add_trimer_combined_empirical_envelope": 0.6817577934934218
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 3,
+      "energy_mixed": -3.3118485854905844,
+      "energy_per_particle": -1.1039495284968615,
+      "rms_radius_mixed": 1.3003437299638168,
+      "energy_envelope": 0.013545784720997498,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9899979209957371,
+      "relative_empirical_energy_envelope": 0.004090097832474113,
+      "checks": {
+        "reference": [
+          {
+            "energy": -3.308854033697534,
+            "radius": 1.3080419276232655,
+            "seed": 23071,
+            "min_effective_walkers": 507.1405401369092,
+            "drift_acceptance": 0.9961924913194444
+          },
+          {
+            "energy": -3.3148431372836353,
+            "radius": 1.2925996857852144,
+            "seed": 39119,
+            "min_effective_walkers": 506.8789355498174,
+            "drift_acceptance": 0.9961420355902778
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -3.3083801337363106,
+            "radius": 1.2999601994050227,
+            "seed": 23071,
+            "min_effective_walkers": 506.97759565051433,
+            "drift_acceptance": 0.9904014756944445
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -3.3138052659920487,
+            "radius": 1.2842767549479406,
+            "seed": 23071,
+            "min_effective_walkers": 507.1025647930446,
+            "drift_acceptance": 0.9985300021701389
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "energy_mixed": -7.29693012623905,
+      "energy_per_particle": -1.2161550210398417,
+      "rms_radius_mixed": 1.6411143155345693,
+      "energy_envelope": 0.0695178455732961,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9763635341232497,
+      "relative_empirical_energy_envelope": 0.009526998939364473,
+      "checks": {
+        "initial": [
+          {
+            "energy": -7.358622493201568,
+            "radius": 1.5969251500669286,
+            "seed": 23071,
+            "min_effective_walkers": 500.07982780827507,
+            "drift_acceptance": 0.9910746837797619
+          }
+        ],
+        "population": [
+          {
+            "energy": -7.366011998078036,
+            "radius": 1.6101415662941911,
+            "seed": 23071,
+            "min_effective_walkers": 1000.8442947153957,
+            "drift_acceptance": 0.9908029513888889
+          }
+        ],
+        "reference": [
+          {
+            "energy": -7.331689049025698,
+            "radius": 1.6213735067295156,
+            "seed": 23071,
+            "min_effective_walkers": 500.507809780325,
+            "drift_acceptance": 0.9908783637152778
+          },
+          {
+            "energy": -7.262171203452402,
+            "radius": 1.6606204698788427,
+            "seed": 39119,
+            "min_effective_walkers": 500.85774051931116,
+            "drift_acceptance": 0.9910541449652778
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -7.320735730543532,
+            "radius": 1.6333432049768655,
+            "seed": 23071,
+            "min_effective_walkers": 500.0733844767887,
+            "drift_acceptance": 0.9772005208333333
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -7.2741678518552515,
+            "radius": 1.6358808778263123,
+            "seed": 23071,
+            "min_effective_walkers": 499.89812947110386,
+            "drift_acceptance": 0.9965641276041667
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 0.6732329552578813,
+      "add_trimer_combined_empirical_envelope": 0.0966094150152911
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "energy_mixed": -11.987296519106085,
+      "energy_per_particle": -1.3319218354562317,
+      "rms_radius_mixed": 1.6483073336296266,
+      "energy_envelope": 0.11968275899249292,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.9549487026167615,
+      "relative_empirical_energy_envelope": 0.009984132685942592,
+      "checks": {
+        "reference": [
+          {
+            "energy": -11.988922163014928,
+            "radius": 1.6478841223986966,
+            "seed": 23071,
+            "min_effective_walkers": 489.57247392064335,
+            "drift_acceptance": 0.98494140625
+          },
+          {
+            "energy": -11.985670875197242,
+            "radius": 1.6487304362268245,
+            "seed": 39119,
+            "min_effective_walkers": 488.93373573978187,
+            "drift_acceptance": 0.9845849609375
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -12.106979278098578,
+            "radius": 1.6325061312320817,
+            "seed": 23071,
+            "min_effective_walkers": 489.8558122010195,
+            "drift_acceptance": 0.9615223524305555
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -11.949588441181385,
+            "radius": 1.6602812769835107,
+            "seed": 23071,
+            "min_effective_walkers": 491.4213173719662,
+            "drift_acceptance": 0.9941389973958333
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.3785178073764506,
+      "add_trimer_combined_empirical_envelope": 0.2027463892867865
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "energy_mixed": -17.07902373093566,
+      "energy_per_particle": -1.4232519775779717,
+      "rms_radius_mixed": 1.6745138115831795,
+      "energy_envelope": 0.9312624472474376,
+      "reference_seed_count": 2,
+      "min_walker_fraction": 0.8643417338880509,
+      "relative_empirical_energy_envelope": 0.05452667915441904,
+      "checks": {
+        "diffuse_guide": [
+          {
+            "energy": -16.147761283688222,
+            "radius": 2.093452518571143,
+            "seed": 23071,
+            "min_effective_walkers": 479.64840447450706,
+            "drift_acceptance": 0.982710193452381
+          }
+        ],
+        "initial": [
+          {
+            "energy": -17.07038494652248,
+            "radius": 1.6787560394789554,
+            "seed": 23071,
+            "min_effective_walkers": 472.10779614392436,
+            "drift_acceptance": 0.9794452194940476
+          }
+        ],
+        "population": [
+          {
+            "energy": -17.193072755829828,
+            "radius": 1.6377128382983583,
+            "seed": 23071,
+            "min_effective_walkers": 959.342701673213,
+            "drift_acceptance": 0.9780495876736112
+          }
+        ],
+        "reference": [
+          {
+            "energy": -16.867417173452907,
+            "radius": 1.7210931921610217,
+            "seed": 23071,
+            "min_effective_walkers": 472.93744389517116,
+            "drift_acceptance": 0.9786328125
+          },
+          {
+            "energy": -17.290630288418413,
+            "radius": 1.6266011294299043,
+            "seed": 39119,
+            "min_effective_walkers": 442.54296775068207,
+            "drift_acceptance": 0.977880859375
+          }
+        ],
+        "time_coarse": [
+          {
+            "energy": -17.50850058504091,
+            "radius": 1.598293076018073,
+            "seed": 23071,
+            "min_effective_walkers": 466.3646955332138,
+            "drift_acceptance": 0.9446072048611112
+          }
+        ],
+        "time_fine": [
+          {
+            "energy": -16.887498472482495,
+            "radius": 1.694477763248261,
+            "seed": 23071,
+            "min_effective_walkers": 475.54175078721346,
+            "drift_acceptance": 0.9916278754340278
+          }
+        ]
+      },
+      "estimators": "energy and radii are mixed finite-projection estimates, not spectral bounds",
+      "add_neutral_trimer_energy": 1.7798786263389914,
+      "add_trimer_combined_empirical_envelope": 1.064490990960928
+    }
+  ],
+  "finite_range_power_fits": [
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "N": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "energy_power_gamma": 1.1760961557314893,
+      "omit_N3_gamma": 1.2197251343179427,
+      "radius_power": 0.24468350749754494,
+      "gamma_Nle12": 1.1760961557314893,
+      "warning": "exploratory finite-range slopes, not extrapolative or asymptotic results"
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "N": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "energy_power_gamma": 1.2017964397334913,
+      "omit_N3_gamma": 1.2251744106211653,
+      "radius_power": 0.20447860579399615,
+      "gamma_Nle12": 1.1848985015660822,
+      "warning": "exploratory finite-range slopes, not extrapolative or asymptotic results"
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "N": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24
+      ],
+      "energy_power_gamma": 1.2076285579172932,
+      "omit_N3_gamma": 1.2358507584688505,
+      "radius_power": 0.19014366479290642,
+      "gamma_Nle12": 1.1864999341293405,
+      "warning": "exploratory finite-range slopes, not extrapolative or asymptotic results"
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "N": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "energy_power_gamma": 1.1509717315939803,
+      "omit_N3_gamma": 1.1943542054614609,
+      "radius_power": 0.18320645180998577,
+      "gamma_Nle12": 1.1509717315939803,
+      "warning": "exploratory finite-range slopes, not extrapolative or asymptotic results"
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "N": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "energy_power_gamma": 1.1822693853029789,
+      "omit_N3_gamma": 1.226692897303333,
+      "radius_power": 0.1827816993250325,
+      "gamma_Nle12": 1.1822693853029789,
+      "warning": "exploratory finite-range slopes, not extrapolative or asymptotic results"
+    }
+  ],
+  "energy_uncertainty": "Empirical envelope: max absolute cross-control shift, reference seed spread, and naive within-run block stderr. Not a confidence interval, not based on independence of consecutive blocks.",
+  "raw_file": "cluster_dmc_raw.json"
+}
