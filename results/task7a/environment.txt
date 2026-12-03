@@ -1,0 +1,5 @@
+python==3.13.5
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+script_sha256(task7a_mixed_eft_matching.py)=609ba3e0e06aae12fdce32a228596da7f1b3fffc7722aad4df14d7192f9aab23
