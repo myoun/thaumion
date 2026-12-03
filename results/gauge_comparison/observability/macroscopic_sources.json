@@ -1,0 +1,336 @@
+{
+  "geometry": "uniform imposed density 1000 kg/m3; only mana contribution at fixed background; scalar self-shifts at baseline invalidate extrapolation to ordinary source. No natural or stable source is implied.",
+  "conditional_observability_forces_N": [
+    1e-09,
+    1e-06,
+    0.0001
+  ],
+  "data": [
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 39425321553.728004,
+      "excited_minus_ground_m_s2": -24581163707.318787,
+      "force_1g_test_N": 39425321.55372801
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 0.001,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 39425321553728.01,
+      "excited_minus_ground_m_s2": -24581163707318.79,
+      "force_1g_test_N": 39425321553.72801
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1.0,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 3.9425321553728e+16,
+      "excited_minus_ground_m_s2": -2.4581163707318784e+16,
+      "force_1g_test_N": 39425321553728.0
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 908041222.1263819,
+      "excited_minus_ground_m_s2": -565877992.4443932,
+      "force_1g_test_N": 908041.2221263819
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 0.001,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 908041222126.3817,
+      "excited_minus_ground_m_s2": -565877992444.3931,
+      "force_1g_test_N": 908041222.1263818
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1.0,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 908041222126381.8,
+      "excited_minus_ground_m_s2": -565877992444393.1,
+      "force_1g_test_N": 908041222126.3817
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5917230.172297305,
+      "excited_minus_ground_m_s2": -3580552.3484270684,
+      "force_1g_test_N": 5917.230172297305
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 0.001,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5917230172.297305,
+      "excited_minus_ground_m_s2": -3580552348.4270687,
+      "force_1g_test_N": 5917230.172297305
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1.0,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5917230172297.305,
+      "excited_minus_ground_m_s2": -3580552348427.068,
+      "force_1g_test_N": 5917230172.297305
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 337.28874045629436,
+      "excited_minus_ground_m_s2": -93.4746921497549,
+      "force_1g_test_N": 0.33728874045629437
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 0.001,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 337288.7404562944,
+      "excited_minus_ground_m_s2": -93474.69214975492,
+      "force_1g_test_N": 337.2887404562944
+    },
+    {
+      "source_mass_kg": 1e-06,
+      "mass_fraction": 1.0,
+      "radius_m": 0.0006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 337288740.4562943,
+      "excited_minus_ground_m_s2": -93474692.1497549,
+      "force_1g_test_N": 337288.7404562943
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 1986706641606.2234,
+      "excited_minus_ground_m_s2": -1238455386334.1943,
+      "force_1g_test_N": 1986706641.6062233
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 0.001,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 1986706641606223.2,
+      "excited_minus_ground_m_s2": -1238455386334194.2,
+      "force_1g_test_N": 1986706641606.2234
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1.0,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 1.986706641606223e+18,
+      "excited_minus_ground_m_s2": -1.2384553863341942e+18,
+      "force_1g_test_N": 1986706641606223.2
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 385265607692.01404,
+      "excited_minus_ground_m_s2": -239955673212.19156,
+      "force_1g_test_N": 385265607.69201404
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 0.001,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 385265607692014.0,
+      "excited_minus_ground_m_s2": -239955673212191.5,
+      "force_1g_test_N": 385265607692.01404
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1.0,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 3.85265607692014e+17,
+      "excited_minus_ground_m_s2": -2.3995567321219155e+17,
+      "force_1g_test_N": 385265607692014.0
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5075920181.551518,
+      "excited_minus_ground_m_s2": -3062090537.25574,
+      "force_1g_test_N": 5075920.181551519
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 0.001,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5075920181551.517,
+      "excited_minus_ground_m_s2": -3062090537255.7393,
+      "force_1g_test_N": 5075920181.551517
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1.0,
+      "radius_m": 0.006203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 5075920181551517.0,
+      "excited_minus_ground_m_s2": -3062090537255739.5,
+      "force_1g_test_N": 5075920181551.518
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 325774.12495518697,
+      "excited_minus_ground_m_s2": -90276.12821301997,
+      "force_1g_test_N": 325.77412495518695
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 0.001,
+      "radius_m": 0.006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 325774124.95518696,
+      "excited_minus_ground_m_s2": -90276128.21301998,
+      "force_1g_test_N": 325774.12495518697
+    },
+    {
+      "source_mass_kg": 0.001,
+      "mass_fraction": 1.0,
+      "radius_m": 0.006203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 325774124955.18695,
+      "excited_minus_ground_m_s2": -90276128213.01997,
+      "force_1g_test_N": 325774124.95518696
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 21698987693289.004,
+      "excited_minus_ground_m_s2": -13414771009359.54,
+      "force_1g_test_N": 21698987693.289005
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 0.001,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 2.1698987693289004e+16,
+      "excited_minus_ground_m_s2": -1.3414771009359542e+16,
+      "force_1g_test_N": 21698987693289.004
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1.0,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.001,
+      "acceleration_m_s2": 2.169898769328901e+19,
+      "excited_minus_ground_m_s2": -1.3414771009359542e+19,
+      "force_1g_test_N": 2.169898769328901e+16
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 15594735640643.078,
+      "excited_minus_ground_m_s2": -9609753318326.396,
+      "force_1g_test_N": 15594735640.643078
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 0.001,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 1.5594735640643078e+16,
+      "excited_minus_ground_m_s2": -9609753318326398.0,
+      "force_1g_test_N": 15594735640643.078
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1.0,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.01,
+      "acceleration_m_s2": 1.5594735640643078e+19,
+      "excited_minus_ground_m_s2": -9.6097533183264e+18,
+      "force_1g_test_N": 1.5594735640643078e+16
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 1433916701167.4978,
+      "excited_minus_ground_m_s2": -837079375476.7716,
+      "force_1g_test_N": 1433916701.1674979
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 0.001,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 1433916701167498.0,
+      "excited_minus_ground_m_s2": -837079375476771.6,
+      "force_1g_test_N": 1433916701167.498
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1.0,
+      "radius_m": 0.06203504908994,
+      "gap_m": 0.1,
+      "acceleration_m_s2": 1.433916701167498e+18,
+      "excited_minus_ground_m_s2": -8.370793754767717e+17,
+      "force_1g_test_N": 1433916701167498.0
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1e-06,
+      "radius_m": 0.06203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 232750852.17826965,
+      "excited_minus_ground_m_s2": -64462242.02325062,
+      "force_1g_test_N": 232750.85217826965
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 0.001,
+      "radius_m": 0.06203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 232750852178.26968,
+      "excited_minus_ground_m_s2": -64462242023.25062,
+      "force_1g_test_N": 232750852.17826968
+    },
+    {
+      "source_mass_kg": 1.0,
+      "mass_fraction": 1.0,
+      "radius_m": 0.06203504908994,
+      "gap_m": 1.0,
+      "acceleration_m_s2": 232750852178269.66,
+      "excited_minus_ground_m_s2": -64462242023250.62,
+      "force_1g_test_N": 232750852178.26965
+    }
+  ],
+  "ground_source": "static conservative force, not cyclic energy production",
+  "excited_source": "must pay pump and loss energy; E1 partial pump lower bound pertains to a hypothetical fully excited 1 kg source"
+}

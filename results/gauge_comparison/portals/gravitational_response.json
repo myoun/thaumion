@@ -1,0 +1,116 @@
+{
+  "common_anchor": "stage6_common_electron_alphaEM_eta1_two_scalars",
+  "spin2_G_N_natural_eV_neg2": 6.708830746231456e-57,
+  "fixed_F_jordan": true,
+  "scalar_acceleration_not_curvature": true,
+  "ln_Gtensor_me_squared_derivative_per_eV": [
+    0.0,
+    0.0
+  ],
+  "Einstein_frame_kinetic_condition": "F>0 and K_E=(M_Pl\u00b2/F)K + (3/2)M_Pl\u00b2(grad F)(grad F)^T/F\u00b2 positive. Anchor fixes F=M_Pl\u00b2.",
+  "caveat": "State-difference acceleration in a held point-source comparison; tensor curvature estimate from internal-energy difference only, not from driven-source support and full scalar stress. Not a full metric solution or measurement.",
+  "rows": [
+    {
+      "distance_m": 1e-06,
+      "scalar_field_delta_eV": [
+        4.190426259282185e-13,
+        4.659529303827074e-13
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -8.268883510077831e-14,
+        -9.194648264737438e-14
+      ],
+      "scalar_acceleration_H_m_per_s2": 0.04394460397347075,
+      "spin2_newtonian_potential_dimensionless": -3.785370103117103e-56,
+      "spin2_g00_perturbation": -7.570740206234206e-56,
+      "spin2_radial_acceleration_m_per_s2": -3.402120983612018e-33,
+      "spin2_radial_tidal_rate_per_s2": 6.804241967224038e-27,
+      "signed_scalar_over_spin2_acceleration": -1.291682576403116e+31
+    },
+    {
+      "distance_m": 0.001,
+      "scalar_field_delta_eV": [
+        4.169265154335029e-16,
+        4.589295132230663e-16
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -8.268777687934541e-20,
+        -9.193596362763441e-20
+      ],
+      "scalar_acceleration_H_m_per_s2": 4.3940109469760284e-08,
+      "spin2_newtonian_potential_dimensionless": -3.785370103117103e-59,
+      "spin2_g00_perturbation": -7.570740206234206e-59,
+      "spin2_radial_acceleration_m_per_s2": -3.402120983612018e-39,
+      "spin2_radial_tidal_rate_per_s2": 6.804241967224036e-36,
+      "signed_scalar_over_spin2_acceleration": -1.2915504675295013e+31
+    },
+    {
+      "distance_m": 0.01,
+      "scalar_field_delta_eV": [
+        3.983378074962058e-17,
+        4.002414151667291e-17
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -8.258617483096725e-22,
+        -9.09856723646106e-22
+      ],
+      "scalar_acceleration_H_m_per_s2": 4.353369400375577e-10,
+      "spin2_newtonian_potential_dimensionless": -3.785370103117102e-60,
+      "spin2_g00_perturbation": -7.570740206234204e-60,
+      "spin2_radial_acceleration_m_per_s2": -3.402120983612017e-41,
+      "spin2_radial_tidal_rate_per_s2": 6.804241967224032e-39,
+      "signed_scalar_over_spin2_acceleration": -1.2796045235738868e+31
+    },
+    {
+      "distance_m": 0.1,
+      "scalar_field_delta_eV": [
+        2.524478375436333e-18,
+        1.0187846768493118e-18
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -7.505955326032903e-24,
+        -5.066691070756745e-24
+      ],
+      "scalar_acceleration_H_m_per_s2": 2.6086398483176285e-12,
+      "spin2_newtonian_potential_dimensionless": -3.785370103117102e-61,
+      "spin2_g00_perturbation": -7.570740206234205e-61,
+      "spin2_radial_acceleration_m_per_s2": -3.4021209836120173e-43,
+      "spin2_radial_tidal_rate_per_s2": 6.804241967224032e-42,
+      "signed_scalar_over_spin2_acceleration": -7.667686895567269e+30
+    },
+    {
+      "distance_m": 0.3,
+      "scalar_field_delta_eV": [
+        3.0540272164485466e-19,
+        1.6234116493977472e-20
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -5.0628337793229475e-25,
+        -5.938044677586953e-26
+      ],
+      "scalar_acceleration_H_m_per_s2": 5.710656357082123e-14,
+      "spin2_newtonian_potential_dimensionless": -1.2617900343723674e-61,
+      "spin2_g00_perturbation": -2.523580068744735e-61,
+      "spin2_radial_acceleration_m_per_s2": -3.780134426235575e-44,
+      "spin2_radial_tidal_rate_per_s2": 2.520089617490383e-43,
+      "signed_scalar_over_spin2_acceleration": -1.5107019256902584e+30
+    },
+    {
+      "distance_m": 1.0,
+      "scalar_field_delta_eV": [
+        2.6385961090707975e-21,
+        1.1632851728124636e-25
+      ],
+      "scalar_field_gradient_radial_eV2": [
+        -3.1592623119254018e-27,
+        -3.7194030690015525e-31
+      ],
+      "scalar_acceleration_H_m_per_s2": 2.0054982125141868e-16,
+      "spin2_newtonian_potential_dimensionless": -3.7853701031171026e-62,
+      "spin2_g00_perturbation": -7.570740206234205e-62,
+      "spin2_radial_acceleration_m_per_s2": -3.4021209836120177e-45,
+      "spin2_radial_tidal_rate_per_s2": 6.804241967224034e-45,
+      "signed_scalar_over_spin2_acceleration": -5.894846838706359e+28
+    }
+  ]
+}

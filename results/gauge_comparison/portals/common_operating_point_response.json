@@ -1,0 +1,5622 @@
+{
+  "anchor": {
+    "identifier": "stage6_common_electron_alphaEM_eta1_two_scalars",
+    "candidate": "II_rank2_eta_1",
+    "eta": 1.0,
+    "mass_A_B_C_eV": [
+      510998.95,
+      510998.95,
+      510998.95
+    ],
+    "alpha_1": 0.0072973525643314245,
+    "alpha_em": 0.0072973525643314245,
+    "declared_kinetic_leakage_c": 0.01,
+    "mana_Coulomb_spectra_retained_at_leading_c0": true,
+    "natural_energy_unit_eV": 27.211386209084736,
+    "natural_length_unit_m": 5.29177211260823e-11,
+    "natural_time_unit_s": 2.4188843298661405e-17,
+    "scalar_mass_eV": [
+      1e-06,
+      3e-06
+    ],
+    "scalar_K": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "mana_ln_Z_derivative_per_eV": [
+      [
+        1e-12,
+        0.0
+      ],
+      [
+        0.0,
+        1e-12
+      ]
+    ],
+    "sm_IR_dln_alpha_per_eV": [
+      1e-12,
+      2e-13
+    ],
+    "sm_IR_dln_Lambda3_per_eV": [
+      1.5e-13,
+      1e-12
+    ],
+    "quantities_held_fixed": "RG invariant quark masses, IR electron mass, Higgs vev, spin-2 Planck mass.",
+    "observation_radius_m": 1e-06,
+    "coordinates": "Einstein-frame natural units, canonically normalized scalars at vacuum. Field phi has eV units."
+  },
+  "procedure": "Both knobs are nonzero simultaneous classical carrier amplitudes scaled by calibrated pulse area. Columns are symmetric differences of fully propagated L=0,1,2 Ritz states from the same ground state, same stop time, same carrier phases. Source expectations include all retained Ritz states, including coherences of equal L. No use of separate population columns as a Jacobian.",
+  "c_parameter_convention": "Leading c^0 pure mana control spectra reused at declared c=.01, neglecting O(c\u00b2) Gram shifts unless independently matched. Direct kinetic input leakage deliberately not included. Same calculation is exact within the projected c=0 model.",
+  "input_reference": [
+    0.52,
+    0.44
+  ],
+  "duration_inverse_E0": 72.0,
+  "duration_s": 1.741596717503621e-15,
+  "output_order": [
+    "ln_alpha_em",
+    "ln_Lambda3_over_me"
+  ],
+  "selected": {
+    "J_channel_source_per_knob": [
+      [
+        -2.612387876575184,
+        -0.6498374181362898
+      ],
+      [
+        -0.7847657180592549,
+        -3.2912423600036433
+      ]
+    ],
+    "diagonal_population_J": [
+      [
+        -2.6352298199646462,
+        -0.6507601948554154
+      ],
+      [
+        -0.7915080121467355,
+        -3.301120540023028
+      ]
+    ],
+    "bright_only_population_J": [
+      [
+        -2.563318318578034,
+        -0.589806296756823
+      ],
+      [
+        -0.687077332780639,
+        -3.205214903930198
+      ]
+    ],
+    "endogenous_population_J": [
+      [
+        0.788225254436703,
+        -0.08234656621033953
+      ],
+      [
+        -0.0666681929511248,
+        0.6922222411315793
+      ]
+    ],
+    "work_derivative_eV": [
+      47.50703060225092,
+      54.10094868176287
+    ],
+    "source_svd": {
+      "singular_values": [
+        3.7461427671863397,
+        2.1590291707311233
+      ],
+      "numerical_rank": 2,
+      "relative_rank_cutoff": 1e-08,
+      "absolute_rank_cutoff": 0.0,
+      "condition_number": 1.7351052120883406
+    },
+    "step": 0.0025,
+    "dt": 0.02,
+    "sampled_trajectories": [
+      {
+        "input_index": 0,
+        "positive": {
+          "knobs": [
+            0.5225,
+            0.44
+          ],
+          "actual_source": [
+            3.535558464640384,
+            6.198336647153802
+          ],
+          "source_difference": [
+            -0.9872335059171222,
+            -1.092453877306256
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5324611131237575,
+            6.193060060500619
+          ],
+          "only_bright_population_model": [
+            3.549446373864394,
+            6.218576862623244
+          ],
+          "coherence_component": [
+            0.0030973515166263788,
+            0.005276586653183202
+          ],
+          "bright_target_populations": [
+            0.2290902880002853,
+            0.16307773868829034
+          ],
+          "ground_population": 0.6033494294282256,
+          "other_population": 0.004482543883198797,
+          "continuum_pseudostate_population": 0.004482543540412291,
+          "internal_energy_eV": 28.712987280395115,
+          "field_work_eV": 28.699092327373126,
+          "work_discrepancy_eV": -0.013894953021990869,
+          "fluence_proxy_eV_cubed": [
+            54604816.14126435,
+            41582852.406192735
+          ],
+          "canonical_peak_field_eV2": [
+            10491.169982783298,
+            9155.152591546579
+          ],
+          "free_norm_error": 1.0116796289594276e-11
+        },
+        "negative": {
+          "knobs": [
+            0.5175000000000001,
+            0.44
+          ],
+          "actual_source": [
+            3.54862040402326,
+            6.202260475744098
+          ],
+          "source_difference": [
+            -0.9741715665342463,
+            -1.0885300487159597
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5456372622235808,
+            6.197017600561352
+          ],
+          "only_bright_population_model": [
+            3.5622629654572844,
+            6.222012249287147
+          ],
+          "coherence_component": [
+            0.0029831417996790677,
+            0.005242875182745799
+          ],
+          "bright_target_populations": [
+            0.2251491617281018,
+            0.16341107965304597
+          ],
+          "ground_population": 0.6070509261187487,
+          "other_population": 0.004388832500103579,
+          "continuum_pseudostate_population": 0.004388832169055226,
+          "internal_energy_eV": 28.475370072123756,
+          "field_work_eV": 28.46155717436187,
+          "work_discrepancy_eV": -0.013812897761883281,
+          "fluence_proxy_eV_cubed": [
+            53564748.21631929,
+            41582852.406192735
+          ],
+          "canonical_peak_field_eV2": [
+            10390.776011656188,
+            9155.152591546579
+          ],
+          "free_norm_error": 1.0187628518565361e-11
+        }
+      },
+      {
+        "input_index": 1,
+        "positive": {
+          "knobs": [
+            0.52,
+            0.4425
+          ],
+          "actual_source": [
+            3.5404711971829492,
+            6.192056356648143
+          ],
+          "source_difference": [
+            -0.9823207733745569,
+            -1.098734167811915
+          ],
+          "diagonal_all_Ritz_source": [
+            3.537428681636218,
+            6.186771901647979
+          ],
+          "only_bright_population_model": [
+            3.5543863188980063,
+            6.212267178024188
+          ],
+          "coherence_component": [
+            0.0030425155467312948,
+            0.005284455000164279
+          ],
+          "bright_target_populations": [
+            0.22691057857936964,
+            0.16497883883176553
+          ],
+          "ground_population": 0.6036340030671495,
+          "other_population": 0.004476579521715318,
+          "continuum_pseudostate_population": 0.004476579184708957,
+          "internal_energy_eV": 28.729619976538253,
+          "field_work_eV": 28.715680741564373,
+          "work_discrepancy_eV": -0.013939234973879036,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            42056727.24152919
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9207.170503998548
+          ],
+          "free_norm_error": 1.0206946399193839e-11
+        },
+        "negative": {
+          "knobs": [
+            0.52,
+            0.4375
+          ],
+          "actual_source": [
+            3.5437203842736307,
+            6.208512568448161
+          ],
+          "source_difference": [
+            -0.9790715862838755,
+            -1.0822779560118967
+          ],
+          "diagonal_all_Ritz_source": [
+            3.540682482610495,
+            6.203277504348094
+          ],
+          "only_bright_population_model": [
+            3.5573353503817904,
+            6.228293252543839
+          ],
+          "coherence_component": [
+            0.003037901663135667,
+            0.005235064100067355
+          ],
+          "bright_target_populations": [
+            0.22732231141042133,
+            0.16151772762610764
+          ],
+          "ground_population": 0.6067652669016191,
+          "other_population": 0.004394694061851889,
+          "continuum_pseudostate_population": 0.004394693725120656,
+          "internal_energy_eV": 28.458944847027723,
+          "field_work_eV": 28.44517599815556,
+          "work_discrepancy_eV": -0.013768848872165763,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41111662.414115876
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9103.13467909461
+          ],
+          "free_norm_error": 1.0126122163001128e-11
+        }
+      }
+    ],
+    "working_state": {
+      "knobs": [
+        0.52,
+        0.44
+      ],
+      "actual_source": [
+        3.5420988451022963,
+        6.200301302530252
+      ],
+      "source_difference": [
+        -0.9806931254552098,
+        -1.090489221929806
+      ],
+      "diagonal_all_Ritz_source": [
+        3.5390586675442117,
+        6.195041571554593
+      ],
+      "only_bright_population_model": [
+        3.555863541661589,
+        6.220296487909977
+      ],
+      "coherence_component": [
+        0.0030401775580846113,
+        0.005259730975659238
+      ],
+      "bright_target_populations": [
+        0.2271169580980601,
+        0.1632447435095233
+      ],
+      "ground_population": 0.6052027645930252,
+      "other_population": 0.004435533799391322,
+      "continuum_pseudostate_population": 0.004435533462553049,
+      "internal_energy_eV": 28.594008507909397,
+      "field_work_eV": 28.580154639744492,
+      "work_discrepancy_eV": -0.01385386816490561,
+      "fluence_proxy_eV_cubed": [
+        54083532.097151294,
+        41582852.406192735
+      ],
+      "canonical_peak_field_eV2": [
+        10440.972997219744,
+        9155.152591546579
+      ],
+      "free_norm_error": 1.0194289856713112e-11,
+      "source_free_time_samples": {
+        "t_after_drive_in_HBAR_over_E0": [
+          0.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0
+        ],
+        "value": [
+          [
+            3.5420988451022963,
+            6.200301302530252
+          ],
+          [
+            3.5380816364668966,
+            6.19366474269575
+          ],
+          [
+            3.5470735701549754,
+            6.19881494916189
+          ],
+          [
+            3.5515952396695862,
+            6.195212287860911
+          ],
+          [
+            3.5487238432583106,
+            6.198570167361288
+          ],
+          [
+            3.5509607288593097,
+            6.197290164764478
+          ]
+        ],
+        "infinite_time_diagonal_if_nondegenerate": [
+          3.5390586675442117,
+          6.195041571554593
+        ]
+      }
+    },
+    "pairs": 120,
+    "seed": 329,
+    "states_retained": [
+      51,
+      92,
+      127
+    ],
+    "calibrated_drive_carrier_and_abs_d": [
+      [
+        2.348971924105593,
+        3.0264396697082496
+      ],
+      [
+        0.9271249585481648,
+        0.8946702388879376
+      ]
+    ]
+  },
+  "step_time_validation_primary": {
+    "J_channel_source_per_knob": [
+      [
+        -2.6123546610655968,
+        -0.6498274240004154
+      ],
+      [
+        -0.7847553592754686,
+        -3.291200518336179
+      ]
+    ],
+    "diagonal_population_J": [
+      [
+        -2.635196059312994,
+        -0.6507502846603508
+      ],
+      [
+        -0.7914972984846891,
+        -3.301078127280377
+      ]
+    ],
+    "bright_only_population_J": [
+      [
+        -2.563283705590047,
+        -0.5897967703218931
+      ],
+      [
+        -0.6870657570528849,
+        -3.2051730815737756
+      ]
+    ],
+    "endogenous_population_J": [
+      [
+        0.7882148097564767,
+        -0.08234609708338281
+      ],
+      [
+        -0.06666782632583634,
+        0.6922133704040795
+      ]
+    ],
+    "work_derivative_eV": [
+      47.45720443331294,
+      53.998081847787915
+    ],
+    "source_svd": {
+      "singular_values": [
+        3.7460942008274603,
+        2.159002691176863
+      ],
+      "numerical_rank": 2,
+      "relative_rank_cutoff": 1e-08,
+      "absolute_rank_cutoff": 0.0,
+      "condition_number": 1.7351039978488774
+    },
+    "step": 0.005,
+    "dt": 0.04,
+    "sampled_trajectories": [
+      {
+        "input_index": 0,
+        "positive": {
+          "knobs": [
+            0.525,
+            0.44
+          ],
+          "actual_source": [
+            3.5289994011665042,
+            6.196366520691016
+          ],
+          "source_difference": [
+            -0.9937925693910019,
+            -1.094424003769042
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5258447665896284,
+            6.191073123693703
+          ],
+          "only_bright_population_model": [
+            3.5430116262871767,
+            6.216853424583339
+          ],
+          "coherence_component": [
+            0.0031546345768758144,
+            0.005293396997313238
+          ],
+          "bright_target_populations": [
+            0.23106910155412932,
+            0.16291006780299158
+          ],
+          "ground_population": 0.6014909687698865,
+          "other_population": 0.0045298618729926465,
+          "continuum_pseudostate_population": 0.004529861519226534,
+          "internal_energy_eV": 28.832303295017777,
+          "field_work_eV": 28.776584468894196,
+          "work_discrepancy_eV": -0.055718826123583635,
+          "fluence_proxy_eV_cubed": [
+            55128600.3486587,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10541.366968346856,
+            9155.152591546579
+          ],
+          "free_norm_error": 5.085709631202917e-12
+        },
+        "negative": {
+          "knobs": [
+            0.515,
+            0.44
+          ],
+          "actual_source": [
+            3.55512294777716,
+            6.204214074283771
+          ],
+          "source_difference": [
+            -0.9676690227803459,
+            -1.0865764501762873
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5521967271827584,
+            6.1989880966785496
+          ],
+          "only_bright_population_model": [
+            3.568644463343077,
+            6.2237240821538675
+          ],
+          "coherence_component": [
+            0.0029262205944018405,
+            0.005225977605221033
+          ],
+          "bright_target_populations": [
+            0.22318695345656456,
+            0.16357674606624995
+          ],
+          "ground_population": 0.6088938633814569,
+          "other_population": 0.0043424370957285685,
+          "continuum_pseudostate_population": 0.004342436765337023,
+          "internal_energy_eV": 28.35707501130089,
+          "field_work_eV": 28.302012424561067,
+          "work_discrepancy_eV": -0.05506258673982146,
+          "fluence_proxy_eV_cubed": [
+            53048464.49876836,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10340.57902609263,
+            9155.152591546579
+          ],
+          "free_norm_error": 5.125011526274648e-12
+        }
+      },
+      {
+        "input_index": 1,
+        "positive": {
+          "knobs": [
+            0.52,
+            0.445
+          ],
+          "actual_source": [
+            3.538837462801094,
+            6.18377789963564
+          ],
+          "source_difference": [
+            -0.9839545077564122,
+            -1.107012624824418
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5357925731252293,
+            6.178468709775997
+          ],
+          "only_bright_population_model": [
+            3.5529037207361402,
+            6.204205525625737
+          ],
+          "coherence_component": [
+            0.0030448896758645816,
+            0.005309189859643126
+          ],
+          "bright_target_populations": [
+            0.22670317762049796,
+            0.16671996992583205
+          ],
+          "ground_population": 0.6020590235802162,
+          "other_population": 0.004517828873453755,
+          "continuum_pseudostate_population": 0.004517828531180729,
+          "internal_energy_eV": 28.865775655718885,
+          "field_work_eV": 28.80970193193016,
+          "work_discrepancy_eV": -0.056073723788723044,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            42533286.920125425
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9259.188416450517
+          ],
+          "free_norm_error": 5.129896507582998e-12
+        },
+        "negative": {
+          "knobs": [
+            0.52,
+            0.435
+          ],
+          "actual_source": [
+            3.545335737041098,
+            6.216689904819002
+          ],
+          "source_difference": [
+            -0.9774562335164081,
+            -1.0741006196410563
+          ],
+          "diagonal_all_Ritz_source": [
+            3.542300075971833,
+            6.2114794910488005
+          ],
+          "only_bright_population_model": [
+            3.558801688439359,
+            6.236257256441474
+          ],
+          "coherence_component": [
+            0.0030356610692652275,
+            0.00521041377020115
+          ],
+          "bright_target_populations": [
+            0.2275266385913318,
+            0.15979783622179125
+          ],
+          "ground_population": 0.6083214662936735,
+          "other_population": 0.004354058893203505,
+          "continuum_pseudostate_population": 0.004354058551610793,
+          "internal_energy_eV": 28.324432528850988,
+          "field_work_eV": 28.26972111345228,
+          "work_discrepancy_eV": -0.05471141539870736,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            40643157.2652985
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9051.11676664264
+          ],
+          "free_norm_error": 5.097700039868869e-12
+        }
+      }
+    ],
+    "working_state": {
+      "knobs": [
+        0.52,
+        0.44
+      ],
+      "actual_source": [
+        3.542098817311433,
+        6.200301261732474
+      ],
+      "source_difference": [
+        -0.9806931532460732,
+        -1.0904892627275835
+      ],
+      "diagonal_all_Ritz_source": [
+        3.5390586661314636,
+        6.195041574204864
+      ],
+      "only_bright_population_model": [
+        3.555863532579265,
+        6.220296481111531
+      ],
+      "coherence_component": [
+        0.0030401511799693637,
+        0.005259687527610524
+      ],
+      "bright_target_populations": [
+        0.22711696051320968,
+        0.1632447442866552
+      ],
+      "ground_population": 0.605202763285117,
+      "other_population": 0.004435531915018109,
+      "continuum_pseudostate_population": 0.004435531573121718,
+      "internal_energy_eV": 28.59400848406178,
+      "field_work_eV": 28.53861869300378,
+      "work_discrepancy_eV": -0.055389791058002145,
+      "fluence_proxy_eV_cubed": [
+        54083532.097151294,
+        41582852.40619259
+      ],
+      "canonical_peak_field_eV2": [
+        10440.972997219744,
+        9155.152591546579
+      ],
+      "free_norm_error": 5.139444425594775e-12,
+      "source_free_time_samples": {
+        "t_after_drive_in_HBAR_over_E0": [
+          0.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0
+        ],
+        "value": [
+          [
+            3.542098817311433,
+            6.200301261732474
+          ],
+          [
+            3.538081639479047,
+            6.193664750264921
+          ],
+          [
+            3.5470735408487495,
+            6.19881499514816
+          ],
+          [
+            3.5515952139257956,
+            6.195212400970267
+          ],
+          [
+            3.5487238305328628,
+            6.198570203566427
+          ],
+          [
+            3.550960710272444,
+            6.19729012343203
+          ]
+        ],
+        "infinite_time_diagonal_if_nondegenerate": [
+          3.5390586661314636,
+          6.195041574204864
+        ]
+      }
+    },
+    "pairs": 120,
+    "seed": 329,
+    "states_retained": [
+      51,
+      92,
+      127
+    ],
+    "calibrated_drive_carrier_and_abs_d": [
+      [
+        2.348971924105593,
+        3.0264396697082496
+      ],
+      [
+        0.9271249585481648,
+        0.8946702388879376
+      ]
+    ]
+  },
+  "step_time_matrix_difference_absolute": 5.532795285139674e-05,
+  "step_time_matrix_difference_relative": 1.2796227504097867e-05,
+  "refinements": [
+    {
+      "energy_cutoff_E0": 13.0,
+      "kept_L2": true,
+      "pairs": 64,
+      "seed": 329,
+      "held_carriers": {
+        "J_channel_source_per_knob": [
+          [
+            -2.6216380541955964,
+            -0.6423931786603276
+          ],
+          [
+            -0.7499983743476157,
+            -3.2653659725380813
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.6217801005434804,
+            -0.6415498645333528
+          ],
+          [
+            -0.7493262869888717,
+            -3.2633324615422232
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.619695130610422,
+            -0.6403627755602326
+          ],
+          [
+            -0.7461009256990003,
+            -3.2615016248410456
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.8063470326883149,
+            -0.07177776251998391
+          ],
+          [
+            -0.06054764240729371,
+            0.7030684390317704
+          ]
+        ],
+        "work_derivative_eV": [
+          46.548389759352915,
+          53.24929264109919
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.7109910570387963,
+            2.1769963146288296
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7046381898315284
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5193077280096574,
+                6.193372087016661
+              ],
+              "source_difference": [
+                -0.9946266015284131,
+                -1.0929126028790561
+              ],
+              "diagonal_all_Ritz_source": [
+                3.518866554870515,
+                6.19367223693161
+              ],
+              "only_bright_population_model": [
+                3.519296673487972,
+                6.194333965407531
+              ],
+              "coherence_component": [
+                0.00044117313914249223,
+                -0.00030014991494908827
+              ],
+              "bright_target_populations": [
+                0.23553439318190264,
+                0.16554610817160376
+              ],
+              "ground_population": 0.5987959234617688,
+              "other_population": 0.00012357518472483342,
+              "continuum_pseudostate_population": 0.00012354534403285832,
+              "internal_energy_eV": 28.70258837323584,
+              "field_work_eV": 28.64713699528616,
+              "work_discrepancy_eV": -0.05545137794967851,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 1.3791190411893695e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5455241085516134,
+                6.200872070760137
+              ],
+              "source_difference": [
+                -0.9684102209864571,
+                -1.08541261913558
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5450843558759497,
+                6.2011654998014984
+              ],
+              "only_bright_population_model": [
+                3.545493624794076,
+                6.201794974664521
+              ],
+              "coherence_component": [
+                0.0004397526756636516,
+                -0.00029342904136164805
+              ],
+              "bright_target_populations": [
+                0.2274709228550195,
+                0.1661515845956767
+              ],
+              "ground_population": 0.6062597267678463,
+              "other_population": 0.00011776578145750172,
+              "continuum_pseudostate_population": 0.00011773703457068892,
+              "internal_energy_eV": 28.236467409745526,
+              "field_work_eV": 28.18165309769263,
+              "work_discrepancy_eV": -0.054814312052893624,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 1.4043211038483605e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.529229437508755,
+                6.180738151774334
+              ],
+              "source_difference": [
+                -0.9847048920293155,
+                -1.1055465381213825
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5287931370598553,
+                6.181045159935131
+              ],
+              "only_bright_population_model": [
+                3.529218714855535,
+                6.1816998346076755
+              ],
+              "coherence_component": [
+                0.00043630044889964026,
+                -0.0003070081607967623
+              ],
+              "bright_target_populations": [
+                0.23113033751227338,
+                0.16937977905254284
+              ],
+              "ground_population": 0.5993673654100206,
+              "other_population": 0.00012251802516327626,
+              "continuum_pseudostate_population": 0.0001224874469806162,
+              "internal_energy_eV": 28.73687375903518,
+              "field_work_eV": 28.68106493281693,
+              "work_discrepancy_eV": -0.055808826218250236,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 1.354250045437766e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5356533692953582,
+                6.213391811499715
+              ],
+              "source_difference": [
+                -0.9782809602427123,
+                -1.0728928783960017
+              ],
+              "diagonal_all_Ritz_source": [
+                3.535208635705189,
+                6.213678484550553
+              ],
+              "only_bright_population_model": [
+                3.5356223426111373,
+                6.214314850856086
+              ],
+              "coherence_component": [
+                0.0004447335901693883,
+                -0.00028667305083818206
+              ],
+              "bright_target_populations": [
+                0.23184811513747322,
+                0.16234909466222514
+              ],
+              "ground_population": 0.6056839893979936,
+              "other_population": 0.0001188008023079723,
+              "continuum_pseudostate_population": 0.00011877275539857679,
+              "internal_energy_eV": 28.2030326218192,
+              "field_work_eV": 28.14857200640594,
+              "work_discrepancy_eV": -0.054460615413264794,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 1.3690160116652805e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.532453381517567,
+            6.1971312815652055
+          ],
+          "source_difference": [
+            -0.9814809480205033,
+            -1.0891534083305112
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5320128582223713,
+            6.197428073922446
+          ],
+          "only_bright_population_model": [
+            3.5324324340500826,
+            6.198073501396371
+          ],
+          "coherence_component": [
+            0.0004405232951958382,
+            -0.0002967923572407827
+          ],
+          "bright_target_populations": [
+            0.2314910430223484,
+            0.16585007825242423
+          ],
+          "ground_population": 0.602538239514442,
+          "other_population": 0.00012063921078542261,
+          "continuum_pseudostate_population": 0.00012060991928781851,
+          "internal_energy_eV": 28.46888315275997,
+          "field_work_eV": 28.41375115867669,
+          "work_discrepancy_eV": -0.05513199408328114,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 1.4156453786995371e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.532453381517567,
+                6.1971312815652055
+              ],
+              [
+                3.529485961977175,
+                6.19722444584063
+              ],
+              [
+                3.530639189936408,
+                6.198113623199102
+              ],
+              [
+                3.5333884569786522,
+                6.1987551338783895
+              ],
+              [
+                3.535775399990066,
+                6.2003314169597274
+              ],
+              [
+                3.5395162370284567,
+                6.1961228194056295
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.5320128582223713,
+              6.197428073922446
+            ]
+          }
+        },
+        "pairs": 64,
+        "seed": 329,
+        "states_retained": [
+          36,
+          64,
+          88
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.0103930225955546
+      },
+      "retuned_each_basis": {
+        "J_channel_source_per_knob": [
+          [
+            -2.6108908060107794,
+            -0.6409227596236189
+          ],
+          [
+            -0.7482507802782479,
+            -3.2531387024785197
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.6122433383569454,
+            -0.6403441892329997
+          ],
+          [
+            -0.7478117878263468,
+            -3.250901630666103
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.6101777794323766,
+            -0.6391804279061386
+          ],
+          [
+            -0.7446157694661615,
+            -3.2491009993652398
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.8033105645221195,
+            -0.0710882195474355
+          ],
+          [
+            -0.060041975763860944,
+            0.7002831835447393
+          ]
+        ],
+        "work_derivative_eV": [
+          46.39553181553424,
+          53.06330410251796
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.6977321661784166,
+            2.1672794604469647
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7061630646450283
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5240017210003898,
+                6.198151728034031
+              ],
+              "source_difference": [
+                -0.9899326085376807,
+                -1.0881329618616862
+              ],
+              "diagonal_all_Ritz_source": [
+                3.523018695806751,
+                6.198397890099894
+              ],
+              "only_bright_population_model": [
+                3.523443270561598,
+                6.199051871379867
+              ],
+              "coherence_component": [
+                0.000983025193638909,
+                -0.0002461620658635866
+              ],
+              "bright_target_populations": [
+                0.23456692376216545,
+                0.16481734265389603
+              ],
+              "ground_population": 0.6004936726703239,
+              "other_population": 0.00012206091361455229,
+              "continuum_pseudostate_population": 0.00012203205859342166,
+              "internal_energy_eV": 28.58052021628038,
+              "field_work_eV": 28.52530569548672,
+              "work_discrepancy_eV": -0.055214520793660245,
+              "fluence_proxy_eV_cubed": [
+                54857413.28212944,
+                41365663.63391046
+              ],
+              "canonical_peak_field_eV2": [
+                10515.407606241999,
+                9131.212440763691
+              ],
+              "free_norm_error": 1.4109824419961114e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5501106290604976,
+                6.205634235836813
+              ],
+              "source_difference": [
+                -0.9638237004775729,
+                -1.0806504540589037
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5491411291903203,
+                6.205876007978158
+              ],
+              "only_bright_population_model": [
+                3.5495450483559217,
+                6.206498029074528
+              ],
+              "coherence_component": [
+                0.0009694998701772484,
+                -0.00024177214134457614
+              ],
+              "bright_target_populations": [
+                0.22653381811694426,
+                0.16541776241153464
+              ],
+              "ground_population": 0.6079321176219015,
+              "other_population": 0.00011630184961963774,
+              "continuum_pseudostate_population": 0.0001162740515362993,
+              "internal_energy_eV": 28.115929640945943,
+              "field_work_eV": 28.061350377331376,
+              "work_discrepancy_eV": -0.05457926361456783,
+              "fluence_proxy_eV_cubed": [
+                52787509.97824139,
+                41365663.63391046
+              ],
+              "canonical_peak_field_eV2": [
+                10315.114128027864,
+                9131.212440763691
+              ],
+              "free_norm_error": 1.4016565685892601e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5338769793678275,
+                6.185570290688803
+              ],
+              "source_difference": [
+                -0.980057350170243,
+                -1.1007143992069137
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5329035521761125,
+                6.185825496256244
+              ],
+              "only_bright_population_model": [
+                3.5333235659478524,
+                6.1864724189361375
+              ],
+              "coherence_component": [
+                0.0009734271917150039,
+                -0.0002552055674405196
+              ],
+              "bright_target_populations": [
+                0.23018153057650953,
+                0.1686345290225673
+              ],
+              "ground_population": 0.6010629457482871,
+              "other_population": 0.0001209946526360417,
+              "continuum_pseudostate_population": 0.0001209651074950837,
+              "internal_energy_eV": 28.614637947800166,
+              "field_work_eV": 28.55906754568505,
+              "work_discrepancy_eV": -0.05557040211511576,
+              "fluence_proxy_eV_cubed": [
+                53817485.90108966,
+                42311133.9933115
+              ],
+              "canonical_peak_field_eV2": [
+                10415.260867134932,
+                9234.976218499643
+              ],
+              "free_norm_error": 1.407429728317311e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5402862069640637,
+                6.218101677713588
+              ],
+              "source_difference": [
+                -0.9736481225740068,
+                -1.0681830121821285
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5393069940684425,
+                6.218334512562905
+              ],
+              "only_bright_population_model": [
+                3.5397153702269137,
+                6.21896342892979
+              ],
+              "coherence_component": [
+                0.0009792128956211954,
+                -0.00023283484931635456
+              ],
+              "bright_target_populations": [
+                0.23089241277198388,
+                0.1616316971871199
+              ],
+              "ground_population": 0.6073585445006212,
+              "other_population": 0.00011734554027498234,
+              "continuum_pseudostate_population": 0.0001173183971635394,
+              "internal_energy_eV": 28.08266163243281,
+              "field_work_eV": 28.02843450465987,
+              "work_discrepancy_eV": -0.054227127772937596,
+              "fluence_proxy_eV_cubed": [
+                53817485.90108966,
+                40430876.5554066
+              ],
+              "canonical_peak_field_eV2": [
+                10415.260867134932,
+                9027.44866302774
+              ],
+              "free_norm_error": 1.4239720513842258e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.53709359952022,
+            6.201902208557616
+          ],
+          "source_difference": [
+            -0.9768407300178503,
+            -1.0843824813381007
+          ],
+          "diagonal_all_Ritz_source": [
+            3.536117272110994,
+            6.202146176949486
+          ],
+          "only_bright_population_model": [
+            3.53653140234593,
+            6.20278400571541
+          ],
+          "coherence_component": [
+            0.000976327409226041,
+            -0.00024396839187001973
+          ],
+          "bright_target_populations": [
+            0.23053877202990966,
+            0.16511877501485048
+          ],
+          "ground_population": 0.604223302543936,
+          "other_population": 0.00011915041130394766,
+          "continuum_pseudostate_population": 0.00011912208699976074,
+          "internal_energy_eV": 28.34758048411803,
+          "field_work_eV": 28.292684443214323,
+          "work_discrepancy_eV": -0.054896040903708025,
+          "fluence_proxy_eV_cubed": [
+            53817485.90108966,
+            41365663.63391046
+          ],
+          "canonical_peak_field_eV2": [
+            10415.260867134932,
+            9131.212440763691
+          ],
+          "free_norm_error": 1.3882228699912957e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.53709359952022,
+                6.201902208557616
+              ],
+              [
+                3.533313244255061,
+                6.201802238652203
+              ],
+              [
+                3.535216770521103,
+                6.202850501568439
+              ],
+              [
+                3.5378035860239443,
+                6.203499300899254
+              ],
+              [
+                3.540289244968447,
+                6.205128484515036
+              ],
+              [
+                3.5438374905241847,
+                6.200903372454942
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.536117272110994,
+              6.202146176949486
+            ]
+          }
+        },
+        "pairs": 64,
+        "seed": 329,
+        "states_retained": [
+          36,
+          64,
+          88
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348073742241536,
+            3.0269687501113864
+          ],
+          [
+            0.92941374975975,
+            0.8970158792460924
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.01238359631296293
+      }
+    },
+    {
+      "energy_cutoff_E0": 13.0,
+      "kept_L2": true,
+      "pairs": 96,
+      "seed": 1171,
+      "held_carriers": {
+        "J_channel_source_per_knob": [
+          [
+            -2.6177211003044043,
+            -0.6479958369802308
+          ],
+          [
+            -0.7633466276542045,
+            -3.2627548381573668
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.619410343538897,
+            -0.6480443478326325
+          ],
+          [
+            -0.7621748958908547,
+            -3.263019466649819
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.594526018226695,
+            -0.6360155261337042
+          ],
+          [
+            -0.726635844341228,
+            -3.243002578735066
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.7939096279334423,
+            -0.07161013330219401
+          ],
+          [
+            -0.06222614817118777,
+            0.6982754062604762
+          ]
+        ],
+        "work_derivative_eV": [
+          46.46112657241481,
+          53.35833318589671
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.716683105145397,
+            2.164924078927419
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7167729535285945
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.530124968798699,
+                6.199865373969026
+              ],
+              "source_difference": [
+                -0.99262755638801,
+                -1.0925881251643448
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5295591292351554,
+                6.200268182717424
+              ],
+              "only_bright_population_model": [
+                3.5344327381040337,
+                6.207552312265884
+              ],
+              "coherence_component": [
+                0.0005658395635435021,
+                -0.00040280874839737635
+              ],
+              "bright_target_populations": [
+                0.23222465970380318,
+                0.1644307779577975
+              ],
+              "ground_population": 0.6020446704008717,
+              "other_population": 0.001299891937527553,
+              "continuum_pseudostate_population": 0.0012998903570292488,
+              "internal_energy_eV": 28.589464259096165,
+              "field_work_eV": 28.534093822456263,
+              "work_discrepancy_eV": -0.05537043663990124,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 9.037215420448774e-14
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.556302179801743,
+                6.207498840245568
+              ],
+              "source_difference": [
+                -0.966450345384966,
+                -1.0849546588878027
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5557532326705443,
+                6.207889931676332
+              ],
+              "only_bright_population_model": [
+                3.5603779982863006,
+                6.214818670709296
+              ],
+              "coherence_component": [
+                0.0005489471311985739,
+                -0.0003910914307638791
+              ],
+              "bright_target_populations": [
+                0.22428556342446876,
+                0.16505303943950939
+              ],
+              "ground_population": 0.6094264257530225,
+              "other_population": 0.001234971382999328,
+              "continuum_pseudostate_population": 0.0012349698622694705,
+              "internal_energy_eV": 28.124215358070003,
+              "field_work_eV": 28.069482556732115,
+              "work_discrepancy_eV": -0.05473280133788852,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 1.0746958878371515e-13
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.539999218364446,
+                6.187312295838014
+              ],
+              "source_difference": [
+                -0.9827533068222629,
+                -1.1051412032953571
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5394415937585855,
+                6.187707913125836
+              ],
+              "only_bright_population_model": [
+                3.544250017603762,
+                6.194913320112132
+              ],
+              "coherence_component": [
+                0.0005576246058605072,
+                -0.0003956172878218922
+              ],
+              "bright_target_populations": [
+                0.22788392801393517,
+                0.1682487979940302
+              ],
+              "ground_population": 0.6025831260376016,
+              "other_population": 0.0012841479544331014,
+              "continuum_pseudostate_population": 0.0012841464076702935,
+              "internal_energy_eV": 28.624718815080808,
+              "field_work_eV": 28.568989540271957,
+              "work_discrepancy_eV": -0.055729274808849566,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 1.092459456231154e-13
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5464791767342483,
+                6.219939844219588
+              ],
+              "source_difference": [
+                -0.9762733484524606,
+                -1.0725136549137835
+              ],
+              "diagonal_all_Ritz_source": [
+                3.545922037236912,
+                6.220338107792334
+              ],
+              "only_bright_population_model": [
+                3.550610172865099,
+                6.227343345899483
+              ],
+              "coherence_component": [
+                0.0005571394973364896,
+                -0.00039826357274641566
+              ],
+              "bright_target_populations": [
+                0.2286000293469571,
+                0.16126604393142543
+              ],
+              "ground_population": 0.6088836525327872,
+              "other_population": 0.0012502741888302804,
+              "continuum_pseudostate_population": 0.001250272634663026,
+              "internal_energy_eV": 28.089783880866324,
+              "field_work_eV": 28.03540620841299,
+              "work_discrepancy_eV": -0.05437767245333494,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 7.771561172376096e-14
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.5432512880963114,
+            6.20369227714251
+          ],
+          "source_difference": [
+            -0.9795012370903975,
+            -1.0887612219908611
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5426939119249203,
+            6.204089227956171
+          ],
+          "only_bright_population_model": [
+            3.547441895115967,
+            6.211194056359567
+          ],
+          "coherence_component": [
+            0.0005573761713910663,
+            -0.00039695081366097895
+          ],
+          "bright_target_populations": [
+            0.2282437899104922,
+            0.16474317238194502
+          ],
+          "ground_population": 0.6057459101832587,
+          "other_population": 0.0012671275243040236,
+          "continuum_pseudostate_population": 0.0012671259737750394,
+          "internal_energy_eV": 28.356180025074284,
+          "field_work_eV": 28.301129282108892,
+          "work_discrepancy_eV": -0.055050742965393244,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 4.651834473179406e-14,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.5432512880963114,
+                6.20369227714251
+              ],
+              [
+                3.5421878635793935,
+                6.204625013301048
+              ],
+              [
+                3.5433583966670397,
+                6.203355813802994
+              ],
+              [
+                3.5432638618618344,
+                6.203494765736186
+              ],
+              [
+                3.5423981387718597,
+                6.2042120112964945
+              ],
+              [
+                3.5427867122042205,
+                6.204174750837637
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.5426939119249203,
+              6.204089227956171
+            ]
+          }
+        },
+        "pairs": 96,
+        "seed": 1171,
+        "states_retained": [
+          43,
+          76,
+          107
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.00834580111268433
+      },
+      "retuned_each_basis": {
+        "J_channel_source_per_knob": [
+          [
+            -2.6364830382200832,
+            -0.647709698785226
+          ],
+          [
+            -0.7701117245822786,
+            -3.2604985542459275
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.6380341434356858,
+            -0.6477427471519803
+          ],
+          [
+            -0.7689820943126868,
+            -3.260811599072966
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.6126961875283516,
+            -0.6353832064209364
+          ],
+          [
+            -0.7327602835296432,
+            -3.2402443621376342
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.7993796351282972,
+            -0.07157941275713897
+          ],
+          [
+            -0.06242083565423939,
+            0.6976896635350005
+          ]
+        ],
+        "work_derivative_eV": [
+          46.811377144306476,
+          53.32582962740382
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.7236601013837,
+            2.1745916868839212
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7123490924034177
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.524424981338806,
+                6.198706750317257
+              ],
+              "source_difference": [
+                -0.9983275438479029,
+                -1.0937467488161143
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5239329431174764,
+                6.199056776446059
+              ],
+              "only_bright_population_model": [
+                3.5289087439477025,
+                6.206500699472048
+              ],
+              "coherence_component": [
+                0.0004920382213295937,
+                -0.00035002612880230544
+              ],
+              "bright_target_populations": [
+                0.23395800723733642,
+                0.16418294420383345
+              ],
+              "ground_population": 0.6005312774078009,
+              "other_population": 0.0013277711510292223,
+              "continuum_pseudostate_population": 0.0013277695453033688,
+              "internal_energy_eV": 28.683861822004697,
+              "field_work_eV": 28.628368643524464,
+              "work_discrepancy_eV": -0.05549317848023159,
+              "fluence_proxy_eV_cubed": [
+                55528029.89123182,
+                41427025.310442254
+              ],
+              "canonical_peak_field_eV2": [
+                10579.486329472398,
+                9137.982535493413
+              ],
+              "free_norm_error": 7.571721027943568e-14
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.550789811721007,
+                6.20640786756308
+              ],
+              "source_difference": [
+                -0.9719627134657021,
+                -1.0860456315702915
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5503132845518333,
+                6.206746597389186
+              ],
+              "only_bright_population_model": [
+                3.555035705822986,
+                6.213828302307345
+              ],
+              "coherence_component": [
+                0.0004765271691735684,
+                -0.0003387298261063876
+              ],
+              "bright_target_populations": [
+                0.22596421088605345,
+                0.16480715256037584
+              ],
+              "ground_population": 0.6079670001442878,
+              "other_population": 0.0012616364092828958,
+              "continuum_pseudostate_population": 0.0012616348636851845,
+              "internal_energy_eV": 28.21510527401881,
+              "field_work_eV": 28.1602548720814,
+              "work_discrepancy_eV": -0.05485040193741162,
+              "fluence_proxy_eV_cubed": [
+                53432822.59556269,
+                41427025.310442254
+              ],
+              "canonical_peak_field_eV2": [
+                10377.972304149114,
+                9137.982535493413
+              ],
+              "free_norm_error": 8.526512829121202e-14
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5343945354574853,
+                6.18619862965744
+              ],
+              "source_difference": [
+                -0.9883579897292236,
+                -1.106254869475931
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5339100991755927,
+                6.186541422915295
+              ],
+              "only_bright_population_model": [
+                3.53882009198123,
+                6.193905952022462
+              ],
+              "coherence_component": [
+                0.00048443628189254184,
+                -0.00034279325785480097
+              ],
+              "bright_target_populations": [
+                0.22959004594384053,
+                0.16799905321177086
+              ],
+              "ground_population": 0.6010990170925403,
+              "other_population": 0.0013118837518483195,
+              "continuum_pseudostate_population": 0.0013118821803593276,
+              "internal_energy_eV": 28.717200937398,
+              "field_work_eV": 28.66135188211522,
+              "work_discrepancy_eV": -0.055849055282781564,
+              "fluence_proxy_eV_cubed": [
+                54475389.68739797,
+                42373898.177171126
+              ],
+              "canonical_peak_field_eV2": [
+                10478.729316810755,
+                9241.82324612402
+              ],
+              "free_norm_error": 1.1390888232654106e-13
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5408716324453375,
+                6.218803615199899
+              ],
+              "source_difference": [
+                -0.9818808927413714,
+                -1.0736498839334718
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5403875266471125,
+                6.2191495389060245
+              ],
+              "only_bright_population_model": [
+                3.5451739240454394,
+                6.226308395643838
+              ],
+              "coherence_component": [
+                0.00048410579822499855,
+                -0.0003459237061251841
+              ],
+              "bright_target_populations": [
+                0.23030584007141192,
+                0.16102215657642086
+              ],
+              "ground_population": 0.6073949246452862,
+              "other_population": 0.0012770787068809852,
+              "continuum_pseudostate_population": 0.0012770771274178735,
+              "internal_energy_eV": 28.182591831438355,
+              "field_work_eV": 28.12809358584118,
+              "work_discrepancy_eV": -0.05449824559717588,
+              "fluence_proxy_eV_cubed": [
+                54475389.68739797,
+                40490851.57215098
+              ],
+              "canonical_peak_field_eV2": [
+                10478.729316810755,
+                9034.141824862807
+              ],
+              "free_norm_error": 1.1679546219056647e-13
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.537645230131837,
+            6.202567538600905
+          ],
+          "source_difference": [
+            -0.9851072950548718,
+            -1.0898859605324658
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5371609667895942,
+            6.202911908591786
+          ],
+          "only_bright_population_model": [
+            3.542008856830605,
+            6.210173093194712
+          ],
+          "coherence_component": [
+            0.00048426334224282996,
+            -0.00034436999088072184
+          ],
+          "bright_target_populations": [
+            0.22994975509914123,
+            0.16449631504537227
+          ],
+          "ground_population": 0.604259534570265,
+          "other_population": 0.0012943952852214613,
+          "continuum_pseudostate_population": 0.0012943937096956864,
+          "internal_energy_eV": 28.44882135999453,
+          "field_work_eV": 28.3936504493738,
+          "work_discrepancy_eV": -0.05517091062072536,
+          "fluence_proxy_eV_cubed": [
+            54475389.68739797,
+            41427025.310442254
+          ],
+          "canonical_peak_field_eV2": [
+            10478.729316810755,
+            9137.982535493413
+          ],
+          "free_norm_error": 7.416289804496046e-14,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.537645230131837,
+                6.202567538600905
+              ],
+              [
+                3.536710289567888,
+                6.2034204313350365
+              ],
+              [
+                3.537818816759828,
+                6.202204165788544
+              ],
+              [
+                3.5377289175777658,
+                6.202339776636142
+              ],
+              [
+                3.5369455552850684,
+                6.202996732659384
+              ],
+              [
+                3.5371819120280246,
+                6.2030641353945875
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.5371609667895942,
+              6.202911908591786
+            ]
+          }
+        },
+        "pairs": 96,
+        "seed": 1171,
+        "states_retained": [
+          43,
+          76,
+          107
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.3500800393628114,
+            3.0299598399477077
+          ],
+          [
+            0.9237843983354307,
+            0.8963513033998404
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.009661358398941895
+      }
+    },
+    {
+      "energy_cutoff_E0": 18.0,
+      "kept_L2": true,
+      "pairs": 120,
+      "seed": 329,
+      "held_carriers": {
+        "J_channel_source_per_knob": [
+          [
+            -2.612350143832831,
+            -0.6498219380405512
+          ],
+          [
+            -0.7847199328944399,
+            -3.2911932387267306
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.6351935487058054,
+            -0.6507482705223833
+          ],
+          [
+            -0.7914935449906402,
+            -3.30107477891346
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.5632855562919055,
+            -0.5898008999483118
+          ],
+          [
+            -0.687068741217356,
+            -3.205179343520115
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.7882151635183882,
+            -0.08234527335762576
+          ],
+          [
+            -0.06666729670670446,
+            0.6922144600317648
+          ]
+        ],
+        "work_derivative_eV": [
+          47.45710568938861,
+          53.99798795466246
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.746068880712414,
+            2.1590155334834074
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7350819494422147
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5290006822507074,
+                6.19637106883583
+              ],
+              "source_difference": [
+                -0.9937912883067987,
+                -1.0944194556242275
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5258452774560083,
+                6.1910738414373
+              ],
+              "only_bright_population_model": [
+                3.5430111247251386,
+                6.2168525714027085
+              ],
+              "coherence_component": [
+                0.0031554047946991126,
+                0.005297227398530779
+              ],
+              "bright_target_populations": [
+                0.23106919358199196,
+                0.16291022165456168
+              ],
+              "ground_population": 0.6014909901875032,
+              "other_population": 0.004529594575943152,
+              "continuum_pseudostate_population": 0.00452959421238146,
+              "internal_energy_eV": 28.832283170531124,
+              "field_work_eV": 28.776564465631406,
+              "work_discrepancy_eV": -0.055718704899718065,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 4.728883951088392e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5551241836890357,
+                6.204218268164775
+              ],
+              "source_difference": [
+                -0.9676677868684704,
+                -1.086572256295283
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5521972129430663,
+                6.198988776887206
+              ],
+              "only_bright_population_model": [
+                3.5686439802880576,
+                6.223723258814882
+              ],
+              "coherence_component": [
+                0.0029269707459693706,
+                0.005229491277568776
+              ],
+              "bright_target_populations": [
+                0.22318704194680808,
+                0.16357689462162872
+              ],
+              "ground_population": 0.6088938821576105,
+              "other_population": 0.004342181273952694,
+              "continuum_pseudostate_population": 0.004342180933661122,
+              "internal_energy_eV": 28.35705587670592,
+              "field_work_eV": 28.30199340873752,
+              "work_discrepancy_eV": -0.0550624679684007,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 4.7903903066526254e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5388387489691797,
+                6.18378230413573
+              ],
+              "source_difference": [
+                -0.9839532215883264,
+                -1.107008220324328
+              ],
+              "diagonal_all_Ritz_source": [
+                3.535793081525529,
+                6.178469425515083
+              ],
+              "only_bright_population_model": [
+                3.552903207584226,
+                6.204204655742206
+              ],
+              "coherence_component": [
+                0.003045667443650757,
+                0.005312878620646444
+              ],
+              "bright_target_populations": [
+                0.2267032720355756,
+                0.16672012663312477
+              ],
+              "ground_population": 0.6020590422235742,
+              "other_population": 0.004517559107725444,
+              "continuum_pseudostate_population": 0.004517558755611183,
+              "internal_energy_eV": 28.865755550895503,
+              "field_work_eV": 28.809681951458046,
+              "work_discrepancy_eV": -0.056073599437457114,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 4.727995772668692e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5453369683495852,
+                6.216694236522997
+              ],
+              "source_difference": [
+                -0.9774550022079209,
+                -1.0740962879370608
+              ],
+              "diagonal_all_Ritz_source": [
+                3.542300564230753,
+                6.211480173304218
+              ],
+              "only_bright_population_model": [
+                3.558801216583709,
+                6.236256449177407
+              ],
+              "coherence_component": [
+                0.0030364041188324364,
+                0.0052140632187791525
+              ],
+              "bright_target_populations": [
+                0.22752672476915187,
+                0.15979798203280712
+              ],
+              "ground_population": 0.6083214877717091,
+              "other_population": 0.004353805426331903,
+              "continuum_pseudostate_population": 0.004353805074941669,
+              "internal_energy_eV": 28.32441337155483,
+              "field_work_eV": 28.26970207191142,
+              "work_discrepancy_eV": -0.05471129964340883,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 4.717115587027365e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.542100075711916,
+            6.200305629847447
+          ],
+          "source_difference": [
+            -0.9806918948455903,
+            -1.0904848946126107
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5390591643508253,
+            6.195042273035
+          ],
+          "only_bright_population_model": [
+            3.5558630403373885,
+            6.2202956429515135
+          ],
+          "coherence_component": [
+            0.003040911361090526,
+            0.005263356812447384
+          ],
+          "bright_target_populations": [
+            0.2271170507588571,
+            0.16324489547283993
+          ],
+          "ground_population": 0.6052027833705121,
+          "other_population": 0.0044352703977907915,
+          "continuum_pseudostate_population": 0.0044352700459501125,
+          "internal_energy_eV": 28.593988858214384,
+          "field_work_eV": 28.53859918714007,
+          "work_discrepancy_eV": -0.055389671074316325,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 4.822586774366755e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.542100075711916,
+                6.200305629847447
+              ],
+              [
+                3.5380816363986245,
+                6.193659679169406
+              ],
+              [
+                3.547074999559036,
+                6.198821149251858
+              ],
+              [
+                3.55159602352006,
+                6.1952186097809525
+              ],
+              [
+                3.54872348088926,
+                6.1985695554867215
+              ],
+              [
+                3.5509615291578522,
+                6.19729181202392
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.5390591643508253,
+              6.195042273035
+            ]
+          }
+        },
+        "pairs": 120,
+        "seed": 329,
+        "states_retained": [
+          59,
+          111,
+          154
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 1.8170652252089583e-05
+      },
+      "retuned_each_basis": {
+        "J_channel_source_per_knob": [
+          [
+            -2.612350143832831,
+            -0.6498219380405512
+          ],
+          [
+            -0.7847199328944399,
+            -3.2911932387267306
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.6351935487058054,
+            -0.6507482705223833
+          ],
+          [
+            -0.7914935449906402,
+            -3.30107477891346
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.5632855562919055,
+            -0.5898008999483118
+          ],
+          [
+            -0.687068741217356,
+            -3.205179343520115
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.7882151635183882,
+            -0.08234527335762576
+          ],
+          [
+            -0.06666729670670446,
+            0.6922144600317648
+          ]
+        ],
+        "work_derivative_eV": [
+          47.45710568938861,
+          53.99798795466246
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.746068880712414,
+            2.1590155334834074
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7350819494422147
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5290006822507074,
+                6.19637106883583
+              ],
+              "source_difference": [
+                -0.9937912883067987,
+                -1.0944194556242275
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5258452774560083,
+                6.1910738414373
+              ],
+              "only_bright_population_model": [
+                3.5430111247251386,
+                6.2168525714027085
+              ],
+              "coherence_component": [
+                0.0031554047946991126,
+                0.005297227398530779
+              ],
+              "bright_target_populations": [
+                0.23106919358199196,
+                0.16291022165456168
+              ],
+              "ground_population": 0.6014909901875032,
+              "other_population": 0.004529594575943152,
+              "continuum_pseudostate_population": 0.00452959421238146,
+              "internal_energy_eV": 28.832283170531124,
+              "field_work_eV": 28.776564465631406,
+              "work_discrepancy_eV": -0.055718704899718065,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 4.728883951088392e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5551241836890357,
+                6.204218268164775
+              ],
+              "source_difference": [
+                -0.9676677868684704,
+                -1.086572256295283
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5521972129430663,
+                6.198988776887206
+              ],
+              "only_bright_population_model": [
+                3.5686439802880576,
+                6.223723258814882
+              ],
+              "coherence_component": [
+                0.0029269707459693706,
+                0.005229491277568776
+              ],
+              "bright_target_populations": [
+                0.22318704194680808,
+                0.16357689462162872
+              ],
+              "ground_population": 0.6088938821576105,
+              "other_population": 0.004342181273952694,
+              "continuum_pseudostate_population": 0.004342180933661122,
+              "internal_energy_eV": 28.35705587670592,
+              "field_work_eV": 28.30199340873752,
+              "work_discrepancy_eV": -0.0550624679684007,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 4.7903903066526254e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5388387489691797,
+                6.18378230413573
+              ],
+              "source_difference": [
+                -0.9839532215883264,
+                -1.107008220324328
+              ],
+              "diagonal_all_Ritz_source": [
+                3.535793081525529,
+                6.178469425515083
+              ],
+              "only_bright_population_model": [
+                3.552903207584226,
+                6.204204655742206
+              ],
+              "coherence_component": [
+                0.003045667443650757,
+                0.005312878620646444
+              ],
+              "bright_target_populations": [
+                0.2267032720355756,
+                0.16672012663312477
+              ],
+              "ground_population": 0.6020590422235742,
+              "other_population": 0.004517559107725444,
+              "continuum_pseudostate_population": 0.004517558755611183,
+              "internal_energy_eV": 28.865755550895503,
+              "field_work_eV": 28.809681951458046,
+              "work_discrepancy_eV": -0.056073599437457114,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 4.727995772668692e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.5453369683495852,
+                6.216694236522997
+              ],
+              "source_difference": [
+                -0.9774550022079209,
+                -1.0740962879370608
+              ],
+              "diagonal_all_Ritz_source": [
+                3.542300564230753,
+                6.211480173304218
+              ],
+              "only_bright_population_model": [
+                3.558801216583709,
+                6.236256449177407
+              ],
+              "coherence_component": [
+                0.0030364041188324364,
+                0.0052140632187791525
+              ],
+              "bright_target_populations": [
+                0.22752672476915187,
+                0.15979798203280712
+              ],
+              "ground_population": 0.6083214877717091,
+              "other_population": 0.004353805426331903,
+              "continuum_pseudostate_population": 0.004353805074941669,
+              "internal_energy_eV": 28.32441337155483,
+              "field_work_eV": 28.26970207191142,
+              "work_discrepancy_eV": -0.05471129964340883,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 4.717115587027365e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.542100075711916,
+            6.200305629847447
+          ],
+          "source_difference": [
+            -0.9806918948455903,
+            -1.0904848946126107
+          ],
+          "diagonal_all_Ritz_source": [
+            3.5390591643508253,
+            6.195042273035
+          ],
+          "only_bright_population_model": [
+            3.5558630403373885,
+            6.2202956429515135
+          ],
+          "coherence_component": [
+            0.003040911361090526,
+            0.005263356812447384
+          ],
+          "bright_target_populations": [
+            0.2271170507588571,
+            0.16324489547283993
+          ],
+          "ground_population": 0.6052027833705121,
+          "other_population": 0.0044352703977907915,
+          "continuum_pseudostate_population": 0.0044352700459501125,
+          "internal_energy_eV": 28.593988858214384,
+          "field_work_eV": 28.53859918714007,
+          "work_discrepancy_eV": -0.055389671074316325,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 4.822586774366755e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.542100075711916,
+                6.200305629847447
+              ],
+              [
+                3.5380816363986245,
+                6.193659679169406
+              ],
+              [
+                3.547074999559036,
+                6.198821149251858
+              ],
+              [
+                3.55159602352006,
+                6.1952186097809525
+              ],
+              [
+                3.54872348088926,
+                6.1985695554867215
+              ],
+              [
+                3.5509615291578522,
+                6.19729181202392
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.5390591643508253,
+              6.195042273035
+            ]
+          }
+        },
+        "pairs": 120,
+        "seed": 329,
+        "states_retained": [
+          59,
+          111,
+          154
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 1.8170652252089583e-05
+      }
+    },
+    {
+      "energy_cutoff_E0": 13.0,
+      "kept_L2": false,
+      "pairs": 120,
+      "seed": 329,
+      "held_carriers": {
+        "J_channel_source_per_knob": [
+          [
+            -2.620777207267011,
+            -0.6562230575970496
+          ],
+          [
+            -0.7408479476426422,
+            -3.2574246622301573
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.631106412973283,
+            -0.6431057328328382
+          ],
+          [
+            -0.7459186276564722,
+            -3.2654752878964466
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.629815412156411,
+            -0.6419547495321254
+          ],
+          [
+            -0.74397712047789,
+            -3.2636137213149397
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.8052914256650834,
+            -0.07015521830798233
+          ],
+          [
+            -0.05932403021877419,
+            0.7011807524950731
+          ]
+        ],
+        "work_derivative_eV": [
+          46.570782288125656,
+          53.19048689618846
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.7070524448520352,
+            2.1717585395711954
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7069358205834324
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5265959238451696,
+                6.205984372645894
+              ],
+              "source_difference": [
+                -0.9961960467123365,
+                -1.0848061518141643
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5268802653565943,
+                6.201171548488941
+              ],
+              "only_bright_population_model": [
+                3.5271939429629278,
+                6.2016585419284755
+              ],
+              "coherence_component": [
+                -0.00028434151142464614,
+                0.004812824156952722
+              ],
+              "bright_target_populations": [
+                0.23498496227182633,
+                0.1650425154622023
+              ],
+              "ground_population": 0.5998753914175304,
+              "other_population": 9.713084844087394e-05,
+              "continuum_pseudostate_population": 9.713018796853619e-05,
+              "internal_energy_eV": 28.62582032260543,
+              "field_work_eV": 28.570511753967363,
+              "work_discrepancy_eV": -0.0553085686380689,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 3.2942537586677645e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5528036959178397,
+                6.21339285212232
+              ],
+              "source_difference": [
+                -0.9699882746396664,
+                -1.0773976723377379
+              ],
+              "diagonal_all_Ritz_source": [
+                3.553191329486327,
+                6.208630734765506
+              ],
+              "only_bright_population_model": [
+                3.553492097084492,
+                6.209098313133254
+              ],
+              "coherence_component": [
+                -0.00038763356848736663,
+                0.0047621173568144215
+              ],
+              "bright_target_populations": [
+                0.2269320480151755,
+                0.16563575576439005
+              ],
+              "ground_population": 0.6073387273400158,
+              "other_population": 9.346888041861234e-05,
+              "continuum_pseudostate_population": 9.34682497913502e-05,
+              "internal_energy_eV": 28.159473345718702,
+              "field_work_eV": 28.104803931086106,
+              "work_discrepancy_eV": -0.054669414632594004,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 3.212763388660278e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5364441839708616,
+                6.193344318124569
+              ],
+              "source_difference": [
+                -0.9863477865866446,
+                -1.0974462063354888
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5368459785236714,
+                6.188516493994899
+              ],
+              "only_bright_population_model": [
+                3.537158959340055,
+                6.1890031021570975
+              ],
+              "coherence_component": [
+                -0.0004017945528098643,
+                0.0048278241296699775
+              ],
+              "bright_target_populations": [
+                0.23059427046585024,
+                0.16886060395409902
+              ],
+              "ground_population": 0.6004478325906154,
+              "other_population": 9.729298943528253e-05,
+              "continuum_pseudostate_population": 9.72923208306215e-05,
+              "internal_energy_eV": 28.659695550301233,
+              "field_work_eV": 28.604031880113343,
+              "work_discrepancy_eV": -0.05566367018788974,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 3.3584246494910985e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.543006414546832,
+                6.225918564746871
+              ],
+              "source_difference": [
+                -0.9797855560106741,
+                -1.0648719597131873
+              ],
+              "diagonal_all_Ritz_source": [
+                3.543277035852,
+                6.221171246873864
+              ],
+              "only_bright_population_model": [
+                3.5435785068353765,
+                6.221639239370247
+              ],
+              "coherence_component": [
+                -0.00027062130516775085,
+                0.004747317873007084
+              ],
+              "bright_target_populations": [
+                0.23129582264893006,
+                0.1618487964291483
+              ],
+              "ground_population": 0.6067620610178629,
+              "other_population": 9.331990405880841e-05,
+              "continuum_pseudostate_population": 9.331928124729521e-05,
+              "internal_energy_eV": 28.12644506638681,
+              "field_work_eV": 28.07212701115146,
+              "work_discrepancy_eV": -0.05431805523535426,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 3.303579632074616e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.539737540557123,
+            6.209697864130898
+          ],
+          "source_difference": [
+            -0.983054430000383,
+            -1.0810926603291602
+          ],
+          "diagonal_all_Ritz_source": [
+            3.54007357741029,
+            6.20491036341916
+          ],
+          "only_bright_population_model": [
+            3.5403807168174173,
+            6.205387527831606
+          ],
+          "coherence_component": [
+            -0.00033603685316663245,
+            0.0047875007117381685
+          ],
+          "bright_target_populations": [
+            0.23094682641415576,
+            0.16534034919444754
+          ],
+          "ground_population": 0.6036175478091733,
+          "other_population": 9.527658222341362e-05,
+          "continuum_pseudostate_population": 9.527593679391546e-05,
+          "internal_energy_eV": 28.3919973195428,
+          "field_work_eV": 28.337009189349804,
+          "work_discrepancy_eV": -0.05498813019299456,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 3.2520652837320085e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.539737540557123,
+                6.209697864130898
+              ],
+              [
+                3.5361837620474907,
+                6.20271156671332
+              ],
+              [
+                3.5451486729366954,
+                6.206852619597322
+              ],
+              [
+                3.5492102756148176,
+                6.204815423897315
+              ],
+              [
+                3.54613955320023,
+                6.209515509728656
+              ],
+              [
+                3.5479502770281743,
+                6.208393817022839
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.54007357741029,
+              6.20491036341916
+            ]
+          }
+        },
+        "pairs": 120,
+        "seed": 329,
+        "states_retained": [
+          51,
+          92,
+          0
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.013049509204136413
+      },
+      "retuned_each_basis": {
+        "J_channel_source_per_knob": [
+          [
+            -2.620777207267011,
+            -0.6562230575970496
+          ],
+          [
+            -0.7408479476426422,
+            -3.2574246622301573
+          ]
+        ],
+        "diagonal_population_J": [
+          [
+            -2.631106412973283,
+            -0.6431057328328382
+          ],
+          [
+            -0.7459186276564722,
+            -3.2654752878964466
+          ]
+        ],
+        "bright_only_population_J": [
+          [
+            -2.629815412156411,
+            -0.6419547495321254
+          ],
+          [
+            -0.74397712047789,
+            -3.2636137213149397
+          ]
+        ],
+        "endogenous_population_J": [
+          [
+            0.8052914256650834,
+            -0.07015521830798233
+          ],
+          [
+            -0.05932403021877419,
+            0.7011807524950731
+          ]
+        ],
+        "work_derivative_eV": [
+          46.570782288125656,
+          53.19048689618846
+        ],
+        "source_svd": {
+          "singular_values": [
+            3.7070524448520352,
+            2.1717585395711954
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7069358205834324
+        },
+        "step": 0.005,
+        "dt": 0.04,
+        "sampled_trajectories": [
+          {
+            "input_index": 0,
+            "positive": {
+              "knobs": [
+                0.525,
+                0.44
+              ],
+              "actual_source": [
+                3.5265959238451696,
+                6.205984372645894
+              ],
+              "source_difference": [
+                -0.9961960467123365,
+                -1.0848061518141643
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5268802653565943,
+                6.201171548488941
+              ],
+              "only_bright_population_model": [
+                3.5271939429629278,
+                6.2016585419284755
+              ],
+              "coherence_component": [
+                -0.00028434151142464614,
+                0.004812824156952722
+              ],
+              "bright_target_populations": [
+                0.23498496227182633,
+                0.1650425154622023
+              ],
+              "ground_population": 0.5998753914175304,
+              "other_population": 9.713084844087394e-05,
+              "continuum_pseudostate_population": 9.713018796853619e-05,
+              "internal_energy_eV": 28.62582032260543,
+              "field_work_eV": 28.570511753967363,
+              "work_discrepancy_eV": -0.0553085686380689,
+              "fluence_proxy_eV_cubed": [
+                55128600.3486587,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10541.366968346856,
+                9155.152591546579
+              ],
+              "free_norm_error": 3.2942537586677645e-12
+            },
+            "negative": {
+              "knobs": [
+                0.515,
+                0.44
+              ],
+              "actual_source": [
+                3.5528036959178397,
+                6.21339285212232
+              ],
+              "source_difference": [
+                -0.9699882746396664,
+                -1.0773976723377379
+              ],
+              "diagonal_all_Ritz_source": [
+                3.553191329486327,
+                6.208630734765506
+              ],
+              "only_bright_population_model": [
+                3.553492097084492,
+                6.209098313133254
+              ],
+              "coherence_component": [
+                -0.00038763356848736663,
+                0.0047621173568144215
+              ],
+              "bright_target_populations": [
+                0.2269320480151755,
+                0.16563575576439005
+              ],
+              "ground_population": 0.6073387273400158,
+              "other_population": 9.346888041861234e-05,
+              "continuum_pseudostate_population": 9.34682497913502e-05,
+              "internal_energy_eV": 28.159473345718702,
+              "field_work_eV": 28.104803931086106,
+              "work_discrepancy_eV": -0.054669414632594004,
+              "fluence_proxy_eV_cubed": [
+                53048464.49876836,
+                41582852.40619259
+              ],
+              "canonical_peak_field_eV2": [
+                10340.57902609263,
+                9155.152591546579
+              ],
+              "free_norm_error": 3.212763388660278e-12
+            }
+          },
+          {
+            "input_index": 1,
+            "positive": {
+              "knobs": [
+                0.52,
+                0.445
+              ],
+              "actual_source": [
+                3.5364441839708616,
+                6.193344318124569
+              ],
+              "source_difference": [
+                -0.9863477865866446,
+                -1.0974462063354888
+              ],
+              "diagonal_all_Ritz_source": [
+                3.5368459785236714,
+                6.188516493994899
+              ],
+              "only_bright_population_model": [
+                3.537158959340055,
+                6.1890031021570975
+              ],
+              "coherence_component": [
+                -0.0004017945528098643,
+                0.0048278241296699775
+              ],
+              "bright_target_populations": [
+                0.23059427046585024,
+                0.16886060395409902
+              ],
+              "ground_population": 0.6004478325906154,
+              "other_population": 9.729298943528253e-05,
+              "continuum_pseudostate_population": 9.72923208306215e-05,
+              "internal_energy_eV": 28.659695550301233,
+              "field_work_eV": 28.604031880113343,
+              "work_discrepancy_eV": -0.05566367018788974,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                42533286.920125425
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9259.188416450517
+              ],
+              "free_norm_error": 3.3584246494910985e-12
+            },
+            "negative": {
+              "knobs": [
+                0.52,
+                0.435
+              ],
+              "actual_source": [
+                3.543006414546832,
+                6.225918564746871
+              ],
+              "source_difference": [
+                -0.9797855560106741,
+                -1.0648719597131873
+              ],
+              "diagonal_all_Ritz_source": [
+                3.543277035852,
+                6.221171246873864
+              ],
+              "only_bright_population_model": [
+                3.5435785068353765,
+                6.221639239370247
+              ],
+              "coherence_component": [
+                -0.00027062130516775085,
+                0.004747317873007084
+              ],
+              "bright_target_populations": [
+                0.23129582264893006,
+                0.1618487964291483
+              ],
+              "ground_population": 0.6067620610178629,
+              "other_population": 9.331990405880841e-05,
+              "continuum_pseudostate_population": 9.331928124729521e-05,
+              "internal_energy_eV": 28.12644506638681,
+              "field_work_eV": 28.07212701115146,
+              "work_discrepancy_eV": -0.05431805523535426,
+              "fluence_proxy_eV_cubed": [
+                54083532.097151294,
+                40643157.2652985
+              ],
+              "canonical_peak_field_eV2": [
+                10440.972997219744,
+                9051.11676664264
+              ],
+              "free_norm_error": 3.303579632074616e-12
+            }
+          }
+        ],
+        "working_state": {
+          "knobs": [
+            0.52,
+            0.44
+          ],
+          "actual_source": [
+            3.539737540557123,
+            6.209697864130898
+          ],
+          "source_difference": [
+            -0.983054430000383,
+            -1.0810926603291602
+          ],
+          "diagonal_all_Ritz_source": [
+            3.54007357741029,
+            6.20491036341916
+          ],
+          "only_bright_population_model": [
+            3.5403807168174173,
+            6.205387527831606
+          ],
+          "coherence_component": [
+            -0.00033603685316663245,
+            0.0047875007117381685
+          ],
+          "bright_target_populations": [
+            0.23094682641415576,
+            0.16534034919444754
+          ],
+          "ground_population": 0.6036175478091733,
+          "other_population": 9.527658222341362e-05,
+          "continuum_pseudostate_population": 9.527593679391546e-05,
+          "internal_energy_eV": 28.3919973195428,
+          "field_work_eV": 28.337009189349804,
+          "work_discrepancy_eV": -0.05498813019299456,
+          "fluence_proxy_eV_cubed": [
+            54083532.097151294,
+            41582852.40619259
+          ],
+          "canonical_peak_field_eV2": [
+            10440.972997219744,
+            9155.152591546579
+          ],
+          "free_norm_error": 3.2520652837320085e-12,
+          "source_free_time_samples": {
+            "t_after_drive_in_HBAR_over_E0": [
+              0.0,
+              2.0,
+              4.0,
+              8.0,
+              16.0,
+              32.0
+            ],
+            "value": [
+              [
+                3.539737540557123,
+                6.209697864130898
+              ],
+              [
+                3.5361837620474907,
+                6.20271156671332
+              ],
+              [
+                3.5451486729366954,
+                6.206852619597322
+              ],
+              [
+                3.5492102756148176,
+                6.204815423897315
+              ],
+              [
+                3.54613955320023,
+                6.209515509728656
+              ],
+              [
+                3.5479502770281743,
+                6.208393817022839
+              ]
+            ],
+            "infinite_time_diagonal_if_nondegenerate": [
+              3.54007357741029,
+              6.20491036341916
+            ]
+          }
+        },
+        "pairs": 120,
+        "seed": 329,
+        "states_retained": [
+          51,
+          92,
+          0
+        ],
+        "calibrated_drive_carrier_and_abs_d": [
+          [
+            2.348971924105593,
+            3.0264396697082496
+          ],
+          [
+            0.9271249585481648,
+            0.8946702388879376
+          ]
+        ],
+        "relative_to_primary_matrix_Frobenius": 0.013049509204136413
+      }
+    }
+  ],
+  "single_gauge_actual_source_control": {
+    "J_channel_source_per_knob": [
+      [
+        -1.5619253554775447
+      ]
+    ],
+    "diagonal_population_J": [
+      [
+        -1.5534986033316045
+      ]
+    ],
+    "bright_only_population_J": [
+      [
+        -1.5522908250699352
+      ]
+    ],
+    "endogenous_population_J": [
+      [
+        0.860395139635789
+      ]
+    ],
+    "work_derivative_eV": [
+      23.06131375892644
+    ],
+    "source_svd": {
+      "singular_values": [
+        1.5619253554775447
+      ],
+      "numerical_rank": 1,
+      "relative_rank_cutoff": 1e-08,
+      "absolute_rank_cutoff": 0.0,
+      "condition_number": 1.0
+    },
+    "step": 0.005,
+    "dt": 0.04,
+    "sampled_trajectories": [
+      {
+        "input_index": 0,
+        "positive": {
+          "knobs": [
+            0.525
+          ],
+          "actual_source": [
+            6.157495710569095
+          ],
+          "source_difference": [
+            -0.45419929426730565
+          ],
+          "diagonal_all_Ritz_source": [
+            6.1587625134802275
+          ],
+          "only_bright_population_model": [
+            6.158919181242514
+          ],
+          "coherence_component": [
+            -0.0012668029111324586
+          ],
+          "bright_target_populations": [
+            0.25096206952535893
+          ],
+          "ground_population": 0.7490022384810558,
+          "other_population": 3.569199358521846e-05,
+          "continuum_pseudostate_population": 3.5641076852189095e-05,
+          "internal_energy_eV": 6.7252331470029665,
+          "field_work_eV": 6.723490357791833,
+          "work_discrepancy_eV": -0.001742789211134492,
+          "fluence_proxy_eV_cubed": [
+            82922679.31401522
+          ],
+          "canonical_peak_field_eV2": [
+            12928.410136150182
+          ],
+          "free_norm_error": 1.2335688026610114e-11
+        },
+        "negative": {
+          "knobs": [
+            0.515
+          ],
+          "actual_source": [
+            6.1731149641238705
+          ],
+          "source_difference": [
+            -0.4385800407125302
+          ],
+          "diagonal_all_Ritz_source": [
+            6.174297499513544
+          ],
+          "only_bright_population_model": [
+            6.174442089493214
+          ],
+          "coherence_component": [
+            -0.0011825353896730562
+          ],
+          "bright_target_populations": [
+            0.24235811812900104
+          ],
+          "ground_population": 0.7576089068808655,
+          "other_population": 3.297499013343863e-05,
+          "continuum_pseudostate_population": 3.29276746198627e-05,
+          "internal_energy_eV": 6.494560049505458,
+          "field_work_eV": 6.492877220202568,
+          "work_discrepancy_eV": -0.001682829302889672,
+          "fluence_proxy_eV_cubed": [
+            79793805.42788115
+          ],
+          "canonical_peak_field_eV2": [
+            12682.154704985416
+          ],
+          "free_norm_error": 1.2496781387483225e-11
+        }
+      }
+    ],
+    "working_state": {
+      "knobs": [
+        0.52
+      ],
+      "actual_source": [
+        6.165328429361094
+      ],
+      "source_difference": [
+        -0.4463665754753068
+      ],
+      "diagonal_all_Ritz_source": [
+        6.166552665357569
+      ],
+      "only_bright_population_model": [
+        6.166703170347794
+      ],
+      "coherence_component": [
+        -0.0012242359964753646
+      ],
+      "bright_target_populations": [
+        0.24664760326362714
+      ],
+      "ground_population": 0.7533180906413688,
+      "other_population": 3.4306095004099646e-05,
+      "continuum_pseudostate_population": 3.42570024622136e-05,
+      "internal_energy_eV": 6.609560033128719,
+      "field_work_eV": 6.60784731321018,
+      "work_discrepancy_eV": -0.0017127199185396405,
+      "fluence_proxy_eV_cubed": [
+        81350721.0394913
+      ],
+      "canonical_peak_field_eV2": [
+        12805.282420567799
+      ],
+      "free_norm_error": 1.2402412430390086e-11,
+      "source_free_time_samples": {
+        "t_after_drive_in_HBAR_over_E0": [
+          0.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0
+        ],
+        "value": [
+          [
+            6.165328429361094
+          ],
+          [
+            6.167241358438696
+          ],
+          [
+            6.166887254949587
+          ],
+          [
+            6.168386616405166
+          ],
+          [
+            6.167497700578197
+          ],
+          [
+            6.165850330514575
+          ]
+        ],
+        "infinite_time_diagonal_if_nondegenerate": [
+          6.166552665357569
+        ]
+      }
+    },
+    "pairs": 64,
+    "seed": 329,
+    "states_retained": [
+      59,
+      110,
+      0
+    ],
+    "calibrated_drive_carrier_and_abs_d": [
+      [
+        0.9844594394484458
+      ],
+      [
+        0.7559447999133345
+      ]
+    ]
+  },
+  "nearby_joint_knob_sweep": [
+    {
+      "knob_offset": [
+        -0.08,
+        -0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.44,
+          0.36
+        ],
+        "actual_source": [
+          3.7956938245687115,
+          6.512643275066383
+        ],
+        "source_difference": [
+          -0.7270981459887946,
+          -0.7781472493936752
+        ],
+        "diagonal_all_Ritz_source": [
+          3.7941307693345605,
+          6.508721830671771
+        ],
+        "only_bright_population_model": [
+          3.802501311816987,
+          6.52126889253876
+        ],
+        "coherence_component": [
+          0.0015630552341510118,
+          0.003921444394611839
+        ],
+        "bright_target_populations": [
+          0.17160159743594022,
+          0.11512264291204868
+        ],
+        "ground_population": 0.711068780595752,
+        "other_population": 0.0022069790562591063,
+        "continuum_pseudostate_population": 0.0022069788731673857,
+        "internal_energy_eV": 20.763931333118254,
+        "field_work_eV": 20.72405172659694,
+        "work_discrepancy_eV": -0.039879606521312054,
+        "fluence_proxy_eV_cubed": [
+          38722528.89796042,
+          27836454.916542113
+        ],
+        "canonical_peak_field_eV2": [
+          8834.669459185936,
+          7490.579393083564
+        ],
+        "free_norm_error": 4.761302463407446e-12
+      },
+      "predicted_linear_source": [
+        3.8030768686792142,
+        6.526381948775284
+      ],
+      "absolute_source_error": 0.01559681043089517
+    },
+    {
+      "knob_offset": [
+        -0.08,
+        0.0
+      ],
+      "measured": {
+        "knobs": [
+          0.44,
+          0.44
+        ],
+        "actual_source": [
+          3.7405635303134543,
+          6.259996572191358
+        ],
+        "source_difference": [
+          -0.7822284402440518,
+          -1.0307939522686995
+        ],
+        "diagonal_all_Ritz_source": [
+          3.739270220054439,
+          6.255270597835354
+        ],
+        "only_bright_population_model": [
+          3.7509207127400117,
+          6.272975110769252
+        ],
+        "coherence_component": [
+          0.0012933102590153567,
+          0.004725974356004414
+        ],
+        "bright_target_populations": [
+          0.16717069956496153,
+          0.16822615727047532
+        ],
+        "ground_population": 0.6615145585445678,
+        "other_population": 0.0030885846199953937,
+        "continuum_pseudostate_population": 0.003088584429796421,
+        "internal_energy_eV": 24.98271503743074,
+        "field_work_eV": 24.93231749252196,
+        "work_discrepancy_eV": -0.05039754490878081,
+        "fluence_proxy_eV_cubed": [
+          38722528.89796042,
+          41582852.40619259
+        ],
+        "canonical_peak_field_eV2": [
+          8834.669459185936,
+          9155.152591546579
+        ],
+        "free_norm_error": 5.199396468924533e-12
+      },
+      "predicted_linear_source": [
+        3.751089875228311,
+        6.263082559974992
+      ],
+      "absolute_source_error": 0.010969378189636277
+    },
+    {
+      "knob_offset": [
+        -0.08,
+        0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.44,
+          0.52
+        ],
+        "actual_source": [
+          3.6781035354723812,
+          5.9717595187189785
+        ],
+        "source_difference": [
+          -0.8446884350851249,
+          -1.3190310057410795
+        ],
+        "diagonal_all_Ritz_source": [
+          3.6770653579260464,
+          5.966163025147282
+        ],
+        "only_bright_population_model": [
+          3.6925728366526487,
+          5.989933146899365
+        ],
+        "coherence_component": [
+          0.0010381775463348397,
+          0.005596493571696115
+        ],
+        "bright_target_populations": [
+          0.16197045663129522,
+          0.22880122316577456
+        ],
+        "ground_population": 0.6051002220902592,
+        "other_population": 0.004128098112671119,
+        "continuum_pseudostate_population": 0.00412809790913059,
+        "internal_energy_eV": 29.790997874706534,
+        "field_work_eV": 29.728604154602678,
+        "work_discrepancy_eV": -0.062393720103856756,
+        "fluence_proxy_eV_cubed": [
+          38722528.89796042,
+          58078529.3937732
+        ],
+        "canonical_peak_field_eV2": [
+          8834.669459185936,
+          10819.725790009594
+        ],
+        "free_norm_error": 5.607958541986591e-12
+      },
+      "predicted_linear_source": [
+        3.699102881777408,
+        5.999783171174701
+      ],
+      "absolute_source_error": 0.03501853283902049
+    },
+    {
+      "knob_offset": [
+        0.0,
+        -0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.52,
+          0.36
+        ],
+        "actual_source": [
+          3.5906934605691907,
+          6.4452462324200726
+        ],
+        "source_difference": [
+          -0.9320985099883154,
+          -0.8455442920399854
+        ],
+        "diagonal_all_Ritz_source": [
+          3.5876995182441562,
+          6.440740326702718
+        ],
+        "only_bright_population_model": [
+          3.6000250370709894,
+          6.4589478451286775
+        ],
+        "coherence_component": [
+          0.002993942325034471,
+          0.00450590571735443
+        ],
+        "bright_target_populations": [
+          0.23316684712555305,
+          0.11172553111354651
+        ],
+        "ground_population": 0.6518744675046747,
+        "other_population": 0.003233154256225723,
+        "continuum_pseudostate_population": 0.003233153917040411,
+        "internal_energy_eV": 24.562465930808592,
+        "field_work_eV": 24.517217067742276,
+        "work_discrepancy_eV": -0.04524886306631529,
+        "fluence_proxy_eV_cubed": [
+          54083532.097151294,
+          27836454.916542113
+        ],
+        "canonical_peak_field_eV2": [
+          10440.972997219744,
+          7490.579393083564
+        ],
+        "free_norm_error": 4.7060133567811135e-12
+      },
+      "predicted_linear_source": [
+        3.5940858385531995,
+        6.4636006913305435
+      ],
+      "absolute_source_error": 0.01866532588203468
+    },
+    {
+      "knob_offset": [
+        0.0,
+        0.0
+      ],
+      "measured": {
+        "knobs": [
+          0.52,
+          0.44
+        ],
+        "actual_source": [
+          3.542098817311433,
+          6.200301261732474
+        ],
+        "source_difference": [
+          -0.9806931532460732,
+          -1.0904892627275835
+        ],
+        "diagonal_all_Ritz_source": [
+          3.5390586661314636,
+          6.195041574204864
+        ],
+        "only_bright_population_model": [
+          3.555863532579265,
+          6.220296481111531
+        ],
+        "coherence_component": [
+          0.0030401511799693637,
+          0.005259687527610524
+        ],
+        "bright_target_populations": [
+          0.22711696051320968,
+          0.1632447442866552
+        ],
+        "ground_population": 0.605202763285117,
+        "other_population": 0.004435531915018109,
+        "continuum_pseudostate_population": 0.004435531573121718,
+        "internal_energy_eV": 28.59400848406178,
+        "field_work_eV": 28.53861869300378,
+        "work_discrepancy_eV": -0.055389791058002145,
+        "fluence_proxy_eV_cubed": [
+          54083532.097151294,
+          41582852.40619259
+        ],
+        "canonical_peak_field_eV2": [
+          10440.972997219744,
+          9155.152591546579
+        ],
+        "free_norm_error": 5.139444425594775e-12
+      },
+      "predicted_linear_source": [
+        3.5420988451022963,
+        6.200301302530252
+      ],
+      "absolute_source_error": 4.936386071838511e-08
+    },
+    {
+      "knob_offset": [
+        0.0,
+        0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.52,
+          0.52
+        ],
+        "actual_source": [
+          3.4872664403287503,
+          5.920943199761401
+        ],
+        "source_difference": [
+          -1.0355255302287558,
+          -1.3698473246986573
+        ],
+        "diagonal_all_Ritz_source": [
+          3.4841161213347136,
+          5.914871574518001
+        ],
+        "only_bright_population_model": [
+          3.5061745232579966,
+          5.948393125031708
+        ],
+        "coherence_component": [
+          0.003150318994036727,
+          0.006071625243399659
+        ],
+        "bright_target_populations": [
+          0.22001722441337793,
+          0.2219974931642673
+        ],
+        "ground_population": 0.5521366387350718,
+        "other_population": 0.005848643687282995,
+        "continuum_pseudostate_population": 0.005848643336826898,
+        "internal_energy_eV": 33.18524044897574,
+        "field_work_eV": 33.11829024380536,
+        "work_discrepancy_eV": -0.0669502051703772,
+        "fluence_proxy_eV_cubed": [
+          54083532.097151294,
+          58078529.3937732
+        ],
+        "canonical_peak_field_eV2": [
+          10440.972997219744,
+          10819.725790009594
+        ],
+        "free_norm_error": 5.5360160899908806e-12
+      },
+      "predicted_linear_source": [
+        3.490111851651393,
+        5.937001913729961
+      ],
+      "absolute_source_error": 0.016308852195021165
+    },
+    {
+      "knob_offset": [
+        0.08,
+        -0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.6,
+          0.36
+        ],
+        "actual_source": [
+          3.365711348734614,
+          6.371230367433249
+        ],
+        "source_difference": [
+          -1.157080621822892,
+          -0.919560157026809
+        ],
+        "diagonal_all_Ritz_source": [
+          3.3611859395023806,
+          6.366133570907499
+        ],
+        "only_bright_population_model": [
+          3.3785631420363456,
+          6.39142173812988
+        ],
+        "coherence_component": [
+          0.004525409232233546,
+          0.005096796525750236
+        ],
+        "bright_target_populations": [
+          0.30056016211503944,
+          0.10786159313929541
+        ],
+        "ground_population": 0.5870425425736768,
+        "other_population": 0.004535702171988287,
+        "continuum_pseudostate_population": 0.004535701596861433,
+        "internal_energy_eV": 28.731950541795477,
+        "field_work_eV": 28.680816568625133,
+        "work_discrepancy_eV": -0.05113397317034568,
+        "fluence_proxy_eV_cubed": [
+          72004702.49620713,
+          27836454.916542113
+        ],
+        "canonical_peak_field_eV2": [
+          12047.276535253548,
+          7490.579393083564
+        ],
+        "free_norm_error": 4.682698673263985e-12
+      },
+      "predicted_linear_source": [
+        3.385094808427185,
+        6.400819433885803
+      ],
+      "absolute_source_error": 0.03537274887801595
+    },
+    {
+      "knob_offset": [
+        0.08,
+        0.0
+      ],
+      "measured": {
+        "knobs": [
+          0.6,
+          0.44
+        ],
+        "actual_source": [
+          3.3244023698305663,
+          6.135005229652232
+        ],
+        "source_difference": [
+          -1.19838960072694,
+          -1.155785294807826
+        ],
+        "diagonal_all_Ritz_source": [
+          3.31947381143899,
+          6.1292118561715725
+        ],
+        "only_bright_population_model": [
+          3.342678581604834,
+          6.163674625682973
+        ],
+        "coherence_component": [
+          0.004928558391576132,
+          0.005793373480659447
+        ],
+        "bright_target_populations": [
+          0.29271680166849295,
+          0.1575792038078309
+        ],
+        "ground_population": 0.5436051825885403,
+        "other_population": 0.006098811935135839,
+        "continuum_pseudostate_population": 0.006098811365281693,
+        "internal_energy_eV": 32.55305552355817,
+        "field_work_eV": 32.49220588054639,
+        "work_discrepancy_eV": -0.06084964301178081,
+        "fluence_proxy_eV_cubed": [
+          72004702.49620713,
+          41582852.40619259
+        ],
+        "canonical_peak_field_eV2": [
+          12047.276535253548,
+          9155.152591546579
+        ],
+        "free_norm_error": 5.028200078527334e-12
+      },
+      "predicted_linear_source": [
+        3.3331078149762816,
+        6.137520045085512
+      ],
+      "absolute_source_error": 0.009061405622116301
+    },
+    {
+      "knob_offset": [
+        0.08,
+        0.08
+      ],
+      "measured": {
+        "knobs": [
+          0.6,
+          0.52
+        ],
+        "actual_source": [
+          3.278070472090166,
+          5.86569706621898
+        ],
+        "source_difference": [
+          -1.24472149846734,
+          -1.4250934582410784
+        ],
+        "diagonal_all_Ritz_source": [
+          3.2726188205714783,
+          5.85915764491403
+        ],
+        "only_bright_population_model": [
+          3.302646736381946,
+          5.904364134228707
+        ],
+        "coherence_component": [
+          0.005451651518687761,
+          0.006539421304949222
+        ],
+        "bright_target_populations": [
+          0.2835132945060327,
+          0.21426004691452927
+        ],
+        "ground_population": 0.494294649730618,
+        "other_population": 0.00793200884882006,
+        "continuum_pseudostate_population": 0.007932008279557649,
+        "internal_energy_eV": 36.900437797936874,
+        "field_work_eV": 36.828519097435546,
+        "work_discrepancy_eV": -0.07191870050132441,
+        "fluence_proxy_eV_cubed": [
+          72004702.49620713,
+          58078529.3937732
+        ],
+        "canonical_peak_field_eV2": [
+          12047.276535253548,
+          10819.725790009594
+        ],
+        "free_norm_error": 5.474731779031572e-12
+      },
+      "predicted_linear_source": [
+        3.2811208215253784,
+        5.87422065628522
+      ],
+      "absolute_source_error": 0.00905296743030789
+    }
+  ],
+  "mixed_structures": [
+    {
+      "structure": "II_two_scalar",
+      "K": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "mass_squared_matrix_eV2": [
+        [
+          1e-12,
+          0.0
+        ],
+        [
+          0.0,
+          9.000000000000001e-12
+        ]
+      ],
+      "positive_eigenvalues_K": [
+        1.0,
+        1.0
+      ],
+      "canonical_mass_squared_eV2": [
+        1e-12,
+        9.000000000000001e-12
+      ],
+      "rows": [
+        {
+          "distance_m": 1e-06,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -0.01570270259547801,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.01570254344214802
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.272923048519494e-13,
+              0.0
+            ],
+            [
+              0.0,
+              -4.2728797406922055e-13
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.1833174277068034e-24,
+              5.589321842098467e-25
+            ],
+            [
+              5.027589393308812e-25,
+              1.4479588594029313e-24
+            ]
+          ],
+          "singular_values": [
+            1.863026369356376e-24,
+            7.688494507662651e-25
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 2.4231354623452117
+        },
+        {
+          "distance_m": 0.001,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.5623405999614796e-05,
+              -0.0
+            ],
+            [
+              -0.0,
+              -1.5465855343693506e-05
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.251345345568498e-16,
+              0.0
+            ],
+            [
+              0.0,
+              -4.208473628110809e-16
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.1766696205637042e-27,
+              5.532904618129268e-28
+            ],
+            [
+              4.968590284682439e-28,
+              1.426550916824201e-27
+            ]
+          ],
+          "singular_values": [
+            1.8416508557915978e-27,
+            7.621812572578418e-28
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 2.416289876265715
+        },
+        {
+          "distance_m": 0.01,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.4926834972438247e-06,
+              -0.0
+            ],
+            [
+              -0.0,
+              -1.3488075295159917e-06
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.061798713142898e-17,
+              0.0
+            ],
+            [
+              0.0,
+              -3.670292260738111e-17
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.1187057623600285e-28,
+              5.055473061165047e-29
+            ],
+            [
+              4.471968598780948e-29,
+              1.247574768044552e-28
+            ]
+          ],
+          "singular_values": [
+            1.6642099935359672e-28,
+            7.027898634872656e-29
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 2.3680051178856
+        },
+        {
+          "distance_m": 0.1,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -9.459928581342627e-08,
+              -0.0
+            ],
+            [
+              -0.0,
+              -3.4332889876412194e-08
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -2.5741777013727328e-18,
+              0.0
+            ],
+            [
+              0.0,
+              -9.342455261010276e-19
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              6.871383391443164e-30,
+              2.287762681313584e-30
+            ],
+            [
+              1.7418764540167644e-30,
+              3.3257479988402015e-30
+            ]
+          ],
+          "singular_values": [
+            7.789591354544249e-30,
+            2.4221411313689387e-30
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 3.215994003677957
+        },
+        {
+          "distance_m": 0.3,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.1444296625470736e-08,
+              -0.0
+            ],
+            [
+              -0.0,
+              -5.470872761379537e-10
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -3.1141517536700933e-19,
+              0.0
+            ],
+            [
+              0.0,
+              -1.4887003161066046e-20
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              8.15873790655399e-31,
+              2.12168580612399e-31
+            ],
+            [
+              1.337133940319909e-31,
+              7.93521204465523e-32
+            ]
+          ],
+          "singular_values": [
+            8.561757479045635e-31,
+            4.248138816552037e-32
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 20.15413772658848
+        },
+        {
+          "distance_m": 1.0,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -9.887559738951622e-11,
+              -0.0
+            ],
+            [
+              -0.0,
+              -3.920253478541551e-15
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -2.6905420672200963e-21,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0667553144210202e-25
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              7.028756220881321e-33,
+              1.7484851293549548e-33
+            ],
+            [
+              1.0543946369732284e-33,
+              2.626133315802656e-34
+            ]
+          ],
+          "singular_values": [
+            7.324024029045205e-33,
+            3.074463987181063e-37
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 23822.116829413604
+        }
+      ]
+    },
+    {
+      "structure": "II_one_scalar",
+      "K": [
+        [
+          1.0
+        ]
+      ],
+      "mass_squared_matrix_eV2": [
+        [
+          1e-12
+        ]
+      ],
+      "positive_eigenvalues_K": [
+        1.0
+      ],
+      "canonical_mass_squared_eV2": [
+        1e-12
+      ],
+      "rows": [
+        {
+          "distance_m": 1e-06,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              1.0884554483633895e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -0.01570270259547801
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.272923048519494e-13,
+              -1.7091692194077977e-13
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12
+            ],
+            [
+              1.5e-13
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.250382977924434e-24,
+              8.401995417074257e-25
+            ],
+            [
+              1.8755744668866509e-25,
+              1.2602993125611386e-25
+            ]
+          ],
+          "singular_values": [
+            1.523303712576496e-24,
+            3.758450298888583e-41
+          ],
+          "numerical_rank": 1,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": null
+        }
+      ]
+    },
+    {
+      "structure": "I_one_scalar",
+      "K": [
+        [
+          1.0
+        ]
+      ],
+      "mass_squared_matrix_eV2": [
+        [
+          1e-12
+        ]
+      ],
+      "positive_eigenvalues_K": [
+        1.0
+      ],
+      "canonical_mass_squared_eV2": [
+        1e-12
+      ],
+      "rows": [
+        {
+          "distance_m": 1e-06,
+          "input_to_source_operator": [
+            [
+              -1.5619253554775447
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -0.01570270259547801
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.272923048519494e-13
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12
+            ],
+            [
+              1.5e-13
+            ]
+          ],
+          "total_transfer": [
+            [
+              6.673986851487004e-25
+            ],
+            [
+              1.0010980277230507e-25
+            ]
+          ],
+          "singular_values": [
+            6.748651550860542e-25
+          ],
+          "numerical_rank": 1,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.0
+        }
+      ]
+    },
+    {
+      "structure": "I_two_scalar",
+      "K": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "mass_squared_matrix_eV2": [
+        [
+          1e-12,
+          0.0
+        ],
+        [
+          0.0,
+          9.000000000000001e-12
+        ]
+      ],
+      "positive_eigenvalues_K": [
+        1.0,
+        1.0
+      ],
+      "canonical_mass_squared_eV2": [
+        1e-12,
+        9.000000000000001e-12
+      ],
+      "rows": [
+        {
+          "distance_m": 1e-06,
+          "input_to_source_operator": [
+            [
+              -1.5619253554775447
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11
+            ],
+            [
+              1.0884554483633895e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -0.01570270259547801,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.01570254344214802
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.272923048519494e-13
+            ],
+            [
+              -1.7091518962768824e-13
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              7.207900388118482e-25
+            ],
+            [
+              3.67066571088044e-25
+            ]
+          ],
+          "singular_values": [
+            8.088733817234437e-25
+          ],
+          "numerical_rank": 1,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.0
+        }
+      ]
+    },
+    {
+      "structure": "II_two_scalar_mixed_K_M2",
+      "K": [
+        [
+          1.0,
+          0.16
+        ],
+        [
+          0.16,
+          1.1
+        ]
+      ],
+      "mass_squared_matrix_eV2": [
+        [
+          1.3207473274729621e-12,
+          -1.4154423630814636e-12
+        ],
+        [
+          -1.4154423630814652e-12,
+          8.838236383593682e-12
+        ]
+      ],
+      "positive_eigenvalues_K": [
+        0.8823694538575979,
+        1.2176305461424022
+      ],
+      "canonical_mass_squared_eV2": [
+        1.0000000000000002e-12,
+        9.000000000000008e-12
+      ],
+      "rows": [
+        {
+          "distance_m": 1e-06,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -0.016076835193711763,
+              0.002338398742210907
+            ],
+            [
+              0.002338398742210903,
+              -0.01461518040129252
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.3747297147589636e-13,
+              6.363107128513897e-14
+            ],
+            [
+              6.363107128513887e-14,
+              -3.9769931841501676e-13
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.122087954062761e-24,
+              3.283760275092263e-25
+            ],
+            [
+              3.0980879253859746e-25,
+              1.2788041465942363e-24
+            ]
+          ],
+          "singular_values": [
+            1.5290545530526177e-24,
+            8.71909341138968e-25
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7536852524773119
+        },
+        {
+          "distance_m": 0.001,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.5976206631888972e-05,
+              2.274302268970823e-06
+            ],
+            [
+              2.27430226897082e-06,
+              -1.4400755852263643e-05
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.3473472881647164e-16,
+              6.188691739716278e-17
+            ],
+            [
+              6.188691739716269e-17,
+              -3.9186452919868317e-16
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.1162988470990123e-27,
+              3.287229903334484e-28
+            ],
+            [
+              3.0891856649910268e-28,
+              1.2613280107159077e-27
+            ]
+          ],
+          "singular_values": [
+            1.515818050627985e-27,
+            8.618912861510631e-28
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.7587114233364096
+        },
+        {
+          "distance_m": 0.01,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.5104770695198482e-06,
+              1.7449336178247176e-07
+            ],
+            [
+              1.744933617824714e-07,
+              -1.2607743936457824e-06
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -4.110217489867112e-17,
+              4.748206258384385e-18
+            ],
+            [
+              4.748206258384375e-18,
+              -3.430741894802001e-17
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              1.06552419872431e-28,
+              3.304792732598717e-29
+            ],
+            [
+              3.0066418887466876e-29,
+              1.1149080345503445e-28
+            ]
+          ],
+          "singular_values": [
+            1.4068543011341948e-28,
+            7.737817673467413e-29
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 1.818153852291231
+        },
+        {
+          "distance_m": 0.1,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -8.940862907905477e-08,
+              -5.9335599157209736e-09
+            ],
+            [
+              -5.933559915720995e-09,
+              -3.4204370397957246e-08
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -2.4329327362949633e-18,
+              -1.6146039046142769e-19
+            ],
+            [
+              -1.6146039046142826e-19,
+              -9.307483329374e-19
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              6.712915874162162e-30,
+              2.7460642730295722e-30
+            ],
+            [
+              2.12458743503037e-30,
+              3.485103743795461e-30
+            ]
+          ],
+          "singular_values": [
+            8.030028004643301e-30,
+            2.1869107535375477e-30
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 3.6718590329550143
+        },
+        {
+          "distance_m": 0.3,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -1.0370852324164419e-08,
+              -1.915912780953283e-09
+            ],
+            [
+              -1.915912780953285e-09,
+              -9.158540795811006e-10
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -2.8220526791022203e-19,
+              -5.213464262544134e-20
+            ],
+            [
+              -5.21346426254414e-20,
+              -2.4921659070647156e-20
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              8.092938152540504e-31,
+              3.781557392305543e-31
+            ],
+            [
+              2.724750371475922e-31,
+              1.6914855461141935e-31
+            ]
+          ],
+          "singular_values": [
+            9.484398322135001e-31,
+            3.5693228881748055e-32
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 26.571981911630598
+        },
+        {
+          "distance_m": 1.0,
+          "input_to_source_operator": [
+            [
+              -2.612387876575184,
+              -0.6498374181362898
+            ],
+            [
+              -0.7847657180592549,
+              -3.2912423600036433
+            ]
+          ],
+          "source_operator_to_scalar_charge": [
+            [
+              2.7211386209084735e-11,
+              0.0
+            ],
+            [
+              0.0,
+              2.7211386209084735e-11
+            ]
+          ],
+          "delta_scalar_per_delta_scalar_charge": [
+            [
+              -8.901792948990395e-11,
+              -1.8121929768309477e-11
+            ],
+            [
+              -1.81219297683095e-11,
+              -3.693246024755891e-12
+            ]
+          ],
+          "source_operator_to_scalar_field": [
+            [
+              -2.4223012588828497e-21,
+              -4.931228297793786e-22
+            ],
+            [
+              -4.931228297793792e-22,
+              -1.0049834394479947e-22
+            ]
+          ],
+          "scalar_field_to_output": [
+            [
+              1e-12,
+              2e-13
+            ],
+            [
+              1.5e-13,
+              1e-12
+            ]
+          ],
+          "total_transfer": [
+            [
+              6.98839548516713e-33,
+              3.3273315567213185e-33
+            ],
+            [
+              2.3743422072859435e-33,
+              1.1307773845405535e-33
+            ]
+          ],
+          "singular_values": [
+            8.17465382083028e-33,
+            2.563797978931655e-37
+          ],
+          "numerical_rank": 2,
+          "relative_rank_cutoff": 1e-08,
+          "absolute_rank_cutoff": 0.0,
+          "condition_number": 31884.937456096643
+        }
+      ]
+    }
+  ],
+  "output_rows_order_additional": [
+    "ln_alpha_em",
+    "ln_Lambda3_over_me",
+    "ln_omega_H_over_me",
+    "ln_mp_over_me",
+    "ln_mn_over_me"
+  ],
+  "additional_output_J_at_R0": [
+    [
+      1.1833174277068034e-24,
+      5.589321842098467e-25
+    ],
+    [
+      5.027589393308812e-25,
+      1.4479588594029313e-24
+    ],
+    [
+      2.366888278591019e-24,
+      1.1185931925022464e-24
+    ],
+    [
+      4.655770678897878e-25,
+      1.3389611117191075e-24
+    ],
+    [
+      4.63572349659649e-25,
+      1.3354946591905426e-24
+    ]
+  ],
+  "pure_direction_local_tests": [
+    {
+      "attempted_pure_output_index": 0,
+      "input_offset": [
+        0.04630177845880438,
+        -0.016076860800230835
+      ],
+      "wanted_linear_delta": [
+        4.5803826461812003e-26,
+        0.0
+      ],
+      "sampled_nonlinear_delta": [
+        4.776725214498057e-26,
+        1.3905136994745127e-27
+      ],
+      "state": {
+        "knobs": [
+          0.5663017784588044,
+          0.42392313919976915
+        ],
+        "actual_source": [
+          3.42752180865979,
+          6.21423375455207
+        ],
+        "source_difference": [
+          -1.0952701618977163,
+          -1.076556769907988
+        ],
+        "diagonal_all_Ritz_source": [
+          3.4234590462709034,
+          6.2088136507097635
+        ],
+        "only_bright_population_model": [
+          3.4426786320404865,
+          6.2374105396512345
+        ],
+        "coherence_component": [
+          0.004062762388886476,
+          0.00542010384230629
+        ],
+        "bright_target_populations": [
+          0.26602829818038637,
+          0.14928220640553957
+        ],
+        "ground_population": 0.5796349594711383,
+        "other_population": 0.005054535942935701,
+        "continuum_pseudostate_population": 0.005054535479620526,
+        "internal_energy_eV": 30.016225762625822,
+        "field_work_eV": 29.959833186646218,
+        "work_discrepancy_eV": -0.0563925759796041,
+        "fluence_proxy_eV_cubed": [
+          64143729.9675046,
+          38599632.409077495
+        ],
+        "canonical_peak_field_eV2": [
+          11370.65687916518,
+          8820.638696503018
+        ],
+        "free_norm_error": 4.964029187704e-12
+      },
+      "off_target_to_target_absolute_ratio": 0.029110188194499884
+    },
+    {
+      "attempted_pure_output_index": 1,
+      "input_offset": [
+        -0.020933451605414138,
+        0.044318289063568155
+      ],
+      "wanted_linear_delta": [
+        0.0,
+        5.364657935750122e-26
+      ],
+      "sampled_nonlinear_delta": [
+        1.722293354294835e-27,
+        5.664316888574354e-26
+      ],
+      "state": {
+        "knobs": [
+          0.49906654839458586,
+          0.48431828906356816
+        ],
+        "actual_source": [
+          3.565276055696651,
+          6.064260297461942
+        ],
+        "source_difference": [
+          -0.957515914860855,
+          -1.2265302269981158
+        ],
+        "diagonal_all_Ritz_source": [
+          3.562711694979254,
+          6.058687519967814
+        ],
+        "only_bright_population_model": [
+          3.5806660393384746,
+          6.0859229079763395
+        ],
+        "coherence_component": [
+          0.002564360717397296,
+          0.005572777494128545
+        ],
+        "bright_target_populations": [
+          0.2072854225352698,
+          0.19663600804862683
+        ],
+        "ground_population": 0.5913219985616254,
+        "other_population": 0.004756570854478004,
+        "continuum_pseudostate_population": 0.00475657055411752,
+        "internal_energy_eV": 30.125334281770563,
+        "field_work_eV": 30.0649897260961,
+        "work_discrepancy_eV": -0.0603445556744612,
+        "fluence_proxy_eV_cubed": [
+          49816737.38584322,
+          50381450.00693005
+        ],
+        "canonical_peak_field_eV2": [
+          10020.65453000679,
+          10077.290543758481
+        ],
+        "free_norm_error": 5.374811706815308e-12
+      },
+      "off_target_to_target_absolute_ratio": 0.03040602049946957
+    }
+  ],
+  "driven_source_difference_dimless": [
+    -2.66860193893561e-11,
+    -2.967372337477626e-11
+  ],
+  "driven_scalar_field_at_receiver_eV": [
+    4.190426259282185e-13,
+    4.659529303827074e-13
+  ],
+  "output_from_ground_to_working_point": [
+    5.1223321200476e-25,
+    5.288093242719402e-25
+  ],
+  "source_work_eV": 28.580154639744492,
+  "propagation_note": "Static conditional separated-source response while stated quantum source expectation is sampled or sustained. Fields causal, not instantaneous during the fs pulse, and no receiver absorption model.",
+  "hydrogen_backreaction": {
+    "static_probe_phi_on_mana_eV": [
+      -2.052967976222601e-06,
+      -1.3622345056644095e-05
+    ],
+    "spectral_norm_mana_bias_eV": 4.337032897668122e-15,
+    "relative_to_minimum_bright_gap": 6.785224541142965e-17,
+    "smoothing_radius_m": 7.937658168912344e-10,
+    "state_change_scalar_self_bias_bound_eV": 2.7016158160134107e-19,
+    "note": "Linear source Green function with optional fixed receiver bias bound; no time-retarded self-consistent nonlinear evolution."
+  },
+  "no_direct_gauge_to_sm_kinetic_transfer_calculated": true,
+  "wall_total_s": 33.05365206200008,
+  "rank_control_normalization": "I uses Stage V equal deepest pair and same E0, not same alpha1 as II. I has one independently selected drive in this test; no rank-1 theorem for all hypothetical I control protocols."
+}

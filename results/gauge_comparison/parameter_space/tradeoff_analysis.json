@@ -1,0 +1,7 @@
+{
+  "absolute_mana_coupling": "fixed mass: gap ~ alpha^2, size ~ alpha^-1, E1 lifetime ~ alpha^-5, drive time at constant dimensionless protocol ~ alpha^-2, gamma*t_drive ~ alpha^3",
+  "macro": "ground-state force ~ W_m W_o; ordinary self interaction ~ W_o^2; ordinary QCD vacuum curvature estimate ~ W_o^2. For larger than the range, sources add only over a skin depth.",
+  "range_naturalness": "QCD low-energy heuristic mass-squared response of order Lambda_QCD^4*(dlnLambda outer dlnLambda); unknown sign, coefficient, counterterms and other operators. No regulator-dependent power divergence asserted as measured mass.",
+  "mana_threshold_proxy": "Generic massive charged Dirac matter two-loop vacuum power counting: alpha times m0^4 times (dlnZ)^2 with explicit 4pi/(16pi^2)^2 and channel sums q^2=[6,8]. No computed matching, protection or lower bound.",
+  "physics_absence_test": "No observed fully supported point; the search and the radiative estimate cannot exclude all parameter space."
+}

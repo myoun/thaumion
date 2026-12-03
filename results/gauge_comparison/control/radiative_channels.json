@@ -1,0 +1,695 @@
+{
+  "anchor": "eta=1, equal me, alpha1=alphaEM, c=.01 aligned A, canonical scalar K identity, input slopes as specified.",
+  "method": "Common gauge Gram diagonalized in stage5 Ritz basis with tiny c^2 term retained; E1 leading length-gauge to g, exact recoil kinematics and phase-space Jacobian (not all relativistic terms); scalar same-anchor finite-k odd cross-electric field pair source recomputed, contracted with matched dlogZ.",
+  "radiation_scope": "Only selected direct to-ground partial channels, no E2/M1/multiquanta, nonradiative, ambient conditions, self scalar transition operators, mass-renormalized scalar sources, or total lifetime. Ordinary-current direction denotes invariant projection along actual p/e current, not arbitrary gauge-basis identification.",
+  "scalar_formula": "d\u0393/d\u03a9=k E_f/(8\u03c0\u00b2 M_i)|S(q,\u03a9)|\u00b2; for L=1,m=0\u2192L=0 use angular average |S_z|\u00b2/3. If m_scalar>=\u0394 there is no positive phase space.",
+  "uncertainty": "Difference across Ritz basis/form-factor ladder; missing EFT operators may change tiny pair-only scalar contributions. Additional bound-level candidates in odd subspace are not a continuum convergence or control-fidelity check.",
+  "portal": {
+    "K": [
+      [
+        1.0,
+        0.009999500037496877,
+        0.0
+      ],
+      [
+        0.009999500037496877,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K_min_eigenvalue": 0.9900004999625032,
+    "epsilon_vector": [
+      0.009999500037496877,
+      0.0
+    ],
+    "bare_current_matrix_dimensionless": [
+      [
+        0.9999500037496876,
+        0.0,
+        0.0
+      ],
+      [
+        -0.9999500037496876,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        2.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -2.0
+      ]
+    ],
+    "basis_invariance_max_abs_error": 8.881784197001252e-16,
+    "pair_coefficients_exact": [
+      [
+        "1",
+        "-1",
+        "-1/50",
+        "1/100",
+        "1/100"
+      ],
+      [
+        "-1",
+        "1",
+        "1/50",
+        "-1/100",
+        "-1/100"
+      ],
+      [
+        "-1/50",
+        "1/50",
+        "10001/2500",
+        "-10001/5000",
+        "-10001/5000"
+      ],
+      [
+        "1/100",
+        "-1/100",
+        "-10001/5000",
+        "50001/10000",
+        "-29999/10000"
+      ],
+      [
+        "1/100",
+        "-1/100",
+        "-10001/5000",
+        "-29999/10000",
+        "50001/10000"
+      ]
+    ],
+    "alpha_ordinary_matched_exact": "1",
+    "portal_c_exact": "1/100",
+    "alpha_ratio_exact": "1",
+    "axis": 0,
+    "ordinary_bare_mana_charges_zero": true
+  },
+  "basis_ladder": [
+    {
+      "orbital_forms": 80,
+      "finite_q_quadrature": [
+        14,
+        10
+      ],
+      "ground_energy_eV": -160.5111610522932,
+      "ground_total_mass_eV": 1532836.3388389477,
+      "ground_scalar_charge_dimensionless": [
+        1.231581306533722e-10,
+        1.9767947815736737e-10
+      ],
+      "breakup_threshold_eV": -61.22153733053777,
+      "additional_odd_Ritz_levels_below_two_body_breakup_eV": [
+        -96.02421996790363,
+        -78.13728015213829
+      ],
+      "physical_dark_effective_dlogZ_mapping_times_TeV": [
+        [
+          1.0,
+          -1.999800019998001e-05
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "inferred_bare_ordinary_dlogZ_times_TeV": [
+        -1.0,
+        -0.19998000199980004
+      ],
+      "rates": [
+        {
+          "state": "e0",
+          "state_energy_eV": -96.02421996790363,
+          "gap_to_ground_eV": 64.48694108438957,
+          "ground_mass_eV": 1532836.3388389477,
+          "breakup_threshold_minus_initial_eV": 34.802682637365855,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 64.48558464778894,
+            "emitted_energy": 64.48558464778894,
+            "final_kinetic": 0.001356436600621375,
+            "closure_residual": -1.4210854715202004e-14
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.9404580907049026,
+            0.0
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": false,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.0001659517898013915,
+            "inclusive_gamma_s_inverse": 252125152181.94983,
+            "ordinary_current_gamma_eV": 1.659351962817634e-08,
+            "ordinary_current_gamma_s_inverse": 25209994.21877312,
+            "orthogonal_vector_gamma_s_inverse": 252099942187.73105,
+            "ordinary_aligned_fraction": 9.999000099990006e-05,
+            "direct_ground_channel_inverse_rate_s": 3.9662841701661535e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 64.48558464778894,
+                "emitted_energy": 64.48558464778895,
+                "final_kinetic": 0.001356436600621375,
+                "closure_residual": 0.0
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.01729327726548708,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": 2.734478638383236e-13,
+              "F_z_raw_basis_residual": 2.734478638383236e-13,
+              "F_z_leading_q_dimensionless": 2.7643989077130183e-13,
+              "angular_average_abs_source_squared": 2.4924578079247453e-26,
+              "rate_eV": 2.5579515748609846e-25,
+              "rate_s_inverse": 3.886212561236723e-10
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 64.48558464778887,
+                "emitted_energy": 64.48558464778894,
+                "final_kinetic": 0.001356436600621372,
+                "closure_residual": -1.4210854715202004e-14
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.017293277265487062,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": -4.583791657162441e-13,
+              "F_z_raw_basis_residual": -4.583791657162441e-13,
+              "F_z_leading_q_dimensionless": -4.623732505696752e-13,
+              "angular_average_abs_source_squared": 7.003715318757331e-26,
+              "rate_eV": 7.187750409468199e-25,
+              "rate_s_inverse": 1.092011522142587e-09
+            }
+          ],
+          "same_parity_e1_to_e0": null
+        },
+        {
+          "state": "e1",
+          "state_energy_eV": -78.13728015213829,
+          "gap_to_ground_eV": 82.37388090015492,
+          "ground_mass_eV": 1532836.3388389477,
+          "breakup_threshold_minus_initial_eV": 16.91574282160051,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 82.37166765290368,
+            "emitted_energy": 82.37166765290368,
+            "final_kinetic": 0.0022132472512236194,
+            "closure_residual": -1.4210854715202004e-14
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.0,
+            0.9017917175030413
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": true,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.0003180212311032642,
+            "inclusive_gamma_s_inverse": 483159304186.8429,
+            "ordinary_current_gamma_eV": 0.0,
+            "ordinary_current_gamma_s_inverse": 0.0,
+            "orthogonal_vector_gamma_s_inverse": 483159304186.8429,
+            "ordinary_aligned_fraction": 0.0,
+            "direct_ground_channel_inverse_rate_s": 2.0697107379169694e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.37166765290368,
+                "emitted_energy": 82.37166765290368,
+                "final_kinetic": 0.0022132472512236194,
+                "closure_residual": -1.4210854715202004e-14
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.0220898375245026,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": -2.8879965088207278e-27,
+              "F_z_leading_q_dimensionless": -2.8472244490715952e-27,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.37166765290364,
+                "emitted_energy": 82.3716676529037,
+                "final_kinetic": 0.0022132472512236168,
+                "closure_residual": 0.0
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.022089837524502588,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": 1.5634200972554184e-27,
+              "F_z_leading_q_dimensionless": 1.65467993756027e-27,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            }
+          ],
+          "same_parity_e1_to_e0": {
+            "gap_eV": 17.88693981576535,
+            "electric_E1": "forbidden by parity",
+            "scalar_diagonal_sources": "forbidden by B/C exchange parity at this anchor"
+          }
+        }
+      ]
+    },
+    {
+      "orbital_forms": 120,
+      "finite_q_quadrature": [
+        18,
+        14
+      ],
+      "ground_energy_eV": -160.66194749866517,
+      "ground_total_mass_eV": 1532836.1880525015,
+      "ground_scalar_charge_dimensionless": [
+        1.227996107375317e-10,
+        1.9828259787615767e-10
+      ],
+      "breakup_threshold_eV": -61.22153733053777,
+      "additional_odd_Ritz_levels_below_two_body_breakup_eV": [
+        -96.76876705282102,
+        -78.23741067027348,
+        -64.79987237642443
+      ],
+      "physical_dark_effective_dlogZ_mapping_times_TeV": [
+        [
+          1.0,
+          -1.999800019998001e-05
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "inferred_bare_ordinary_dlogZ_times_TeV": [
+        -1.0,
+        -0.19998000199980004
+      ],
+      "rates": [
+        {
+          "state": "e0",
+          "state_energy_eV": -96.76876705282102,
+          "gap_to_ground_eV": 63.893180445844145,
+          "ground_mass_eV": 1532836.1880525015,
+          "breakup_threshold_minus_initial_eV": 35.54722972228324,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 63.89184887226102,
+            "emitted_energy": 63.89184887226102,
+            "final_kinetic": 0.001331573583126723,
+            "closure_residual": 7.105427357601002e-15
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.9294005983333454,
+            0.0
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": false,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.00015763677908317675,
+            "inclusive_gamma_s_inverse": 239492427068.02725,
+            "ordinary_current_gamma_eV": 1.5762101698147867e-08,
+            "ordinary_current_gamma_s_inverse": 23946848.022000533,
+            "orthogonal_vector_gamma_s_inverse": 239468480220.00525,
+            "ordinary_aligned_fraction": 9.999000099990006e-05,
+            "direct_ground_channel_inverse_rate_s": 4.175497372682905e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 63.891848872261015,
+                "emitted_energy": 63.89184887226102,
+                "final_kinetic": 0.0013315735831267229,
+                "closure_residual": 7.105427357601002e-15
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.017134053503390114,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": 2.680687153024763e-13,
+              "F_z_raw_basis_residual": 2.680687153024763e-13,
+              "F_z_leading_q_dimensionless": 2.7097147854364684e-13,
+              "angular_average_abs_source_squared": 2.3953612041306697e-26,
+              "rate_eV": 2.4356702792198425e-25,
+              "rate_s_inverse": 3.700434569270345e-10
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 63.89184887226095,
+                "emitted_energy": 63.89184887226102,
+                "final_kinetic": 0.0013315735831267203,
+                "closure_residual": 7.105427357601002e-15
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.017134053503390097,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": -4.5468907306791725e-13,
+              "F_z_raw_basis_residual": -4.5468907306791725e-13,
+              "F_z_leading_q_dimensionless": -4.585641052849291e-13,
+              "angular_average_abs_source_squared": 6.891405105578726e-26,
+              "rate_eV": 7.007373488715115e-25,
+              "rate_s_inverse": 1.0646074437355932e-09
+            }
+          ],
+          "same_parity_e1_to_e0": null
+        },
+        {
+          "state": "e1",
+          "state_energy_eV": -78.23741067027348,
+          "gap_to_ground_eV": 82.42453682839168,
+          "ground_mass_eV": 1532836.1880525015,
+          "breakup_threshold_minus_initial_eV": 17.015873339735705,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 82.42232085808003,
+            "emitted_energy": 82.42232085808003,
+            "final_kinetic": 0.002215970311658993,
+            "closure_residual": 0.0
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.0,
+            0.8970701996355617
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": true,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.0003152807227346545,
+            "inclusive_gamma_s_inverse": 478995739031.4531,
+            "ordinary_current_gamma_eV": 0.0,
+            "ordinary_current_gamma_s_inverse": 0.0,
+            "orthogonal_vector_gamma_s_inverse": 478995739031.4531,
+            "ordinary_aligned_fraction": 0.0,
+            "direct_ground_channel_inverse_rate_s": 2.087701243485039e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.42232085808001,
+                "emitted_energy": 82.42232085808001,
+                "final_kinetic": 0.0022159703116589923,
+                "closure_residual": -1.4210854715202004e-14
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.022103421334377073,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": -1.2649171811643331e-22,
+              "F_z_leading_q_dimensionless": -1.2792113111366486e-22,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.42232085807997,
+                "emitted_energy": 82.42232085808003,
+                "final_kinetic": 0.00221597031165899,
+                "closure_residual": 0.0
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.022103421334377062,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": 1.6063784971080584e-22,
+              "F_z_leading_q_dimensionless": 1.6253970567337456e-22,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            }
+          ],
+          "same_parity_e1_to_e0": {
+            "gap_eV": 18.53135638254754,
+            "electric_E1": "forbidden by parity",
+            "scalar_diagonal_sources": "forbidden by B/C exchange parity at this anchor"
+          }
+        }
+      ]
+    },
+    {
+      "orbital_forms": 160,
+      "finite_q_quadrature": [
+        21,
+        17
+      ],
+      "ground_energy_eV": -160.7339298988248,
+      "ground_total_mass_eV": 1532836.1160701013,
+      "ground_scalar_charge_dimensionless": [
+        1.2300821997627e-10,
+        1.9826998431095143e-10
+      ],
+      "breakup_threshold_eV": -61.22153733053777,
+      "additional_odd_Ritz_levels_below_two_body_breakup_eV": [
+        -96.80634016399195,
+        -78.39266825653574,
+        -65.53816286193876
+      ],
+      "physical_dark_effective_dlogZ_mapping_times_TeV": [
+        [
+          1.0,
+          -1.999800019998001e-05
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "inferred_bare_ordinary_dlogZ_times_TeV": [
+        -1.0,
+        -0.19998000199980004
+      ],
+      "rates": [
+        {
+          "state": "e0",
+          "state_energy_eV": -96.80634016399195,
+          "gap_to_ground_eV": 63.92758973483287,
+          "ground_mass_eV": 1532836.1160701013,
+          "breakup_threshold_minus_initial_eV": 35.58480283345417,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 63.92625672660896,
+            "emitted_energy": 63.92625672660896,
+            "final_kinetic": 0.0013330082239243492,
+            "closure_residual": 1.4210854715202004e-14
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.9283522101135828,
+            0.0
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": false,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.00015753557963793592,
+            "inclusive_gamma_s_inverse": 239338678045.11758,
+            "ordinary_current_gamma_eV": 1.5751982765517046e-08,
+            "ordinary_current_gamma_s_inverse": 23931474.65704606,
+            "orthogonal_vector_gamma_s_inverse": 239314746570.46054,
+            "ordinary_aligned_fraction": 9.999000099990004e-05,
+            "direct_ground_channel_inverse_rate_s": 4.1781796747932675e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 63.92625672660894,
+                "emitted_energy": 63.92625672660895,
+                "final_kinetic": 0.0013330082239243484,
+                "closure_residual": 0.0
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.0171432807526831,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": 2.682883320011401e-13,
+              "F_z_raw_basis_residual": 2.682883320011401e-13,
+              "F_z_leading_q_dimensionless": 2.711909461336387e-13,
+              "angular_average_abs_source_squared": 2.3992876362651322e-26,
+              "rate_eV": 2.4409765688124263e-25,
+              "rate_s_inverse": 3.708496242317998e-10
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 63.926256726608884,
+                "emitted_energy": 63.926256726608955,
+                "final_kinetic": 0.001333008223924346,
+                "closure_residual": 7.105427357601002e-15
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.017143280752683086,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": false,
+              "F_z_dimensionless_pair_only": -4.546845195836794e-13,
+              "F_z_raw_basis_residual": -4.546845195836794e-13,
+              "F_z_leading_q_dimensionless": -4.585593769524719e-13,
+              "angular_average_abs_source_squared": 6.891267078301377e-26,
+              "rate_eV": 7.0110066060054785e-25,
+              "rate_s_inverse": 1.0651594114189933e-09
+            }
+          ],
+          "same_parity_e1_to_e0": null
+        },
+        {
+          "state": "e1",
+          "state_energy_eV": -78.39266825653574,
+          "gap_to_ground_eV": 82.34126164228907,
+          "ground_mass_eV": 1532836.1160701013,
+          "breakup_threshold_minus_initial_eV": 17.171130925997968,
+          "massless_recoil": {
+            "open": true,
+            "threshold_equal": false,
+            "momentum": 82.33905014717124,
+            "emitted_energy": 82.33905014717124,
+            "final_kinetic": 0.0022114951178308522,
+            "closure_residual": 0.0
+          },
+          "gauge_E1_dipole_in_a0": [
+            0.0,
+            0.8949469799034561
+          ],
+          "exact_ordinary_electric_E1_BC_forbidden": true,
+          "massless_E1_to_ground": {
+            "inclusive_gamma_eV": 0.0003128399698399264,
+            "inclusive_gamma_s_inverse": 475287582609.8904,
+            "ordinary_current_gamma_eV": 0.0,
+            "ordinary_current_gamma_s_inverse": 0.0,
+            "orthogonal_vector_gamma_s_inverse": 475287582609.8904,
+            "ordinary_aligned_fraction": 0.0,
+            "direct_ground_channel_inverse_rate_s": 2.1039893247553797e-12
+          },
+          "scalar_to_ground_pair_only": [
+            {
+              "scalar_index": 0,
+              "mass_eV": 1e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.33905014717124,
+                "emitted_energy": 82.33905014717124,
+                "final_kinetic": 0.0022114951178308522,
+                "closure_residual": 0.0
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.02208109039794058,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": -1.1460522441963693e-23,
+              "F_z_leading_q_dimensionless": -1.1435554245127043e-23,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            },
+            {
+              "scalar_index": 1,
+              "mass_eV": 3e-06,
+              "recoil": {
+                "open": true,
+                "threshold_equal": false,
+                "momentum": 82.33905014717119,
+                "emitted_energy": 82.33905014717125,
+                "final_kinetic": 0.00221149511783085,
+                "closure_residual": 1.4210854715202004e-14
+              },
+              "channel_open": true,
+              "k_over_m_e_alpha_EM": 0.02208109039794057,
+              "uniform_amplitude_parity_zero": true,
+              "exact_BC_selection_zero": true,
+              "F_z_dimensionless_pair_only": 0.0,
+              "F_z_raw_basis_residual": -1.8610872934596585e-23,
+              "F_z_leading_q_dimensionless": -1.864619274201603e-23,
+              "angular_average_abs_source_squared": 0.0,
+              "rate_eV": 0.0,
+              "rate_s_inverse": 0.0
+            }
+          ],
+          "same_parity_e1_to_e0": {
+            "gap_eV": 18.4136719074562,
+            "electric_E1": "forbidden by parity",
+            "scalar_diagonal_sources": "forbidden by B/C exchange parity at this anchor"
+          }
+        }
+      ]
+    }
+  ],
+  "refinement": [
+    {
+      "branch": "e0",
+      "gap_relative": 0.0005382541267620713,
+      "E1_partial_relative": 0.0006423910425404992,
+      "scalar_pair_only_relative": [
+        0.0021738388071316428,
+        0.0005182019493821789
+      ]
+    },
+    {
+      "branch": "e1",
+      "gap_relative": 0.001011342119876414,
+      "E1_partial_relative": 0.007801921525491123,
+      "scalar_pair_only_relative": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

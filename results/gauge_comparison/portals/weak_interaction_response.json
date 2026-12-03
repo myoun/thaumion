@@ -1,0 +1,16 @@
+{
+  "common_anchor": "stage6_common_electron_alphaEM_eta1_two_scalars",
+  "GF_eV_neg2": 1.1663787e-23,
+  "vev_v_from_tree_matching_eV": 246219650794.13736,
+  "ln_GF_me_squared_dln_per_eV": [
+    0.0,
+    0.0
+  ],
+  "weak_gauge_only_cancels_tree_low_energy": true,
+  "formula": "Tree G_F/sqrt(2)=g_2\u00b2/(8M_W\u00b2)=1/(2v\u00b2) for M_W=g_2 v/2 and appropriate weak charge normalization. Thus d ln(G_F m_e\u00b2)=\u22122 d ln v+2 d ln m_e.",
+  "low_energy_formula_result": [
+    0.0,
+    0.0
+  ],
+  "excluded": "No weak process lifetime prediction; QCD/EM changes in reaction Q-values are not direct weak coupling changes. Higgs slope zero at common anchor."
+}

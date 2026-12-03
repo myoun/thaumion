@@ -1,0 +1,307 @@
+{
+  "shared_anchor": {
+    "identifier": "stage6_common_electron_alphaEM_eta1_two_scalars",
+    "candidate": "II_rank2_eta_1",
+    "eta": 1.0,
+    "mass_A_B_C_eV": [
+      510998.95,
+      510998.95,
+      510998.95
+    ],
+    "alpha_1": 0.0072973525643314245,
+    "alpha_em": 0.0072973525643314245,
+    "declared_kinetic_leakage_c": 0.01,
+    "mana_Coulomb_spectra_retained_at_leading_c0": true,
+    "natural_energy_unit_eV": 27.211386209084736,
+    "natural_length_unit_m": 5.29177211260823e-11,
+    "natural_time_unit_s": 2.4188843298661405e-17,
+    "scalar_mass_eV": [
+      1e-06,
+      3e-06
+    ],
+    "scalar_K": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "mana_ln_Z_derivative_per_eV": [
+      [
+        1e-12,
+        0.0
+      ],
+      [
+        0.0,
+        1e-12
+      ]
+    ],
+    "sm_IR_dln_alpha_per_eV": [
+      1e-12,
+      2e-13
+    ],
+    "sm_IR_dln_Lambda3_per_eV": [
+      1.5e-13,
+      1e-12
+    ],
+    "quantities_held_fixed": "RG invariant quark masses, IR electron mass, Higgs vev, spin-2 Planck mass.",
+    "observation_radius_m": 1e-06,
+    "coordinates": "Einstein-frame natural units, canonically normalized scalars at vacuum. Field phi has eV units."
+  },
+  "source_sign": "Q=dH_m/dphi. With H_int=+Q phi, scalar EOM has RHS \u2212Q, giving phi=\u2212GQ.",
+  "retained": "Fixed renormalized constituent masses; only Stage V Coulomb-pair operators. Self energies, scalar variations of constituent mass, loops and separate direct kinetic leakage excluded. Stage-V renormalized spectra kept at leading O(c^0), O(c\u00b2) corrections at declared c=.01 ignored.",
+  "comparison_normalization": "Non-anchor candidates use the Stage V equal deepest-pair normalization and common E0 rather than fixed alpha1. Treat comparisons as rank controls, not identical microscopic parameter sets.",
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "masses_eV": [
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "energy_reference_eV": 27.211386209084736,
+      "inferred_alpha_1_at_fixed_pair_normalization": 0.010946028846497135,
+      "state_labels": [
+        "g",
+        "e0"
+      ],
+      "energies_unshifted_eV": [
+        -90.04487917438209,
+        -64.11286358627433
+      ],
+      "scalar_operator_charge": [
+        [
+          [
+            1.8004420992133388e-10,
+            0.0
+          ],
+          [
+            0.0,
+            1.3066928921342206e-10
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "scalar_state_charge": [
+        [
+          1.8004420992133388e-10,
+          0.0
+        ],
+        [
+          1.3066928921342206e-10,
+          0.0
+        ]
+      ],
+      "change_from_ground": [
+        [
+          -4.937492070791182e-11,
+          0.0
+        ]
+      ],
+      "underlying_source_rank": {
+        "singular_values": [
+          1.8144948709532338
+        ],
+        "numerical_rank": 1,
+        "relative_rank_cutoff": 1e-08,
+        "absolute_rank_cutoff": 0.0,
+        "condition_number": 1.0
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "masses_eV": [
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "energy_reference_eV": 27.211386209084736,
+      "inferred_alpha_1_at_fixed_pair_normalization": 0.010946028846497135,
+      "state_labels": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "energies_unshifted_eV": [
+        -186.01992416991084,
+        -94.90547390396365,
+        -111.64659183748465
+      ],
+      "scalar_operator_charge": [
+        [
+          [
+            2.403451008519286e-10,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.2855308626001577e-10,
+            3.5680661376622854e-16
+          ],
+          [
+            0.0,
+            3.5680661376622854e-16,
+            1.69735299556937e-10
+          ]
+        ],
+        [
+          [
+            1.3166622709215976e-10,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.323363178227747e-11,
+            -1.285683986538914e-16
+          ],
+          [
+            0.0,
+            -1.285683986538914e-16,
+            5.389628197376952e-11
+          ]
+        ]
+      ],
+      "scalar_state_charge": [
+        [
+          2.4034510085192856e-10,
+          1.3166622709215978e-10
+        ],
+        [
+          1.2855308626001577e-10,
+          6.323363178227748e-11
+        ],
+        [
+          1.6973529955693697e-10,
+          5.389628197376952e-11
+        ]
+      ],
+      "change_from_ground": [
+        [
+          -1.1179201459191279e-10,
+          -6.84325953098823e-11
+        ],
+        [
+          -7.060980129499159e-11,
+          -7.776994511839026e-11
+        ]
+      ],
+      "underlying_source_rank": {
+        "singular_values": [
+          6.113594417860298,
+          0.8531385866856285
+        ],
+        "numerical_rank": 2,
+        "relative_rank_cutoff": 1e-08,
+        "absolute_rank_cutoff": 0.0,
+        "condition_number": 7.166003874717585
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "masses_eV": [
+        510998.95,
+        510998.95,
+        510998.95
+      ],
+      "energy_reference_eV": 27.211386209084736,
+      "inferred_alpha_1_at_fixed_pair_normalization": 0.0072973525643314245,
+      "state_labels": [
+        "g",
+        "e0",
+        "e1"
+      ],
+      "energies_unshifted_eV": [
+        -160.7815870638945,
+        -96.8628048427679,
+        -78.42796837297551
+      ],
+      "scalar_operator_charge": [
+        [
+          [
+            1.2307143905418486e-10,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.169929674569123e-11,
+            7.506691124254999e-18
+          ],
+          [
+            0.0,
+            7.506691124254999e-18,
+            8.901643808014958e-11
+          ]
+        ],
+        [
+          [
+            1.983925167306184e-10,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.6366670289703396e-10,
+            2.2041924907046763e-18
+          ],
+          [
+            0.0,
+            2.2041924907046763e-18,
+            6.826394412832282e-11
+          ]
+        ]
+      ],
+      "scalar_state_charge": [
+        [
+          1.2307143905418486e-10,
+          1.983925167306184e-10
+        ],
+        [
+          3.169929674569123e-11,
+          1.6366670289703396e-10
+        ],
+        [
+          8.901643808014957e-11,
+          6.826394412832282e-11
+        ]
+      ],
+      "change_from_ground": [
+        [
+          -9.137214230849362e-11,
+          -3.472581383358444e-11
+        ],
+        [
+          -3.405500097403529e-11,
+          -1.3012857260229556e-10
+        ]
+      ],
+      "underlying_source_rank": {
+        "singular_values": [
+          5.5206706722784045,
+          2.6193678021220634
+        ],
+        "numerical_rank": 2,
+        "relative_rank_cutoff": 1e-08,
+        "absolute_rank_cutoff": 0.0,
+        "condition_number": 2.107634776531142
+      }
+    }
+  ]
+}

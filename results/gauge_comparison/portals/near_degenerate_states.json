@@ -1,0 +1,339 @@
+{
+  "anchor_variant": "eta near crossing explicitly distinct from common eta=1. Alpha1 held fixed; physical alpha0 rescaled for Stage V pair normalization.",
+  "crossing": [
+    {
+      "seed": 329,
+      "form_pairs": 112,
+      "eta_crossing_Ritz": 0.7528767020321397,
+      "even_minus_odd_Ritz_E0": -4.3285908191137423e-10,
+      "split_slope_d_eta_E0": -4.149721078668733,
+      "parity_sources": [
+        {
+          "channel": 0,
+          "reflection_parity": 1,
+          "energy": -5.145651754557873,
+          "gap_Ritz": 4.42235979453344,
+          "dipole_z": [
+            -0.8162292811865542,
+            1.1492889973041542e-13
+          ],
+          "source_vector": [
+            3.5995096610472412,
+            6.725050598175012
+          ],
+          "ground_energy": -9.568011549091313,
+          "metric_rank": 209,
+          "virial_relative": 0.006463078257153082
+        },
+        {
+          "channel": 1,
+          "reflection_parity": -1,
+          "energy": -5.145651754125014,
+          "gap_Ritz": 4.422359794966299,
+          "dipole_z": [
+            -1.5480672299617027e-14,
+            0.8137567791776169
+          ],
+          "source_vector": [
+            6.735772842342939,
+            3.5645478977154648
+          ],
+          "ground_energy": -9.568011549091313,
+          "metric_rank": 207,
+          "virial_relative": 0.0017523983820246938
+        }
+      ],
+      "source_difference_E0": [
+        -3.136263181295698,
+        3.1605027004595474
+      ],
+      "sum_source_virial_residual_E0": 0.024239519163849366
+    },
+    {
+      "seed": 329,
+      "form_pairs": 152,
+      "eta_crossing_Ritz": 0.751314092578522,
+      "even_minus_odd_Ritz_E0": -2.049596048436797e-10,
+      "split_slope_d_eta_E0": -4.20507531954728,
+      "parity_sources": [
+        {
+          "channel": 0,
+          "reflection_parity": 1,
+          "energy": -5.1716287345813505,
+          "gap_Ritz": 4.438821073569546,
+          "dipole_z": [
+            0.8149688966686204,
+            2.8282931552325863e-14
+          ],
+          "source_vector": [
+            3.603018569595516,
+            6.771667528946489
+          ],
+          "ground_energy": -9.610449808150896,
+          "metric_rank": 280,
+          "virial_relative": 0.006077124057994573
+        },
+        {
+          "channel": 1,
+          "reflection_parity": -1,
+          "energy": -5.171628734376391,
+          "gap_Ritz": 4.4388210737745055,
+          "dipole_z": [
+            2.3609586508044345e-14,
+            0.8125052766264046
+          ],
+          "source_vector": [
+            6.7752366651966,
+            3.573578421280268
+          ],
+          "ground_energy": -9.610449808150896,
+          "metric_rank": 278,
+          "virial_relative": 0.0010746358661042736
+        }
+      ],
+      "source_difference_E0": [
+        -3.1722180956010835,
+        3.1980891076662212
+      ],
+      "sum_source_virial_residual_E0": 0.025871012065137755
+    },
+    {
+      "seed": 329,
+      "form_pairs": 192,
+      "eta_crossing_Ritz": 0.7510513438704903,
+      "even_minus_odd_Ritz_E0": -5.874944974948448e-11,
+      "split_slope_d_eta_E0": -4.225350796361216,
+      "parity_sources": [
+        {
+          "channel": 0,
+          "reflection_parity": 1,
+          "energy": -5.176470299095372,
+          "gap_Ritz": 4.4416355744948826,
+          "dipole_z": [
+            -0.8142782669227242,
+            -1.3249470964815657e-13
+          ],
+          "source_vector": [
+            3.600298766011771,
+            6.7798920663488875
+          ],
+          "ground_energy": -9.618105873590254,
+          "metric_rank": 347,
+          "virial_relative": 0.005264250079821909
+        },
+        {
+          "channel": 1,
+          "reflection_parity": -1,
+          "energy": -5.176470299036622,
+          "gap_Ritz": 4.441635574553632,
+          "dipole_z": [
+            -8.387734951043058e-14,
+            -0.8122604349939253
+          ],
+          "source_vector": [
+            6.784108727865956,
+            3.5752976789408026
+          ],
+          "ground_energy": -9.618105873590254,
+          "metric_rank": 340,
+          "virial_relative": 0.0012490767568972942
+        }
+      ],
+      "source_difference_E0": [
+        -3.183809961854185,
+        3.204594387408085
+      ],
+      "sum_source_virial_residual_E0": 0.020784425553900032
+    },
+    {
+      "seed": 1171,
+      "form_pairs": 192,
+      "eta_crossing_Ritz": 0.7499341141025289,
+      "even_minus_odd_Ritz_E0": -2.374989094278135e-12,
+      "split_slope_d_eta_E0": -4.302314676267294,
+      "parity_sources": [
+        {
+          "channel": 0,
+          "reflection_parity": 1,
+          "energy": -5.193078278864115,
+          "gap_Ritz": 4.451662272050448,
+          "dipole_z": [
+            0.812294837394095,
+            -2.4439651691299247e-13
+          ],
+          "source_vector": [
+            3.58195113701193,
+            6.816888545410747
+          ],
+          "ground_energy": -9.644740550914563,
+          "metric_rank": 347,
+          "virial_relative": 0.0024423134051408655
+        },
+        {
+          "channel": 1,
+          "reflection_parity": -1,
+          "energy": -5.19307827886174,
+          "gap_Ritz": 4.451662272052823,
+          "dipole_z": [
+            -2.3136700888493067e-13,
+            0.8126468509993416
+          ],
+          "source_vector": [
+            6.815617205470813,
+            3.587113022038387
+          ],
+          "ground_energy": -9.644740550914563,
+          "metric_rank": 344,
+          "virial_relative": 0.0031914923857275486
+        }
+      ],
+      "source_difference_E0": [
+        -3.2336660684588834,
+        3.22977552337236
+      ],
+      "sum_source_virial_residual_E0": -0.0038905450865232005
+    }
+  ],
+  "broken_mass_avoided_crossing": [
+    {
+      "mass_ratio": [
+        1,
+        0.985,
+        1.015
+      ],
+      "eta_minimum": 0.7510773038321725,
+      "gap_minimum_Ritz_E0": 0.005887019883909161,
+      "approx_effective_offdiag_E0": 0.0029435099419545807,
+      "gap_at_symmetric_eta_E0": 0.005888042498542134
+    },
+    {
+      "mass_ratio": [
+        1,
+        0.95,
+        1.05
+      ],
+      "eta_minimum": 0.7511998391801491,
+      "gap_minimum_Ritz_E0": 0.019472548274143797,
+      "approx_effective_offdiag_E0": 0.009736274137071899,
+      "gap_at_symmetric_eta_E0": 0.019482612435120394
+    }
+  ],
+  "alpha0_variant": 0.004875131078740039,
+  "energy_unit_variant_eV": 12.14486249558419,
+  "uniform_scalar_drive_to_offdiagonal_exactly_zero_equal_mass": true,
+  "differential_scalar_charge_dimensionless": [
+    -3.8666934198790224e-11,
+    3.891935818919204e-11
+  ],
+  "local_splitting_shift_eV_for_phi_1e8eV_channel0": -0.003866693419879022,
+  "driven_path": "Restricted e0 -> g -> e1 with consecutive pi pulses. Direct E1 and uniform scalar cannot connect opposite reflection branches. Negative prescribed-field work is not captured radiation.",
+  "projected_control": [
+    {
+      "dt": 0.035,
+      "between_ground_pop": 0.9999923236848718,
+      "final_e1_pop": 0.9999846474396463,
+      "first_half_work_eV": -53.725576706222405,
+      "second_half_work_eV": 53.72516429310002,
+      "net_work_eV": -0.00041241312238177283,
+      "first_fluence_proxy": [
+        0.1014898560118906,
+        0.0
+      ],
+      "second_fluence_proxy": [
+        0.0,
+        0.1019947281786438
+      ],
+      "absolute_work_eV": 107.45074099932243,
+      "total_time_s": 1.1923282835178284e-14
+    },
+    {
+      "dt": 0.0175,
+      "between_ground_pop": 0.9999922297101751,
+      "final_e1_pop": 0.99998445949161,
+      "first_half_work_eV": -53.88831926920528,
+      "second_half_work_eV": 53.887900542726896,
+      "net_work_eV": -0.0004187264783875471,
+      "first_fluence_proxy": [
+        0.10148985601189127,
+        0.0
+      ],
+      "second_fluence_proxy": [
+        0.0,
+        0.10199472817864377
+      ],
+      "absolute_work_eV": 107.77621981193217,
+      "total_time_s": 1.1923282835178284e-14
+    }
+  ],
+  "partial_E1_lifetimes": [
+    {
+      "odd_index": 0,
+      "excitation_gap_Ritz": 4.440315773697441,
+      "below_exact_breakup": true,
+      "channels": [
+        {
+          "final_L": 0,
+          "final_Ritz_index": 0,
+          "omega_Ritz": 4.440315773697441,
+          "z_dipole": [
+            0.8139760429049016,
+            0.025356472168904857
+          ],
+          "angular_factor_m_sum": 1.0,
+          "gamma_over_m0_alpha0_5": [
+            77.33989011213548,
+            0.07505125615305185
+          ]
+        }
+      ],
+      "E1_sum_over_m0_alpha0_5": 77.41494136828852,
+      "direct_ground_E1_over_m0_alpha0_5": [
+        77.33989011213548,
+        0.07505125615305185
+      ],
+      "gauge_branch_fractions": [
+        0.9990305326746164,
+        0.0009694673253837157
+      ],
+      "lifetime_times_m0_alpha0_5": 0.012917403053277128,
+      "target_channel": 0,
+      "radiative_evaluation_eta": 0.7511513438704903,
+      "e1_only_lifetime_s": 6.042121922739416e-12
+    },
+    {
+      "odd_index": 1,
+      "excitation_gap_Ritz": 4.440679828341654,
+      "below_exact_breakup": true,
+      "channels": [
+        {
+          "final_L": 0,
+          "final_Ritz_index": 0,
+          "omega_Ritz": 4.440679828341654,
+          "z_dipole": [
+            -0.025429011052881072,
+            0.8119184331597821
+          ],
+          "angular_factor_m_sum": 1.0,
+          "gamma_over_m0_alpha0_5": [
+            0.07549984554423748,
+            76.9683053909527
+          ]
+        }
+      ],
+      "E1_sum_over_m0_alpha0_5": 77.04380523649694,
+      "direct_ground_E1_over_m0_alpha0_5": [
+        0.07549984554423748,
+        76.9683053909527
+      ],
+      "gauge_branch_fractions": [
+        0.0009799599761782269,
+        0.9990200400238217
+      ],
+      "lifetime_times_m0_alpha0_5": 0.012979628886843758,
+      "target_channel": 1,
+      "radiative_evaluation_eta": 0.7511513438704903,
+      "e1_only_lifetime_s": 6.071228088398486e-12
+    }
+  ],
+  "caveat": "Ritz numerical crossing is not exact eta; all scalar shifts linear; E1 partial into retained L0/L2; control is three-level only. External work per leg is not small merely because energies are nearly equal."
+}

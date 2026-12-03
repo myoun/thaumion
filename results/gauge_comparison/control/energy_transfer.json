@@ -1,0 +1,613 @@
+{
+  "definition": "Net flux counts crossing the diagnostic window, not energy lost from the global periodic Hamiltonian. Preparation = initial energy stored only in mana oscillator. Positive instantaneous receiver energy increase is not irreversible and not net generated energy.",
+  "convergence_runs": [
+    {
+      "length": 128.0,
+      "nx": 512,
+      "dx": 0.25,
+      "dt": 0.02,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 1.031964867387325e-05,
+      "max_global_momentum_error": 7.424616477180734e-15,
+      "max_window_energy_flux_error": 0.0001847187292854935,
+      "max_window_momentum_flux_error": 0.00019910267642604673,
+      "ordinary_peak_internal_energy": 0.08797125224743929,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.029923381409855277,
+      "ordinary_final_COM_increase": 0.0015829183685137544,
+      "ordinary_final_total_increase": 0.03150629977836903,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343379792622388,
+        "E_ordinary_internal": 0.029923381409855277,
+        "E_mana_COM": 0.0005387830751466021,
+        "E_ordinary_COM": 0.0015829183685137544,
+        "E_field_global": 0.40695312750755963,
+        "E_interaction": 0.007567348982903723,
+        "H_global": 0.49999935727020284,
+        "H_inside_window": 0.17619505153342307,
+        "net_escaped_energy": 0.3238056270419269,
+        "outgoing_only_energy": 0.32389763203810457,
+        "net_escaped_momentum": -0.12384218278509028,
+        "p_mana": -0.10380588375873519,
+        "p_ordinary": 0.22506307514214796,
+        "p_field_global": -0.1212571913834202,
+        "p_support": 0.0,
+        "p_total": -7.424616477180734e-15,
+        "p_inside_window": 0.12384009806526122,
+        "x_mana": -3.1290465273272647,
+        "x_ordinary": 3.3263050990371394,
+        "field_H_inside": 0.08314882177077984
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 512,
+      "dx": 0.25,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 2.579991790097047e-06,
+      "max_global_momentum_error": 1.4530043834781736e-14,
+      "max_window_energy_flux_error": 0.0001871281002123193,
+      "max_window_momentum_flux_error": 0.00020029944387653376,
+      "ordinary_peak_internal_energy": 0.08797397011334608,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.02992348835348875,
+      "ordinary_final_COM_increase": 0.00158288350418045,
+      "ordinary_final_total_increase": 0.0315063718576692,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343262003121142,
+        "E_ordinary_internal": 0.02992348835348875,
+        "E_mana_COM": 0.00053874861786418,
+        "E_ordinary_COM": 0.00158288350418045,
+        "E_field_global": 0.4069560562251588,
+        "E_interaction": 0.007566042479765844,
+        "H_global": 0.49999983921166946,
+        "H_inside_window": 0.17619535551209442,
+        "net_escaped_energy": 0.32380584025176795,
+        "outgoing_only_energy": 0.3238979571777594,
+        "net_escaped_momentum": -0.12384308327457519,
+        "p_mana": -0.10380256430976838,
+        "p_ordinary": 0.2250605965818415,
+        "p_field_global": -0.12125803227208765,
+        "p_support": 0.0,
+        "p_total": -1.4530043834781736e-14,
+        "p_inside_window": 0.12384096509378523,
+        "x_mana": -3.1290416137537305,
+        "x_ordinary": 3.326303423677281,
+        "field_H_inside": 0.08315157252558375
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 512,
+      "dx": 0.25,
+      "dt": 0.005,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 6.450029235161026e-07,
+      "max_global_momentum_error": 2.2593038551121936e-14,
+      "max_window_energy_flux_error": 0.0001877303612035086,
+      "max_window_momentum_flux_error": 0.00020059863151238033,
+      "ordinary_peak_internal_energy": 0.08797464962718567,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.02992351511093264,
+      "ordinary_final_COM_increase": 0.001582874788862451,
+      "ordinary_final_total_increase": 0.03150638989979509,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343232556178923,
+        "E_ordinary_internal": 0.02992351511093264,
+        "E_mana_COM": 0.0005387400042211943,
+        "E_ordinary_COM": 0.001582874788862451,
+        "E_field_global": 0.4069567884505396,
+        "E_interaction": 0.007565715879954199,
+        "H_global": 0.4999999597962993,
+        "H_inside_window": 0.17619543157700615,
+        "net_escaped_energy": 0.323805893582656,
+        "outgoing_only_energy": 0.3238980429078509,
+        "net_escaped_momentum": -0.12384330839849994,
+        "p_mana": -0.10380173449622065,
+        "p_ordinary": 0.2250599769919086,
+        "p_field_global": -0.12125824249571039,
+        "p_support": 0.0,
+        "p_total": -2.2440382885235977e-14,
+        "p_inside_window": 0.12384118185361308,
+        "x_mana": -3.1290403854466557,
+        "x_ordinary": 3.326303004897374,
+        "field_H_inside": 0.08315226023124644
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 256,
+      "dx": 0.5,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983433302,
+        0.7759557785969065
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991769402367,
+      "max_global_energy_error": 2.5799917884317125e-06,
+      "max_global_momentum_error": 1.3961054534661343e-14,
+      "max_window_energy_flux_error": 0.0007603032433021184,
+      "max_window_momentum_flux_error": 0.0008085280270780509,
+      "ordinary_peak_internal_energy": 0.08797397009811506,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.029923488351842453,
+      "ordinary_final_COM_increase": 0.0015828835020674343,
+      "ordinary_final_total_increase": 0.031506371853909886,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343262003132921,
+        "E_ordinary_internal": 0.029923488351842453,
+        "E_mana_COM": 0.0005387486164919998,
+        "E_ordinary_COM": 0.0015828835020674343,
+        "E_field_global": 0.406956056214828,
+        "E_interaction": 0.007566042495113574,
+        "H_global": 0.4999998392116727,
+        "H_inside_window": 0.17619968706274897,
+        "net_escaped_energy": 0.32380586550928386,
+        "outgoing_only_energy": 0.32389798316689916,
+        "net_escaped_momentum": -0.12384303832810084,
+        "p_mana": -0.10380256417757702,
+        "p_ordinary": 0.22506059643162304,
+        "p_field_global": -0.12125803225405998,
+        "p_support": 0.0,
+        "p_total": -1.3961054534661343e-14,
+        "p_inside_window": 0.12383453048619633,
+        "x_mana": -3.129041613492241,
+        "x_ordinary": 3.326303423468147,
+        "field_H_inside": 0.08315590406590428
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 1024,
+      "dx": 0.125,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 2.579991790097047e-06,
+      "max_global_momentum_error": 1.4530043834781736e-14,
+      "max_window_energy_flux_error": 4.603627898730478e-05,
+      "max_window_momentum_flux_error": 4.9681811694568534e-05,
+      "ordinary_peak_internal_energy": 0.08797397011334608,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.02992348835348875,
+      "ordinary_final_COM_increase": 0.00158288350418045,
+      "ordinary_final_total_increase": 0.0315063718576692,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343262003121142,
+        "E_ordinary_internal": 0.02992348835348875,
+        "E_mana_COM": 0.00053874861786418,
+        "E_ordinary_COM": 0.00158288350418045,
+        "E_field_global": 0.4069560562251588,
+        "E_interaction": 0.007566042479765844,
+        "H_global": 0.49999983921166946,
+        "H_inside_window": 0.17619432572837462,
+        "net_escaped_energy": 0.32380584025176795,
+        "outgoing_only_energy": 0.3238979571777594,
+        "net_escaped_momentum": -0.12384308327457519,
+        "p_mana": -0.10380256430976838,
+        "p_ordinary": 0.2250605965818415,
+        "p_field_global": -0.12125803227208765,
+        "p_support": 0.0,
+        "p_total": -1.4530043834781736e-14,
+        "p_inside_window": 0.12384256295284704,
+        "x_mana": -3.1290416137537305,
+        "x_ordinary": 3.326303423677281,
+        "field_H_inside": 0.08315054274186395
+      }
+    },
+    {
+      "length": 192.0,
+      "nx": 768,
+      "dx": 0.25,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 2.579991790152558e-06,
+      "max_global_momentum_error": 1.0921819004749977e-14,
+      "max_window_energy_flux_error": 0.00018712810021820347,
+      "max_window_momentum_flux_error": 0.00020029944387660314,
+      "ordinary_peak_internal_energy": 0.08797397011334296,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.029923488353490756,
+      "ordinary_final_COM_increase": 0.0015828835041804337,
+      "ordinary_final_total_increase": 0.03150637185767119,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.053432620031208355,
+        "E_ordinary_internal": 0.029923488353490756,
+        "E_mana_COM": 0.0005387486178641708,
+        "E_ordinary_COM": 0.0015828835041804337,
+        "E_field_global": 0.4069560562251462,
+        "E_interaction": 0.007566042479765678,
+        "H_global": 0.4999998392116556,
+        "H_inside_window": 0.17619535551209212,
+        "net_escaped_energy": 0.32380584025176024,
+        "outgoing_only_energy": 0.3238979571777522,
+        "net_escaped_momentum": -0.12384308327457387,
+        "p_mana": -0.10380256430976749,
+        "p_ordinary": 0.22506059658184033,
+        "p_field_global": -0.12125803227208376,
+        "p_support": 0.0,
+        "p_total": -1.0921819004749977e-14,
+        "p_inside_window": 0.1238409650937849,
+        "x_mana": -3.1290416137537305,
+        "x_ordinary": 3.3263034236772784,
+        "field_H_inside": 0.08315157252558271
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 512,
+      "dx": 0.25,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": true,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.55
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7267433983005446,
+        0.7759557785845436
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.5026991768850881,
+      "max_global_energy_error": 2.579991790097047e-06,
+      "max_global_momentum_error": 1.504352198367087e-14,
+      "max_window_energy_flux_error": 0.00018712142286725353,
+      "max_window_momentum_flux_error": 0.0002003231963121077,
+      "ordinary_peak_internal_energy": 0.08812372755189439,
+      "ordinary_peak_internal_time": 22.080000000000002,
+      "ordinary_final_internal_increase": 0.026060900297452894,
+      "ordinary_final_COM_increase": 0.0,
+      "ordinary_final_total_increase": 0.026060900297452894,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.04806347689634333,
+        "E_ordinary_internal": 0.026060900297452894,
+        "E_mana_COM": 0.0,
+        "E_ordinary_COM": 0.0,
+        "E_field_global": 0.4128360221191596,
+        "E_interaction": 0.01303958146159795,
+        "H_global": 0.49999998077455376,
+        "H_inside_window": 0.1749375539132189,
+        "net_escaped_energy": 0.32506454387914224,
+        "outgoing_only_energy": 0.3251459232690655,
+        "net_escaped_momentum": -0.12417558354842743,
+        "p_mana": 0.0,
+        "p_ordinary": 0.0,
+        "p_field_global": -0.12103418048275078,
+        "p_support": 0.12103418048273573,
+        "p_total": -1.504352198367087e-14,
+        "p_inside_window": 0.12417341474775466,
+        "x_mana": -3.0,
+        "x_ordinary": 3.0,
+        "field_H_inside": 0.08777359525782473
+      }
+    },
+    {
+      "length": 128.0,
+      "nx": 512,
+      "dx": 0.25,
+      "dt": 0.01,
+      "end": 48.0,
+      "fixed": false,
+      "scalar_mass": 0.45,
+      "source_gaussian_width": 0.65,
+      "COM_masses": [
+        10.0,
+        16.0
+      ],
+      "internal_oscillator_frequencies": [
+        1.0,
+        1.0
+      ],
+      "source_slopes": [
+        0.55,
+        0.0
+      ],
+      "positions_initial": [
+        -3.0,
+        3.0
+      ],
+      "control_half_width": 20.0,
+      "prepared_mana_oscillator_energy": 0.5,
+      "external_work_and_momentum_during_run": 0.0,
+      "static_reduced_stiffness_eigenvalues_initial": [
+        0.7513495884425441,
+        1.0
+      ],
+      "lower_stiffness_eigenvalue_all_separations": 0.7513495884425441,
+      "max_global_energy_error": 2.579991790041536e-06,
+      "max_global_momentum_error": 2.9659332619172413e-16,
+      "max_window_energy_flux_error": 0.0001883559763840026,
+      "max_window_momentum_flux_error": 0.0002286232070789762,
+      "ordinary_peak_internal_energy": 0.0,
+      "ordinary_peak_internal_time": 0.0,
+      "ordinary_final_internal_increase": 0.0,
+      "ordinary_final_COM_increase": 0.0,
+      "ordinary_final_total_increase": 0.0,
+      "final_balance": {
+        "time": 48.0,
+        "E_mana_internal": 0.011471594595139408,
+        "E_ordinary_internal": 0.0,
+        "E_mana_COM": 9.117628852256114e-35,
+        "E_ordinary_COM": 0.0,
+        "E_field_global": 0.4987209887429067,
+        "E_interaction": -0.010192641180336682,
+        "H_global": 0.49999994215770943,
+        "H_inside_window": 0.06247355516922016,
+        "net_escaped_energy": 0.437544795021439,
+        "outgoing_only_energy": 0.4375809557371493,
+        "net_escaped_momentum": -0.009711274668363898,
+        "p_mana": -4.270276068887377e-17,
+        "p_ordinary": 0.0,
+        "p_field_global": 1.8735013540549517e-16,
+        "p_support": 0.0,
+        "p_total": 1.446473747166214e-16,
+        "p_inside_window": 0.009705098664394235,
+        "x_mana": -3.0,
+        "x_ordinary": 3.0,
+        "field_H_inside": 0.06119460175441743
+      }
+    }
+  ],
+  "source_and_work": {
+    "E_input_mana_only": 0.5,
+    "subsequent_external_work": 0.0,
+    "E_ordinary_final_total": 0.03150638989979509,
+    "E_ordinary_max_internal": 0.08797464962718567,
+    "final_partition": {
+      "time": 48.0,
+      "E_mana_internal": 0.05343232556178923,
+      "E_ordinary_internal": 0.02992351511093264,
+      "E_mana_COM": 0.0005387400042211943,
+      "E_ordinary_COM": 0.001582874788862451,
+      "E_field_global": 0.4069567884505396,
+      "E_interaction": 0.007565715879954199,
+      "H_global": 0.4999999597962993,
+      "H_inside_window": 0.17619543157700615,
+      "net_escaped_energy": 0.323805893582656,
+      "outgoing_only_energy": 0.3238980429078509,
+      "net_escaped_momentum": -0.12384330839849994,
+      "p_mana": -0.10380173449622065,
+      "p_ordinary": 0.2250599769919086,
+      "p_field_global": -0.12125824249571039,
+      "p_support": 0.0,
+      "p_total": -2.2440382885235977e-14,
+      "p_inside_window": 0.12384118185361308,
+      "x_mana": -3.1290403854466557,
+      "x_ordinary": 3.326303004897374,
+      "field_H_inside": 0.08315226023124644
+    }
+  },
+  "physical_3D_release": {
+    "shell": "3D quasistatic two-center release, both COMs free, internal ground states fixed; no exterior support or propagating radiation",
+    "non_retarded_reason": "relative recoil speeds tiny compared with 1; size and velocity suppress multipoles",
+    "caveat": "Energy originates in initially prepared attractive potential (negative potential energy decreases further); no mana internal energy release, collection, trapping or efficiency inferred.",
+    "r_initial_eV_inverse": 1000000.0,
+    "r_final_eV_inverse": 650000.0,
+    "r_initial_m": 0.1973269804,
+    "U_initial_eV": -1.1522693046665059e-21,
+    "U_final_eV": -4.023841230934037e-21,
+    "released_potential_energy_eV": 2.8715719262675314e-21,
+    "with_free_COM_exact_E_ordinary_eV": 4.681032314148787e-24,
+    "with_free_COM_exact_E_mana_eV": 2.866890893953383e-21,
+    "exact_momentum_abs_eV": 9.374938829756964e-08,
+    "physical_P_mana_and_ordinary_opposite": true,
+    "relative_velocity_final": 6.126060080846361e-14,
+    "step_refinements": [
+      {
+        "steps": 256,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500028659644129,
+        "r_final_abs_error": 2.865964412901434e-06,
+        "p_mana_eV": -9.375042071492642e-08,
+        "p_ordinary_eV": 9.375042071492642e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.681135414674712e-24,
+        "mana_COM_kinetic_energy_eV": 2.86695403770867e-21,
+        "max_energy_error_relative": 9.519770044930098e-05
+      },
+      {
+        "steps": 512,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500007165167528,
+        "r_final_abs_error": 7.165167528189187e-07,
+        "p_mana_eV": -9.374964641434944e-08,
+        "p_ordinary_eV": 9.374964641434944e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.68105809041618e-24,
+        "mana_COM_kinetic_energy_eV": 2.866906680587892e-21,
+        "max_energy_error_relative": 2.3800442637167407e-05
+      },
+      {
+        "steps": 2048,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500000447827052,
+        "r_final_abs_error": 4.4782705210799634e-08,
+        "p_mana_eV": -9.374940443013593e-08,
+        "p_ordinary_eV": 9.374940443013593e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.681033925190138e-24,
+        "mana_COM_kinetic_energy_eV": 2.8668918806331295e-21,
+        "max_energy_error_relative": 1.4875475411457728e-06
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "reference_scale_eV": 1000000000000.0,
+  "anchor_Lambda3_calibration_eV": 332000000.0,
+  "calibrated_alpha_s6_UV_LO": 0.10001033924071173,
+  "adjusted_UV_dln_ZG_per_eV": [
+    -2.148813879811644e-14,
+    -1.432542586541096e-13
+  ],
+  "computed_Lambda_nf_6543_eV": [
+    126527477.73049977,
+    237036928.55555084,
+    298211805.8950454,
+    332000000.0000006
+  ],
+  "matched_dln_Lambda3_per_eV": [
+    1.5e-13,
+    1e-12
+  ],
+  "threshold_M_t_b_c_eV": [
+    172760000000.0,
+    4180000000.0,
+    1270000000.0
+  ],
+  "heavy_threshold_slope_assumed_fixed": true,
+  "sigma_isoscalar_terms_MeV": [
+    41.9,
+    30
+  ],
+  "sigma_isoscalar_reported_approx_uncertainty_MeV": [
+    8.1,
+    17
+  ],
+  "proton_neutron_isospin_sigma_benchmark_eV": [
+    70873333.82,
+    72926666.18
+  ],
+  "qed_Cp_Cn_eV": [
+    630000.0,
+    -130000.0
+  ],
+  "proton_mass_eV": 938272088.16,
+  "neutron_mass_eV": 939565420.52,
+  "proton_mass_derivative": [
+    0.00013073981315099998,
+    0.0008675247543399999
+  ],
+  "neutron_mass_derivative": [
+    0.000129865813151,
+    0.00086661275434
+  ],
+  "proton_log_mass_derivative": [
+    1.3934104488537808e-13,
+    9.245982751562617e-13
+  ],
+  "neutron_log_mass_derivative": [
+    1.3821902159737436e-13,
+    9.223548838785227e-13
+  ],
+  "splitting_eV": 1293332.3600000143,
+  "splitting_derivative": [
+    -8.73999999999992e-07,
+    -9.119999999999398e-07
+  ],
+  "carbon12_EM_Coulomb_unbinding_eV": 9395357.898238894,
+  "carbon12_EM_part_binding_energy_derivative": [
+    -9.395357898238893e-06,
+    -1.8790715796477787e-06
+  ],
+  "references": {
+    "Damour_Donoghue": "https://arxiv.org/abs/1007.2792",
+    "sigma_terms": "https://arxiv.org/abs/2412.01535",
+    "QCD_QED_separation_example": "https://arxiv.org/abs/1406.4088"
+  },
+  "note": "Leading trace-anomaly and quark-mass sigma matching in a chosen QCD/QED split. Light sigma isovector correction matched to observed splitting after convention Cp,Cn, not independent lattice sigma data. Nuclear binding output is only SEMF electromagnetic part; QCD binding response not calculated.",
+  "common_anchor": "stage6_common_electron_alphaEM_eta1_two_scalars",
+  "probe_phi_eV": [
+    4.190426259282185e-13,
+    4.659529303827074e-13
+  ],
+  "finite_difference_matching_check": {
+    "rows": [
+      "ln_alpha",
+      "ln_Lambda3_over_me",
+      "ln_mp_over_me",
+      "ln_mn_over_me",
+      "ln_omegaH_over_me",
+      "ln_mH_over_me"
+    ],
+    "background_step_phi_over_TeV": 0.0001,
+    "analytic_per_eV": [
+      [
+        1e-12,
+        2e-13
+      ],
+      [
+        1.5e-13,
+        1e-12
+      ],
+      [
+        1.3934104488537808e-13,
+        9.245982751562617e-13
+      ],
+      [
+        1.3821902159737436e-13,
+        9.223548838785227e-13
+      ],
+      [
+        2.0000758461977065e-12,
+        4.005032778649977e-13
+      ],
+      [
+        1.3926517173380088e-13,
+        9.24095004875498e-13
+      ]
+    ],
+    "central_difference_per_eV": [
+      [
+        1.0000000000021103e-12,
+        2.0000000000131025e-13
+      ],
+      [
+        1.5000000002984847e-13,
+        1.0000000000331965e-12
+      ],
+      [
+        1.3934104491575283e-13,
+        9.245982750405445e-13
+      ],
+      [
+        1.382190216236978e-13,
+        9.223548837589135e-13
+      ],
+      [
+        2.0000758461957702e-12,
+        4.0050327786644854e-13
+      ],
+      [
+        1.3926517176354734e-13,
+        9.240950047573193e-13
+      ]
+    ],
+    "maximum_abs_error_per_eV": 1.1960918566417408e-22
+  },
+  "fractional_Lambda3_shift": 5.288093242719402e-25,
+  "absolute_Lambda3_shift_eV": 1.7556469565828414e-16,
+  "proton_mass_shift_eV": 4.59011256080421e-16,
+  "neutron_mass_shift_eV": 4.582200637528507e-16,
+  "n_p_splitting_shift_eV": -7.911923275702607e-19,
+  "ln_Lambda3_over_me_J_per_knob": [
+    5.027589393308812e-25,
+    1.4479588594029313e-24
+  ],
+  "EFT_scope": "Physical model matching at linear order; static response, not nuclear reactions or transmitted energy."
+}

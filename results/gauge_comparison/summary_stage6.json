@@ -1,0 +1,297 @@
+{
+  "stage": 6,
+  "evidence": "Separate matched or leading-order benchmarks; not one verified whole physical parameter set.",
+  "portals": {
+    "same_point_source_derivative": [
+      [
+        -2.612387876575184,
+        -0.6498374181362898
+      ],
+      [
+        -0.7847657180592549,
+        -3.2912423600036433
+      ]
+    ],
+    "same_point_two_output_derivative": {
+      "distance_m": 1e-06,
+      "input_to_source_operator": [
+        [
+          -2.612387876575184,
+          -0.6498374181362898
+        ],
+        [
+          -0.7847657180592549,
+          -3.2912423600036433
+        ]
+      ],
+      "source_operator_to_scalar_charge": [
+        [
+          2.7211386209084735e-11,
+          0.0
+        ],
+        [
+          0.0,
+          2.7211386209084735e-11
+        ]
+      ],
+      "delta_scalar_per_delta_scalar_charge": [
+        [
+          -0.01570270259547801,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.01570254344214802
+        ]
+      ],
+      "source_operator_to_scalar_field": [
+        [
+          -4.272923048519494e-13,
+          0.0
+        ],
+        [
+          0.0,
+          -4.2728797406922055e-13
+        ]
+      ],
+      "scalar_field_to_output": [
+        [
+          1e-12,
+          2e-13
+        ],
+        [
+          1.5e-13,
+          1e-12
+        ]
+      ],
+      "total_transfer": [
+        [
+          1.1833174277068034e-24,
+          5.589321842098467e-25
+        ],
+        [
+          5.027589393308812e-25,
+          1.4479588594029313e-24
+        ]
+      ],
+      "singular_values": [
+        1.863026369356376e-24,
+        7.688494507662651e-25
+      ],
+      "numerical_rank": 2,
+      "relative_rank_cutoff": 1e-08,
+      "absolute_rank_cutoff": 0.0,
+      "condition_number": 2.4231354623452117
+    },
+    "H_optical_shift_Hz_at1um": 2.527030234909952e-09,
+    "weak_GF_me_squared_slope_tree_fixed_v": [
+      0.0,
+      0.0
+    ],
+    "flat_Jordan_F_does_not_mean_no_fifth_force": true,
+    "near_degenerate": [
+      {
+        "seed": 329,
+        "form_pairs": 192,
+        "eta_crossing_Ritz": 0.7510513438704903,
+        "even_minus_odd_Ritz_E0": -5.874944974948448e-11,
+        "split_slope_d_eta_E0": -4.225350796361216,
+        "parity_sources": [
+          {
+            "channel": 0,
+            "reflection_parity": 1,
+            "energy": -5.176470299095372,
+            "gap_Ritz": 4.4416355744948826,
+            "dipole_z": [
+              -0.8142782669227242,
+              -1.3249470964815657e-13
+            ],
+            "source_vector": [
+              3.600298766011771,
+              6.7798920663488875
+            ],
+            "ground_energy": -9.618105873590254,
+            "metric_rank": 347,
+            "virial_relative": 0.005264250079821909
+          },
+          {
+            "channel": 1,
+            "reflection_parity": -1,
+            "energy": -5.176470299036622,
+            "gap_Ritz": 4.441635574553632,
+            "dipole_z": [
+              -8.387734951043058e-14,
+              -0.8122604349939253
+            ],
+            "source_vector": [
+              6.784108727865956,
+              3.5752976789408026
+            ],
+            "ground_energy": -9.618105873590254,
+            "metric_rank": 340,
+            "virial_relative": 0.0012490767568972942
+          }
+        ],
+        "source_difference_E0": [
+          -3.183809961854185,
+          3.204594387408085
+        ],
+        "sum_source_virial_residual_E0": 0.020784425553900032
+      },
+      {
+        "seed": 1171,
+        "form_pairs": 192,
+        "eta_crossing_Ritz": 0.7499341141025289,
+        "even_minus_odd_Ritz_E0": -2.374989094278135e-12,
+        "split_slope_d_eta_E0": -4.302314676267294,
+        "parity_sources": [
+          {
+            "channel": 0,
+            "reflection_parity": 1,
+            "energy": -5.193078278864115,
+            "gap_Ritz": 4.451662272050448,
+            "dipole_z": [
+              0.812294837394095,
+              -2.4439651691299247e-13
+            ],
+            "source_vector": [
+              3.58195113701193,
+              6.816888545410747
+            ],
+            "ground_energy": -9.644740550914563,
+            "metric_rank": 347,
+            "virial_relative": 0.0024423134051408655
+          },
+          {
+            "channel": 1,
+            "reflection_parity": -1,
+            "energy": -5.19307827886174,
+            "gap_Ritz": 4.451662272052823,
+            "dipole_z": [
+              -2.3136700888493067e-13,
+              0.8126468509993416
+            ],
+            "source_vector": [
+              6.815617205470813,
+              3.587113022038387
+            ],
+            "ground_energy": -9.644740550914563,
+            "metric_rank": 344,
+            "virial_relative": 0.0031914923857275486
+          }
+        ],
+        "source_difference_E0": [
+          -3.2336660684588834,
+          3.22977552337236
+        ],
+        "sum_source_virial_residual_E0": -0.0038905450865232005
+      }
+    ],
+    "near_equal_energies_do_not_imply_zero_switching_input": true
+  },
+  "energy_and_momentum": {
+    "dimensionless_mobile_1D_retarded": {
+      "E_input_mana_only": 0.5,
+      "subsequent_external_work": 0.0,
+      "E_ordinary_final_total": 0.03150638989979509,
+      "E_ordinary_max_internal": 0.08797464962718567,
+      "final_partition": {
+        "time": 48.0,
+        "E_mana_internal": 0.05343232556178923,
+        "E_ordinary_internal": 0.02992351511093264,
+        "E_mana_COM": 0.0005387400042211943,
+        "E_ordinary_COM": 0.001582874788862451,
+        "E_field_global": 0.4069567884505396,
+        "E_interaction": 0.007565715879954199,
+        "H_global": 0.4999999597962993,
+        "H_inside_window": 0.17619543157700615,
+        "net_escaped_energy": 0.323805893582656,
+        "outgoing_only_energy": 0.3238980429078509,
+        "net_escaped_momentum": -0.12384330839849994,
+        "p_mana": -0.10380173449622065,
+        "p_ordinary": 0.2250599769919086,
+        "p_field_global": -0.12125824249571039,
+        "p_support": 0.0,
+        "p_total": -2.2440382885235977e-14,
+        "p_inside_window": 0.12384118185361308,
+        "x_mana": -3.1290403854466557,
+        "x_ordinary": 3.326303004897374,
+        "field_H_inside": 0.08315226023124644
+      }
+    },
+    "separate_quasistatic_3D_ordinary_recoil_eV": 4.681032314148787e-24,
+    "direct_decay_benchmark_scope": "Only selected direct to-ground partial channels, no E2/M1/multiquanta, nonradiative, ambient conditions, self scalar transition operators, mass-renormalized scalar sources, or total lifetime. Ordinary-current direction denotes invariant projection along actual p/e current, not arbitrary gauge-basis identification.",
+    "full_physical_efficiency_and_lifetime_not_certified": true
+  },
+  "projected_neutral_scattering": [
+    {
+      "eta": 1.0,
+      "a_m": -0.0017060604648255592,
+      "sigma_zero_energy_m2": 3.657620998878071e-05,
+      "integrated_Bargmann_upper": 0.03333056776332588,
+      "searched_poles": [],
+      "scope": "Single-channel frozen projection; does not certify absence in full five-body model."
+    },
+    {
+      "eta": 0.5,
+      "a_m": -0.002135137407158278,
+      "sigma_zero_energy_m2": 5.7287717979508016e-05,
+      "integrated_Bargmann_upper": 0.05877734171041299,
+      "searched_poles": [],
+      "scope": "Single-channel frozen projection; does not certify absence in full five-body model."
+    }
+  ],
+  "feasibility": {
+    "complete_physical_demonstrations": 0,
+    "screened_grid_rows": 14400,
+    "screen_intersections": {
+      "microscopic_and_material_proxies": {
+        "count": 1618,
+        "count_ignoring_c_tag": 809,
+        "minimum_required_occupancy_if_one_site_per_H": 9.294791729627996e-08,
+        "distinct_rows_with_required_occupancy_at_most_one": 287
+      },
+      "also_visible_if_assumed_pure_source": {
+        "count": 860,
+        "count_ignoring_c_tag": 430,
+        "minimum_required_occupancy_if_one_site_per_H": 9.294791729627996e-08,
+        "distinct_rows_with_required_occupancy_at_most_one": 287
+      },
+      "also_QCD_threshold_proxy": {
+        "count": 800,
+        "count_ignoring_c_tag": 400,
+        "minimum_required_occupancy_if_one_site_per_H": 9.294791729627996e-08,
+        "distinct_rows_with_required_occupancy_at_most_one": 262
+      },
+      "also_both_threshold_proxies": {
+        "count": 332,
+        "count_ignoring_c_tag": 166,
+        "minimum_required_occupancy_if_one_site_per_H": 0.0009294791729627996,
+        "distinct_rows_with_required_occupancy_at_most_one": 59
+      },
+      "also_ordinary_below_1pct_Newtonian": {
+        "count": 10,
+        "count_ignoring_c_tag": 5,
+        "minimum_required_occupancy_if_one_site_per_H": 24.48122112598888,
+        "distinct_rows_with_required_occupancy_at_most_one": 0
+      }
+    },
+    "all_conditions_blocked_by": [
+      "neutral binding and capture",
+      "availability of a stable or retained macroscopic source",
+      "ordinary bulk chemistry under new forces",
+      "UV matching and radiative stability",
+      "actual illumination, continuum and full lifetime",
+      "observability in natural conditions"
+    ],
+    "next": "Find neutral retention/capture with a material-compatible portal and validate a physical point throughout."
+  },
+  "results": {
+    "report": "results/gauge_comparison/report_stage6.md",
+    "common_response": "results/gauge_comparison/portals/common_operating_point_response.json",
+    "motion": "results/gauge_comparison/control/coupled_dynamics.json",
+    "neutral_scattering": "results/gauge_comparison/mixed_matter/low_energy_scattering.json",
+    "feasibility": "results/gauge_comparison/parameter_space/constraint_intersections.json",
+    "discovery": "results/gauge_comparison/observability/discovery_conditions.md"
+  }
+}

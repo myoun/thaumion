@@ -1,0 +1,200 @@
+{
+  "anchor": {
+    "physical_constants": {
+      "m_e_eV": 510998.95069,
+      "m_p_eV": 938272088.16,
+      "alpha": 0.0072973525643314245,
+      "hbar_c_eVm": 1.973269804e-07,
+      "length_unit_m": 5.291772103872438e-11,
+      "energy_unit_eV": 27.211386245828173
+    },
+    "candidate": "II_rank2_eta_1",
+    "eta": 1.0,
+    "portal_c": 0.01,
+    "gauge_K": [
+      [
+        1.0,
+        0.009999500037496877,
+        0.0
+      ],
+      [
+        0.009999500037496877,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "epsilon": [
+      0.009999500037496877,
+      0.0
+    ],
+    "scalar_kinetic_metric": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "ordinary_alpha_derivative_per_eV": [
+      1e-12,
+      2e-13
+    ],
+    "Lambda_derivative_per_eV": [
+      1.5e-13,
+      1e-12
+    ],
+    "atom_rest_Q_Lambda_only_control": [
+      0.000129903770605752,
+      0.00086602513737168
+    ],
+    "atom_binding_Q_control": [
+      -2.719759931141893e-11,
+      -5.4461467925128554e-12
+    ],
+    "atom_total_Q_independent_simplified_control": [
+      0.0001299037434081527,
+      0.0008660251319255332
+    ],
+    "atom_total_Q": [
+      0.0001307397862032973,
+      0.0008675247490107216
+    ],
+    "atom_total_Q_source": "Common Stage VI GP matched low-energy H response; includes the full selected mass slopes rather than just the Lambda normalization term.",
+    "atom_matched_mass_eV": 938783073.5117128,
+    "atom_matched_dln_mass_per_TeV": [
+      0.139265172,
+      0.924095005
+    ],
+    "ABC_binding_only_Q": [
+      1.230910655155818e-10,
+      1.9836588840719396e-10
+    ],
+    "ABC_bare_mass_contribution_assumed_zero": true,
+    "ABC_Ritz_upper": -5.907550538577973,
+    "ABC_mean_inverse_pairs": [
+      1.5860260774795942,
+      1.5867421816508462,
+      1.8224756007492908
+    ],
+    "d_pair_Gram_per_eV": [
+      [
+        [
+          -4.0004e-12,
+          2.0002e-12,
+          2.0002e-12
+        ],
+        [
+          2.0002e-12,
+          -1.0001e-12,
+          -1.0001e-12
+        ],
+        [
+          2.0002e-12,
+          -1.0001e-12,
+          -1.0001e-12
+        ]
+      ],
+      [
+        [
+          8.000000000000002e-17,
+          -4.000000000000001e-17,
+          -4.000000000000001e-17
+        ],
+        [
+          -4.000000000000001e-17,
+          -3.99998e-12,
+          4.00002e-12
+        ],
+        [
+          -4.000000000000001e-17,
+          4.00002e-12,
+          -3.99998e-12
+        ]
+      ]
+    ],
+    "ABC_constituent_COM_rms": [
+      0.6009308581170473,
+      0.5422043519666248,
+      0.5424569821374241
+    ],
+    "r_overlap_a0": 4.002178468088898,
+    "fold_abs_bargmann_integral_bound": 0.015436618793882907,
+    "fold_analytic_bound_refinements": {
+      "no_neutral_cancellation": 0.49591726977550826,
+      "use_ordinary_neutrality": 0.27594661404816545,
+      "use_mana_neutrality": 0.015436618793882907
+    },
+    "fold_histogram_vs_exact_max_abs_error": 1.2206714371937322e-11,
+    "direct_fold_radial_r2_moment_exact_gaussian_quadrature": -2.3959825085691767e-18,
+    "first_Born_cancellation": "For neutral direct fold, both charge monopoles vanish, so the zero-wave-number Fourier transform of the direct Coulomb fold vanishes.",
+    "dispersion_reused_StageIV_C6_per_epsilon2": [
+      2.120475268760553
+    ],
+    "C6": 0.00021204752687605533,
+    "matched_units_conversion": "The all-equal ABC trimer dimensionless Hamiltonian is unchanged when the common mass reference is set to m_e. Stage IV H response at mu=1 is used as the leading matched approximation (actual mu_ep/m_e=0.999456). Portal correction to this dipole dispersion is higher order in epsilon."
+  },
+  "anchor_scalar": {
+    "masses_eV": [
+      1e-06,
+      3e-06
+    ],
+    "range_m": [
+      0.1973269804,
+      0.06577566013333333
+    ],
+    "lambda_signed_2mu_alpha_s_over_m": [
+      0.003920009218810981,
+      0.013972702008830442
+    ],
+    "coupling_alpha_s": [
+      1.2806322591388803e-15,
+      1.369427361597161e-14
+    ],
+    "a_Born_a0": -31985264.057889022,
+    "point_source_only_beyond_overlap": true
+  },
+  "certification_scope": {
+    "negative_result": "No robust elastic-projection bound pole at signed source anchor. Short-distance log derivatives near resonance can instead give bound or virtual poles; they are not inferred from Stage V.",
+    "what_is_missing": "Short-distance mutual polarization, rearrangement, multichannel coupling, retarded dipole tail, scalar source form factors inside overlap, excited-channel scattering, and capture are not solved. Bound excludes only the regular projected model; no rigorous five-body statement.",
+    "model": "Frozen Coulomb fold using H(1s) and anchor-specific Stage V ABC density; leading nonretarded dipole C6 switched on only outside overlap and truncated in the negligible far vector tail; Yukawa tails switched on only outside overlap from physical derivatives.",
+    "units": "a0=(m_e alpha_EM)^(-1) and energy m_e alpha_EM^2. Elastic sigma=4pi/(k^2+(k cot delta)^2).",
+    "controls": "Scalar equations use x=m_phi_min R, avoiding unit-scale underresolution; benchmark spherical well tests both physical- and second-sheet shallow poles. ERE is fitted only on reported low-k window. A very large negative length on the long scalar length scale is not binding; its zero-energy cross section applies only to the extraordinarily low collision energies listed, never to ambient thermal matter."
+  },
+  "cases": [
+    {
+      "candidate": "II_rank2_eta_1",
+      "conditional_no_s_bound": true,
+      "Bargmann": {
+        "fold_triangle_bound": 0.015436618793882907,
+        "dispersion_outer_bound": 1.2377418015537414e-06,
+        "scalar_positive_lambda_sum": 0.01789271122764142,
+        "total_bound": 0.03333056776332588
+      },
+      "poles": [],
+      "a_vector_a0": -4.464835527073774e-06,
+      "a_scalar_a0": -32239870.346416138,
+      "a_combined_a0": -32239870.337142643
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "conditional_no_s_bound": true,
+      "Bargmann": {
+        "fold_triangle_bound": 0.04185129972508815,
+        "dispersion_outer_bound": 5.659136755484556e-07,
+        "scalar_positive_lambda_sum": 0.016925476071649286,
+        "total_bound": 0.05877734171041299
+      },
+      "poles": [],
+      "a_vector_a0": -2.546230824407303e-06,
+      "a_scalar_a0": -40348249.42888212,
+      "a_combined_a0": -40348249.41905221
+    }
+  ]
+}

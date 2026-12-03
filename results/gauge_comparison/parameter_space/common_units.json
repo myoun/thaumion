@@ -1,0 +1,56 @@
+{
+  "convention": "hbar=c=1 before conversion; m input is rest energy",
+  "constants": {
+    "hbar_eV_s": 6.582119569e-16,
+    "hbar_c_eV_m": 1.9732698044404107e-07,
+    "eV_energy_J": 1.602176634e-19,
+    "1eV_rest_mass_kg": 1.7826619216278975e-36
+  },
+  "anchors": {
+    "m0_eV": 510998.95,
+    "alpha0": 0.0072973525643314245,
+    "e0_eV": 27.211386209084736,
+    "a0_m": 5.2917721121989604e-11,
+    "t0_s": 2.418884329679062e-17,
+    "hydrogen_mass_eV": 938783073.5117128,
+    "mana_rest_mass_eV": 1532836.0684129363,
+    "mphi_eV": [
+      1e-06,
+      3e-06
+    ],
+    "range_m": [
+      0.1973269804440411,
+      0.06577566014801368
+    ],
+    "absolute_gap_eV": [
+      63.9187822211266,
+      82.35361869091898
+    ],
+    "angular_carrier_omega_s_inv": [
+      9.710972514411125e+16,
+      1.2511717210179866e+17
+    ],
+    "carrier_frequency_Hz": [
+      1.5455492778980622e+16,
+      1.991301640568064e+16
+    ],
+    "one_photon_vacuum_wavelength_m": [
+      1.9397146521767066e-08,
+      1.5055100236570757e-08
+    ],
+    "partial_E1_lifetimes_s": [
+      4.179468882438262e-12,
+      2.0949355969092476e-12
+    ],
+    "pulse_s": 1.7415967173689246e-15,
+    "dissociation_floor_eV": 99.55596809345384
+  },
+  "recoil_applies": "Vacuum line wavelengths are unrecoiled Ritz estimates; E1 values partial.",
+  "rescalings": [
+    "E0=m0 alpha0^2",
+    "a0=hbar c/(m0 alpha0)",
+    "t0=hbar/E0",
+    "range=hbar c/mphi",
+    "Gamma=C1 m0 alpha0^5/hbar"
+  ]
+}

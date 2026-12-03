@@ -1,0 +1,58 @@
+{
+  "mass_H_eV": 938783073.5117128,
+  "H_scalar_charge_dimensionless": [
+    0.0001307397859533941,
+    0.0008675247488938413
+  ],
+  "hydrogen_log_mass_derivative": [
+    1.3926517173380088e-13,
+    9.24095004875498e-13
+  ],
+  "mu_eV": 510720.80275758967,
+  "reduced_mass_dln_per_eV": [
+    7.584619770635896e-17,
+    5.032778649976896e-16
+  ],
+  "A0_m": 5.294654101774597e-11,
+  "binding_eV": 13.598287245845183,
+  "reference_observed_binding_eV": 13.598434599702,
+  "transition_1s2s_eV": 10.198715434383887,
+  "transition_1s2s_Hz": 2466038420342565.0,
+  "transition_1s2s_dln_per_eV": [
+    2.0000758461977065e-12,
+    4.005032778649977e-13
+  ],
+  "transition_2s3s_eV": 1.8886510063673867,
+  "coarse_transition_ratio_1s2s_to_2s3s": 5.4,
+  "coarse_ratio_dln_per_eV": [
+    0.0,
+    0.0
+  ],
+  "fine_structure_2P_splitting_eV": 4.525795087601996e-05,
+  "fine_structure_to_optical_ratio_dln_per_eV": [
+    2e-12,
+    4e-13
+  ],
+  "polarizability_canonical_eV_neg3": 1.0923850454735507e-09,
+  "polarizability_dln_per_eV": [
+    -3.000227538593119e-12,
+    -6.015098335949931e-13
+  ],
+  "note": "Fixed electron mass; leading finite-proton-mass nonrelativistic optical/binding model and leading fine structure; no Lamb shift, radiative corrections or actual photon output.",
+  "common_anchor": "stage6_common_electron_alphaEM_eta1_two_scalars",
+  "probe_phi_eV": [
+    4.190426259282185e-13,
+    4.659529303827074e-13
+  ],
+  "H_optical_shift_Hz": 2.527030234909952e-09,
+  "fractional_alpha_shift": 5.122332120047601e-25,
+  "fractional_H_optical_shift": 1.0247327105953662e-24,
+  "H_binding_energy_shift_eV": 1.3934609748889332e-23,
+  "polarization_fractional_shift": -1.5374984957718179e-24,
+  "fine_to_coarse_fractional_ratio_shift": 1.0244664240095201e-24,
+  "fractional_1s2s_per_knob": [
+    2.366888278591019e-24,
+    1.1185931925022464e-24
+  ],
+  "no_photon_generation_claim": true
+}

@@ -1,0 +1,163 @@
+{
+  "dimensionless_free": {
+    "final": {
+      "time": 48.0,
+      "E_mana_internal": 0.05343232556178923,
+      "E_ordinary_internal": 0.02992351511093264,
+      "E_mana_COM": 0.0005387400042211943,
+      "E_ordinary_COM": 0.001582874788862451,
+      "E_field_global": 0.4069567884505396,
+      "E_interaction": 0.007565715879954199,
+      "H_global": 0.4999999597962993,
+      "H_inside_window": 0.17619543157700615,
+      "net_escaped_energy": 0.323805893582656,
+      "outgoing_only_energy": 0.3238980429078509,
+      "net_escaped_momentum": -0.12384330839849994,
+      "p_mana": -0.10380173449622065,
+      "p_ordinary": 0.2250599769919086,
+      "p_field_global": -0.12125824249571039,
+      "p_support": 0.0,
+      "p_total": -2.2440382885235977e-14,
+      "p_inside_window": 0.12384118185361308,
+      "x_mana": -3.1290403854466557,
+      "x_ordinary": 3.326303004897374,
+      "field_H_inside": 0.08315226023124644
+    },
+    "global_error": 2.2593038551121936e-14,
+    "window_flux_error": 0.00020059863151238033
+  },
+  "dimensionless_fixed": {
+    "final": {
+      "time": 48.0,
+      "E_mana_internal": 0.04806347689634333,
+      "E_ordinary_internal": 0.026060900297452894,
+      "E_mana_COM": 0.0,
+      "E_ordinary_COM": 0.0,
+      "E_field_global": 0.4128360221191596,
+      "E_interaction": 0.01303958146159795,
+      "H_global": 0.49999998077455376,
+      "H_inside_window": 0.1749375539132189,
+      "net_escaped_energy": 0.32506454387914224,
+      "outgoing_only_energy": 0.3251459232690655,
+      "net_escaped_momentum": -0.12417558354842743,
+      "p_mana": 0.0,
+      "p_ordinary": 0.0,
+      "p_field_global": -0.12103418048275078,
+      "p_support": 0.12103418048273573,
+      "p_total": -1.504352198367087e-14,
+      "p_inside_window": 0.12417341474775466,
+      "x_mana": -3.0,
+      "x_ordinary": 3.0,
+      "field_H_inside": 0.08777359525782473
+    },
+    "global_error": 1.504352198367087e-14,
+    "window_flux_error": 0.0002003231963121077,
+    "note": "Momentum delivered to fixed supports is included; their velocities and work are zero."
+  },
+  "physical_anchor": {
+    "scope": "equal masses me, eta=1, alpha1=alpha_EM, scalar canonical K=I, common slopes. c=.01 mixed gauge Gram and physical scalar slope mapping from Stage VI radiation Ritz",
+    "me_eV": 510998.95,
+    "mp_eV": 938272088.16,
+    "alpha_EM": 0.0072973525643314245,
+    "Eunit_m0_alpha2_eV": 27.211386209084736,
+    "scalar_mass_eV": [
+      1e-06,
+      3e-06
+    ],
+    "inverse_TeV": 1e-12,
+    "dln_Z_mana_times_TeV": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "dln_alpha_times_TeV": [
+      1.0,
+      0.2
+    ],
+    "dln_Lambda_times_TeV": [
+      0.15,
+      1.0
+    ],
+    "Q_mana_g": [
+      1.2300821997627e-10,
+      1.9826998431095143e-10
+    ],
+    "Q_H_from_proton_rest": [
+      0.0001307398134009032,
+      0.0008675247544568802
+    ],
+    "Q_H_from_binding": [
+      -2.719760587533912e-11,
+      -5.446158606557672e-12
+    ],
+    "Q_ordinary_H": [
+      0.0001307397862032973,
+      0.0008675247490107216
+    ],
+    "dln_Hmass_times_TeV": [
+      0.139265172,
+      0.924095005
+    ],
+    "M_mana_eV": 1532836.1160701013,
+    "M_H_eV": 938783073.5117128,
+    "c_mixing_aligned_A": 0.01,
+    "hbar_eV_s": 6.582119569e-16,
+    "hbarc_eV_m": 1.973269804e-07
+  },
+  "physical_3D_release": {
+    "shell": "3D quasistatic two-center release, both COMs free, internal ground states fixed; no exterior support or propagating radiation",
+    "non_retarded_reason": "relative recoil speeds tiny compared with 1; size and velocity suppress multipoles",
+    "caveat": "Energy originates in initially prepared attractive potential (negative potential energy decreases further); no mana internal energy release, collection, trapping or efficiency inferred.",
+    "r_initial_eV_inverse": 1000000.0,
+    "r_final_eV_inverse": 650000.0,
+    "r_initial_m": 0.1973269804,
+    "U_initial_eV": -1.1522693046665059e-21,
+    "U_final_eV": -4.023841230934037e-21,
+    "released_potential_energy_eV": 2.8715719262675314e-21,
+    "with_free_COM_exact_E_ordinary_eV": 4.681032314148787e-24,
+    "with_free_COM_exact_E_mana_eV": 2.866890893953383e-21,
+    "exact_momentum_abs_eV": 9.374938829756964e-08,
+    "physical_P_mana_and_ordinary_opposite": true,
+    "relative_velocity_final": 6.126060080846361e-14,
+    "step_refinements": [
+      {
+        "steps": 256,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500028659644129,
+        "r_final_abs_error": 2.865964412901434e-06,
+        "p_mana_eV": -9.375042071492642e-08,
+        "p_ordinary_eV": 9.375042071492642e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.681135414674712e-24,
+        "mana_COM_kinetic_energy_eV": 2.86695403770867e-21,
+        "max_energy_error_relative": 9.519770044930098e-05
+      },
+      {
+        "steps": 512,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500007165167528,
+        "r_final_abs_error": 7.165167528189187e-07,
+        "p_mana_eV": -9.374964641434944e-08,
+        "p_ordinary_eV": 9.374964641434944e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.68105809041618e-24,
+        "mana_COM_kinetic_energy_eV": 2.866906680587892e-21,
+        "max_energy_error_relative": 2.3800442637167407e-05
+      },
+      {
+        "steps": 2048,
+        "physical_transit_time_s": 10002.10459656363,
+        "r_final_over_r_initial": 0.6500000447827052,
+        "r_final_abs_error": 4.4782705210799634e-08,
+        "p_mana_eV": -9.374940443013593e-08,
+        "p_ordinary_eV": 9.374940443013593e-08,
+        "ordinary_COM_kinetic_energy_eV": 4.681033925190138e-24,
+        "mana_COM_kinetic_energy_eV": 2.8668918806331295e-21,
+        "max_energy_error_relative": 1.4875475411457728e-06
+      }
+    ]
+  }
+}
