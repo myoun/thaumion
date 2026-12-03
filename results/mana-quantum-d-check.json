@@ -1,0 +1,48 @@
+{
+  "date_local": "2026-12-03",
+  "status": "single_component_LHY_refuted_two_quantum_routes_established",
+  "script": "experiments/mana_quantum_d_check.py",
+  "script_sha256": "1890b6499cee95b747d31b52e0635928abdf03bd010599e14a691efde2182128",
+  "report": "research/notes/mana-quantum-d-check.md",
+  "raw_directory": "C:/Users/myoun/.codex/visualizations/2026/12/02/01a23795-e89e-7f61-8523-28f97a031272/mana-quantum-d-check",
+  "verdict": {
+    "single_component_pure_LHY_D": false,
+    "single_component_phi_loop_radiative_D1": "conditional_viable_requires_radiative_balance",
+    "two_component_petrov_LHY_D2": "viable_in_dilute_small_asymmetry_window",
+    "model_A_remains_cleanest_single_component_fallback": true
+  },
+  "single_component_1loop": {
+    "repulsive_LHY_integral": 0.26666666666666666,
+    "exact_4_over_15": 0.26666666666666666,
+    "attractive_real_low_0_1": 0.18333333333333332,
+    "attractive_real_high_1_inf": -0.1833333333333333,
+    "attractive_real_total": 2.7755575615628914e-17,
+    "attractive_imag_total": 0.2666666666666666,
+    "relativistic_instability_persists": true,
+    "cw_crossover_log10_psi_over_M_at_lam4_0p1": 68.5810356793785
+  },
+  "coupled_phi_psi_D1": {
+    "portal_sign_required": "kappa > 0",
+    "max_4d_cutoff_vs_analytic_rel_error": 2.0847104232371167e-07,
+    "z_90pct_EM_conversion_ceiling": 517.1644552160398,
+    "R_max_for_90pct_EM_conversion": 5.752202924730878,
+    "R2_saturation_z_sat": 10.31169005065589,
+    "R2_saturation_n_sat": 5.155845025327945,
+    "D1_3d_N40_virial_residual": 0.0005400574013890817,
+    "D1_3d_N80_n_center": 11.486724685058526,
+    "D1_realtime_2pct_collapsed": false,
+    "D1_realtime_norm_drift": 1.7763568394002506e-16
+  },
+  "two_component_petrov_D2": {
+    "max_Re_LHY_integral_rel_error": 2.0875196008168347e-16,
+    "max_Im_LHY_integral_rel_error": 1.5515838457795454e-15,
+    "eta_max_for_Im_over_Re_1pct": 0.3766780930317366,
+    "eta_max_for_Im_over_Re_01pct": 0.1346898221470971,
+    "at_eta_0p1": {"Im_over_Re": 0.0004948251479274203, "n_sat_a_s3": 3.7559815192759464e-05},
+    "D2_3d_N40_virial_residual": 0.0005347214626295327,
+    "D2_realtime_2pct_collapsed": false,
+    "D2_realtime_norm_drift": 5.684341886080802e-15,
+    "D2_realtime_energy_drift": 7.521112191632925e-09
+  },
+  "versions": {"python": "3.13.5", "numpy": "2.5.5", "scipy": "1.18.1", "matplotlib": "3.11.2"}
+}

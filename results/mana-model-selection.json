@@ -1,0 +1,110 @@
+{
+  "date_local": "2026-12-03",
+  "status": "model_selection_completed_across_A_B_C_and_emergent_D",
+  "script": "experiments/mana_model_selection.py",
+  "modules": [
+    "experiments/mana_potential.py",
+    "experiments/mana_equilibria.py",
+    "experiments/mana_dynamics.py",
+    "experiments/mana_model_selection.py"
+  ],
+  "scripts_sha256": {
+    "matter_stability.py": "c80aef5a05b549dfcf13aa551a9cfd19efc55f7f52dffa01e4427e186c17d6b4",
+    "conversion_scales.py": "dbae782f5c0e39689d325356341612c30d4b1caf424d6aa6228e2e1292a2e1e5",
+    "mana_potential.py": "64ed31ffe28b6d8bfc67487dca97273d042ecf0d00dc431cfeadbf9e27888614",
+    "mana_equilibria.py": "9edb7bacd40b10a55aa948c5f1630614259f466b7862562fac6d6452f961abf2",
+    "mana_dynamics.py": "5b03d79d3d05fa14de7b1e215dcd7c3352b2bd95b6dfb0b22026ef07c8d72691",
+    "mana_model_selection.py": "81551952de07c9bd4747d4fdaeb8085322d507d883af623bf65dd28b78a18c38"
+  },
+  "report": "research/notes/mana-model-selection.md",
+  "raw_directory": "C:/Users/myoun/.codex/visualizations/2026/12/02/01a23795-e89e-7f61-8523-28f97a031272/mana-model-selection",
+  "scope": [
+    "unified relativistic and non-relativistic GPP framework for Models A, B, C and emergent LHY Model D",
+    "Exp 001: 1-phi pseudoscalar dipole average vs 2-phi portal and Yukawa cm-scale range",
+    "Exp 002 & 003: Bogoliubov-Jeans linear spectrum and 2D periodic nonlinear clumping",
+    "Exp 004 & 005: exact 3D radial PDE equilibria, critical collapse mass, saturation, and real-time stability",
+    "Exp 006 & 007: coupled 1D mana-to-phi release, real vs U(1) annihilation lifetime, and Model C WKB barrier",
+    "Exp 008 & 009: external ordinary-matter accumulation, GR Bianchi audit, and 10 T EM conversion compatibility"
+  ],
+  "provisional_assumptions": [
+    "pseudoscalar magic field phi with m_phi = 1e-5 eV and |g|*m_e = 1e-5 preserved from prior studies",
+    "U(1) complex scalar mana psi (with real-scalar comparison in Exp 007)",
+    "macroscopic effective contact interactions -a n^2 (+ b n^3 in A, or LHY c_LHY n^(5/2) in D)",
+    "1D open-domain coupled evolution for Exp 006 and 2D Jeans-swindle box for Exp 003",
+    "Newtonian gravity limit verified by 2GM/(Rc^2) << 1"
+  ],
+  "not_established": [
+    "full 3D coupled Einstein-Klein-Gordon-Gross-Pitaevskii-Maxwell simulations",
+    "renormalization-group running and UV completion of |psi|^6 and portal couplings",
+    "exact microscopic mechanism generating macroscopic mana density without cosmological fine-tuning"
+  ],
+  "key_results": {
+    "exp001_potentials": {
+      "lambda_phi_cm": 1.973269804,
+      "lambda_2phi_cm": 0.986634902,
+      "one_phi_dipole_spherical_average": -3.92276938160055e-17,
+      "max_two_phi_eucl_vs_disp_rel_error": 2.3388466567475164e-11,
+      "V_2phi_at_10cm_over_0p1cm": 1.6637313793407663e-10
+    },
+    "exp003_2d_clumping": {
+      "linear_growth_rel_error": 0.02345250959466501,
+      "model_A_dt_convergence_rel_diff": 1.5719355267452963e-06,
+      "model_A_blowup": false,
+      "model_A_energy_drift": 0.00020412402745337781,
+      "model_B_blowup": true,
+      "model_C_supercritical_blowup": true,
+      "model_C_subcritical_blowup": false
+    },
+    "exp004_005_3d_equilibria": {
+      "model_C_N_max_gaussian": 13.639562312691668,
+      "model_C_N_max_PDE": 12.56561279296875,
+      "model_C_R_90_min_PDE": 4.375933918144242,
+      "model_C_n_center_max_PDE": 0.26293064701277824,
+      "model_B_townes_N": 6.682160526318573,
+      "model_B_townes_E_tot": 6.680100303683787,
+      "model_B_townes_chi0": 4.337387679833296,
+      "model_B_townes_collapses_under_2pct_compression": true,
+      "model_C_subcritical_stable_under_2pct_compression": true,
+      "model_A_supercritical_2NmaxC_stable_under_2pct_compression": true,
+      "model_A_N100_n_center": 6.547988962201658,
+      "model_D_LHY_N75_n_center": 8.882665693288066
+    },
+    "exp006_mana_to_phi": {
+      "control_delta_E_phi_rel": 6.36024373342267e-13,
+      "parametric_phi_energy_gain_factor": 29.673837283562033,
+      "tachyonic_phi_energy_gain_factor": 27747.07859958473,
+      "tachyonic_phi_energy_fraction_final": 0.19160699539323447,
+      "max_energy_drift": 0.0003116932896502783
+    },
+    "exp007_lifetimes": {
+      "decay_ode_error": 5.2541304640385533e-14,
+      "U1_complex_passive_lifetime": "infinite_exact_U1_selection_rule",
+      "model_C_WKB_action_at_0p5_Nmax": 15.211947355379957,
+      "model_C_WKB_action_at_0p99_Nmax": 0.3075162869273163
+    },
+    "exp008_ordinary_matter": {
+      "model_C_N_max_at_alpha_0": 12.56561279296875,
+      "model_C_N_max_at_alpha_1p5": 9.177474975585938,
+      "model_A_N24_n_center_alpha_0": 4.492272123632574,
+      "model_A_N24_n_center_alpha_1p5": 4.691701142236998,
+      "model_B_gravitational_accumulation": 0.0
+    },
+    "exp009_compatibility": {
+      "m_eff_90pct_conversion_cutoff_eV": 0.00022630584357104358,
+      "delta_m2_90pct_cutoff_eV2": 5.111433483440165e-08,
+      "negative_kappa_tachyonic_threshold_eV2": 1e-10,
+      "model_B_violates_GR_bianchi_during_conversion": true
+    }
+  },
+  "verdict": {
+    "initial_user_order": "C > A > B",
+    "computed_ranking": "D (LHY-stabilized C) > A > C (dilute-only) >> B",
+    "rationale": [
+      "Model B fails both 3D bound-state stability (Townes soliton E_tot > 0 collapses immediately) and GR Bianchi energy conservation during mana-to-phi conversion.",
+      "Model C works cleanly below N_max^(C) = 12.57 (dimensionless) and gains infinite passive lifetime with U(1) symmetry, but suffers catastrophic collapse above N_max^(C) and loses 27% of its collapse threshold near alpha_ext=1.5 ordinary matter.",
+      "Model A avoids singular collapse, supports flat-top saturated droplets and stable high-density accumulation around ordinary matter, at the cost of one additional repulsive |psi|^6 coupling.",
+      "Emergent Model D (Model C + quantum Lee-Huang-Yang fluctuation +c_LHY n^(5/2)) achieves Model A's saturation and collapse-free storage without introducing a new classical 3-body law."
+    ]
+  },
+  "versions": {"python": "3.13.5", "numpy": "2.5.5", "scipy": "1.18.1", "matplotlib": "3.11.2"}
+}
