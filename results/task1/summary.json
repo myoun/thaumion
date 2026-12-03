@@ -1,0 +1,1535 @@
+{
+  "date_local": "2026-12-03",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "scripts_sha256": {
+    "__init__.py": "6f98067b00217f27413e8b914f7501593fe486c25ae77c380587284825e0edd3",
+    "model_a_physics.py": "4d6bbc58014cd729ff5bee0226f24016a5b8e6e76d8b42b077fce11fe280fe9a",
+    "parameter_scan.py": "8b35388b4d2f0709af8d1910b5a252ffb9820fa497039fffe68816edbcb6a048",
+    "droplet_and_eos.py": "0b5f26ac2a53b076ebedf8e904ee30d3ccfa8a4f6ab1935a9fc38d03d951107a",
+    "energy_storage.py": "3875ef5892b3810c208bfe3a53cdc6c12b5ee4b424dc1e25849893a409dffd67",
+    "run_task1.py": "0298f29094dc20ef9c9947cf1aa99679cbb7a4a1a0aaf34626d09266fc995a7d"
+  },
+  "baseline_cross_checks": {
+    "b2_natural_to_SI_rel_err": 9.023568369508129e-10,
+    "reference_xi100_checks": {
+      "b_eff": 0.0004135416666666667,
+      "cs2_sat": 0.0018749999999999997,
+      "cs2_100rho_sat": 0.4972191323692992,
+      "e_bind_over_M": 0.0009379398655957605,
+      "e_bind_J_per_kg_rest": 84297831154790.44,
+      "baseline_eft_json_b_eff_err": 1.4535444636334145e-10
+    },
+    "si_benchmark_1eV_xi100": {
+      "rho_mass_rest_kg_m3": 3.4769088293475655e-16,
+      "u_bind_J_m3": 0.029309587370459154,
+      "R_GR_0p2_m": 3.042150191512391e+20
+    },
+    "baseline_discrepancies_and_caveats": {
+      "em_90pct_cutoff_exact_delta_m2_eV2": 5.0872778197429335e-08,
+      "em_90pct_cutoff_exact_m_eff2_eV2": 5.0972778197429336e-08,
+      "em_90pct_cutoff_baseline_grid_eV2": 5.111433483440165e-08,
+      "em_90pct_cutoff_rel_diff": 0.004748249368942924,
+      "em_cutoff_root_cause": "mana_potential.py evaluated a 200-point discrete log-grid (delta_m2 in [1e-13, 1e-5]) and picked the first grid point below 0.9, yielding 5.111433e-8 eV^2 vs exact root 5.087278e-8 eV^2 (0.47% grid step).",
+      "in_medium_mass_shift_caveat": "Exact uniform-condensate shift is Delta m_phi^2 = kappa * rho = kappa * n / (2 * mu_rel), reducing to kappa * n / (2 * M) only in the NR limit xi >> 1.",
+      "gpp_dimless_b_tilde_caveat": "mana_equilibria.py uses 4*pi*G = 1 and b_tilde = 0.2, forcing gravitational Jeans scale and droplet surface healing scale to O(1) together. In physical Model A, R_grav >> delta_surf unless M and xi sit near extreme Planck/compact regimes.",
+      "harmless_key_typo_mana_equilibria": "mana_equilibria.py stores N=20.0 Gaussian curve under dict key 'E_A_N40' (plot label correctly says N=20).",
+      "quantum_d_1loop_att_re_total": 2.7755575615628914e-17,
+      "hardy_g_me_bound": 0.010139093584111407,
+      "baseline_g_me": 1e-05
+    }
+  },
+  "r1_1_parameter_scan": {
+    "domain_classification": {
+      "necessary_condition": "xi = lam6 * M^2 / (lam4^2 * Lambda^2) >= 3/16 and lam4 < 8*pi (vacuum lower bound & tree unitarity)",
+      "sufficient_condition_within_1loop_EFT": "xi >= 3/16 (or >= 10 for NR), lam4 <= min(2*lam6/15, 4*pi), lam4 >= (3*lam6/(8*pi^2))*(M/Lambda)^2*ln(Lambda^2/M^2), portal naturalness delta_c6/c6 < 0.1 and delta_lam4_phi <= lam4, and 3-scale contact error < 5%",
+      "finite_numerical_scan_subset": "lam4 in [1e-6, 15], Lambda/M in [1.5, 1e4], M in [1e-6, 1e9] eV, kappa in [1e-20, 1]"
+    },
+    "grid_2d_lam4_ratio_200_counts": {
+      "valid_NR_EFT": 9933,
+      "valid_Qball_EFT": 4009,
+      "valid_total": 13942,
+      "radiative_finetuned": 9063,
+      "eft_breakdown": 807,
+      "false_vacuum": 15588,
+      "non_perturbative": 600
+    },
+    "grid_2d_lam4_ratio_400_counts": {
+      "valid_NR_EFT": 39755,
+      "valid_Qball_EFT": 15981,
+      "valid_total": 55736,
+      "radiative_finetuned": 36198,
+      "eft_breakdown": 3354,
+      "false_vacuum": 62712,
+      "non_perturbative": 2000
+    },
+    "convergence_lam4_ratio_max_abs_shift": 0.0024999999999999988,
+    "convergence_mass_kappa_shifts": {
+      "valid_fraction_shift": 0.0014746093749999911,
+      "em_transparent_shift": 0.0012109375000000089
+    },
+    "rel_vs_nr_samples": [
+      {
+        "xi": 0.2,
+        "b_eff_over_b_naive": -2.7499999999999996,
+        "n_sat_rel_over_nr": 0.2500000000000018,
+        "e_bind_rel_over_nr": 1.5999999999999963,
+        "cs2_sat_rel": 0.9374999999999991,
+        "cs2_sat_nr": 0.9375000000000008,
+        "e_bind_rel_diff_pct": 37.49999999999985,
+        "n_sat_rel_diff_pct": 299.9999999999971
+      },
+      {
+        "xi": 0.25,
+        "b_eff_over_b_naive": -2.0000000000000004,
+        "n_sat_rel_over_nr": 0.5,
+        "e_bind_rel_over_nr": 1.333333333333333,
+        "cs2_sat_rel": 0.75,
+        "cs2_sat_nr": 0.7500000000000003,
+        "e_bind_rel_diff_pct": 24.99999999999998,
+        "n_sat_rel_diff_pct": 100.0
+      },
+      {
+        "xi": 0.5,
+        "b_eff_over_b_naive": -0.5,
+        "n_sat_rel_over_nr": 0.790569415042095,
+        "e_bind_rel_over_nr": 1.1169631197754935,
+        "cs2_sat_rel": 0.37499999999999994,
+        "cs2_sat_nr": 0.3750000000000002,
+        "e_bind_rel_diff_pct": 10.471529247895191,
+        "n_sat_rel_diff_pct": 26.491106406735142
+      },
+      {
+        "xi": 1.0,
+        "b_eff_over_b_naive": 0.2499999999999999,
+        "n_sat_rel_over_nr": 0.9013878188659973,
+        "e_bind_rel_over_nr": 1.051863265429362,
+        "cs2_sat_rel": 0.18750000000000008,
+        "cs2_sat_nr": 0.18750000000000008,
+        "e_bind_rel_diff_pct": 4.930609056700146,
+        "n_sat_rel_diff_pct": 10.940039245045826
+      },
+      {
+        "xi": 3.0,
+        "b_eff_over_b_naive": 0.75,
+        "n_sat_rel_over_nr": 0.9682458365518543,
+        "e_bind_rel_over_nr": 1.0161332303406638,
+        "cs2_sat_rel": 0.06250000000000003,
+        "cs2_sat_nr": 0.06250000000000004,
+        "e_bind_rel_diff_pct": 1.5877081724071835,
+        "n_sat_rel_diff_pct": 3.2795558988644515
+      },
+      {
+        "xi": 10.0,
+        "b_eff_over_b_naive": 0.9249999999999999,
+        "n_sat_rel_over_nr": 0.9905806378079475,
+        "e_bind_rel_over_nr": 1.0047319671522696,
+        "cs2_sat_rel": 0.018750000000000006,
+        "cs2_sat_nr": 0.018750000000000013,
+        "e_bind_rel_diff_pct": 0.470968109602555,
+        "n_sat_rel_diff_pct": 0.95089302501375
+      },
+      {
+        "xi": 100.0,
+        "b_eff_over_b_naive": 0.9925,
+        "n_sat_rel_over_nr": 0.9990620601344041,
+        "e_bind_rel_over_nr": 1.0004691899688112,
+        "cs2_sat_rel": 0.0018750000000000006,
+        "cs2_sat_nr": 0.001875000000000001,
+        "e_bind_rel_diff_pct": 0.04689699328230613,
+        "n_sat_rel_diff_pct": 0.09388204226969175
+      },
+      {
+        "xi": 10000.0,
+        "b_eff_over_b_naive": 0.9999250000000001,
+        "n_sat_rel_over_nr": 0.9999906249560543,
+        "e_bind_rel_over_nr": 1.0000046875428363,
+        "cs2_sat_rel": 1.875000000000001e-05,
+        "cs2_sat_nr": 1.8749999999999995e-05,
+        "e_bind_rel_diff_pct": 0.0004687520863393403,
+        "n_sat_rel_diff_pct": 0.0009375131838003258
+      }
+    ],
+    "representative_sets": [
+      {
+        "name": "Set_A_Dilute_EM_Transparent",
+        "params": {
+          "M_eV": 1.0,
+          "lam4_phys": 0.01,
+          "Lambda_eV": 10.0,
+          "lam6": 1.0,
+          "kappa": 1e-08
+        },
+        "saturation": {
+          "xi": 100.0,
+          "rho_sat_ev2": 0.75,
+          "rho_sat_over_lambda2": 0.0075,
+          "mu_sat_ev": 0.9990620601344042,
+          "n_sat_ev3": 1.4985930902016062,
+          "n_sat_nr_ev3": 1.5,
+          "n_spinodal_ev3": 0.998749217771909,
+          "n_sat_m3": 1.950402816338594e+20,
+          "rho_mass_rest_kg_m3": 3.4769088293475655e-16,
+          "rho_mass_eff_kg_m3": 3.4736477011195575e-16,
+          "u_sat_j_m3": 31.219588604884436,
+          "u_bind_j_m3": 0.029309587370459154,
+          "e_bind_ev": 0.0009379398655957605,
+          "e_bind_over_M": 0.0009379398655957605,
+          "e_bind_nr_ev": 0.0009375,
+          "e_bind_J_per_kg_rest": 84297831154790.44,
+          "e_bind_J_per_kg_bound": 84376971680267.61,
+          "cs2_sat": 0.0018749999999999997,
+          "cs_m_s": 12981394.224548966,
+          "K_sat_ev4": 0.0028072265624999996,
+          "K_sat_Pa": 0.0585367286341583,
+          "healing_length_m": 4.557071410092641e-06,
+          "delta_surf_10_90_m": 1.0012909302931774e-05,
+          "sigma_surf_ev3": 0.016237976320958226,
+          "sigma_surf_J_m2": 6.681428991836545e-08,
+          "delta_m2_phi_exact_ev2": 7.500000000000001e-09,
+          "delta_m2_phi_nr_ev2": 7.492965451008031e-09,
+          "m_phi_eff_ev": 8.717797887081348e-05,
+          "P_max_10T_2eV": 0.9975360229787287,
+          "EM_transparent_90pct_10T": true,
+          "R_grav_bulk_m": 3.801795544990884e+19,
+          "M_grav_bulk_kg": 8.002914636158498e+43,
+          "R_grav_compress_m": 5.891098514194597e+19,
+          "R_GR_0p2_m": 3.042150191512391e+20,
+          "M_GR_0p2_kg": 4.0965318297304026e+46,
+          "T_evap_K": 10.884340167230249,
+          "T_bec_K": 50339.1346191802,
+          "T_bec_over_T_evap": 4624.913761032338,
+          "n_sat_a_core3": 1.4749733474728988e-12,
+          "delta_LHY_core": 5.8470372499435346e-06,
+          "quantum_depletion_frac": 1.827199140607354e-06
+        },
+        "constraints": {
+          "vacuum_stable": true,
+          "vacuum_phase": "nr_contact",
+          "unitarity_lam4_4pi": true,
+          "unitarity_lam4_8pi": true,
+          "eft_sat_valid": true,
+          "rho_sat_over_lam2": 0.0075,
+          "eft_10x_sat_ratio": 0.075,
+          "eft_100x_sat_ratio": 0.75,
+          "max_density_mult_eft_0p1": 13.333333333333334,
+          "max_density_mult_eft_1p0": 133.33333333333334,
+          "delta_lam4_log": 0.0017497548529451935,
+          "natural_lam4": true,
+          "delta_c6_over_c6_phi": 1.5831434944115278e-15,
+          "portal_c6_natural": true,
+          "delta_lam4_phi": 8.748774264725968e-18,
+          "portal_lam4_natural": true,
+          "delta_surf_m": 1.0012909302931774e-05,
+          "delta_surf_over_lam2phi": 0.0010148545609561027,
+          "q_char_ev": 0.043311427258767646,
+          "q_char_over_2mphi": 2165.571362938382,
+          "q_char_over_Lambda": 0.004331142725876765,
+          "portal_loop_ratio": 3.166286988823056e-17,
+          "contact_err_R": 8.094005891265485e-19,
+          "contact_err_surf": 4.17073537312499e-16,
+          "contact_err_q": 4.66937892187406e-16,
+          "contact_valid_all3": true,
+          "two_phi_threshold_below": false,
+          "delta_m2_phi_ev2": 7.500000000000001e-09,
+          "EM_transparent_90pct_10T": true,
+          "core_valid": true
+        },
+        "cm_to_km_droplets": [
+          {
+            "R_m": 0.01,
+            "volume_m3": 4.188790204786391e-06,
+            "mass_kg": 1.4550381465328369e-21,
+            "E_bind_J": 1.2277171248371023e-07,
+            "E_surf_J": 8.396131294494219e-11,
+            "GR_compactness": 2.161069294766843e-46,
+            "contact_err_at_R": 1.5288112222759687e-17,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1.0,
+            "volume_m3": 4.1887902047863905,
+            "mass_kg": 1.4550381465328366e-15,
+            "E_bind_J": 0.1227717124837102,
+            "E_surf_J": 8.396131294494219e-07,
+            "GR_compactness": 2.161069294766843e-42,
+            "contact_err_at_R": 2.05473139281176e-21,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 100.0,
+            "volume_m3": 4188790.2047863905,
+            "mass_kg": 1.4550381465328367e-09,
+            "E_bind_J": 122771.7124837102,
+            "E_surf_J": 0.00839613129449422,
+            "GR_compactness": 2.161069294766843e-38,
+            "contact_err_at_R": 2.0548114519447832e-25,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1000.0,
+            "volume_m3": 4188790204.7863903,
+            "mass_kg": 1.4550381465328366e-06,
+            "E_bind_J": 122771712.4837102,
+            "E_surf_J": 0.8396131294494219,
+            "GR_compactness": 2.1610692947668427e-36,
+            "contact_err_at_R": 2.0548113983913433e-27,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          }
+        ],
+        "binding_energy_budget_radii_m": {
+          "1J": 2.012027422043,
+          "1kJ": 20.120274220429998,
+          "1MJ": 201.20274220429994,
+          "1GJ": 2012.0274220429992
+        }
+      },
+      {
+        "name": "Set_B_SubMeV_MacroSurface_EM_Transparent",
+        "params": {
+          "M_eV": 0.0001,
+          "lam4_phys": 0.01,
+          "Lambda_eV": 0.001,
+          "lam6": 1.0,
+          "kappa": 0.001
+        },
+        "saturation": {
+          "xi": 100.0,
+          "rho_sat_ev2": 7.5e-09,
+          "rho_sat_over_lambda2": 0.0075,
+          "mu_sat_ev": 9.990620601344043e-05,
+          "n_sat_ev3": 1.4985930902016064e-12,
+          "n_sat_nr_ev3": 1.5e-12,
+          "n_spinodal_ev3": 9.98749217771909e-13,
+          "n_sat_m3": 195040281.63385943,
+          "rho_mass_rest_kg_m3": 3.476908829347566e-32,
+          "rho_mass_eff_kg_m3": 3.473647701119557e-32,
+          "u_sat_j_m3": 3.1219588604884427e-15,
+          "u_bind_j_m3": 2.9309587370459954e-18,
+          "e_bind_ev": 9.379398655957861e-08,
+          "e_bind_over_M": 0.0009379398655957605,
+          "e_bind_nr_ev": 9.375e-08,
+          "e_bind_J_per_kg_rest": 84297831154790.44,
+          "e_bind_J_per_kg_bound": 84376971680269.9,
+          "cs2_sat": 0.001875,
+          "cs_m_s": 12981394.224548968,
+          "K_sat_ev4": 2.8072265624999994e-19,
+          "K_sat_Pa": 5.85367286341583e-18,
+          "healing_length_m": 0.045570714100926404,
+          "delta_surf_10_90_m": 0.10012909302931772,
+          "sigma_surf_ev3": 1.6237976320958226e-14,
+          "sigma_surf_J_m2": 6.681428991836546e-20,
+          "delta_m2_phi_exact_ev2": 7.5e-12,
+          "delta_m2_phi_nr_ev2": 7.492965451008032e-12,
+          "m_phi_eff_ev": 1.036822067666386e-05,
+          "P_max_10T_2eV": 0.9999995058058562,
+          "EM_transparent_90pct_10T": true,
+          "R_grav_bulk_m": 3.8017955449909354e+27,
+          "M_grav_bulk_kg": 8.002914636158824e+51,
+          "R_grav_compress_m": 5.891098514194597e+27,
+          "R_GR_0p2_m": 3.0421501915123912e+28,
+          "M_GR_0p2_kg": 4.0965318297304036e+54,
+          "T_evap_K": 0.0010884340167230547,
+          "T_bec_K": 5.033913461918025,
+          "T_bec_over_T_evap": 4624.913761032216,
+          "n_sat_a_core3": 1.4749733474728988e-12,
+          "delta_LHY_core": 5.8470372499435346e-06,
+          "quantum_depletion_frac": 1.827199140607354e-06
+        },
+        "constraints": {
+          "vacuum_stable": true,
+          "vacuum_phase": "nr_contact",
+          "unitarity_lam4_4pi": true,
+          "unitarity_lam4_8pi": true,
+          "eft_sat_valid": true,
+          "rho_sat_over_lam2": 0.0075,
+          "eft_10x_sat_ratio": 0.075,
+          "eft_100x_sat_ratio": 0.75,
+          "max_density_mult_eft_0p1": 13.333333333333334,
+          "max_density_mult_eft_1p0": 133.33333333333334,
+          "delta_lam4_log": 0.0017497548529451935,
+          "natural_lam4": true,
+          "delta_c6_over_c6_phi": 1.583143494411528e-08,
+          "portal_c6_natural": true,
+          "delta_lam4_phi": 2.9162580882419886e-08,
+          "portal_lam4_natural": true,
+          "delta_surf_m": 0.10012909302931772,
+          "delta_surf_over_lam2phi": 10.148545609561024,
+          "q_char_ev": 4.331142725876824e-06,
+          "q_char_over_2mphi": 0.21655713629384116,
+          "q_char_over_Lambda": 0.0043311427258768236,
+          "portal_loop_ratio": 3.166286988823055e-07,
+          "contact_err_R": 8.094005891265484e-09,
+          "contact_err_surf": 2.041600466666938e-09,
+          "contact_err_q": 9.718416491515155e-09,
+          "contact_valid_all3": true,
+          "two_phi_threshold_below": true,
+          "delta_m2_phi_ev2": 7.5e-12,
+          "EM_transparent_90pct_10T": true,
+          "core_valid": true
+        },
+        "cm_to_km_droplets": [
+          {
+            "R_m": 0.01,
+            "volume_m3": 4.188790204786391e-06,
+            "mass_kg": 1.4550381465328366e-37,
+            "E_bind_J": 1.2277171248371358e-23,
+            "E_surf_J": 8.39613129449422e-23,
+            "GR_compactness": 2.1610692947668425e-62,
+            "contact_err_at_R": 1.5288112222759682e-07,
+            "above_GR_0p2": false,
+            "above_R_min_approx": false
+          },
+          {
+            "R_m": 1.0,
+            "volume_m3": 4.1887902047863905,
+            "mass_kg": 1.4550381465328362e-31,
+            "E_bind_J": 1.2277171248371355e-17,
+            "E_surf_J": 8.39613129449422e-19,
+            "GR_compactness": 2.161069294766842e-58,
+            "contact_err_at_R": 2.0547313928117598e-11,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 100.0,
+            "volume_m3": 4188790.2047863905,
+            "mass_kg": 1.4550381465328363e-25,
+            "E_bind_J": 1.2277171248371356e-11,
+            "E_surf_J": 8.396131294494221e-15,
+            "GR_compactness": 2.1610692947668426e-54,
+            "contact_err_at_R": 2.0548114519447824e-15,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1000.0,
+            "volume_m3": 4188790204.7863903,
+            "mass_kg": 1.4550381465328362e-22,
+            "E_bind_J": 1.2277171248371355e-08,
+            "E_surf_J": 8.39613129449422e-13,
+            "GR_compactness": 2.161069294766842e-52,
+            "contact_err_at_R": 2.0548113983913427e-17,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          }
+        ],
+        "binding_energy_budget_radii_m": {
+          "1J": 433478.16753448185,
+          "1kJ": 4334781.675344817,
+          "1MJ": 43347816.75344817,
+          "1GJ": 433478167.53448164
+        }
+      },
+      {
+        "name": "Set_C_Compact_HighEnergyDensity_EM_Suppressed",
+        "params": {
+          "M_eV": 1000.0,
+          "lam4_phys": 0.01,
+          "Lambda_eV": 10000.0,
+          "lam6": 1.0,
+          "kappa": 1e-06
+        },
+        "saturation": {
+          "xi": 100.0,
+          "rho_sat_ev2": 750000.0,
+          "rho_sat_over_lambda2": 0.0075,
+          "mu_sat_ev": 999.0620601344043,
+          "n_sat_ev3": 1498593090.2016065,
+          "n_sat_nr_ev3": 1500000000.0,
+          "n_spinodal_ev3": 998749217.771909,
+          "n_sat_m3": 1.9504028163385943e+29,
+          "rho_mass_rest_kg_m3": 0.0003476908829347566,
+          "rho_mass_eff_kg_m3": 0.0003473647701119557,
+          "u_sat_j_m3": 31219588604884.434,
+          "u_bind_j_m3": 29309587370.4571,
+          "e_bind_ev": 0.9379398655956948,
+          "e_bind_over_M": 0.0009379398655957605,
+          "e_bind_nr_ev": 0.9375,
+          "e_bind_J_per_kg_rest": 84297831154790.44,
+          "e_bind_J_per_kg_bound": 84376971680261.69,
+          "cs2_sat": 0.0018750000000000004,
+          "cs_m_s": 12981394.224548971,
+          "K_sat_ev4": 2807226562.5000005,
+          "K_sat_Pa": 58536728634.15832,
+          "healing_length_m": 4.557071410092641e-09,
+          "delta_surf_10_90_m": 1.0012909302931774e-08,
+          "sigma_surf_ev3": 16237976.320958227,
+          "sigma_surf_J_m2": 66.81428991836545,
+          "delta_m2_phi_exact_ev2": 0.75,
+          "delta_m2_phi_nr_ev2": 0.7492965451008032,
+          "m_phi_eff_ev": 0.8660254038421736,
+          "P_max_10T_2eV": 4.1571585863541753e-14,
+          "EM_transparent_90pct_10T": false,
+          "R_grav_bulk_m": 38017955449907.51,
+          "M_grav_bulk_kg": 8.00291463615766e+37,
+          "R_grav_compress_m": 58910985141945.98,
+          "R_GR_0p2_m": 304215019151239.1,
+          "M_GR_0p2_kg": 4.0965318297304035e+40,
+          "T_evap_K": 10884.340167229488,
+          "T_bec_K": 50339134.61918015,
+          "T_bec_over_T_evap": 4624.913761032657,
+          "n_sat_a_core3": 1.4749733474728993e-12,
+          "delta_LHY_core": 5.847037249943535e-06,
+          "quantum_depletion_frac": 1.8271991406073545e-06
+        },
+        "constraints": {
+          "vacuum_stable": true,
+          "vacuum_phase": "nr_contact",
+          "unitarity_lam4_4pi": true,
+          "unitarity_lam4_8pi": true,
+          "eft_sat_valid": true,
+          "rho_sat_over_lam2": 0.0075,
+          "eft_10x_sat_ratio": 0.075,
+          "eft_100x_sat_ratio": 0.75,
+          "max_density_mult_eft_0p1": 13.333333333333334,
+          "max_density_mult_eft_1p0": 133.33333333333334,
+          "delta_lam4_log": 0.0017497548529451935,
+          "natural_lam4": true,
+          "delta_c6_over_c6_phi": 0.0015831434944115273,
+          "portal_c6_natural": true,
+          "delta_lam4_phi": 1.312316139708895e-13,
+          "portal_lam4_natural": true,
+          "delta_surf_m": 1.0012909302931774e-08,
+          "delta_surf_over_lam2phi": 1.0148545609561028e-06,
+          "q_char_ev": 43.31142725876613,
+          "q_char_over_2mphi": 2165571.3629383063,
+          "q_char_over_Lambda": 0.004331142725876613,
+          "portal_loop_ratio": 3.166286988823055e-13,
+          "contact_err_R": 8.094005891265484e-15,
+          "contact_err_surf": 8.545119868554564e-12,
+          "contact_err_q": 9.043765455131004e-12,
+          "contact_valid_all3": true,
+          "two_phi_threshold_below": false,
+          "delta_m2_phi_ev2": 0.75,
+          "EM_transparent_90pct_10T": false,
+          "core_valid": true
+        },
+        "cm_to_km_droplets": [
+          {
+            "R_m": 0.01,
+            "volume_m3": 4.188790204786391e-06,
+            "mass_kg": 1.4550381465328367e-09,
+            "E_bind_J": 122771.71248370163,
+            "E_surf_J": 0.08396131294494219,
+            "GR_compactness": 2.1610692947668425e-34,
+            "contact_err_at_R": 1.5288112222759684e-13,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1.0,
+            "volume_m3": 4.1887902047863905,
+            "mass_kg": 0.0014550381465328365,
+            "E_bind_J": 122771712483.7016,
+            "E_surf_J": 839.6131294494219,
+            "GR_compactness": 2.1610692947668426e-30,
+            "contact_err_at_R": 2.0547313928117596e-17,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 100.0,
+            "volume_m3": 4188790.2047863905,
+            "mass_kg": 1455.0381465328364,
+            "E_bind_J": 1.227717124837016e+17,
+            "E_surf_J": 8396131.29449422,
+            "GR_compactness": 2.1610692947668425e-26,
+            "contact_err_at_R": 2.0548114519447827e-21,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1000.0,
+            "volume_m3": 4188790204.7863903,
+            "mass_kg": 1455038.1465328364,
+            "E_bind_J": 1.2277171248370159e+20,
+            "E_surf_J": 839613129.4494219,
+            "GR_compactness": 2.1610692947668424e-24,
+            "contact_err_at_R": 2.054811398391343e-23,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          }
+        ],
+        "binding_energy_budget_radii_m": {
+          "1J": 0.0002012027422043048,
+          "1kJ": 0.0020120274220430476,
+          "1MJ": 0.020120274220430476,
+          "1GJ": 0.2012027422043047
+        }
+      },
+      {
+        "name": "Set_D_Relativistic_QBall_EFT",
+        "params": {
+          "M_eV": 1.0,
+          "lam4_phys": 0.1,
+          "Lambda_eV": 14.142135623730951,
+          "lam6": 1.0,
+          "kappa": 1e-08
+        },
+        "saturation": {
+          "xi": 0.49999999999999983,
+          "rho_sat_ev2": 15.000000000000005,
+          "rho_sat_over_lambda2": 0.07500000000000001,
+          "mu_sat_ev": 0.7905694150420949,
+          "n_sat_ev3": 23.717082451262854,
+          "n_sat_nr_ev3": 30.00000000000001,
+          "n_spinodal_ev3": 14.142135623730951,
+          "n_sat_m3": 3.086752815739637e+21,
+          "rho_mass_rest_kg_m3": 5.502636701071827e-15,
+          "rho_mass_eff_kg_m3": 4.350216281928063e-15,
+          "u_sat_j_m3": 390.97794120080704,
+          "u_bind_j_m3": 103.57438243036826,
+          "e_bind_ev": 0.20943058495790512,
+          "e_bind_over_M": 0.20943058495790523,
+          "e_bind_nr_ev": 0.18750000000000006,
+          "e_bind_J_per_kg_rest": 1.8822682281679836e+16,
+          "e_bind_J_per_kg_bound": 2.3809019073521316e+16,
+          "cs2_sat": 0.37500000000000017,
+          "cs_m_s": 183584637.70868924,
+          "K_sat_ev4": 7.031250000000006,
+          "K_sat_Pa": 146.61672795030273,
+          "healing_length_m": 3.2223360964278483e-07,
+          "delta_surf_10_90_m": 7.080196067508923e-07,
+          "sigma_surf_ev3": 4.592793267718461,
+          "sigma_surf_J_m2": 1.889793499257608e-05,
+          "delta_m2_phi_exact_ev2": 1.5000000000000005e-07,
+          "delta_m2_phi_nr_ev2": 1.1858541225631427e-07,
+          "m_phi_eff_ev": 0.0003874274125562104,
+          "P_max_10T_2eV": 0.5093000669867797,
+          "EM_transparent_90pct_10T": false,
+          "R_grav_bulk_m": 1.4280142587455047e+20,
+          "M_grav_bulk_kg": 6.712079340673719e+46,
+          "R_grav_compress_m": 2.3542292072183936e+20,
+          "R_GR_0p2_m": 8.596429615540118e+19,
+          "M_GR_0p2_kg": 1.157587407760099e+46,
+          "T_evap_K": 2430.3410183508436,
+          "T_bec_K": 317315.1227331899,
+          "T_bec_over_T_evap": 130.56403209970526,
+          "n_sat_a_core3": 2.3343270914670877e-08,
+          "delta_LHY_core": 0.0007355710519008719,
+          "quantum_depletion_frac": 0.00022986595371902245
+        },
+        "constraints": {
+          "vacuum_stable": true,
+          "vacuum_phase": "relativistic_qball",
+          "unitarity_lam4_4pi": true,
+          "unitarity_lam4_8pi": true,
+          "eft_sat_valid": true,
+          "rho_sat_over_lam2": 0.07500000000000001,
+          "eft_10x_sat_ratio": 0.7500000000000001,
+          "eft_100x_sat_ratio": 7.500000000000001,
+          "max_density_mult_eft_0p1": 1.3333333333333333,
+          "max_density_mult_eft_1p0": 13.333333333333332,
+          "delta_lam4_log": 0.001006559600421377,
+          "natural_lam4": true,
+          "delta_c6_over_c6_phi": 3.1662869888230564e-15,
+          "portal_c6_natural": true,
+          "delta_lam4_phi": 8.968244554640602e-18,
+          "portal_lam4_natural": true,
+          "delta_surf_m": 7.080196067508923e-07,
+          "delta_surf_over_lam2phi": 7.176105419701566e-05,
+          "q_char_ev": 0.6471948469478185,
+          "q_char_over_2mphi": 32359.742347390922,
+          "q_char_over_Lambda": 0.045763586502579216,
+          "portal_loop_ratio": 3.166286988823056e-18,
+          "contact_err_R": 8.094005891265486e-20,
+          "contact_err_surf": 5.848332087726539e-17,
+          "contact_err_q": 6.381852545456277e-17,
+          "contact_valid_all3": true,
+          "two_phi_threshold_below": false,
+          "delta_m2_phi_ev2": 1.5000000000000005e-07,
+          "EM_transparent_90pct_10T": false,
+          "core_valid": true
+        },
+        "cm_to_km_droplets": [
+          {
+            "R_m": 0.01,
+            "volume_m3": 4.188790204786391e-06,
+            "mass_kg": 1.8222143350442545e-20,
+            "E_bind_J": 0.00043385135859112627,
+            "E_surf_J": 2.37478454962778e-08,
+            "GR_compactness": 2.7064111393448258e-45,
+            "contact_err_at_R": 1.5288112222759686e-18,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1.0,
+            "volume_m3": 4.1887902047863905,
+            "mass_kg": 1.822214335044254e-14,
+            "E_bind_J": 433.8513585911262,
+            "E_surf_J": 0.000237478454962778,
+            "GR_compactness": 2.7064111393448255e-41,
+            "contact_err_at_R": 2.0547313928117602e-22,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 100.0,
+            "volume_m3": 4188790.2047863905,
+            "mass_kg": 1.822214335044254e-08,
+            "E_bind_J": 433851358.5911262,
+            "E_surf_J": 2.37478454962778,
+            "GR_compactness": 2.7064111393448253e-37,
+            "contact_err_at_R": 2.054811451944783e-26,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          },
+          {
+            "R_m": 1000.0,
+            "volume_m3": 4188790204.7863903,
+            "mass_kg": 1.822214335044254e-05,
+            "E_bind_J": 433851358591.12616,
+            "E_surf_J": 237.478454962778,
+            "GR_compactness": 2.706411139344825e-35,
+            "contact_err_at_R": 2.0548113983913435e-28,
+            "above_GR_0p2": false,
+            "above_R_min_approx": true
+          }
+        ],
+        "binding_energy_budget_radii_m": {
+          "1J": 0.1320949899229141,
+          "1kJ": 1.3209498992291406,
+          "1MJ": 13.209498992291406,
+          "1GJ": 132.09498992291404
+        }
+      }
+    ],
+    "lam6_scaling_check": [
+      {
+        "lam6": 0.1,
+        "Lambda_eV": 3.1622776601683795,
+        "Lambda_eff_eV": 10.0,
+        "xi": 99.99999999999999,
+        "rho_sat_over_Lambda2": 0.075,
+        "u_bind_J_m3": 0.029309587370459154,
+        "eft_sat_valid": true
+      },
+      {
+        "lam6": 1.0,
+        "Lambda_eV": 10.0,
+        "Lambda_eff_eV": 10.0,
+        "xi": 100.0,
+        "rho_sat_over_Lambda2": 0.0075,
+        "u_bind_J_m3": 0.029309587370459154,
+        "eft_sat_valid": true
+      },
+      {
+        "lam6": 12.566370614359172,
+        "Lambda_eV": 35.449077018110316,
+        "Lambda_eff_eV": 10.0,
+        "xi": 100.00000000000001,
+        "rho_sat_over_Lambda2": 0.0005968310365946075,
+        "u_bind_J_m3": 0.029309587370459148,
+        "eft_sat_valid": true
+      }
+    ],
+    "em_wall_note": "Requiring both P_EM_10T >= 0.90 (kappa * rho_sat < 5.087e-8 eV^2) and strong portal kappa ~ 1e-2 forces rho_sat < 5e-6 eV^2, capping u_bind; conversely, high-u_bind (M >= 1 keV) regimes either suppress 10 T EM conversion inside dense mana (allowed by R3) or require tiny kappa."
+  },
+  "r1_2_droplet_and_eos": {
+    "eos_thermodynamic_checks": {
+      "vacuum_phases": [
+        {
+          "xi": 0.12,
+          "min_V_rel": -18.95188139813962,
+          "min_dV_drho": -1.0833331016974541,
+          "phase": "false_vacuum"
+        },
+        {
+          "xi": 0.21,
+          "min_V_rel": 0.0,
+          "min_dV_drho": -0.19047605811283042,
+          "phase": "global_stable_with_q0_local_minimum"
+        },
+        {
+          "xi": 0.5,
+          "min_V_rel": 0.0,
+          "min_dV_drho": 0.5000000555926113,
+          "phase": "strictly_monotonic_stable"
+        },
+        {
+          "xi": 2.0,
+          "min_V_rel": 0.0,
+          "min_dV_drho": 0.8750000138981529,
+          "phase": "strictly_monotonic_stable"
+        },
+        {
+          "xi": 100.0,
+          "min_V_rel": 0.0,
+          "min_dV_drho": 0.997500000277963,
+          "phase": "strictly_monotonic_stable"
+        }
+      ],
+      "max_u_minus_P_identity_rel_err": 3.7895612573872e-16,
+      "max_cs2_fd_rel_err": 1.0793807977046059e-10,
+      "max_bulk_modulus_fd_rel_err": 1.3170074453228143e-10,
+      "eos_samples": [
+        {
+          "xi": 0.3,
+          "rho_over_rho_sat": 1.0,
+          "cs2_rel": 0.625,
+          "K_over_u_plus_P": 0.625,
+          "cs2_fd_rel_err": 2.0605739337042905e-11,
+          "K_fd_rel_err": 1.3170074453228143e-10
+        },
+        {
+          "xi": 0.3,
+          "rho_over_rho_sat": 10.0,
+          "cs2_rel": 0.51698670605613,
+          "K_over_u_plus_P": 0.51698670605613,
+          "cs2_fd_rel_err": 2.763817746093927e-13,
+          "K_fd_rel_err": 3.574809203735666e-11
+        },
+        {
+          "xi": 1.0,
+          "rho_over_rho_sat": 1.0,
+          "cs2_rel": 0.1875,
+          "K_over_u_plus_P": 0.1875,
+          "cs2_fd_rel_err": 5.723821416836472e-11,
+          "K_fd_rel_err": 7.858928171101894e-11
+        },
+        {
+          "xi": 1.0,
+          "rho_over_rho_sat": 10.0,
+          "cs2_rel": 0.5134474327628361,
+          "K_over_u_plus_P": 0.5134474327628361,
+          "cs2_fd_rel_err": 4.157870344319766e-12,
+          "K_fd_rel_err": 3.067015487607992e-11
+        },
+        {
+          "xi": 10.0,
+          "rho_over_rho_sat": 1.0,
+          "cs2_rel": 0.018750000000000006,
+          "K_over_u_plus_P": 0.018750000000000006,
+          "cs2_fd_rel_err": 1.036204455573397e-10,
+          "K_fd_rel_err": 1.0314586332175526e-10
+        },
+        {
+          "xi": 10.0,
+          "rho_over_rho_sat": 10.0,
+          "cs2_rel": 0.47191011235955055,
+          "K_over_u_plus_P": 0.4719101123595505,
+          "cs2_fd_rel_err": 1.0644408634942151e-12,
+          "K_fd_rel_err": 3.029509842733921e-11
+        },
+        {
+          "xi": 100.0,
+          "rho_over_rho_sat": 1.0,
+          "cs2_rel": 0.0018750000000000006,
+          "K_over_u_plus_P": 0.0018750000000000006,
+          "cs2_fd_rel_err": 1.0793807977046059e-10,
+          "K_fd_rel_err": 1.018191074253651e-10
+        },
+        {
+          "xi": 100.0,
+          "rho_over_rho_sat": 10.0,
+          "cs2_rel": 0.26086956521739135,
+          "K_over_u_plus_P": 0.26086956521739135,
+          "cs2_fd_rel_err": 1.7162586167055828e-11,
+          "K_fd_rel_err": 2.7041010783383705e-11
+        }
+      ]
+    },
+    "interface_1d_xi0p5": {
+      "xi": 0.5,
+      "ell_0_analytic": 1.6329931618554523,
+      "delta_surf_10_90_num": 3.5881605354838646,
+      "delta_surf_10_90_exact": 3.588052709850783,
+      "profile_max_rel_err": 2.1113777393111375e-12,
+      "sigma_grand_integral": 9.185586534743052,
+      "sigma_virial_psi": 9.18558653474152,
+      "sigma_virial_chi_norm": 9.185586534741521,
+      "sigma_analytic": 9.185586535436917,
+      "sigma_virial_rel_err": 1.6689146049501547e-13,
+      "sigma_analytic_rel_err": 7.553840124613962e-11,
+      "sigma_nr_b_eff_num": NaN,
+      "sigma_nr_b_eff_exact": NaN,
+      "sigma_rel_vs_nr_diff_pct": NaN
+    },
+    "interface_1d_xi10": {
+      "xi": 10.0,
+      "ell_0_analytic": 7.302967433402215,
+      "delta_surf_10_90_num": 16.04674174304794,
+      "delta_surf_10_90_exact": 16.046259532157357,
+      "profile_max_rel_err": 2.1112001036271977e-12,
+      "sigma_grand_integral": 0.102697979524461,
+      "sigma_virial_psi": 0.10269797952444386,
+      "sigma_virial_chi_norm": 0.10269797952444387,
+      "sigma_analytic": 0.10269797953221864,
+      "sigma_virial_rel_err": 1.6688807336539613e-13,
+      "sigma_analytic_rel_err": 7.553840675873387e-11,
+      "sigma_nr_b_eff_num": 0.11543813460980787,
+      "sigma_nr_b_eff_exact": 0.11543813461854716,
+      "sigma_rel_vs_nr_diff_pct": 12.405458358908
+    },
+    "interface_1d_xi100": {
+      "xi": 100.0,
+      "ell_0_analytic": 23.09401076758503,
+      "delta_surf_10_90_num": 50.74425293253187,
+      "delta_surf_10_90_exact": 50.742728047805116,
+      "profile_max_rel_err": 2.1116441928370477e-12,
+      "sigma_grand_integral": 0.003247595263946326,
+      "sigma_virial_psi": 0.003247595263945785,
+      "sigma_virial_chi_norm": 0.003247595263945786,
+      "sigma_analytic": 0.003247595264191645,
+      "sigma_virial_rel_err": 1.6652322707779891e-13,
+      "sigma_analytic_rel_err": 7.55386481887869e-11,
+      "sigma_nr_b_eff_num": 0.0032844762530244587,
+      "sigma_nr_b_eff_exact": 0.003284476253273111,
+      "sigma_rel_vs_nr_diff_pct": 1.1356399452718962
+    },
+    "interface_1d_xi10_2x_sigma_rel_diff": 1.8783354007726254e-14,
+    "qball_3d_xi0p5_min": {
+      "omega_tilde": 0.9750898037436116,
+      "f0_tilde": 0.8766359095362907,
+      "Q_tilde": 261.3644037860389,
+      "E_tilde": 264.66173819049146,
+      "E_bind_tilde": -3.297334404452556,
+      "R90_tilde": 7.7264064040669425,
+      "T_grad": 14.711961185247239,
+      "virial_residual": 2.2967055983180076e-07
+    },
+    "qball_3d_xi10_min": {
+      "omega_tilde": 0.9987692457561145,
+      "f0_tilde": 0.1960217485240502,
+      "Q_tilde": 1197.2421074979422,
+      "E_tilde": 1197.961726127502,
+      "E_bind_tilde": -0.7196186295598181,
+      "R90_tilde": 34.553539882566746,
+      "T_grad": 3.2896945292551214,
+      "virial_residual": 2.2967064400411904e-07
+    },
+    "gpp_3d_nr_N_min_dimless": 42.49267578125,
+    "gpp_3d_nr_grid_refinement": {
+      "R_90_rel_diff": 9.168567263986577e-06,
+      "E_tot_rel_diff": 0.0004840428988807119
+    },
+    "physical_droplet_minima_and_phases": [
+      {
+        "name": "Set_A_Dilute_EM_Transparent",
+        "method": "3D_NR_GPP_soliton_scaling",
+        "xi": 100.0,
+        "N_min": 478943.5425717802,
+        "R_min_m": 1.607003419773587e-05,
+        "M_min_kg": 8.537944151726116e-31,
+        "delta_surf_10_90_m": 1.0012909302931774e-05,
+        "sigma_surf_J_m2": 6.681428991836545e-08,
+        "R_grav_bulk_m": 3.801795544990884e+19,
+        "M_grav_bulk_kg": 8.002914636158498e+43,
+        "R_GR_0p2_m": 3.042150191512391e+20,
+        "T_evap_K": 10.884340167230249,
+        "T_bec_K": 50339.1346191802,
+        "T_bec_over_T_evap": 4624.913761032338,
+        "quantum_depletion_frac": 1.827199140607354e-06,
+        "delta_LHY_core": 5.8470372499435346e-06,
+        "cs_m_s": 12981394.224548966,
+        "K_sat_Pa": 0.0585367286341583
+      },
+      {
+        "name": "Set_B_SubMeV_MacroSurface_EM_Transparent",
+        "method": "3D_NR_GPP_soliton_scaling",
+        "xi": 100.0,
+        "N_min": 478943.5425717802,
+        "R_min_m": 0.1607003419773587,
+        "M_min_kg": 8.537944151726116e-35,
+        "delta_surf_10_90_m": 0.10012909302931772,
+        "sigma_surf_J_m2": 6.681428991836546e-20,
+        "R_grav_bulk_m": 3.8017955449909354e+27,
+        "M_grav_bulk_kg": 8.002914636158824e+51,
+        "R_GR_0p2_m": 3.0421501915123912e+28,
+        "T_evap_K": 0.0010884340167230547,
+        "T_bec_K": 5.033913461918025,
+        "T_bec_over_T_evap": 4624.913761032216,
+        "quantum_depletion_frac": 1.827199140607354e-06,
+        "delta_LHY_core": 5.8470372499435346e-06,
+        "cs_m_s": 12981394.224548968,
+        "K_sat_Pa": 5.85367286341583e-18
+      },
+      {
+        "name": "Set_C_Compact_HighEnergyDensity_EM_Suppressed",
+        "method": "3D_NR_GPP_soliton_scaling",
+        "xi": 100.0,
+        "N_min": 478943.5425717802,
+        "R_min_m": 1.607003419773587e-08,
+        "M_min_kg": 8.537944151726114e-28,
+        "delta_surf_10_90_m": 1.0012909302931774e-08,
+        "sigma_surf_J_m2": 66.81428991836545,
+        "R_grav_bulk_m": 38017955449907.51,
+        "M_grav_bulk_kg": 8.00291463615766e+37,
+        "R_GR_0p2_m": 304215019151239.1,
+        "T_evap_K": 10884.340167229488,
+        "T_bec_K": 50339134.61918015,
+        "T_bec_over_T_evap": 4624.913761032657,
+        "quantum_depletion_frac": 1.8271991406073545e-06,
+        "delta_LHY_core": 5.847037249943535e-06,
+        "cs_m_s": 12981394.224548971,
+        "K_sat_Pa": 58536728634.15832
+      },
+      {
+        "name": "Set_D_Relativistic_QBall_EFT",
+        "method": "3D_Relativistic_QBall_ODE",
+        "xi": 0.49999999999999983,
+        "N_min": 3591.4933719798773,
+        "R_min_m": 1.1134293334871399e-06,
+        "M_min_kg": 6.37058605056452e-33,
+        "delta_surf_10_90_m": 7.080196067508923e-07,
+        "sigma_surf_J_m2": 1.889793499257608e-05,
+        "R_grav_bulk_m": 1.4280142587455047e+20,
+        "M_grav_bulk_kg": 6.712079340673719e+46,
+        "R_GR_0p2_m": 8.596429615540118e+19,
+        "T_evap_K": 2430.3410183508436,
+        "T_bec_K": 317315.1227331899,
+        "T_bec_over_T_evap": 130.56403209970526,
+        "quantum_depletion_frac": 0.00022986595371902245,
+        "delta_LHY_core": 0.0007355710519008719,
+        "cs_m_s": 183584637.70868924,
+        "K_sat_Pa": 146.61672795030273
+      }
+    ],
+    "phase_summary": {
+      "dilute_gas_spinodal": "0 < n < n_spinodal (cs^2 < 0): Jeans/spinodal clumping instability",
+      "tensile_metastable_liquid": "n_spinodal < n < n_sat (P < 0, cs^2 > 0): metastable unless nucleated",
+      "self_bound_superfluid_liquid": "n = n_sat (P = 0, cs^2 = 3/(16*xi) > 0): Goldstone phonon omega = cs*k at T=0",
+      "compressed_stiff_fluid": "n > n_sat (P > 0, cs^2 -> 1/2 as rho -> inf): requires external containment",
+      "finite_T_static_boundary": "T_evap ~ e_bind/k_B and ideal BEC T_bec are static bounds; non-equilibrium droplet evaporation, viscous phonon thermalization, and finite-T QFT phase transitions require dedicated dynamical follow-up."
+    }
+  },
+  "r1_3_r1_4_energy_storage": {
+    "u1_conservation_and_breathing": {
+      "N_dimless": 69.99999999999999,
+      "E_ground_dimless": -7.7722060175882834,
+      "E_excited_5pct_dimless": -7.412345258071831,
+      "delta_E_excitation_dimless": 0.3598607595164527,
+      "excitation_over_binding": 0.04630098053269534,
+      "max_u1_norm_drift": 4.669280834994945e-15,
+      "max_energy_drift": 1.0265044329337622e-07,
+      "omega_breath_dimless": 3.0099091291878257
+    },
+    "metastable_phase_fixed_q": {
+      "fixed_Q_metastable_audit": [
+        {
+          "xi": 0.21,
+          "rho_sat": 3.5714285714285716,
+          "rho_plus_Q0_local_min": 3.333333333333333,
+          "V_rel_at_rho_plus": 0.3703703703703698,
+          "min_P_above_sat": 0.010731673418518106,
+          "unique_minimum_of_u_over_n": true
+        },
+        {
+          "xi": 0.5,
+          "rho_sat": 1.5,
+          "rho_plus_Q0_local_min": NaN,
+          "V_rel_at_rho_plus": NaN,
+          "min_P_above_sat": 0.001893067191026443,
+          "unique_minimum_of_u_over_n": true
+        },
+        {
+          "xi": 10.0,
+          "rho_sat": 0.075,
+          "rho_plus_Q0_local_min": NaN,
+          "V_rel_at_rho_plus": NaN,
+          "min_P_above_sat": 4.732667977566402e-06,
+          "unique_minimum_of_u_over_n": true
+        }
+      ],
+      "conclusion": "For all xi > 3/16, u_rel/n has a unique minimum at rho_sat and P > 0 monotonically above rho_sat. In 3/16 <= xi < 1/4, the secondary local minimum rho_+ of V_rel has V'(rho_+)=0 => mu_rel=0 => Q=0; it is a zero-charge false-vacuum bubble, NOT a higher-energy charged state at fixed Q > 0."
+    },
+    "storage_evaluation": {
+      "mechanisms_evaluation": [
+        {
+          "mechanism": "(a) Density / Compression (n > n_sat)",
+          "charged_state_exists_fixed_Q": true,
+          "self_contained_metastable_minimum": false,
+          "portal_transition_feasible": false,
+          "decay_channel": "Immediate elastic expansion (P > 0) unless external vessel supplies P_ext; particle evaporation if mu > M",
+          "verdict": "Not self-confined; requires external containment"
+        },
+        {
+          "mechanism": "(b) Collective Oscillations (Breathing / Surface / Phonons)",
+          "charged_state_exists_fixed_Q": true,
+          "self_contained_metastable_minimum": false,
+          "portal_transition_feasible": "Off-resonant for macroscopic R (omega_breath << m_phi); finite-k phonon pumping only",
+          "decay_channel": "2-phi radiation when kappa != 0 and mode dispersion couples to phi continuum; thermalization/fragmentation",
+          "verdict": "Transient dynamical excitation only; radiative lifetime statically indeterminable"
+        },
+        {
+          "mechanism": "(c) Internal Quasiparticle Excitations",
+          "charged_state_exists_fixed_Q": false,
+          "self_contained_metastable_minimum": false,
+          "portal_transition_feasible": false,
+          "decay_channel": "No discrete internal gap below continuum (only Goldstone phonons); above |e_bind| evaporates psi particles",
+          "verdict": "Absent in single-component scalar Model A"
+        },
+        {
+          "mechanism": "(d) phi-psi Coupled / Trapped States",
+          "charged_state_exists_fixed_Q": false,
+          "self_contained_metastable_minimum": false,
+          "portal_transition_feasible": "kappa > 0 repels phi (Delta m^2 > 0); kappa < 0 gives tachyonic burst",
+          "decay_channel": "For kappa > 0, phi escapes at ~c; for kappa < 0, exponential tachyonic runaway",
+          "verdict": "No stable phi-trapped storage state in Model A"
+        },
+        {
+          "mechanism": "(e) Metastable Phases / Transitions (3/16 <= xi < 1/4 vs xi > 1/4)",
+          "charged_state_exists_fixed_Q": false,
+          "self_contained_metastable_minimum": false,
+          "portal_transition_feasible": false,
+          "decay_channel": "Secondary V_rel minimum at rho_+ has mu_rel=0 (Q=0 neutral vacuum), not fixed-Q>0 charged phase",
+          "verdict": "No metastable charged phase at fixed U(1) charge"
+        }
+      ],
+      "representative_storage_metrics": [
+        {
+          "name": "Set_A_Dilute_EM_Transparent",
+          "rest_mass_J_per_kg": 8.987551787368176e+16,
+          "binding_energy_J_per_kg": 84297831154790.44,
+          "binding_energy_J_per_m3": 0.029309587370459154,
+          "compression_contained": {
+            "2x_rho_sat": {
+              "rho_over_rho_sat": 2.0,
+              "rho_over_Lambda2": 0.015,
+              "P_ext_required_Pa": 0.2345867647204842,
+              "mu_over_M": 1.0037429949942367,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 84925061953725.78,
+              "J_per_m3": 0.05933203332176016
+            },
+            "5x_rho_sat": {
+              "rho_over_rho_sat": 5.0,
+              "rho_over_Lambda2": 0.0375,
+              "P_ext_required_Pa": 5.864669118012103,
+              "mu_over_M": 1.0502975768800002,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1395888108903666.8,
+              "J_per_m3": 2.5511371793682764
+            },
+            "EFT_0p1_Lambda2": {
+              "rho_over_rho_sat": 13.333333333333334,
+              "rho_over_Lambda2": 0.1,
+              "P_ext_required_Pa": 128.58830066159874,
+              "mu_over_M": 1.378404875209022,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1.398951123735261e+16,
+              "J_per_m3": 89.47854533050946
+            }
+          },
+          "collective_modes_R1m": {
+            "hbar_omega_breath_eV": 2.6843366361303103e-08,
+            "hbar_omega_surf_l2_eV": 2.5819780991630435e-11,
+            "m_phi_eff_eV": 8.717797887081348e-05,
+            "breath_matches_m_phi_eff": false,
+            "osc_theor_ceiling_J_per_kg": 84297831154790.44,
+            "osc_theor_ceiling_J_per_m3": 0.029309587370459154,
+            "osc_linear_10pct_J_per_kg": 8429783115479.044,
+            "osc_linear_10pct_J_per_m3": 0.0029309587370459156
+          },
+          "portal_accessibility": {
+            "em_conversion_Pmax_10T_2eV": 0.9975360229787287,
+            "kappa": 1e-08,
+            "phi_trapping_possible": false,
+            "reversible_self_contained_J_per_kg": 0.0,
+            "dynamical_mode_upper_bound_J_per_kg": 8429783115479.044,
+            "confined_compression_upper_bound_J_per_kg": 1.398951123735261e+16,
+            "confined_compression_upper_bound_J_per_m3": 89.47854533050946
+          },
+          "size_scaling": [
+            {
+              "R_m": 5.006454651465887e-05,
+              "mass_kg": 1.8258506032425642e-28,
+              "surface_to_bulk_ratio": 0.13659997533218443,
+              "E_net_bind_J": 1.3301518732439057e-14,
+              "osc_10pct_capacity_J": 1.3301518732439059e-15,
+              "osc_10pct_J_per_m3": 0.0025305898458657934,
+              "GR_compactness": 5.416631189568927e-51
+            },
+            {
+              "R_m": 0.01,
+              "mass_kg": 1.4550381465328369e-21,
+              "surface_to_bulk_ratio": 0.00068388158189194,
+              "E_net_bind_J": 1.226877511707653e-07,
+              "osc_10pct_capacity_J": 1.226877511707653e-08,
+              "osc_10pct_J_per_m3": 0.0029289543083483647,
+              "GR_compactness": 2.161069294766843e-46
+            },
+            {
+              "R_m": 1.0,
+              "mass_kg": 1.4550381465328366e-15,
+              "surface_to_bulk_ratio": 6.838815818919401e-06,
+              "E_net_bind_J": 0.12277087287058075,
+              "osc_10pct_capacity_J": 0.012277087287058076,
+              "osc_10pct_J_per_m3": 0.00293093869275894,
+              "GR_compactness": 2.161069294766843e-42
+            },
+            {
+              "R_m": 100.0,
+              "mass_kg": 1.4550381465328367e-09,
+              "surface_to_bulk_ratio": 6.838815818919403e-08,
+              "E_net_bind_J": 122771.70408757891,
+              "osc_10pct_capacity_J": 12277.170408757891,
+              "osc_10pct_J_per_m3": 0.0029309585366030454,
+              "GR_compactness": 2.161069294766843e-38
+            },
+            {
+              "R_m": 1000.0,
+              "mass_kg": 1.4550381465328366e-06,
+              "surface_to_bulk_ratio": 6.838815818919402e-09,
+              "E_net_bind_J": 122771711.64409707,
+              "osc_10pct_capacity_J": 12277171.164409708,
+              "osc_10pct_J_per_m3": 0.0029309587170016286,
+              "GR_compactness": 2.1610692947668427e-36
+            }
+          ]
+        },
+        {
+          "name": "Set_B_SubMeV_MacroSurface_EM_Transparent",
+          "rest_mass_J_per_kg": 8.987551787368176e+16,
+          "binding_energy_J_per_kg": 84297831154790.44,
+          "binding_energy_J_per_m3": 2.9309587370459954e-18,
+          "compression_contained": {
+            "2x_rho_sat": {
+              "rho_over_rho_sat": 2.0,
+              "rho_over_Lambda2": 0.015,
+              "P_ext_required_Pa": 2.3458676472048402e-17,
+              "mu_over_M": 1.0037429949942365,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 84925061953756.2,
+              "J_per_m3": 5.933203332178141e-18
+            },
+            "5x_rho_sat": {
+              "rho_over_rho_sat": 5.0,
+              "rho_over_Lambda2": 0.0375,
+              "P_ext_required_Pa": 5.864669118012102e-16,
+              "mu_over_M": 1.0502975768800002,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1395888108903669.5,
+              "J_per_m3": 2.5511371793682817e-16
+            },
+            "EFT_0p1_Lambda2": {
+              "rho_over_rho_sat": 13.333333333333334,
+              "rho_over_Lambda2": 0.1,
+              "P_ext_required_Pa": 1.2858830066159868e-14,
+              "mu_over_M": 1.378404875209022,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1.3989511237352578e+16,
+              "J_per_m3": 8.947854533050925e-15
+            }
+          },
+          "collective_modes_R1m": {
+            "hbar_omega_breath_eV": 2.6843366361303106e-08,
+            "hbar_omega_surf_l2_eV": 2.5819780991630434e-09,
+            "m_phi_eff_eV": 1.036822067666386e-05,
+            "breath_matches_m_phi_eff": false,
+            "osc_theor_ceiling_J_per_kg": 84297831154790.44,
+            "osc_theor_ceiling_J_per_m3": 2.9309587370459954e-18,
+            "osc_linear_10pct_J_per_kg": 8429783115479.044,
+            "osc_linear_10pct_J_per_m3": 2.930958737045996e-19
+          },
+          "portal_accessibility": {
+            "em_conversion_Pmax_10T_2eV": 0.9999995058058562,
+            "kappa": 0.001,
+            "phi_trapping_possible": false,
+            "reversible_self_contained_J_per_kg": 0.0,
+            "dynamical_mode_upper_bound_J_per_kg": 8429783115479.044,
+            "confined_compression_upper_bound_J_per_kg": 1.3989511237352578e+16,
+            "confined_compression_upper_bound_J_per_m3": 8.947854533050925e-15
+          },
+          "size_scaling": [
+            {
+              "R_m": 0.01,
+              "mass_kg": 1.4550381465328366e-37,
+              "surface_to_bulk_ratio": 6.8388158189192145,
+              "E_net_bind_J": 0.0,
+              "osc_10pct_capacity_J": 0.0,
+              "osc_10pct_J_per_m3": 0.0,
+              "GR_compactness": 2.1610692947668425e-62
+            },
+            {
+              "R_m": 0.5006454651465886,
+              "mass_kg": 1.8258506032425626e-32,
+              "surface_to_bulk_ratio": 0.13659997533218074,
+              "E_net_bind_J": 1.3301518732439466e-18,
+              "osc_10pct_capacity_J": 1.3301518732439466e-19,
+              "osc_10pct_J_per_m3": 2.530589845865873e-19,
+              "GR_compactness": 5.416631189568923e-59
+            },
+            {
+              "R_m": 1.0,
+              "mass_kg": 1.4550381465328362e-31,
+              "surface_to_bulk_ratio": 0.06838815818919215,
+              "E_net_bind_J": 1.1437558118921933e-17,
+              "osc_10pct_capacity_J": 1.1437558118921934e-18,
+              "osc_10pct_J_per_m3": 2.730515867290899e-19,
+              "GR_compactness": 2.161069294766842e-58
+            },
+            {
+              "R_m": 100.0,
+              "mass_kg": 1.4550381465328363e-25,
+              "surface_to_bulk_ratio": 0.0006838815818919216,
+              "E_net_bind_J": 1.2268775117076862e-11,
+              "osc_10pct_capacity_J": 1.2268775117076863e-12,
+              "osc_10pct_J_per_m3": 2.9289543083484446e-19,
+              "GR_compactness": 2.1610692947668426e-54
+            },
+            {
+              "R_m": 1000.0,
+              "mass_kg": 1.4550381465328362e-22,
+              "surface_to_bulk_ratio": 6.838815818919216e-05,
+              "E_net_bind_J": 1.2276331635241906e-08,
+              "osc_10pct_capacity_J": 1.2276331635241906e-09,
+              "osc_10pct_J_per_m3": 2.9307582941762407e-19,
+              "GR_compactness": 2.161069294766842e-52
+            }
+          ]
+        },
+        {
+          "name": "Set_C_Compact_HighEnergyDensity_EM_Suppressed",
+          "rest_mass_J_per_kg": 8.987551787368176e+16,
+          "binding_energy_J_per_kg": 84297831154790.44,
+          "binding_energy_J_per_m3": 29309587370.4571,
+          "compression_contained": {
+            "2x_rho_sat": {
+              "rho_over_rho_sat": 2.0,
+              "rho_over_Lambda2": 0.015,
+              "P_ext_required_Pa": 234586764720.48416,
+              "mu_over_M": 1.0037429949942367,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 84925061953739.19,
+              "J_per_m3": 59332033321.76953
+            },
+            "5x_rho_sat": {
+              "rho_over_rho_sat": 5.0,
+              "rho_over_Lambda2": 0.0375,
+              "P_ext_required_Pa": 5864669118012.1045,
+              "mu_over_M": 1.0502975768800002,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1395888108903678.0,
+              "J_per_m3": 2551137179368.2964
+            },
+            "EFT_0p1_Lambda2": {
+              "rho_over_rho_sat": 13.333333333333334,
+              "rho_over_Lambda2": 0.1,
+              "P_ext_required_Pa": 128588300661598.72,
+              "mu_over_M": 1.378404875209022,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 1.398951123735262e+16,
+              "J_per_m3": 89478545330509.52
+            }
+          },
+          "collective_modes_R1m": {
+            "hbar_omega_breath_eV": 2.6843366361303116e-08,
+            "hbar_omega_surf_l2_eV": 8.164931662027307e-13,
+            "m_phi_eff_eV": 0.8660254038421736,
+            "breath_matches_m_phi_eff": false,
+            "osc_theor_ceiling_J_per_kg": 84297831154790.44,
+            "osc_theor_ceiling_J_per_m3": 29309587370.4571,
+            "osc_linear_10pct_J_per_kg": 8429783115479.044,
+            "osc_linear_10pct_J_per_m3": 2930958737.04571
+          },
+          "portal_accessibility": {
+            "em_conversion_Pmax_10T_2eV": 4.1571585863541753e-14,
+            "kappa": 1e-06,
+            "phi_trapping_possible": false,
+            "reversible_self_contained_J_per_kg": 0.0,
+            "dynamical_mode_upper_bound_J_per_kg": 8429783115479.044,
+            "confined_compression_upper_bound_J_per_kg": 1.398951123735262e+16,
+            "confined_compression_upper_bound_J_per_m3": 89478545330509.52
+          },
+          "size_scaling": [
+            {
+              "R_m": 1e-06,
+              "mass_kg": 1.4550381465328365e-21,
+              "surface_to_bulk_ratio": 0.00683881581891988,
+              "E_net_bind_J": 1.2193209935425218e-07,
+              "osc_10pct_capacity_J": 1.2193209935425219e-08,
+              "osc_10pct_J_per_m3": 2910914450.0702004,
+              "GR_compactness": 2.1610692947668426e-42
+            },
+            {
+              "R_m": 0.01,
+              "mass_kg": 1.4550381465328367e-09,
+              "surface_to_bulk_ratio": 6.838815818919879e-07,
+              "E_net_bind_J": 122771.62852238868,
+              "osc_10pct_capacity_J": 12277.16285223887,
+              "osc_10pct_J_per_m3": 2930956732.6170125,
+              "GR_compactness": 2.1610692947668425e-34
+            },
+            {
+              "R_m": 1.0,
+              "mass_kg": 0.0014550381465328365,
+              "surface_to_bulk_ratio": 6.8388158189198805e-09,
+              "E_net_bind_J": 122771711644.08847,
+              "osc_10pct_capacity_J": 12277171164.408848,
+              "osc_10pct_J_per_m3": 2930958717.0014234,
+              "GR_compactness": 2.1610692947668426e-30
+            },
+            {
+              "R_m": 100.0,
+              "mass_kg": 1455.0381465328364,
+              "surface_to_bulk_ratio": 6.83881581891988e-11,
+              "E_net_bind_J": 1.2277171247530547e+17,
+              "osc_10pct_capacity_J": 1.2277171247530548e+16,
+              "osc_10pct_J_per_m3": 2930958736.8452673,
+              "GR_compactness": 2.1610692947668425e-26
+            },
+            {
+              "R_m": 1000.0,
+              "mass_kg": 1455038.1465328364,
+              "surface_to_bulk_ratio": 6.838815818919881e-12,
+              "E_net_bind_J": 1.2277171248286197e+20,
+              "osc_10pct_capacity_J": 1.2277171248286198e+19,
+              "osc_10pct_J_per_m3": 2930958737.0256658,
+              "GR_compactness": 2.1610692947668424e-24
+            }
+          ]
+        },
+        {
+          "name": "Set_D_Relativistic_QBall_EFT",
+          "rest_mass_J_per_kg": 8.987551787368176e+16,
+          "binding_energy_J_per_kg": 1.8822682281679836e+16,
+          "binding_energy_J_per_m3": 103.57438243036826,
+          "compression_contained": {
+            "2x_rho_sat": {
+              "rho_over_rho_sat": 2.0,
+              "rho_over_Lambda2": 0.15000000000000002,
+              "P_ext_required_Pa": 938.3470588819376,
+              "mu_over_M": 1.58113883008419,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 2.8421134236800788e+16,
+              "J_per_m3": 625.5647059212916
+            },
+            "5x_rho_sat": {
+              "rho_over_rho_sat": 5.0,
+              "rho_over_Lambda2": 0.3750000000000001,
+              "P_ext_required_Pa": 23458.67647204844,
+              "mu_over_M": 4.6502688094345705,
+              "evaporation_threshold_exceeded": true,
+              "J_per_kg_rest": 2.0194034867084797e+17,
+              "J_per_m3": 32681.501129613986
+            },
+            "EFT_0p1_Lambda2": {
+              "rho_over_rho_sat": 1.333333333333333,
+              "rho_over_Lambda2": 0.1,
+              "P_ext_required_Pa": 139.0143790936202,
+              "mu_over_M": 1.0,
+              "evaporation_threshold_exceeded": false,
+              "J_per_kg_rest": 3843429302732861.0,
+              "J_per_m3": 35.66879729320088
+            }
+          },
+          "collective_modes_R1m": {
+            "hbar_omega_breath_eV": 3.796225276790459e-07,
+            "hbar_omega_surf_l2_eV": 1.227050710255884e-10,
+            "m_phi_eff_eV": 0.0003874274125562104,
+            "breath_matches_m_phi_eff": false,
+            "osc_theor_ceiling_J_per_kg": 1.8822682281679836e+16,
+            "osc_theor_ceiling_J_per_m3": 103.57438243036826,
+            "osc_linear_10pct_J_per_kg": 1882268228167983.8,
+            "osc_linear_10pct_J_per_m3": 10.357438243036826
+          },
+          "portal_accessibility": {
+            "em_conversion_Pmax_10T_2eV": 0.5093000669867797,
+            "kappa": 1e-08,
+            "phi_trapping_possible": false,
+            "reversible_self_contained_J_per_kg": 0.0,
+            "dynamical_mode_upper_bound_J_per_kg": 1882268228167983.8,
+            "confined_compression_upper_bound_J_per_kg": 3843429302732861.0,
+            "confined_compression_upper_bound_J_per_m3": 35.66879729320088
+          },
+          "size_scaling": [
+            {
+              "R_m": 3.5400980337544613e-06,
+              "mass_kg": 8.084354057522636e-31,
+              "surface_to_bulk_ratio": 0.15462081715014256,
+              "E_net_bind_J": 1.627190415796756e-14,
+              "osc_10pct_capacity_J": 1.627190415796756e-15,
+              "osc_10pct_J_per_m3": 8.755962678316333,
+              "GR_compactness": 3.391754032291124e-52
+            },
+            {
+              "R_m": 0.01,
+              "mass_kg": 1.8222143350442545e-20,
+              "surface_to_bulk_ratio": 5.473728507707276e-05,
+              "E_net_bind_J": 0.00043382761074563,
+              "osc_10pct_capacity_J": 4.3382761074563e-05,
+              "osc_10pct_J_per_m3": 10.356871304987049,
+              "GR_compactness": 2.7064111393448258e-45
+            },
+            {
+              "R_m": 1.0,
+              "mass_kg": 1.822214335044254e-14,
+              "surface_to_bulk_ratio": 5.473728507707277e-07,
+              "E_net_bind_J": 433.85112111267125,
+              "osc_10pct_capacity_J": 43.38511211126713,
+              "osc_10pct_J_per_m3": 10.357432573656329,
+              "GR_compactness": 2.7064111393448255e-41
+            },
+            {
+              "R_m": 100.0,
+              "mass_kg": 1.822214335044254e-08,
+              "surface_to_bulk_ratio": 5.473728507707278e-09,
+              "E_net_bind_J": 433851356.2163417,
+              "osc_10pct_capacity_J": 43385135.62163417,
+              "osc_10pct_J_per_m3": 10.357438186343023,
+              "GR_compactness": 2.7064111393448253e-37
+            },
+            {
+              "R_m": 1000.0,
+              "mass_kg": 1.822214335044254e-05,
+              "surface_to_bulk_ratio": 5.473728507707277e-10,
+              "E_net_bind_J": 433851358353.6477,
+              "osc_10pct_capacity_J": 43385135835.36478,
+              "osc_10pct_J_per_m3": 10.357438237367447,
+              "GR_compactness": 2.706411139344825e-35
+            }
+          ]
+        }
+      ],
+      "conventional_storage_benchmarks": {
+        "Li_ion_battery": {
+          "J_per_kg": 1000000.0,
+          "J_per_m3": 2000000000.0
+        },
+        "Hydrocarbon_fuel": {
+          "J_per_kg": 45000000.0,
+          "J_per_m3": 35000000000.0
+        },
+        "Supercapacitor_SMES": {
+          "J_per_kg": 100000.0,
+          "J_per_m3": 100000000.0
+        },
+        "Nuclear_fission_U235": {
+          "J_per_kg": 80000000000000.0,
+          "J_per_m3": 1.5e+18
+        }
+      },
+      "candidate_theoretical_extensions_proposed_only": [
+        "Two-component mana doublet (psi_1, psi_2) with mass splitting Delta M and small mixing (long-lived internal excited state)",
+        "Dark U(1)' gauge coupling on psi enabling quantized magnetic flux / persistent supercurrent rings or vortex pinning",
+        "External mechanical/electromagnetic containment shell supplying P_ext = P(n) for compressed mana storage"
+      ],
+      "statically_indeterminable_note": "Nonlinear 2-phi radiative damping rates of breathing/phonon modes, multi-droplet coalescence, and finite-T evaporative equilibration cannot be determined from static EOS alone; they require coupled 3D real-time (psi, phi, E, B) dynamical simulations."
+    }
+  },
+  "generated_csv_files": [
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\representative_sets.csv",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\droplet_size_scaling.csv",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\rel_vs_nr_sweep.csv",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\qball_3d_branch.csv",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\gpp_3d_branch.csv",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\task1\\storage_comparison.csv"
+  ],
+  "generated_figure_files": [
+    "C:\\Users\\myoun\\code\\thaumion\\results\\figures\\task1\\parameter_space_and_em_window.png",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\figures\\task1\\rel_vs_nr_eos_and_scales.png",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\figures\\task1\\interface_1d_and_3d_droplets.png",
+    "C:\\Users\\myoun\\code\\thaumion\\results\\figures\\task1\\energy_storage_and_u1_breathing.png"
+  ]
+}
