@@ -1,0 +1,141 @@
+{
+  "date_local": "2026-12-03",
+  "status": "macroscopic_conversion_scales_estimated_within_stable_example",
+  "script": "experiments/conversion_scales.py",
+  "script_sha256": "dbae782f5c0e39689d325356341612c30d4b1caf424d6aa6228e2e1292a2e1e5",
+  "matter_script_sha256": "c80aef5a05b549dfcf13aa551a9cfd19efc55f7f52dffa01e4427e186c17d6b4",
+  "report": "research/notes/conversion-scales.md",
+  "raw_directory": "C:/Users/myoun/.codex/visualizations/2026/12/02/01a23795-e89e-7f61-8523-28f97a031272/conversion-scales",
+  "model": {
+    "mass_eV": 1e-5,
+    "g_me": 1e-5,
+    "g_eV_inverse": 1.9569511809167196e-11,
+    "beam_energy_eV": 2.0,
+    "photon_wavelength_nm": 619.9209919796972
+  },
+  "scope": [
+    "vacuum uniform transverse magnetic-slab two-state coherent conversion",
+    "macroscopic pulse energy budget for light-to-magic-to-light cycle",
+    "leading static magnetic-field corrections to regulated fixed-nuclei H2 binding"
+  ],
+  "provisional_assumptions": [
+    "vacuum propagation without plasma or medium dispersion",
+    "uniform transverse magnetic field over slab length L",
+    "single coupled linear polarization parallel to B",
+    "coherent relativistic two-state approximation without losses",
+    "regulated fixed-nuclei static matter with leading electrostatic pair-shift, diamagnetic, and Zeeman bounds"
+  ],
+  "not_established": [
+    "conversion in air, plasma, or condensed matter with nonzero refractive index",
+    "self-consistent nonlinear back-reaction of strong beams on converter magnets",
+    "non-electromagnetic or biological generation mechanisms for magic-field waves",
+    "full quantum axion-QED matter stability or bulk solid-state stability in strong magnetic fields"
+  ],
+  "key_conversion_scales": {
+    "earth_field_50uT": {
+      "B_tesla": 5e-5,
+      "max_conversion_fraction": 5.845662525939233e-5,
+      "L_10_meters": null
+    },
+    "0.01_T": {
+      "B_tesla": 0.01,
+      "max_conversion_fraction": 0.7004554609566269,
+      "L_10_meters": 3347.637703967497,
+      "L_50_meters": 8694.643701565117,
+      "L_90_meters": null
+    },
+    "1_T": {
+      "B_tesla": 1.0,
+      "max_conversion_fraction": 0.9999572375766212,
+      "L_10_meters": 33.21517429881634,
+      "L_50_meters": 81.07917412905323,
+      "L_90_meters": 128.94611756601154,
+      "t_50_seconds": 2.704510135777106e-7
+    },
+    "10_T": {
+      "B_tesla": 10.0,
+      "max_conversion_fraction": 0.9999995723576619,
+      "L_10_meters": 3.321514898738692,
+      "L_50_meters": 8.107870515998862,
+      "L_90_meters": 12.89422907637417,
+      "t_50_seconds": 2.7044944926529345e-8
+    },
+    "100_T": {
+      "B_tesla": 100.0,
+      "max_conversion_fraction": 0.9999999957235748,
+      "L_10_meters": 0.33215148734273164,
+      "L_50_meters": 0.8107870047038118,
+      "L_90_meters": 1.289422525008002,
+      "t_50_seconds": 2.7044943362244684e-9
+    }
+  },
+  "finite_length_50pct_B_thresholds_tesla": {
+    "1_m": 81.07870049507034,
+    "10_m": 8.107870762890261,
+    "100_m": 0.8107942101870598
+  },
+  "pulse_budget_example": {
+    "target_output_J": 1.0,
+    "source_conversion": 0.5,
+    "output_conversion": 0.5,
+    "polarized_photon_input_J": 4.0,
+    "thaumic_pulse_J": 2.0,
+    "area_m2": 1e-4,
+    "pulse_duration_s": 1e-7,
+    "pulse_length_m": 29.979245799625257,
+    "scalar_amplitude_eV": 3.9995778713772534,
+    "g_times_scalar_amplitude": 7.826978638560095e-11,
+    "converter_B_tesla": 10.0,
+    "each_converter_length_m": 8.107870515998862,
+    "two_converter_flight_time_s": 5.408988985305869e-8,
+    "magnetic_energy_in_each_beam_bore_J": 32260.191768515775,
+    "photon_input_power_W": 4e7
+  },
+  "material_estimates_in_B": {
+    "1_T": {
+      "gB_over_m": 0.00038229583648072,
+      "pair_shift_upper_eV": 3.5550295170028506e-15,
+      "diamagnetic_trial_upper_eV": 3.6460171877301205e-10,
+      "electron_zeeman_allowance_eV": 0.000115767635964,
+      "H2_neutral_margin_lower_eV": 3.1973822398052376,
+      "H2_R1_ionization_margin_lower_eV": 1.795821050779987
+    },
+    "10_T": {
+      "gB_over_m": 0.0038229583648072,
+      "pair_shift_upper_eV": 3.5550295170028513e-13,
+      "diamagnetic_trial_upper_eV": 3.646017187730121e-8,
+      "electron_zeeman_allowance_eV": 0.00115767635964,
+      "H2_neutral_margin_lower_eV": 3.1963402949831763,
+      "H2_R1_ionization_margin_lower_eV": 1.7947791059575735
+    },
+    "100_T": {
+      "gB_over_m": 0.038229583648071996,
+      "pair_shift_upper_eV": 3.555029517002851e-11,
+      "diamagnetic_trial_upper_eV": 3.6460171877301205e-6,
+      "electron_zeeman_allowance_eV": 0.0115767635964,
+      "H2_neutral_margin_lower_eV": 3.185917597907842,
+      "H2_R1_ionization_margin_lower_eV": 1.7843564088470443
+    }
+  },
+  "sensitivity": {
+    "mass_at_10T": [
+      {"mass_eV": 1e-6, "max_conversion": 0.9999999999572355, "L50_m": 8.10787004234851},
+      {"mass_eV": 1e-5, "max_conversion": 0.9999995723576619, "L50_m": 8.107870515998862},
+      {"mass_eV": 1e-4, "max_conversion": 0.9957417847309505, "L50_m": 8.112615444960154},
+      {"mass_eV": 1e-3, "max_conversion": 0.02284969929644125, "L50_m": null}
+    ],
+    "coupling_at_10T": [
+      {"g_factor": 0.1, "L50_m_at_10T": 81.07917412905323},
+      {"g_factor": 1.0, "L50_m_at_10T": 8.107870515998862},
+      {"g_factor": 10.0, "L50_m_at_10T": 0.8107870047038117}
+    ]
+  },
+  "verification": {
+    "max_probability_error_vs_ODE": 5.809797087863444e-13,
+    "max_ODE_norm_error": 9.670042544485113e-14,
+    "unit_conversion_identity_checked": true,
+    "massless_and_zero_coupling_limits_checked": true,
+    "scientific_checks_passed": true
+  },
+  "versions": {"python": "3.13.5", "numpy": "2.5.5", "scipy": "1.18.1", "matplotlib": "3.11.2"}
+}

@@ -1,0 +1,67 @@
+{
+  "study_date_local": "2026-12-03",
+  "timezone": "Asia/Seoul",
+  "status": "first_classical_study_completed_atomic_stability_open",
+  "dedalus_commit": "ca3efc14e17c4e6f602d7408f34186e043d82cb3",
+  "script": "experiments/axion_em.py",
+  "script_sha256": "86fd94f01bc80accd5a17ebe99768a24b74cfc9d2d6ec85ab2d04d7f822b2789",
+  "model": "L=(E^2-B^2+phi_t^2-|grad phi|^2-m^2 phi^2)/2+g phi E.B",
+  "assumptions": ["dimensionless candidate", "flat spacetime", "positive quadratic scalar potential", "1D transverse classical fields", "periodic boundaries", "no matter in simulations", "no external power", "one MPI rank"],
+  "run_count": 14,
+  "scientific_assertions_passed": true,
+  "versions": {"python": "3.12.12", "dedalus": "3.0.5", "numpy": "2.5.5", "scipy": "1.18.1", "fftw": "3.3.10-1", "openmpi": "4.1.4-3+b1"},
+  "container_image_id": "sha256:e5b65587bce7de595f299855d7385fe7fca39b8a74baa261ba1b7147afa78e58",
+  "raw_output_directory": "C:/Users/myoun/.codex/visualizations/2026/12/02/01a23795-e89e-7f61-8523-28f97a031272",
+  "raw_files": ["results.json", "environment.txt", "system-packages.txt", "study.png", "electric_energy.png", "CSV per simulation case"],
+  "magnetic_conversion": {
+    "m": 1.0, "g": 1.0, "B0": 1.0, "k": 1.0,
+    "initial_phi_amplitude": 0.0001, "L": 6.283185307179586,
+    "N": 128, "dt": 0.01, "duration": 20.0,
+    "max_em_fraction_of_initial_scalar_energy": 0.9982825094748994,
+    "max_relative_energy_drift": 0.000004767948452462365,
+    "linear_reference_error_over_amplitude": 0.0000032420692468019575,
+    "interpretation": "reversible instantaneous energy fraction in periodic box; not a one-pass scattering probability"
+  },
+  "weaker_coupling_example": {
+    "g": 0.01, "B0": 100.0, "m": 1.0,
+    "max_em_fraction_of_initial_scalar_energy": 0.9982825094999211,
+    "atomic_compatibility_proven": false
+  },
+  "controls": {"g_zero_em_energy": 0.0, "all_initial_em_fields_zero_em_energy": 0.0},
+  "electric_instability": {
+    "m": 1.0, "g": 1.0, "E0": 2.0, "k": 1.0,
+    "omega_squared_low_branch": -0.5615528128088303,
+    "growth_rate_predicted": 0.7493682758222624,
+    "growth_rate_measured_t5_to_t10": 0.7495909560265049,
+    "initial_phi_amplitude": 0.000001,
+    "phi_peak_at_t12_over_initial": 3473.1959016405835,
+    "nonlinear_run_N": 256, "nonlinear_run_dt": 0.005,
+    "nonlinear_run_duration": 35.0,
+    "nonlinear_max_relative_energy_drift": 0.00000008252657197340885,
+    "energy_fractions_near_t21": {"electric": 0.1956355131, "scalar": 0.3550872704, "magnetic": 0.4492772202},
+    "max_energy_fraction_refinement_difference": 0.00000135062855
+  },
+  "traveling_packet": {
+    "L": 128.0, "initial_center": 64.0, "width": 5.0,
+    "central_k": 2.0, "amplitude": 0.01,
+    "initial_pi": "free massive-field right-moving Fourier branch",
+    "N": 1024, "dt": 0.01, "duration": 15.0,
+    "max_em_fraction": 0.9382582847105806,
+    "final_em_energy_centroid": 77.79618891848936,
+    "max_relative_energy_drift": 0.000020675715012389843,
+    "refinement_em_energy_difference_over_initial_energy": 0.00011311724133729284
+  },
+  "convergence": {
+    "fixed_N": 128,
+    "dt_values": [0.04, 0.02, 0.01],
+    "energy_drift_values": [0.0003043906909163431, 0.000038125953824103825, 0.000004767948452462365],
+    "fixed_dt_spatial_Ez_error_over_amplitude": 0.000000000000019651164376299768
+  },
+  "analytic_results": {
+    "vacuum": "omega_gamma^2=k^2, omega_phi^2=k^2+m^2",
+    "electric_unstable_band": "0<k^2<g^2 E0^2-m^2, transverse k",
+    "infinite_homogeneous_electric_critical_field": "m/abs(g)",
+    "fixed_smooth_charge_sufficient_stability": "abs(g E0(x))<m everywhere, with compatible boundary conditions",
+    "atomic_molecular_binding": "unresolved; requires matter, physical scales, and quantum EFT specification"
+  }
+}

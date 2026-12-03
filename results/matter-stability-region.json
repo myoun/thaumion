@@ -1,0 +1,59 @@
+{
+  "date_local": "2026-12-03",
+  "status": "conditional_sufficient_region_found",
+  "script": "experiments/matter_stability.py",
+  "script_sha256": "c80aef5a05b549dfcf13aa551a9cfd19efc55f7f52dffa01e4427e186c17d6b4",
+  "report": "research/notes/matter-stability-region.md",
+  "raw_directory": "C:/Users/myoun/.codex/visualizations/2026/12/02/01a23795-e89e-7f61-8523-28f97a031272/matter-stability",
+  "scope": ["classical fixed-charge global field energy minimum", "static nonrelativistic hydrogen binding", "fixed-nuclei H2 neutral dissociation and electronic ionization bounds"],
+  "provisional_assumptions": ["g phi E.B coupling", "m squared positive", "Gaussian smearing for electrons and protons with common width", "classical static field minimization before quantizing particle coordinates", "electron magnetic spin interactions omitted", "nuclei fixed"],
+  "not_established": ["full quantum axion-QED stability", "all molecules and solids", "nuclear zero-point motion", "cutoff-independent stability", "the N=4 Hardy bound for arbitrary particle counts"],
+  "reference_width_fm": 0.4854072388213279,
+  "reference_width_in_electron_compton_units": 0.0012570130510898556,
+  "unit_charge_count": 4,
+  "analytic_certificate": {
+    "C_upper_bound_me_units": 12.32851822138054,
+    "condition": "m>0 and abs(g)*m_e < 1/(2*N*C_upper_bound)",
+    "g_me_upper_bound": 0.010139093584111407,
+    "g_eV_inverse_upper_bound": 1.984171116285195e-8,
+    "mass_dependency": "no mass-dependent restriction within the classical certificate for m>0",
+    "outside_region": "uncertified; not classified as unstable"
+  },
+  "hydrogen": {
+    "lower_hartree": -0.5,
+    "trial_upper_hartree": -0.49999999966344333,
+    "softening_correction_hartree": 3.3655669673727774e-10
+  },
+  "H2": {
+    "optimized_trial_R_bohr": 1.3459193646825567,
+    "optimized_trial_energy_hartree": -1.1175058844465737,
+    "neutral_dissociation_margin_lower_eV": 3.197498007805832,
+    "fixed_R1_trial_energy_hartree": -1.0659994607614447,
+    "fixed_R1_ionization_threshold_lower_hartree": -1.0,
+    "fixed_R1_ionization_margin_hartree": 0.0659994607614447
+  },
+  "radius_sensitivity": [
+    {"factor": 0.5, "g_me_upper_bound": 0.0050695467920557034, "H2_neutral_margin_eV": 3.1974980223112617},
+    {"factor": 1.0, "g_me_upper_bound": 0.010139093584111407, "H2_neutral_margin_eV": 3.197498007805832},
+    {"factor": 2.0, "g_me_upper_bound": 0.020278187168222814, "H2_neutral_margin_eV": 3.197497949784096}
+  ],
+  "scan": {
+    "mass_range_eV": [1e-12, 1e6],
+    "g_range_eV_inverse": [1e-24, 1e-7],
+    "grid_points": 96621,
+    "hardy_certified_points": 92407,
+    "earlier_pointwise_certified_points": 31799,
+    "method": "analytic sufficient inequalities evaluated on logarithmic grid; not independent time evolutions"
+  },
+  "interior_example": {
+    "m_eV": 1e-5,
+    "g_me": 1e-5,
+    "g_eV_inverse": 1.9569511809167196e-11,
+    "gradient_margin": 0.9999990272488862,
+    "g_times_inverse_sigma": 0.007955366884480475
+  },
+  "numerical_checks": ["normalized Gaussian kinetic and Coulomb analytic limits", "independent radial quadrature of smeared attraction and repulsion", "point-Coulomb hydrogen energy", "point-Coulomb H2 STO-3G trial energy", "Gaussian enclosed-charge analytic envelope", "binding and ionization margins for three smearing widths"],
+  "scientific_checks_passed": true,
+  "interval_arithmetic_proof": false,
+  "versions": {"python": "3.13.5", "numpy": "2.5.5", "scipy": "1.18.1"}
+}
