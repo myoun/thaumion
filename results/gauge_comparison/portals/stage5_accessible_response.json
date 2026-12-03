@@ -1,0 +1,42 @@
+{
+  "labels": [
+    "phi_ordinary",
+    "alpha_over_far",
+    "clock_near_over_far"
+  ],
+  "center_area": 0.8,
+  "area_step": 0.035,
+  "direct_finite_difference_columns": [
+    [
+      0.0013093758721300953,
+      0.0004880231100386004
+    ],
+    [
+      -0.00015742253130821422,
+      -5.867961158171998e-05
+    ],
+    [
+      -0.0003144351035882798,
+      -0.00011719816196423805
+    ]
+  ],
+  "first_order_one_mediator_matrix": [
+    [
+      0.0013093758721300953,
+      0.0004880231100386004
+    ],
+    [
+      -0.00015712510465561144,
+      -5.856277320463204e-05
+    ],
+    [
+      -0.0003142502093112229,
+      -0.00011712554640926408
+    ]
+  ],
+  "first_order_singular_values": [
+    0.0014467968810584523,
+    7.342128794901634e-21
+  ],
+  "caveat": "Columns are pulse-protocol tangents from separate one-channel experiments. First-order static dependence on a single scalar gives rank <=1. Atomic quantum history and retardation cause deviations from same-time algebraic readout; not evidence for independent control of four interactions."
+}
