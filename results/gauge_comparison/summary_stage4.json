@@ -1,0 +1,986 @@
+{
+  "stage": 4,
+  "previous_stages_untouched": true,
+  "physical_constants_adopted": false,
+  "portal_adopted": false,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "few_body_mass_cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -7.021293498919299,
+      "threshold_lower": -21.042133126636397,
+      "threshold_upper": -6.6190376285346995,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -5.941259362938777,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -5.941259362938777,
+      "four_plus_two_upper": -5.559518814267349,
+      "two_neutral_trimers_upper": -6.6190376285346995,
+      "gap_lower_from_rational_threshold": -14.020839627717098,
+      "numerical_margin_to_threshold_upper": 0.4022558703845993,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.1313653862065447,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.7823317268335264,
+        "AB": 1.6040054492037352,
+        "AC": 1.6045372350256897,
+        "BB": 1.8699371846982795,
+        "BC": 1.8741509128026004,
+        "CC": 1.8959202479314121
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -10.887778632441638,
+      "threshold_lower": -33.924224740613774,
+      "threshold_upper": -10.398467791536364,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -8.799233895768182,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -8.799233895768182,
+      "four_plus_two_upper": -8.799233895768182,
+      "two_neutral_trimers_upper": -10.398467791536364,
+      "gap_lower_from_rational_threshold": -23.036446108172136,
+      "numerical_margin_to_threshold_upper": 0.489310840905274,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.1723729991569538,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.1096094778653003,
+        "AB": 1.055703771707828,
+        "AC": 1.0401626361560106,
+        "BB": 1.327477465840816,
+        "BC": 1.2773852303215278,
+        "CC": 1.2909205075530423
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -12.987606276545655,
+      "threshold_lower": -40.603615000100255,
+      "threshold_upper": -11.828808748665608,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -10.005313465241894,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -10.005313465241894,
+      "four_plus_two_upper": -10.005313465241894,
+      "two_neutral_trimers_upper": -11.828808748665608,
+      "gap_lower_from_rational_threshold": -27.6160087235546,
+      "numerical_margin_to_threshold_upper": 1.158797527880047,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.04602353977662865,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.8466675837031004,
+        "AB": 0.8708588516166549,
+        "AC": 0.8701694900116145,
+        "BB": 1.107618128656178,
+        "BC": 1.0990196097623552,
+        "CC": 1.104974781899304
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -14.027122653631666,
+      "threshold_lower": -49.60922354152741,
+      "threshold_upper": -12.920391859437702,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -10.915641474273308,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -10.915641474273308,
+      "four_plus_two_upper": -10.915641474273308,
+      "two_neutral_trimers_upper": -12.920391859437702,
+      "gap_lower_from_rational_threshold": -35.58210088789575,
+      "numerical_margin_to_threshold_upper": 1.1067307941939646,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.12098264050417207,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7815909136767766,
+        "AB": 0.7936846785565834,
+        "AC": 0.8163244574103874,
+        "BB": 0.9910060384778151,
+        "BC": 1.0341364587313722,
+        "CC": 1.0316257890580995
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -14.7053676651143,
+      "threshold_lower": -28.059393723484828,
+      "threshold_upper": -13.672000030844684,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -10.090582192410066,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -10.090582192410066,
+      "four_plus_two_upper": -9.315244146864169,
+      "two_neutral_trimers_upper": -13.672000030844684,
+      "gap_lower_from_rational_threshold": -13.354026058370527,
+      "numerical_margin_to_threshold_upper": 1.0333676342696165,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.14749733384051744,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.2178490424329522,
+        "AB": 1.0426418475260422,
+        "AC": 1.0473748943512091,
+        "BB": 1.2493053888841053,
+        "BC": 1.0844998680727977,
+        "CC": 1.2575513577510893
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -21.17764307051093,
+      "threshold_lower": -43.74109390354082,
+      "threshold_upper": -19.975652835975172,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -14.836877464893266,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -14.836877464893266,
+      "four_plus_two_upper": -13.847956940467602,
+      "two_neutral_trimers_upper": -19.975652835975172,
+      "gap_lower_from_rational_threshold": -22.563450833029894,
+      "numerical_margin_to_threshold_upper": 1.2019902345357565,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.27790320690726134,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7778562100600204,
+        "AB": 0.7231101595003911,
+        "AC": 0.7206297614921668,
+        "BB": 0.9433807351868216,
+        "BC": 0.8228857251015892,
+        "CC": 0.9320857864364142
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -23.85588785159889,
+      "threshold_lower": -51.76170575760748,
+      "threshold_upper": -22.329449930090327,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -16.65283628958003,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -16.65283628958003,
+      "four_plus_two_upper": -15.540103378701364,
+      "two_neutral_trimers_upper": -22.329449930090327,
+      "gap_lower_from_rational_threshold": -27.90581790600859,
+      "numerical_margin_to_threshold_upper": 1.5264379215085633,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.23469308344717632,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.6471194097155056,
+        "AB": 0.6220727504140795,
+        "AC": 0.6319394111912662,
+        "BB": 0.8221408980158821,
+        "BC": 0.7350354508952882,
+        "CC": 0.8409037176717998
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -25.887711887747653,
+      "threshold_lower": -62.492042603669056,
+      "threshold_upper": -24.1206935242087,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -18.11647367378409,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -18.11647367378409,
+      "four_plus_two_upper": -16.841242419220343,
+      "two_neutral_trimers_upper": -24.1206935242087,
+      "gap_lower_from_rational_threshold": -36.60433071592141,
+      "numerical_margin_to_threshold_upper": 1.767018363538952,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.6435778130445229,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.5804166580713013,
+        "AB": 0.5838852451176538,
+        "AC": 0.5753362940647972,
+        "BB": 0.7866147265066853,
+        "BC": 0.6923060298480792,
+        "CC": 0.7709124763422422
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -12.728200101122686,
+      "threshold_lower": -25.358840439296074,
+      "threshold_upper": -11.819080798830768,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -9.006485984948425,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -9.006485984948425,
+      "four_plus_two_upper": -8.34223839083456,
+      "two_neutral_trimers_upper": -11.819080798830768,
+      "gap_lower_from_rational_threshold": -12.630640338173388,
+      "numerical_margin_to_threshold_upper": 0.9091193022919182,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.09577654815644365,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.3824128926053958,
+        "AB": 1.1634819030601102,
+        "AC": 1.162238619734708,
+        "BB": 1.3327872964364156,
+        "BC": 1.1169613472555118,
+        "CC": 1.330412447789382
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -16.8759434724832,
+      "threshold_lower": -31.197709880276555,
+      "threshold_upper": -15.801390815367089,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -11.41600558294039,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -11.41600558294039,
+      "four_plus_two_upper": -10.467887433151384,
+      "two_neutral_trimers_upper": -15.801390815367089,
+      "gap_lower_from_rational_threshold": -14.321766407793355,
+      "numerical_margin_to_threshold_upper": 1.0745526571161115,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.16806519279070287,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.8969502498271871,
+        "AB": 0.8187334235156943,
+        "AC": 0.8104065663996443,
+        "BB": 1.0334985016784757,
+        "BC": 0.8825059378442727,
+        "CC": 1.0200083029757703
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -18.70481270247625,
+      "threshold_lower": -35.29999164209273,
+      "threshold_upper": -17.29059057869624,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -12.37038591460419,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -12.37038591460419,
+      "four_plus_two_upper": -11.361429218684535,
+      "two_neutral_trimers_upper": -17.29059057869624,
+      "gap_lower_from_rational_threshold": -16.595178939616478,
+      "numerical_margin_to_threshold_upper": 1.4142221237800108,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.4332186865904539,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7322514399023493,
+        "AB": 0.7084459486047745,
+        "AC": 0.7056080820055268,
+        "BB": 0.9231592632640799,
+        "BC": 0.8002744200479891,
+        "CC": 0.9112639653924052
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -19.68020794374239,
+      "threshold_lower": -41.72403660462347,
+      "threshold_upper": -18.427228369216106,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -13.199510160891345,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -13.199510160891345,
+      "four_plus_two_upper": -12.13159749103253,
+      "two_neutral_trimers_upper": -18.427228369216106,
+      "gap_lower_from_rational_threshold": -22.043828660881083,
+      "numerical_margin_to_threshold_upper": 1.2529795745262824,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.2274969259280688,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7234527875004996,
+        "AB": 0.6866245478718219,
+        "AC": 0.692591992854231,
+        "BB": 0.9059258393597657,
+        "BC": 0.7894237464447204,
+        "CC": 0.9185014964058351
+      }
+    }
+  ],
+  "aggregation_comparison": [
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -14.36926351751999,
+      "empirical_energy_envelope": 0.040774787157637604,
+      "best_sampled_R": 0.7850871662762214,
+      "n_over_3_times_trimer_Ritz_upper": -13.672000030844684,
+      "stronger_available_spin_compatible_fragment_trial_reference": -13.672000030844684,
+      "best_energy_minus_trimer_reference": -0.6972634866753058,
+      "best_energy_minus_stronger_fragment_reference": -0.6972634866753058,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -14.36926351751999,
+      "empirical_energy_envelope": 0.040774787157637604,
+      "best_sampled_R": 0.7850871662762214,
+      "n_over_3_times_trimer_Ritz_upper": -13.672000030844684,
+      "stronger_available_spin_compatible_fragment_trial_reference": -13.672000030844684,
+      "best_energy_minus_trimer_reference": -0.6972634866753058,
+      "best_energy_minus_stronger_fragment_reference": -0.6972634866753058,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -14.36926351751999,
+      "empirical_energy_envelope": 0.040774787157637604,
+      "best_sampled_R": 0.7850871662762214,
+      "n_over_3_times_trimer_Ritz_upper": -13.672000030844684,
+      "stronger_available_spin_compatible_fragment_trial_reference": -13.672000030844684,
+      "best_energy_minus_trimer_reference": -0.6972634866753058,
+      "best_energy_minus_stronger_fragment_reference": -0.6972634866753058,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -23.12472213340917,
+      "empirical_energy_envelope": 0.052159151644418034,
+      "best_sampled_R": 0.8510665441992694,
+      "n_over_3_times_trimer_Ritz_upper": -20.508000046267025,
+      "stronger_available_spin_compatible_fragment_trial_reference": -21.54136768053664,
+      "best_energy_minus_trimer_reference": -2.6167220871421435,
+      "best_energy_minus_stronger_fragment_reference": -1.583354452872527,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -19.870804428548404,
+      "empirical_energy_envelope": 0.08497520932044615,
+      "best_sampled_R": 0.8775040792755432,
+      "n_over_3_times_trimer_Ritz_upper": -20.508000046267025,
+      "stronger_available_spin_compatible_fragment_trial_reference": -21.54136768053664,
+      "best_energy_minus_trimer_reference": 0.6371956177186213,
+      "best_energy_minus_stronger_fragment_reference": 1.6705632519882379,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "partial",
+      "audits": [],
+      "best_sampled_energy": -19.57376879567797,
+      "empirical_energy_envelope": 0.10609466296956427,
+      "best_sampled_R": 1.9213395798592496,
+      "n_over_3_times_trimer_Ritz_upper": -20.508000046267025,
+      "stronger_available_spin_compatible_fragment_trial_reference": -21.54136768053664,
+      "best_energy_minus_trimer_reference": 0.934231250589054,
+      "best_energy_minus_stronger_fragment_reference": 1.9675988848586705,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -32.396732328148104,
+      "empirical_energy_envelope": 0.16963891817210452,
+      "best_sampled_R": 0.8931712139468679,
+      "n_over_3_times_trimer_Ritz_upper": -27.344000061689368,
+      "stronger_available_spin_compatible_fragment_trial_reference": -29.4107353302286,
+      "best_energy_minus_trimer_reference": -5.052732266458737,
+      "best_energy_minus_stronger_fragment_reference": -2.9859969979195036,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "partial",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -26.554773921982243,
+          "seed_energies": [
+            -26.551866870492336,
+            -26.55768097347215
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.7892261397071252,
+          "energy_minus_stronger_reference": 2.8559614082463582
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -26.476613004763546,
+          "seed_energies": [
+            -26.585263189568728,
+            -26.367962819958365
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.8673870569258213,
+          "energy_minus_stronger_reference": 2.9341223254650544
+        }
+      ],
+      "best_sampled_energy": -26.78861370112042,
+      "empirical_energy_envelope": 0.08132027947945701,
+      "best_sampled_R": 2.040016931027296,
+      "n_over_3_times_trimer_Ritz_upper": -27.344000061689368,
+      "stronger_available_spin_compatible_fragment_trial_reference": -29.4107353302286,
+      "best_energy_minus_trimer_reference": 0.5553863605689493,
+      "best_energy_minus_stronger_fragment_reference": 2.6221216291081824,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "separated",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -26.519946162918792,
+          "seed_energies": [
+            -26.493521975865157,
+            -26.546370349972428
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.8240538987705754,
+          "energy_minus_stronger_reference": 2.8907891673098085
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -24.511277018467897,
+          "seed_energies": [
+            -24.500209997531197,
+            -24.522344039404597
+          ],
+          "energy_minus_neutral_Ritz_reference": 2.8327230432214705,
+          "energy_minus_stronger_reference": 4.899458311760704
+        }
+      ],
+      "best_sampled_energy": -26.18636568075687,
+      "empirical_energy_envelope": 0.06891794620626612,
+      "best_sampled_R": 3.0344384026188918,
+      "n_over_3_times_trimer_Ritz_upper": -27.344000061689368,
+      "stronger_available_spin_compatible_fragment_trial_reference": -29.4107353302286,
+      "best_energy_minus_trimer_reference": 1.157634380932496,
+      "best_energy_minus_stronger_fragment_reference": 3.224369649471729,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -12.56757045651036,
+      "empirical_energy_envelope": 0.027547710904652294,
+      "best_sampled_R": 0.7960595193974965,
+      "n_over_3_times_trimer_Ritz_upper": -11.819080798830768,
+      "stronger_available_spin_compatible_fragment_trial_reference": -11.819080798830768,
+      "best_energy_minus_trimer_reference": -0.7484896576795919,
+      "best_energy_minus_stronger_fragment_reference": -0.7484896576795919,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -12.56757045651036,
+      "empirical_energy_envelope": 0.027547710904652294,
+      "best_sampled_R": 0.7960595193974965,
+      "n_over_3_times_trimer_Ritz_upper": -11.819080798830768,
+      "stronger_available_spin_compatible_fragment_trial_reference": -11.819080798830768,
+      "best_energy_minus_trimer_reference": -0.7484896576795919,
+      "best_energy_minus_stronger_fragment_reference": -0.7484896576795919,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -12.56757045651036,
+      "empirical_energy_envelope": 0.027547710904652294,
+      "best_sampled_R": 0.7960595193974965,
+      "n_over_3_times_trimer_Ritz_upper": -11.819080798830768,
+      "stronger_available_spin_compatible_fragment_trial_reference": -11.819080798830768,
+      "best_energy_minus_trimer_reference": -0.7484896576795919,
+      "best_energy_minus_stronger_fragment_reference": -0.7484896576795919,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -20.279783564922095,
+      "empirical_energy_envelope": 0.06507381738166422,
+      "best_sampled_R": 0.8572066713149806,
+      "n_over_3_times_trimer_Ritz_upper": -17.728621198246152,
+      "stronger_available_spin_compatible_fragment_trial_reference": -18.637740500538072,
+      "best_energy_minus_trimer_reference": -2.5511623666759426,
+      "best_energy_minus_stronger_fragment_reference": -1.6420430643840227,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "partial",
+      "audits": [],
+      "best_sampled_energy": -17.393149325183337,
+      "empirical_energy_envelope": 0.036069377487876864,
+      "best_sampled_R": 1.997777551470754,
+      "n_over_3_times_trimer_Ritz_upper": -17.728621198246152,
+      "stronger_available_spin_compatible_fragment_trial_reference": -18.637740500538072,
+      "best_energy_minus_trimer_reference": 0.335471873062815,
+      "best_energy_minus_stronger_fragment_reference": 1.244591175354735,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "partial",
+      "audits": [],
+      "best_sampled_energy": -17.07790007704298,
+      "empirical_energy_envelope": 0.2092795809069301,
+      "best_sampled_R": 1.987234100124808,
+      "n_over_3_times_trimer_Ritz_upper": -17.728621198246152,
+      "stronger_available_spin_compatible_fragment_trial_reference": -18.637740500538072,
+      "best_energy_minus_trimer_reference": 0.6507211212031727,
+      "best_energy_minus_stronger_fragment_reference": 1.5598404234950927,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -28.512703143980822,
+      "empirical_energy_envelope": 0.086394381054974,
+      "best_sampled_R": 0.8969114357454459,
+      "n_over_3_times_trimer_Ritz_upper": -23.638161597661536,
+      "stronger_available_spin_compatible_fragment_trial_reference": -25.456400202245373,
+      "best_energy_minus_trimer_reference": -4.874541546319286,
+      "best_energy_minus_stronger_fragment_reference": -3.0563029417354493,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "partial",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -23.03997927644288,
+          "seed_energies": [
+            -23.068046939518936,
+            -23.011911613366827
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.5981823212186548,
+          "energy_minus_stronger_reference": 2.416420925802491
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -22.74473076206985,
+          "seed_energies": [
+            -22.719424040863018,
+            -22.77003748327668
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.8934308355916869,
+          "energy_minus_stronger_reference": 2.7116694401755232
+        }
+      ],
+      "best_sampled_energy": -23.371498604944655,
+      "empirical_energy_envelope": 0.05317135461081509,
+      "best_sampled_R": 2.135481483051233,
+      "n_over_3_times_trimer_Ritz_upper": -23.638161597661536,
+      "stronger_available_spin_compatible_fragment_trial_reference": -25.456400202245373,
+      "best_energy_minus_trimer_reference": 0.2666629927168813,
+      "best_energy_minus_stronger_fragment_reference": 2.0849015973007177,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "partial",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -23.078971117939044,
+          "seed_energies": [
+            -23.12782924865302,
+            -23.03011298722507
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.559190479722492,
+          "energy_minus_stronger_reference": 2.3774290843063284
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -20.812907653735373,
+          "seed_energies": [
+            -20.86813455145494,
+            -20.7576807560158
+          ],
+          "energy_minus_neutral_Ritz_reference": 2.825253943926164,
+          "energy_minus_stronger_reference": 4.64349254851
+        }
+      ],
+      "best_sampled_energy": -22.809203941406988,
+      "empirical_energy_envelope": 0.0446976442507534,
+      "best_sampled_R": 1.912807893642954,
+      "n_over_3_times_trimer_Ritz_upper": -23.638161597661536,
+      "stronger_available_spin_compatible_fragment_trial_reference": -25.456400202245373,
+      "best_energy_minus_trimer_reference": 0.8289576562545484,
+      "best_energy_minus_stronger_fragment_reference": 2.6471962608383848,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -6.977054127446052,
+      "empirical_energy_envelope": 0.07902620001342697,
+      "best_sampled_R": 1.039275002813078,
+      "n_over_3_times_trimer_Ritz_upper": -6.6190376285346995,
+      "stronger_available_spin_compatible_fragment_trial_reference": -6.6190376285346995,
+      "best_energy_minus_trimer_reference": -0.35801649891135234,
+      "best_energy_minus_stronger_fragment_reference": -0.35801649891135234,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -6.977054127446052,
+      "empirical_energy_envelope": 0.07902620001342697,
+      "best_sampled_R": 1.039275002813078,
+      "n_over_3_times_trimer_Ritz_upper": -6.6190376285346995,
+      "stronger_available_spin_compatible_fragment_trial_reference": -6.6190376285346995,
+      "best_energy_minus_trimer_reference": -0.35801649891135234,
+      "best_energy_minus_stronger_fragment_reference": -0.35801649891135234,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -6.977054127446052,
+      "empirical_energy_envelope": 0.07902620001342697,
+      "best_sampled_R": 1.039275002813078,
+      "n_over_3_times_trimer_Ritz_upper": -6.6190376285346995,
+      "stronger_available_spin_compatible_fragment_trial_reference": -6.6190376285346995,
+      "best_energy_minus_trimer_reference": -0.35801649891135234,
+      "best_energy_minus_stronger_fragment_reference": -0.35801649891135234,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -11.400505164047225,
+      "empirical_energy_envelope": 0.04133497402786368,
+      "best_sampled_R": 0.9930658694193916,
+      "n_over_3_times_trimer_Ritz_upper": -9.92855644280205,
+      "stronger_available_spin_compatible_fragment_trial_reference": -10.330812313186648,
+      "best_energy_minus_trimer_reference": -1.471948721245175,
+      "best_energy_minus_stronger_fragment_reference": -1.0696928508605765,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "partial",
+      "audits": [],
+      "best_sampled_energy": -9.693513856082493,
+      "empirical_energy_envelope": 0.11375370737335189,
+      "best_sampled_R": 2.5041989514374934,
+      "n_over_3_times_trimer_Ritz_upper": -9.92855644280205,
+      "stronger_available_spin_compatible_fragment_trial_reference": -10.330812313186648,
+      "best_energy_minus_trimer_reference": 0.23504258671955647,
+      "best_energy_minus_stronger_fragment_reference": 0.6372984571041549,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "separated",
+      "audits": [],
+      "best_sampled_energy": -9.46737649209877,
+      "empirical_energy_envelope": 0.03519654243267212,
+      "best_sampled_R": 4.70500314255128,
+      "n_over_3_times_trimer_Ritz_upper": -9.92855644280205,
+      "stronger_available_spin_compatible_fragment_trial_reference": -10.330812313186648,
+      "best_energy_minus_trimer_reference": 0.4611799507032792,
+      "best_energy_minus_stronger_fragment_reference": 0.8634358210878776,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "boson_ABC",
+      "best_sampled_family": "compact",
+      "audits": [],
+      "best_sampled_energy": -15.715716924474343,
+      "empirical_energy_envelope": 0.1635416592789305,
+      "best_sampled_R": 0.9820210137494791,
+      "n_over_3_times_trimer_Ritz_upper": -13.238075257069399,
+      "stronger_available_spin_compatible_fragment_trial_reference": -14.042586997838598,
+      "best_energy_minus_trimer_reference": -2.477641667404944,
+      "best_energy_minus_stronger_fragment_reference": -1.6731299266357453,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "best_sampled_family": "partial",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -12.967897562633325,
+          "seed_energies": [
+            -12.972374182542419,
+            -12.96342094272423
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.2701776944360734,
+          "energy_minus_stronger_reference": 1.074689435205272
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -12.559418529071142,
+          "seed_energies": [
+            -12.541195852334276,
+            -12.577641205808007
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.6786567279982574,
+          "energy_minus_stronger_reference": 1.483168468767456
+        }
+      ],
+      "best_sampled_energy": -13.121176757890382,
+      "empirical_energy_envelope": 0.05863600891338194,
+      "best_sampled_R": 2.4427678252315723,
+      "n_over_3_times_trimer_Ritz_upper": -13.238075257069399,
+      "stronger_available_spin_compatible_fragment_trial_reference": -14.042586997838598,
+      "best_energy_minus_trimer_reference": 0.11689849917901718,
+      "best_energy_minus_stronger_fragment_reference": 0.9214102399482158,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "best_sampled_family": "separated",
+      "audits": [
+        {
+          "phase": "diffuse_audit",
+          "energy_estimate": -12.919933849626297,
+          "seed_energies": [
+            -12.908133298429084,
+            -12.931734400823508
+          ],
+          "energy_minus_neutral_Ritz_reference": 0.31814140744310215,
+          "energy_minus_stronger_reference": 1.1226531482123008
+        },
+        {
+          "phase": "multinode_audit",
+          "energy_estimate": -11.885627641936239,
+          "seed_energies": [
+            -11.914100797151313,
+            -11.857154486721164
+          ],
+          "energy_minus_neutral_Ritz_reference": 1.3524476151331601,
+          "energy_minus_stronger_reference": 2.1569593559023588
+        }
+      ],
+      "best_sampled_energy": -12.600187219791877,
+      "empirical_energy_envelope": 0.07166772576776204,
+      "best_sampled_R": 5.775239990838284,
+      "n_over_3_times_trimer_Ritz_upper": -13.238075257069399,
+      "stronger_available_spin_compatible_fragment_trial_reference": -14.042586997838598,
+      "best_energy_minus_trimer_reference": 0.6378880372775217,
+      "best_energy_minus_stronger_fragment_reference": 1.4423997780467204,
+      "warning": "Differences of trial estimates, not rigorous threshold brackets. 6-body singlet fragments are spin-compatible in these total-population sectors."
+    }
+  ],
+  "control": {
+    "symmetry_breaking_response": {
+      "file": "emergent_properties/symmetry_breaking_response.json",
+      "top_level_keys": [
+        "units",
+        "mass_perturbation",
+        "meaning",
+        "unresolved",
+        "cases"
+      ]
+    },
+    "selective_control": {
+      "file": "emergent_properties/selective_control.json",
+      "top_level_keys": [
+        "quadrupole_benchmark",
+        "method",
+        "validation",
+        "pulse_shape",
+        "cases",
+        "fixed_carrier_calibration"
+      ]
+    },
+    "reversible_transitions": {
+      "file": "emergent_properties/reversible_transitions.json",
+      "top_level_keys": [
+        "method",
+        "caveat",
+        "cases",
+        "half_area_echo_basis_and_seed_checks"
+      ]
+    },
+    "radiative_lifetimes": {
+      "file": "emergent_properties/radiative_lifetimes.json",
+      "top_level_keys": [
+        "model",
+        "prefactor",
+        "limitations",
+        "cases"
+      ]
+    }
+  },
+  "portals": {
+    "vector_parameter_points": 65,
+    "neutral_monopole_max_abs": 1.1102230246251565e-16,
+    "two_body_toy_critical_lambda": {
+      "yukawa": 1.6798077733992085,
+      "frozen_H_1s": 2.196524404678486
+    },
+    "response_rank_demonstrators": {
+      "single_scalar_demo": 1,
+      "two_scalar_correlated_demo": 2,
+      "two_scalar_aligned_demo": 1,
+      "four_independent_Wilson_directions_by_construction": 4
+    }
+  },
+  "open_gates": [
+    "fermionic self-binding at thermodynamic scale and EOS",
+    "rigorous stability against all hexamer breakups",
+    "naturally formed ordinary matter/mana composites and capture rates",
+    "observability with pre-modern technology at one consistent coupling point",
+    "measured total radiative lifetimes and extractable field energy",
+    "complete ionization continuum and fully dynamical driving field",
+    "independent control of four ordinary interactions"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "observables": [
+    "alpha_em",
+    "Lambda_QCD/m_e",
+    "G_F*m_e^2",
+    "G_T*m_e^2"
+  ],
+  "G_T": "Spin-2 gravitational coupling only, not a measured G including scalar forces.",
+  "logs": [
+    "Z_Y",
+    "Z_W",
+    "Z_G",
+    "v",
+    "F",
+    "m_e"
+  ],
+  "pivot": {
+    "cos_thetaW_squared": 0.77,
+    "QCD_alpha_at_fixed_pivot": 0.2,
+    "beta0": 9
+  },
+  "note": "Illustrative Wilson projections only, not a measured sensitivity matrix or derived microscopic portal. QCD is fixed-pivot one-loop with frozen thresholds. v and mass changes treated separately. Singular values and condition numbers depend on input scale.",
+  "linear_map": [
+    [
+      -0.77,
+      -0.22999999999999998,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -3.490658503988659,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -2.0,
+      0.0,
+      2.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      2.0
+    ]
+  ],
+  "rows": [
+    {
+      "label": "single_scalar_demo",
+      "log_Wilson_directions": [
+        [
+          1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          0.5
+        ],
+        [
+          0.3
+        ],
+        [
+          0.2
+        ]
+      ],
+      "J": [
+        [
+          -1.0
+        ],
+        [
+          -3.6906585039886592
+        ],
+        [
+          -0.6
+        ],
+        [
+          0.10000000000000003
+        ]
+      ],
+      "singular_values": [
+        3.8718161362678116
+      ],
+      "rank": 1,
+      "condition_number_identified_subspace": 1.0,
+      "observable_row_normalized_singular_values": [
+        1.6212820964005206
+      ],
+      "finite_difference_max_abs": 5.81774628471976e-11
+    },
+    {
+      "label": "two_scalar_correlated_demo",
+      "log_Wilson_directions": [
+        [
+          1.0,
+          0.4
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.1,
+          0.7
+        ],
+        [
+          0.0,
+          0.4
+        ],
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.2,
+          0.1
+        ]
+      ],
+      "J": [
+        [
+          -0.885,
+          -0.37700000000000006
+        ],
+        [
+          -0.5490658503988659,
+          -2.5434609527920613
+        ],
+        [
+          0.4,
+          -0.6000000000000001
+        ],
+        [
+          0.30000000000000004,
+          0.2
+        ]
+      ],
+      "singular_values": [
+        2.7215907196819518,
+        0.9690020025744053
+      ],
+      "rank": 2,
+      "condition_number_identified_subspace": 2.8086533489624785,
+      "observable_row_normalized_singular_values": [
+        1.2941501261522284,
+        0.602146376581161
+      ],
+      "finite_difference_max_abs": 1.9954704555402714e-11
+    },
+    {
+      "label": "two_scalar_aligned_demo",
+      "log_Wilson_directions": [
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.1,
+          0.2
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.2
+        ],
+        [
+          0.2,
+          0.4
+        ]
+      ],
+      "J": [
+        [
+          -0.885,
+          -1.77
+        ],
+        [
+          -0.5490658503988659,
+          -1.0981317007977318
+        ],
+        [
+          0.4,
+          0.8
+        ],
+        [
+          0.30000000000000004,
+          0.6000000000000001
+        ]
+      ],
+      "singular_values": [
+        2.583310190505807,
+        2.4560767021478438e-17
+      ],
+      "rank": 1,
+      "condition_number_identified_subspace": 1.0,
+      "observable_row_normalized_singular_values": [
+        2.5235525311614806,
+        1.2667846077884259e-17
+      ],
+      "finite_difference_max_abs": 7.236211629901845e-12
+    },
+    {
+      "label": "four_independent_Wilson_directions_by_construction",
+      "log_Wilson_directions": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "J": [
+        [
+          -0.77,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.490658503988659,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "singular_values": [
+        3.490658503988659,
+        2.0,
+        1.0,
+        0.77
+      ],
+      "rank": 4,
+      "condition_number_identified_subspace": 4.533322732452804,
+      "observable_row_normalized_singular_values": [
+        0.9613295449376755,
+        0.9581680931685117,
+        0.7071067811865475,
+        0.4472135954999579
+      ],
+      "finite_difference_max_abs": 5.81774628471976e-11
+    }
+  ]
+}

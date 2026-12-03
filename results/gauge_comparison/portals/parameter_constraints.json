@@ -1,0 +1,8 @@
+{
+  "scope": "Internal tree-level and numerical model consistency only. No empirical exclusion window, absolute parameters or natural abundance determined.",
+  "vector_positive": "||epsilon_Y|| < 1 in the assumed UV electroweak kinetic normalization (not merely an IR condition). Scalar-dependent K must stay positive throughout used field range.",
+  "low_energy": "E << m_Z and EFT cutoff for photon-only result. Perturbative range requires |delta ln Z_i| small. Equal-mass NR trimer results also require characteristic velocities << c.",
+  "scalar": "Canonical scalar kinetic positive, K(phi)>0 and local scalar vacuum Hessian nonnegative; F(phi)>0 and Einstein-frame kinetic positive. Tree/local tests do not address radiative naturalness or global vacuum.",
+  "binding": "Yukawa attraction yields numerical ground threshold lambda_c in ordinary_matter_binding.json; attachment also needs energy/momentum sink. Independent ordinary atomic/chemical constraints not tested.",
+  "visibility": "Need natural abundance, deposit morphology, lifetime, and ordinary response at one common coupling point; no medievally discoverable phenomenon authenticated."
+}

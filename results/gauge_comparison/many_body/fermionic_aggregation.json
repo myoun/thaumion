@@ -1,0 +1,5317 @@
+{
+  "method": {
+    "hamiltonian": "Free-space translationally invariant equal-mass Coulomb Hamiltonian. Strongest unlike coefficient -3; m0 alpha0^2 energy units.",
+    "compact": "Composition- and spin-resolved harmonic Slater determinant(s), COM-free, times the common cusp-safe Jastrow.",
+    "partial": "Signed spin-resolved sum of correlated trimer Gaussian products, two adjacent centers near while others farther apart; inter-center widths independent of internal trimer widths.",
+    "separated": "Same signed projection and inter/internal widths as partial; all centers scaled farther apart. Structural pins are in wavefunctions, not external Hamiltonian. Center-localization kinetic cost remains at finite width and separation.",
+    "n6_note": "The N=6 compact trial has no like-spin nodes and is identical across sectors. Cluster trials need not be identical: Bose symmetry includes permuting opposite spins assigned to different trimers in a fixed spin representation. Separate calculations retained.",
+    "n12_all_boson": "Only compact control included for N=12. Exact 4! cubed site permutations were not sampled in the clustered all-boson ansatz.",
+    "spin_scope": "Minimal spin polarization independently in each fermionic species; states are not claimed total-spin eigenstates. No fixed-node DMC, no backflow.",
+    "error": "Mean of independent production seeds; empirical envelope max of seed spread and largest within-chain block stderr. Finite pilot-grid, nodal, localization and equilibration bias not represented.",
+    "neutral_reference": "Same level ABC VMC and stronger audited Stage-I explicitly trial-upper ABC are shown separately. Above a channel upper cannot refute physical binding; below a channel upper alone cannot certify it.",
+    "profile": "standard"
+  },
+  "rankings": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -6.977054127446052,
+      "energy_per_particle": -1.162842354574342,
+      "empirical_envelope": 0.07902620001342697,
+      "rms_radius": 1.039275002813078,
+      "seeds": [
+        49211,
+        15103
+      ],
+      "each_energy": [
+        -6.937541027439338,
+        -7.016567227452765
+      ],
+      "each_stderr": [
+        0.01762372246895469,
+        0.014704539465025741
+      ],
+      "a": 0.82,
+      "b": 0.35,
+      "d": 0.13119999999999998,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+      "same_family_add_trimer_observed_envelope": 0.11267731614341159
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -6.465034949682533,
+      "energy_per_particle": -1.0775058249470888,
+      "empirical_envelope": 0.014846502340556457,
+      "rms_radius": 2.334856684184807,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.469356627352703,
+        -6.460713272012363
+      ],
+      "each_stderr": [
+        0.011621747011351047,
+        0.014846502340556457
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 1.5,
+      "same_family_add_trimer_upper_estimate": 0.025399324021093683,
+      "same_family_add_trimer_observed_envelope": 0.04849761847054107
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -6.424488263896151,
+      "energy_per_particle": -1.070748043982692,
+      "empirical_envelope": 0.013416933942809814,
+      "rms_radius": 3.3999015745968415,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.423472643101047,
+        -6.425503884691255
+      ],
+      "each_stderr": [
+        0.012646604626128662,
+        0.013416933942809814
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": -0.015147361765287748,
+      "same_family_add_trimer_observed_envelope": 0.04706805007279443
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -6.977054127446052,
+      "energy_per_particle": -1.162842354574342,
+      "empirical_envelope": 0.07902620001342697,
+      "rms_radius": 1.039275002813078,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -7.016567227452765,
+        -6.937541027439338
+      ],
+      "each_stderr": [
+        0.014704539465025741,
+        0.01762372246895469
+      ],
+      "a": 0.82,
+      "b": 0.35,
+      "d": 0.13119999999999998,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+      "same_family_add_trimer_observed_envelope": 0.11267731614341159
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -6.556145585507105,
+      "energy_per_particle": -1.0926909309178507,
+      "empirical_envelope": 0.01856653690318133,
+      "rms_radius": 2.1514218374022676,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.565428853958696,
+        -6.546862317055514
+      ],
+      "each_stderr": [
+        0.013769722942522222,
+        0.018353397571899428
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 1.5,
+      "same_family_add_trimer_upper_estimate": 0.11650995984566581,
+      "same_family_add_trimer_observed_envelope": 0.052217653033165945
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -6.465832568508865,
+      "energy_per_particle": -1.0776387614181442,
+      "empirical_envelope": 0.017183854069830626,
+      "rms_radius": 3.3068416620706462,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.460344698223132,
+        -6.4713204387945975
+      ],
+      "each_stderr": [
+        0.01388324200754525,
+        0.017183854069830626
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.026196942847425575,
+      "same_family_add_trimer_observed_envelope": 0.05083497019981524
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -6.977054127446052,
+      "energy_per_particle": -1.162842354574342,
+      "empirical_envelope": 0.07902620001342697,
+      "rms_radius": 1.039275002813078,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -7.016567227452765,
+        -6.937541027439338
+      ],
+      "each_stderr": [
+        0.014704539465025741,
+        0.01762372246895469
+      ],
+      "a": 0.82,
+      "b": 0.35,
+      "d": 0.13119999999999998,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+      "same_family_add_trimer_observed_envelope": 0.11267731614341159
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -6.595247945619014,
+      "energy_per_particle": -1.0992079909365022,
+      "empirical_envelope": 0.050047883259702886,
+      "rms_radius": 1.8150989619556492,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.570224003989162,
+        -6.620271887248865
+      ],
+      "each_stderr": [
+        0.019265682406514988,
+        0.020544614964621875
+      ],
+      "a": 0.55,
+      "b": 0.35,
+      "d": 0.25300000000000006,
+      "length": 2.5,
+      "same_family_add_trimer_upper_estimate": 0.15561231995757474,
+      "same_family_add_trimer_observed_envelope": 0.0836989993896875
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -6.591642798286558,
+      "energy_per_particle": -1.0986071330477596,
+      "empirical_envelope": 0.01881601291747943,
+      "rms_radius": 2.8968481276381413,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.600988797162148,
+        -6.582296799410968
+      ],
+      "each_stderr": [
+        0.013236266889270792,
+        0.01881601291747943
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.15200717262511887,
+      "same_family_add_trimer_observed_envelope": 0.05246712904746405
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 3,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -3.2198178128307196,
+      "energy_per_particle": -1.0732726042769065,
+      "empirical_envelope": 0.016825558064992308,
+      "rms_radius": 0.8967373321313112,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -3.2282305918632157,
+        -3.2114050337982234
+      ],
+      "each_stderr": [
+        0.007266865315830079,
+        0.005525784217342988
+      ],
+      "a": 0.7616000000000002,
+      "b": 0.35,
+      "d": 0.3503360000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -3.2198178128307196,
+      "same_family_add_trimer_observed_envelope": 0.05047667419497692
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -9.23721937409847,
+      "energy_per_particle": -1.0263577082331632,
+      "empirical_envelope": 0.03935545657449573,
+      "rms_radius": 1.573931262137343,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.22211057815368,
+        -9.25232817004326
+      ],
+      "each_stderr": [
+        0.0290404464432678,
+        0.03935545657449573
+      ],
+      "a": 0.451,
+      "b": 0.35,
+      "d": 0.07216,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.9596525661783026,
+      "same_family_add_trimer_observed_envelope": 0.13520721465291502
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -9.440781346619401,
+      "energy_per_particle": -1.0489757051799335,
+      "empirical_envelope": 0.04634089351490189,
+      "rms_radius": 2.237452228968318,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.41761089986195,
+        -9.463951793376852
+      ],
+      "each_stderr": [
+        0.030528010610769582,
+        0.02206937293629954
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": -0.24407141589385084,
+      "same_family_add_trimer_observed_envelope": 0.07801295392045066
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -9.46737649209877,
+      "energy_per_particle": -1.0519307213443079,
+      "empirical_envelope": 0.03519654243267212,
+      "rms_radius": 4.70500314255128,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.449778220882434,
+        -9.484974763315106
+      ],
+      "each_stderr": [
+        0.021047600425219214,
+        0.014129504383670933
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 8.0,
+      "same_family_add_trimer_upper_estimate": -0.17692958462810005,
+      "same_family_add_trimer_observed_envelope": 0.06543903444047423
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -9.254368172529311,
+      "energy_per_particle": -1.0282631302810346,
+      "empirical_envelope": 0.06065780073071636,
+      "rms_radius": 1.18001217895838,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.28469707289467,
+        -9.224039272163953
+      ],
+      "each_stderr": [
+        0.037072612821980544,
+        0.04190635794192935
+      ],
+      "a": 0.82,
+      "b": 0.35,
+      "d": 0.13119999999999998,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.9425037677474606,
+      "same_family_add_trimer_observed_envelope": 0.15650955880913564
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -9.693513856082493,
+      "energy_per_particle": -1.077057095120277,
+      "empirical_envelope": 0.11375370737335189,
+      "rms_radius": 2.5041989514374934,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.636637002395817,
+        -9.750390709769169
+      ],
+      "each_stderr": [
+        0.027856016024713843,
+        0.019501897531996354
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 2.7,
+      "same_family_add_trimer_upper_estimate": -0.08244954225533085,
+      "same_family_add_trimer_observed_envelope": 0.14914580234152552
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -9.625223275647635,
+      "energy_per_particle": -1.0694692528497372,
+      "empirical_envelope": 0.02391547841934467,
+      "rms_radius": 3.5278138596059043,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -9.620912102127193,
+        -9.629534449168077
+      ],
+      "each_stderr": [
+        0.022004626541863616,
+        0.02391547841934467
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": -0.06042710569195009,
+      "same_family_add_trimer_observed_envelope": 0.05792489055416761
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -11.400505164047225,
+      "energy_per_particle": -1.2667227960052472,
+      "empirical_envelope": 0.04133497402786368,
+      "rms_radius": 0.9930658694193916,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.421172651061156,
+        -11.379837677033292
+      ],
+      "each_stderr": [
+        0.04003831399979526,
+        0.034156754539341715
+      ],
+      "a": 1.12,
+      "b": 0.75,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.2036332237704528,
+      "same_family_add_trimer_observed_envelope": 0.13718673210628296
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -10.479512293130568,
+      "energy_per_particle": -1.1643902547922853,
+      "empirical_envelope": 0.06470486520058749,
+      "rms_radius": 2.156302200444961,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -10.511864725730861,
+        -10.447159860530274
+      ],
+      "each_stderr": [
+        0.04507409239867299,
+        0.04947179981284181
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 2.7,
+      "same_family_add_trimer_upper_estimate": 0.6644465346808346,
+      "same_family_add_trimer_observed_envelope": 0.13157830652528268
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -9.996746086328793,
+      "energy_per_particle": -1.1107495651476436,
+      "empirical_envelope": 0.07444251528436396,
+      "rms_radius": 3.3610649644848967,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -10.033967343970975,
+        -9.959524828686611
+      ],
+      "each_stderr": [
+        0.023424093069384533,
+        0.01978121145226981
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.18528547521151495,
+      "same_family_add_trimer_observed_envelope": 0.1100840862668357
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -11.925184808696745,
+      "energy_per_particle": -0.9937654007247287,
+      "empirical_envelope": 0.06745155729627585,
+      "rms_radius": 1.450509036756155,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.932944056115957,
+        -11.917425561277534
+      ],
+      "each_stderr": [
+        0.0431235029774716,
+        0.06745155729627585
+      ],
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.5318523782324434,
+      "same_family_add_trimer_observed_envelope": 0.12363257193576388
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -12.488789621821137,
+      "energy_per_particle": -1.0407324684850947,
+      "empirical_envelope": 0.06836028299029628,
+      "rms_radius": 2.7046052562161558,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.45460948032599,
+        -12.522969763316286
+      ],
+      "each_stderr": [
+        0.031181220582364933,
+        0.058812327155054696
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 2.7,
+      "same_family_add_trimer_upper_estimate": -0.17180953762898277,
+      "same_family_add_trimer_observed_envelope": 0.13152673457019048
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -12.600187219791877,
+      "energy_per_particle": -1.0500156016493232,
+      "empirical_envelope": 0.07166772576776204,
+      "rms_radius": 5.775239990838284,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.636021082675759,
+        -12.564353356907997
+      ],
+      "each_stderr": [
+        0.021889247049929533,
+        0.021490007804157454
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 8.0,
+      "same_family_add_trimer_upper_estimate": -0.08700708513761235,
+      "same_family_add_trimer_observed_envelope": 0.12368982626542646
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -12.63710580294887,
+      "energy_per_particle": -1.053092150245739,
+      "empirical_envelope": 0.11091318310739773,
+      "rms_radius": 1.4426256268216249,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.692562394502568,
+        -12.58164921139517
+      ],
+      "each_stderr": [
+        0.0309734556205837,
+        0.04274269697399973
+      ],
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 0.16291981758883978,
+      "same_family_add_trimer_observed_envelope": 0.1883965419031064
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -13.121176757890382,
+      "energy_per_particle": -1.093431396490865,
+      "empirical_envelope": 0.05863600891338194,
+      "rms_radius": 2.4427678252315723,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.09185875343369,
+        -13.150494762347073
+      ],
+      "each_stderr": [
+        0.042601960467671854,
+        0.03230684422496336
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.20784508897716947,
+      "same_family_add_trimer_observed_envelope": 0.18921527435172614
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -12.939149724274236,
+      "energy_per_particle": -1.078262477022853,
+      "empirical_envelope": 0.033451883208787336,
+      "rms_radius": 4.08613605062609,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.922423782669842,
+        -12.95587566587863
+      ],
+      "each_stderr": [
+        0.025640662156744633,
+        0.02255155626557363
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.09410863579588202,
+      "same_family_add_trimer_observed_envelope": 0.07419291969312432
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -15.715716924474343,
+      "energy_per_particle": -1.3096430770395286,
+      "empirical_envelope": 0.1635416592789305,
+      "rms_radius": 0.9820210137494791,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -15.633946094834878,
+        -15.797487754113808
+      ],
+      "each_stderr": [
+        0.047928041868689326,
+        0.04447709105491692
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.0953939475963992,
+      "same_family_add_trimer_observed_envelope": 0.22170219137178648
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -14.36926351751999,
+      "energy_per_particle": -2.3948772529199984,
+      "empirical_envelope": 0.040774787157637604,
+      "rms_radius": 0.7850871662762214,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -14.34887612394117,
+        -14.389650911098808
+      ],
+      "each_stderr": [
+        0.03757886482580324,
+        0.024058149916121683
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+      "same_family_add_trimer_observed_envelope": 0.09506121426548897
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -13.261753723120691,
+      "energy_per_particle": -2.210292287186782,
+      "empirical_envelope": 0.0794548346945998,
+      "rms_radius": 2.269606697118715,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.222026305773392,
+        -13.301481140467992
+      ],
+      "each_stderr": [
+        0.03031563839027929,
+        0.02967136405576559
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 1.5,
+      "same_family_add_trimer_upper_estimate": 0.2842827955961411,
+      "same_family_add_trimer_observed_envelope": 0.13374126180245116
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -13.261452764215836,
+      "energy_per_particle": -2.210242127369306,
+      "empirical_envelope": 0.04672078063655327,
+      "rms_radius": 3.3359436855865967,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.23809237389756,
+        -13.284813154534113
+      ],
+      "each_stderr": [
+        0.03278116516567448,
+        0.029217383947644303
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.28398183669128585,
+      "same_family_add_trimer_observed_envelope": 0.10100720774440464
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -14.36926351751999,
+      "energy_per_particle": -2.3948772529199984,
+      "empirical_envelope": 0.040774787157637604,
+      "rms_radius": 0.7850871662762214,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -14.34887612394117,
+        -14.389650911098808
+      ],
+      "each_stderr": [
+        0.03757886482580324,
+        0.024058149916121683
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+      "same_family_add_trimer_observed_envelope": 0.09506121426548897
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -13.294840700249138,
+      "energy_per_particle": -2.2158067833748563,
+      "empirical_envelope": 0.0971366509631828,
+      "rms_radius": 1.6769155270984824,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.246272374767546,
+        -13.343409025730729
+      ],
+      "each_stderr": [
+        0.04227833658095071,
+        0.03571719382015557
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 2.5,
+      "same_family_add_trimer_upper_estimate": 0.31736977272458766,
+      "same_family_add_trimer_observed_envelope": 0.15142307807103417
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -13.288126202497885,
+      "energy_per_particle": -2.2146877004163144,
+      "empirical_envelope": 0.07720320803300318,
+      "rms_radius": 3.2900024453464765,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.249524598481383,
+        -13.326727806514386
+      ],
+      "each_stderr": [
+        0.013263961431016618,
+        0.029333485717441328
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.31065527497333534,
+      "same_family_add_trimer_observed_envelope": 0.13148963514085454
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -14.36926351751999,
+      "energy_per_particle": -2.3948772529199984,
+      "empirical_envelope": 0.040774787157637604,
+      "rms_radius": 0.7850871662762214,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -14.34887612394117,
+        -14.389650911098808
+      ],
+      "each_stderr": [
+        0.03757886482580324,
+        0.024058149916121683
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+      "same_family_add_trimer_observed_envelope": 0.09506121426548897
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -13.603595723119618,
+      "energy_per_particle": -2.26726595385327,
+      "empirical_envelope": 0.04364076828455322,
+      "rms_radius": 1.400082912830973,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.614515403207461,
+        -13.592676043031773
+      ],
+      "each_stderr": [
+        0.04084187079745025,
+        0.04364076828455322
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 2.5,
+      "same_family_add_trimer_upper_estimate": 0.626124795595068,
+      "same_family_add_trimer_observed_envelope": 0.09792719539240459
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -13.388090228224133,
+      "energy_per_particle": -2.231348371370689,
+      "empirical_envelope": 0.06589860665907388,
+      "rms_radius": 2.9427488531956154,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -13.355140924894595,
+        -13.421039531553669
+      ],
+      "each_stderr": [
+        0.02824819606736811,
+        0.02708785128555338
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.4106193006995831,
+      "same_family_add_trimer_observed_envelope": 0.12018503376692524
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 3,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -6.488735463762275,
+      "energy_per_particle": -2.1629118212540916,
+      "empirical_envelope": 0.027143213553925686,
+      "rms_radius": 0.686556119632432,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -6.495423728459134,
+        -6.482047199065415
+      ],
+      "each_stderr": [
+        0.027143213553925686,
+        0.019498976271550405
+      ],
+      "a": 0.7616000000000002,
+      "b": 0.35,
+      "d": 0.3503360000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -6.488735463762275,
+      "same_family_add_trimer_observed_envelope": 0.08142964066177706
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -18.75127391198707,
+      "energy_per_particle": -2.0834748791096747,
+      "empirical_envelope": 0.07557905660503787,
+      "rms_radius": 0.8879398791952283,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -18.75349290809679,
+        -18.749054915877355
+      ],
+      "each_stderr": [
+        0.07557905660503787,
+        0.0698157516074674
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -2.1067250692951944,
+      "same_family_add_trimer_observed_envelope": 0.14349705731660117
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -19.57376879567797,
+      "energy_per_particle": -2.1748631995197747,
+      "empirical_envelope": 0.10609466296956427,
+      "rms_radius": 1.9213395798592496,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -19.520721464193187,
+        -19.62681612716275
+      ],
+      "each_stderr": [
+        0.05959896937775752,
+        0.037260925479756214
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": -0.17672039120499505,
+      "same_family_add_trimer_observed_envelope": 0.21269271121808975
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -19.544555930801724,
+      "energy_per_particle": -2.171617325644636,
+      "empirical_envelope": 0.03554070553619473,
+      "rms_radius": 3.152734883808954,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -19.559417652038253,
+        -19.529694209565196
+      ],
+      "each_stderr": [
+        0.03302394676905378,
+        0.03554070553619473
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": -0.2056322971763862,
+      "same_family_add_trimer_observed_envelope": 0.10940469972667369
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -19.870804428548404,
+      "energy_per_particle": -2.2078671587276,
+      "empirical_envelope": 0.08497520932044615,
+      "rms_radius": 0.8775040792755432,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -19.847345115253162,
+        -19.894263741843645
+      ],
+      "each_stderr": [
+        0.06996013957747955,
+        0.08497520932044615
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.987194552733861,
+      "same_family_add_trimer_observed_envelope": 0.15289321003200945
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -19.864242771863637,
+      "energy_per_particle": -2.2071380857626264,
+      "empirical_envelope": 0.16870726141780068,
+      "rms_radius": 2.022199157362055,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -19.779889141154737,
+        -19.948596402572537
+      ],
+      "each_stderr": [
+        0.04050042233691401,
+        0.05032816555794096
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.08066660785222268,
+      "same_family_add_trimer_observed_envelope": 0.29298712593490917
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -19.70489110121396,
+      "energy_per_particle": -2.1894323445793287,
+      "empirical_envelope": 0.08843540176415843,
+      "rms_radius": 3.0878666109903388,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -19.74910880209604,
+        -19.66067340033188
+      ],
+      "each_stderr": [
+        0.03806815909012088,
+        0.046601281505488125
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": -0.07197056504620036,
+      "same_family_add_trimer_observed_envelope": 0.1927818233510873
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -23.12472213340917,
+      "energy_per_particle": -2.5694135703787966,
+      "empirical_envelope": 0.052159151644418034,
+      "rms_radius": 0.8510665441992694,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -23.106536329918,
+        -23.142907936900336
+      ],
+      "each_stderr": [
+        0.04633210644349667,
+        0.052159151644418034
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 2.266723152126904,
+      "same_family_add_trimer_observed_envelope": 0.12007715235598132
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -20.480355226819114,
+      "energy_per_particle": -2.275595025202124,
+      "empirical_envelope": 0.05971010335186039,
+      "rms_radius": 2.1733318021801336,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -20.45971528619173,
+        -20.5009951674465
+      ],
+      "each_stderr": [
+        0.05971010335186039,
+        0.05438600174605016
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.38802403993722123,
+      "same_family_add_trimer_observed_envelope": 0.13049408519033928
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -20.143327392043794,
+      "energy_per_particle": -2.238147488004866,
+      "empirical_envelope": 0.05751233686076418,
+      "rms_radius": 3.30739489222701,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -20.172083560474174,
+        -20.11457122361341
+      ],
+      "each_stderr": [
+        0.048699742378741605,
+        0.04328710962626685
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.26650170005738616,
+      "same_family_add_trimer_observed_envelope": 0.15055415707376374
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -24.440738216406277,
+      "energy_per_particle": -2.036728184700523,
+      "empirical_envelope": 0.32002162375824383,
+      "rms_radius": 0.9494671994756828,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -24.280727404527155,
+        -24.6007490282854
+      ],
+      "each_stderr": [
+        0.11159934908625184,
+        0.136511823520286
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.7992711593430677,
+      "same_family_add_trimer_observed_envelope": 0.4227438939172074
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -26.110450540634446,
+      "energy_per_particle": -2.175870878386204,
+      "empirical_envelope": 0.06273390200195114,
+      "rms_radius": 1.8633075346290304,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -26.083349549495782,
+        -26.137551531773106
+      ],
+      "each_stderr": [
+        0.055473270166229244,
+        0.06273390200195114
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.04794628119419997,
+      "same_family_add_trimer_observed_envelope": 0.1959717785254411
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -26.18636568075687,
+      "energy_per_particle": -2.1821971400630726,
+      "empirical_envelope": 0.06891794620626612,
+      "rms_radius": 3.0344384026188918,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -26.220824653860003,
+        -26.151906707653737
+      ],
+      "each_stderr": [
+        0.05788943887327696,
+        0.055438893733126264
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.15307428619287222,
+      "same_family_add_trimer_observed_envelope": 0.13160186529638654
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -26.26879957490594,
+      "energy_per_particle": -2.1890666312421616,
+      "empirical_envelope": 0.1342404321126729,
+      "rms_radius": 0.9384602181103439,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -26.33591979096228,
+        -26.201679358849606
+      ],
+      "each_stderr": [
+        0.10436009124118593,
+        0.13223248273003146
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.09074031740473743,
+      "same_family_add_trimer_observed_envelope": 0.24635885498704474
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -26.78861370112042,
+      "energy_per_particle": -2.2323844750933683,
+      "empirical_envelope": 0.08132027947945701,
+      "rms_radius": 2.040016931027296,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -26.794081601049097,
+        -26.78314580119174
+      ],
+      "each_stderr": [
+        0.04284480922745325,
+        0.08132027947945701
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.4356354654945065,
+      "same_family_add_trimer_observed_envelope": 0.2771707544511834
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -26.526315852231388,
+      "energy_per_particle": -2.2105263210192825,
+      "empirical_envelope": 0.13819785964278708,
+      "rms_radius": 3.4407490966505945,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -26.59541478205278,
+        -26.457216922409994
+      ],
+      "each_stderr": [
+        0.0568824423519695,
+        0.049941355685200695
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.33268928725515323,
+      "same_family_add_trimer_observed_envelope": 0.2537764749608712
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -32.396732328148104,
+      "energy_per_particle": -2.699727694012342,
+      "empirical_envelope": 0.16963891817210452,
+      "rms_radius": 0.8931712139468679,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -32.311912869062056,
+        -32.48155178723416
+      ],
+      "each_stderr": [
+        0.08050136029414054,
+        0.1109016070065541
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 2.783274730976661,
+      "same_family_add_trimer_observed_envelope": 0.24894128337044824
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -12.56757045651036,
+      "energy_per_particle": -2.09459507608506,
+      "empirical_envelope": 0.027547710904652294,
+      "rms_radius": 0.7960595193974965,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.557831535343624,
+        -12.577309377677095
+      ],
+      "each_stderr": [
+        0.027547710904652294,
+        0.026194226326422994
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+      "same_family_add_trimer_observed_envelope": 0.06498037448267249
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -11.489243006742818,
+      "energy_per_particle": -1.9148738344571363,
+      "empirical_envelope": 0.0879153572217124,
+      "rms_radius": 1.8079155466156884,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.445285328131963,
+        -11.533200685353675
+      ],
+      "each_stderr": [
+        0.03531724305293327,
+        0.03127547331372878
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 2.5,
+      "same_family_add_trimer_upper_estimate": 0.2540650344694644,
+      "same_family_add_trimer_observed_envelope": 0.1253480207997326
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -11.532837477486476,
+      "energy_per_particle": -1.9221395795810794,
+      "empirical_envelope": 0.07310963409580395,
+      "rms_radius": 3.3717892778566445,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.496282660438574,
+        -11.569392294534378
+      ],
+      "each_stderr": [
+        0.023494543799592718,
+        0.022292421945240653
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.29765950521312234,
+      "same_family_add_trimer_observed_envelope": 0.11054229767382415
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -12.56757045651036,
+      "energy_per_particle": -2.09459507608506,
+      "empirical_envelope": 0.027547710904652294,
+      "rms_radius": 0.7960595193974965,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.557831535343624,
+        -12.577309377677095
+      ],
+      "each_stderr": [
+        0.027547710904652294,
+        0.026194226326422994
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+      "same_family_add_trimer_observed_envelope": 0.06498037448267249
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -11.663653644655191,
+      "energy_per_particle": -1.9439422741091985,
+      "empirical_envelope": 0.05804456197875929,
+      "rms_radius": 2.030742461854678,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.634631363665813,
+        -11.692675925644572
+      ],
+      "each_stderr": [
+        0.0173386055346402,
+        0.025361560817998948
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 1.5,
+      "same_family_add_trimer_upper_estimate": 0.4284756723818379,
+      "same_family_add_trimer_observed_envelope": 0.09547722555677948
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -11.55977161962819,
+      "energy_per_particle": -1.926628603271365,
+      "empirical_envelope": 0.055342500446672105,
+      "rms_radius": 3.2972325525778965,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.532100369404855,
+        -11.587442869851527
+      ],
+      "each_stderr": [
+        0.025302786401074476,
+        0.017464325685936456
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.32459364735483653,
+      "same_family_add_trimer_observed_envelope": 0.0927751640246923
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -12.56757045651036,
+      "energy_per_particle": -2.09459507608506,
+      "empirical_envelope": 0.027547710904652294,
+      "rms_radius": 0.7960595193974965,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -12.557831535343624,
+        -12.577309377677095
+      ],
+      "each_stderr": [
+        0.027547710904652294,
+        0.026194226326422994
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+      "same_family_add_trimer_observed_envelope": 0.06498037448267249
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -11.905173508042079,
+      "energy_per_particle": -1.9841955846736798,
+      "empirical_envelope": 0.079050180309725,
+      "rms_radius": 1.4118482946046285,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.865648417887217,
+        -11.944698598196942
+      ],
+      "each_stderr": [
+        0.01681097535482248,
+        0.011849571699939835
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 2.5,
+      "same_family_add_trimer_upper_estimate": 0.6699955357687255,
+      "same_family_add_trimer_observed_envelope": 0.11648284388774519
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 6,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -11.672291512300568,
+      "energy_per_particle": -1.9453819187167614,
+      "empirical_envelope": 0.029766371014932562,
+      "rms_radius": 2.890342357571431,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -11.66514937733151,
+        -11.679433647269626
+      ],
+      "each_stderr": [
+        0.017549353793509206,
+        0.029766371014932562
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.43711354002721414,
+      "same_family_add_trimer_observed_envelope": 0.06719903459295276
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 3,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -5.617588986136677,
+      "energy_per_particle": -1.872529662045559,
+      "empirical_envelope": 0.018716331789010096,
+      "rms_radius": 0.7212084823835568,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -5.621785202041833,
+        -5.6133927702315205
+      ],
+      "each_stderr": [
+        0.018716331789010096,
+        0.01531699889594326
+      ],
+      "a": 0.7616000000000002,
+      "b": 0.35,
+      "d": 0.3503360000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -5.617588986136677,
+      "same_family_add_trimer_observed_envelope": 0.05614899536703029
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -16.165313855934954,
+      "energy_per_particle": -1.7961459839927727,
+      "empirical_envelope": 0.07694366404196655,
+      "rms_radius": 0.9052100615303317,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -16.18517047940396,
+        -16.14545723246595
+      ],
+      "each_stderr": [
+        0.07216921694940998,
+        0.07694366404196655
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -2.0198455867120835,
+      "same_family_add_trimer_observed_envelope": 0.12320770673562895
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -17.07790007704298,
+      "energy_per_particle": -1.8975444530047756,
+      "empirical_envelope": 0.2092795809069301,
+      "rms_radius": 1.987234100124808,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -16.973260286589515,
+        -17.182539867496445
+      ],
+      "each_stderr": [
+        0.02651452547514647,
+        0.03464992752692609
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": -0.028931915836515998,
+      "same_family_add_trimer_observed_envelope": 0.3159112699176526
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -17.073583054210072,
+      "energy_per_particle": -1.8970647838011192,
+      "empirical_envelope": 0.030828929050443987,
+      "rms_radius": 4.562183051690832,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -17.07016310853809,
+        -17.077002999882055
+      ],
+      "each_stderr": [
+        0.0279342926643306,
+        0.030828929050443987
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 8.0,
+      "same_family_add_trimer_upper_estimate": -0.07684340941307966,
+      "same_family_add_trimer_observed_envelope": 0.12265489493525804
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -17.38068382652049,
+      "energy_per_particle": -1.9311870918356098,
+      "empirical_envelope": 0.06042372230189841,
+      "rms_radius": 1.0174026240377165,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -17.35047196536954,
+        -17.410895687671438
+      ],
+      "each_stderr": [
+        0.04353300143109574,
+        0.03624362975527878
+      ],
+      "a": 0.82,
+      "b": 0.35,
+      "d": 0.13119999999999998,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.8044756161265489,
+      "same_family_add_trimer_observed_envelope": 0.10668776499556079
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -17.393149325183337,
+      "energy_per_particle": -1.932572147242593,
+      "empirical_envelope": 0.036069377487876864,
+      "rms_radius": 1.997777551470754,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -17.3751146364394,
+        -17.411184013927276
+      ],
+      "each_stderr": [
+        0.028371709992552015,
+        0.025500203318916486
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.11190669439146816,
+      "same_family_add_trimer_observed_envelope": 0.11283027125564625
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -17.1751054446393,
+      "energy_per_particle": -1.9083450494043666,
+      "empirical_envelope": 0.07085495595342906,
+      "rms_radius": 3.0900419199052163,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -17.139677966662585,
+        -17.210532922616014
+      ],
+      "each_stderr": [
+        0.03294201625233719,
+        0.02748199067566566
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": -0.002255161125567895,
+      "same_family_add_trimer_observed_envelope": 0.14491378818911127
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -20.279783564922095,
+      "energy_per_particle": -2.253309284991344,
+      "empirical_envelope": 0.06507381738166422,
+      "rms_radius": 0.8572066713149806,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -20.269605381595753,
+        -20.289961748248437
+      ],
+      "each_stderr": [
+        0.06507381738166422,
+        0.055711235588965416
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 2.0946241222750572,
+      "same_family_add_trimer_observed_envelope": 0.11133786007532662
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "partial",
+      "energy": -18.19589696748075,
+      "energy_per_particle": -2.021766329720083,
+      "empirical_envelope": 0.15024951227479733,
+      "rms_radius": 2.0856590208648,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -18.271021723618148,
+        -18.12077221134335
+      ],
+      "each_stderr": [
+        0.05640049062230119,
+        0.033643533963008836
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 2.7,
+      "same_family_add_trimer_upper_estimate": 0.6731344733019924,
+      "same_family_add_trimer_observed_envelope": 0.24801602437353243
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 9,
+      "sector": "boson_ABC",
+      "family": "separated",
+      "energy": -17.63859532868154,
+      "energy_per_particle": -1.9598439254090598,
+      "empirical_envelope": 0.0776399523881075,
+      "rms_radius": 3.322318367384788,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -17.677415304875595,
+        -17.599775352487487
+      ],
+      "each_stderr": [
+        0.040708667687402125,
+        0.030884640531921425
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.34871483024429395,
+      "same_family_add_trimer_observed_envelope": 0.12612265519205015
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "energy": -21.161914710216994,
+      "energy_per_particle": -1.7634928925180828,
+      "empirical_envelope": 0.11759853969051856,
+      "rms_radius": 0.9748399778545624,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -21.145847247505753,
+        -21.177982172928235
+      ],
+      "each_stderr": [
+        0.07407950965912516,
+        0.11759853969051856
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.620988131854638,
+      "same_family_add_trimer_observed_envelope": 0.2132585355214952
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "partial",
+      "energy": -22.809203941406988,
+      "energy_per_particle": -1.900766995117249,
+      "empirical_envelope": 0.0446976442507534,
+      "rms_radius": 1.912807893642954,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -22.78685511928161,
+        -22.831552763532365
+      ],
+      "each_stderr": [
+        0.042722925334084255,
+        0.035675418155135495
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 4.2,
+      "same_family_add_trimer_upper_estimate": 0.11371487822733073,
+      "same_family_add_trimer_observed_envelope": 0.2726935569466936
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "energy": -22.751157399363457,
+      "energy_per_particle": -1.8959297832802882,
+      "empirical_envelope": 0.05322773108642916,
+      "rms_radius": 5.604556522527172,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -22.746713847230097,
+        -22.755600951496817
+      ],
+      "each_stderr": [
+        0.01966110340485529,
+        0.05322773108642916
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.46,
+      "length": 8.0,
+      "same_family_add_trimer_upper_estimate": 0.05998535901670721,
+      "same_family_add_trimer_observed_envelope": 0.10277299192588324
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "energy": -22.61012457892766,
+      "energy_per_particle": -1.8841770482439717,
+      "empirical_envelope": 0.1733773961235805,
+      "rms_radius": 0.9372624033122222,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -22.523435880865872,
+        -22.696813276989452
+      ],
+      "each_stderr": [
+        0.05572355140914976,
+        0.11388885193126756
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": -0.38814823372950613,
+      "same_family_add_trimer_observed_envelope": 0.252517450214489
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "partial",
+      "energy": -23.371498604944655,
+      "energy_per_particle": -1.947624883745388,
+      "empirical_envelope": 0.05317135461081509,
+      "rms_radius": 2.135481483051233,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -23.349163688648204,
+        -23.39383352124111
+      ],
+      "each_stderr": [
+        0.05317135461081509,
+        0.0487318729656019
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 2.7,
+      "same_family_add_trimer_upper_estimate": 0.3607602936246401,
+      "same_family_add_trimer_observed_envelope": 0.10795706388770204
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "energy": -23.201921091575176,
+      "energy_per_particle": -1.9334934242979314,
+      "empirical_envelope": 0.08322527916475764,
+      "rms_radius": 3.277904289378344,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -23.243533731157555,
+        -23.160308451992798
+      ],
+      "each_stderr": [
+        0.05246628799625827,
+        0.06388539030660732
+      ],
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.16,
+      "length": 5.0,
+      "same_family_add_trimer_upper_estimate": 0.4092266607991988,
+      "same_family_add_trimer_observed_envelope": 0.1727965669071968
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_ABC",
+      "family": "compact",
+      "energy": -28.512703143980822,
+      "energy_per_particle": -2.376058595331735,
+      "empirical_envelope": 0.086394381054974,
+      "rms_radius": 0.8969114357454459,
+      "seeds": [
+        15103,
+        49211
+      ],
+      "each_energy": [
+        -28.49706599616681,
+        -28.528340291794834
+      ],
+      "each_stderr": [
+        0.086394381054974,
+        0.08077685415676816
+      ],
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "same_family_add_trimer_upper_estimate": 2.6153305929220494,
+      "same_family_add_trimer_observed_envelope": 0.17018453022564833
+    }
+  ],
+  "raw_file": "stage4_aggregation_raw.json",
+  "audit": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.908133298429084,
+      "potential": -26.73114911205165,
+      "kinetic": 13.823015813622566,
+      "rms_radius": 11.289713241114224,
+      "local_energy_std": 1.2632812034655962,
+      "empirical_block_stderr": 0.017625702569788713,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9824005740690437,
+      "acceptance": 0.5021333333333333,
+      "final_step": 0.17192622137165514,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -12.988692563643575,
+          -27.113764098671147,
+          126.80256710946166,
+          170.24334691448496,
+          0.0,
+          0.9963820923068974
+        ],
+        [
+          -12.885209018117436,
+          -26.126564411682406,
+          127.60000843254117,
+          167.7681158357388,
+          0.0,
+          0.9962850534962508
+        ],
+        [
+          -12.84896387793223,
+          -26.446266751882384,
+          125.42867542392662,
+          166.61080193010903,
+          0.0,
+          0.9868173483000793
+        ],
+        [
+          -12.951738149901548,
+          -26.637631235638132,
+          125.36145924191011,
+          169.36698430222592,
+          0.0,
+          0.9615366769157525
+        ],
+        [
+          -12.894138318282016,
+          -26.91913357603883,
+          124.27056480263411,
+          167.91488385391034,
+          0.0,
+          0.9546660390082297
+        ],
+        [
+          -12.956863754577808,
+          -26.20867129215829,
+          127.63570643531432,
+          169.50191381077482,
+          0.0,
+          0.9574208852088653
+        ],
+        [
+          -12.905497586798225,
+          -26.70805801146708,
+          130.2309949749353,
+          168.255733891942,
+          0.0,
+          0.9847578827841696
+        ],
+        [
+          -12.809840593790849,
+          -26.714816814321672,
+          128.01709316183883,
+          165.69417988448328,
+          0.0,
+          0.9766144528031042
+        ],
+        [
+          -12.987643404434488,
+          -27.488919801183876,
+          127.06325374037979,
+          170.21382437373805,
+          0.0,
+          0.9932008639052092
+        ],
+        [
+          -12.866791530217109,
+          -27.25608883983997,
+          127.9768309654136,
+          167.09301570244003,
+          0.0,
+          0.9967255442413511
+        ],
+        [
+          -12.83767006670469,
+          -26.574278872780596,
+          129.83224420781295,
+          166.4315538389351,
+          0.0,
+          0.9952666623479848
+        ],
+        [
+          -12.966058374523374,
+          -26.640488557990025,
+          129.54172298729515,
+          169.51820624777804,
+          0.0,
+          0.9919286476186966
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.931734400823508,
+      "potential": -26.801409976265333,
+      "kinetic": 13.869675575441825,
+      "rms_radius": 11.407530547054593,
+      "local_energy_std": 1.3004069953685744,
+      "empirical_block_stderr": 0.019205059476273278,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9804613062528458,
+      "acceptance": 0.49735555555555555,
+      "final_step": 0.1739759882499297,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -12.984203384893704,
+          -26.612478133454218,
+          128.96800296095194,
+          170.35852781312101,
+          0.0,
+          0.9171249916833522
+        ],
+        [
+          -12.813656045216867,
+          -26.661275909641276,
+          130.45078848443583,
+          165.64774025302955,
+          0.0,
+          0.9673744610366737
+        ],
+        [
+          -12.864539026599646,
+          -26.56885642214146,
+          131.09185948764414,
+          167.45362538124917,
+          0.0,
+          0.9697876130024013
+        ],
+        [
+          -12.930587793312732,
+          -26.790746239177274,
+          132.03747502020306,
+          168.73577875613879,
+          0.0,
+          0.9912203877179112
+        ],
+        [
+          -12.924301512356918,
+          -27.019324588014282,
+          131.9250147628771,
+          168.6331830285722,
+          0.0,
+          0.9949746860828586
+        ],
+        [
+          -12.915899587611394,
+          -27.431287575074236,
+          132.36208927827158,
+          168.27071650683672,
+          0.0,
+          0.9943426650859862
+        ],
+        [
+          -13.037340777281713,
+          -27.371225345809883,
+          129.1028990495199,
+          171.66734723418742,
+          0.0,
+          0.9947009223759243
+        ],
+        [
+          -12.98422287725713,
+          -26.11749118069146,
+          129.18836614117618,
+          170.3468644643299,
+          0.0,
+          0.9941756732436211
+        ],
+        [
+          -12.894952860341196,
+          -26.173152386233763,
+          129.57388623722338,
+          167.97160762954246,
+          0.0,
+          0.9932782858289888
+        ],
+        [
+          -12.967040598994087,
+          -27.69886528291252,
+          128.33625000209116,
+          169.96943399159173,
+          0.0,
+          0.9905865118644305
+        ],
+        [
+          -12.85899718194395,
+          -26.63711063715673,
+          129.23683585919636,
+          167.06665442366366,
+          0.0,
+          0.9768071121248993
+        ],
+        [
+          -13.005016426701458,
+          -26.525018165884255,
+          129.05304154213752,
+          170.94407114096757,
+          0.0,
+          0.982411680599227
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.972374182542419,
+      "potential": -26.405694303615668,
+      "kinetic": 13.43332012107325,
+      "rms_radius": 11.786574014998699,
+      "local_energy_std": 1.304598746437356,
+      "empirical_block_stderr": 0.01891130860066531,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9999999999921844,
+      "acceptance": 0.5001444444444444,
+      "final_step": 0.17294806812800742,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -13.072289517705615,
+          -26.5139861317946,
+          136.12838853240012,
+          172.66208110868797,
+          0.0,
+          0.9999999999869208
+        ],
+        [
+          -12.895677775603216,
+          -26.674822710187026,
+          138.85675003172776,
+          167.75528706252916,
+          0.0,
+          0.9999999999997559
+        ],
+        [
+          -12.935590668105924,
+          -27.489674797271075,
+          140.063474827216,
+          169.03684266188796,
+          0.0,
+          0.9999999999999803
+        ],
+        [
+          -13.019001524330303,
+          -26.75646916052675,
+          140.9971716192293,
+          171.0615258560314,
+          0.0,
+          1.0
+        ],
+        [
+          -12.8723903210787,
+          -26.137791915525877,
+          140.43007558228817,
+          167.19853331426563,
+          0.0,
+          1.0
+        ],
+        [
+          -12.994553261131694,
+          -25.60972953413047,
+          140.11630159097322,
+          170.72560257696404,
+          0.0,
+          1.0
+        ],
+        [
+          -13.070522973459099,
+          -26.733056570746648,
+          137.16822826430962,
+          172.73279147339917,
+          0.0,
+          1.0
+        ],
+        [
+          -12.94470459089832,
+          -25.76669278733111,
+          138.36036909433227,
+          169.3848434552911,
+          0.0,
+          1.0
+        ],
+        [
+          -13.026538537113975,
+          -25.775724179431325,
+          138.5517671705126,
+          171.54753533468397,
+          0.0,
+          0.9999999999166709
+        ],
+        [
+          -12.943533511361299,
+          -26.777477717385224,
+          138.15077268436073,
+          169.2209968409126,
+          0.0,
+          0.9999999999999998
+        ],
+        [
+          -12.916242174653657,
+          -26.724808454783805,
+          139.0699582785164,
+          168.52688758415,
+          0.0,
+          0.9999999999998254
+        ],
+        [
+          -12.975836761818915,
+          -25.880805860612497,
+          139.14078249076107,
+          169.91810127561936,
+          0.0,
+          0.9999999999999831
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.96342094272423,
+      "potential": -26.498489019317827,
+      "kinetic": 13.535068076593596,
+      "rms_radius": 11.711065477366391,
+      "local_energy_std": 1.2899993168330905,
+      "empirical_block_stderr": 0.022398252204641273,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 1.0,
+      "acceptance": 0.5039444444444444,
+      "final_step": 0.17072061710029157,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -13.05081057679568,
+          -26.420063287237916,
+          134.5907769654048,
+          171.97352742838763,
+          0.0,
+          1.0
+        ],
+        [
+          -12.921121197158882,
+          -26.190393491699584,
+          136.11809697465824,
+          168.6453786678821,
+          0.0,
+          1.0
+        ],
+        [
+          -12.860849023588877,
+          -26.13528357619836,
+          133.84530905235803,
+          166.78741609147693,
+          0.0,
+          1.0
+        ],
+        [
+          -13.051969607392559,
+          -27.007277653472283,
+          134.14378918481097,
+          172.29138232326886,
+          0.0,
+          1.0
+        ],
+        [
+          -13.004997337397322,
+          -26.10916986791881,
+          133.0240734250097,
+          170.68136718901064,
+          0.0,
+          1.0
+        ],
+        [
+          -13.066001134956126,
+          -26.542195071286407,
+          136.9835830885845,
+          172.4603054943354,
+          0.0,
+          1.0
+        ],
+        [
+          -12.883922370931735,
+          -27.13579597933741,
+          140.37205792282919,
+          167.5705658347311,
+          0.0,
+          1.0
+        ],
+        [
+          -12.993515165387436,
+          -26.583181253911345,
+          138.21726692865275,
+          170.46854815518617,
+          0.0,
+          1.0
+        ],
+        [
+          -13.019253528327246,
+          -27.061061362087656,
+          138.02825203083427,
+          171.2191422079921,
+          0.0,
+          1.0
+        ],
+        [
+          -12.93540690187241,
+          -26.261058772155028,
+          139.09042174509415,
+          168.9394086713772,
+          0.0,
+          1.0
+        ],
+        [
+          -12.850900024588116,
+          -25.846038632900772,
+          141.225915732847,
+          166.76663337492909,
+          0.0,
+          1.0
+        ],
+        [
+          -12.914440764805873,
+          -26.6818837819511,
+          140.76770504205743,
+          168.571178558544,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -11.914100797151313,
+      "potential": -28.317594258096463,
+      "kinetic": 16.40349346094515,
+      "rms_radius": 1.452874287350514,
+      "local_energy_std": 3.2196045615536932,
+      "empirical_block_stderr": 0.04319228813461158,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.744854087001994,
+      "acceptance": 0.4711666666666667,
+      "final_step": 0.13154113244950352,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -12.02887431215419,
+          -27.948607722473625,
+          2.2059780682466177,
+          155.46127030090048,
+          0.0,
+          0.7953134046827932
+        ],
+        [
+          -12.050893699123623,
+          -28.640963322355766,
+          2.1261500561166957,
+          156.23087183559392,
+          0.0,
+          0.6981966429730923
+        ],
+        [
+          -11.965552162808052,
+          -28.091291562946626,
+          2.1144176523218627,
+          152.91527208725915,
+          0.0,
+          0.7100452329092451
+        ],
+        [
+          -12.145984110818661,
+          -28.674399169908632,
+          2.1543334893027826,
+          157.44674640960687,
+          0.0,
+          0.7608246630286226
+        ],
+        [
+          -11.934663743283991,
+          -28.65602422729926,
+          2.107572307329447,
+          152.98286156680282,
+          0.0,
+          0.7162193218292192
+        ],
+        [
+          -12.020253083574206,
+          -28.3023378891847,
+          2.1491254687935593,
+          155.7220684273217,
+          0.0,
+          0.7738350571710868
+        ],
+        [
+          -11.984863464228726,
+          -27.467605867046178,
+          2.1153299081777246,
+          153.33058610445735,
+          0.0,
+          0.6802329827616559
+        ],
+        [
+          -11.854698729200694,
+          -27.8798425689557,
+          2.090684227823484,
+          150.406866768474,
+          0.0,
+          0.774798553674159
+        ],
+        [
+          -11.650642782453893,
+          -28.327389932536413,
+          2.1094423258882062,
+          145.2138782690896,
+          0.0,
+          0.7767377689435407
+        ],
+        [
+          -11.773286083027623,
+          -28.62914049987659,
+          2.0659818863142467,
+          149.99727984649178,
+          0.0,
+          0.7591008376267214
+        ],
+        [
+          -11.771894969727464,
+          -27.839771998001456,
+          2.081492202040951,
+          149.0207653035597,
+          0.0,
+          0.7680663425185403
+        ],
+        [
+          -11.745541367415802,
+          -29.408736444984967,
+          1.9985641445657265,
+          148.01114082990154,
+          0.0,
+          0.7279636632168872
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.541195852334276,
+      "potential": -27.473367211698132,
+      "kinetic": 14.932171359363856,
+      "rms_radius": 1.4351329317874115,
+      "local_energy_std": 3.068020399140165,
+      "empirical_block_stderr": 0.032369543517833485,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.5669421012442215,
+      "acceptance": 0.46846666666666664,
+      "final_step": 0.13859303309504678,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -12.545391088280615,
+          -27.261243231538057,
+          2.176783623918803,
+          165.72575342780988,
+          0.0,
+          0.5820310855102366
+        ],
+        [
+          -12.598211582495491,
+          -26.8176154750471,
+          2.146565081754887,
+          167.76102586167858,
+          0.0,
+          0.5956353473172299
+        ],
+        [
+          -12.540153557648251,
+          -26.951469019600964,
+          2.0722079937473485,
+          166.31113468137463,
+          0.0,
+          0.5491431070183138
+        ],
+        [
+          -12.471661367090242,
+          -27.56134491734642,
+          2.0342416315199814,
+          165.5744796329724,
+          0.0,
+          0.5876825319277498
+        ],
+        [
+          -12.530110500322747,
+          -27.93029930059455,
+          1.9771279670745732,
+          166.55744058735738,
+          0.0,
+          0.5943425831289179
+        ],
+        [
+          -12.740194309071171,
+          -27.08924153685139,
+          2.0231248328858285,
+          171.8530442876909,
+          0.0,
+          0.5402590372547611
+        ],
+        [
+          -12.725301536111221,
+          -27.12540368915077,
+          2.0760196213101105,
+          170.2026928106599,
+          0.0,
+          0.5802807955332229
+        ],
+        [
+          -12.351926380662055,
+          -27.808023696359328,
+          2.0478044915695715,
+          161.27189034923182,
+          0.0,
+          0.5852740120888251
+        ],
+        [
+          -12.55698792043488,
+          -27.994534863406265,
+          2.0767794499409966,
+          166.9270309019539,
+          0.0,
+          0.5884562529899409
+        ],
+        [
+          -12.411994797909104,
+          -27.474863668384597,
+          1.991686354831068,
+          164.65584194008036,
+          0.0,
+          0.539507564041449
+        ],
+        [
+          -12.480073780393235,
+          -28.03152028165145,
+          2.0151479253377484,
+          165.79143424230716,
+          0.0,
+          0.5415925713242593
+        ],
+        [
+          -12.531506938654282,
+          -27.712490412140266,
+          2.0729754721319242,
+          167.5939221262931,
+          0.0,
+          0.5141558461816621
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.493521975865157,
+      "potential": -45.62687405111037,
+      "kinetic": 19.133352075245213,
+      "rms_radius": 10.98976103273488,
+      "local_energy_std": 1.8814056643256125,
+      "empirical_block_stderr": 0.046308113034352595,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7444408032593895,
+      "acceptance": 0.4765666666666667,
+      "final_step": 0.1557382246112866,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -26.206691198841593,
+          -43.58704259047242,
+          124.28950803846807,
+          690.1251178820811,
+          0.0,
+          0.8816253627233993
+        ],
+        [
+          -26.572259005449613,
+          -46.2302128790305,
+          125.33132839434927,
+          710.1269128621461,
+          0.0,
+          0.91594918757671
+        ],
+        [
+          -26.588733724811192,
+          -45.914270400521545,
+          124.25644401425946,
+          710.7227672285534,
+          0.0,
+          0.8457236623140838
+        ],
+        [
+          -26.63195990817719,
+          -46.17381924770383,
+          123.78293850094764,
+          712.7773885861998,
+          0.0,
+          0.8770219535848522
+        ],
+        [
+          -26.676482708037533,
+          -46.84915748248487,
+          122.94670459388028,
+          714.9327519785436,
+          0.0,
+          0.8877595738798649
+        ],
+        [
+          -26.49164807073403,
+          -45.333055376022045,
+          122.32193014195354,
+          705.4145915523613,
+          0.0,
+          0.9316104823978492
+        ],
+        [
+          -26.61370008685351,
+          -47.499522080634314,
+          118.81714529915709,
+          712.0321042599069,
+          0.0,
+          0.8324792670812947
+        ],
+        [
+          -26.584125776768154,
+          -46.77049611471837,
+          118.4741036720099,
+          710.9952216875243,
+          0.0,
+          0.5024081569651906
+        ],
+        [
+          -26.59293610629818,
+          -46.62715039693572,
+          118.10047008185317,
+          710.4226995634816,
+          0.0,
+          0.3976735649299901
+        ],
+        [
+          -26.319186747983895,
+          -44.39930801154941,
+          117.2717677515524,
+          695.6538513373737,
+          0.0,
+          0.47917069254899414
+        ],
+        [
+          -26.27693747176297,
+          -43.96766340214195,
+          116.9265889995987,
+          693.9642029136436,
+          0.0,
+          0.6043736602826028
+        ],
+        [
+          -26.341513862617017,
+          -43.96187914594073,
+          115.90290855375618,
+          696.7168861384336,
+          0.0,
+          0.7325533735498344
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.546370349972428,
+      "potential": -45.8241014303882,
+      "kinetic": 19.27773108041577,
+      "rms_radius": 10.713367347954145,
+      "local_energy_std": 1.7833584483150322,
+      "empirical_block_stderr": 0.0689177466533415,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7439665456419955,
+      "acceptance": 0.4748,
+      "final_step": 0.1574199840083208,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -25.944203521482535,
+          -41.607928721635155,
+          117.75913824808373,
+          676.2388501551264,
+          0.0,
+          0.9723286916282222
+        ],
+        [
+          -26.528377025446865,
+          -45.542195822875144,
+          117.65130942513524,
+          706.4836684676546,
+          0.0,
+          0.9424252959544371
+        ],
+        [
+          -26.39672671840147,
+          -44.57842563803327,
+          114.82603231852788,
+          699.3583360562274,
+          0.0,
+          0.8427890738757617
+        ],
+        [
+          -26.493554832878495,
+          -45.33169246095808,
+          113.52424431454844,
+          704.425691349679,
+          0.0,
+          0.7827373953014308
+        ],
+        [
+          -26.498771430031244,
+          -45.99991594421883,
+          111.0668982077924,
+          705.4792229803039,
+          0.0,
+          0.7601313875393931
+        ],
+        [
+          -26.552907924082895,
+          -45.82885249076078,
+          113.61062269642743,
+          708.0283882243068,
+          0.0,
+          0.7427884593991811
+        ],
+        [
+          -26.60928537051449,
+          -46.45364597098514,
+          116.12452152981909,
+          711.2922123389327,
+          0.0,
+          0.7824956938544254
+        ],
+        [
+          -26.63867350919708,
+          -47.36777875119408,
+          114.31913053414297,
+          712.8940899459838,
+          0.0,
+          0.6691072445599957
+        ],
+        [
+          -26.540746434346225,
+          -46.38031969465657,
+          113.11160654749061,
+          707.7903666066773,
+          0.0,
+          0.605492880761233
+        ],
+        [
+          -26.729669165739228,
+          -47.05842997984241,
+          113.54016606643441,
+          717.759889269088,
+          0.0,
+          0.4886240534546045
+        ],
+        [
+          -26.946240643363126,
+          -47.731377527955274,
+          115.92887128510031,
+          729.7019612817164,
+          0.0,
+          0.5894734123387141
+        ],
+        [
+          -26.72156652841966,
+          -46.25130263919634,
+          115.81033939946805,
+          717.6616210178207,
+          0.0,
+          0.7152630292254922
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -11.857154486721164,
+      "potential": -28.536253452131213,
+      "kinetic": 16.67909896541005,
+      "rms_radius": 1.448445965639903,
+      "local_energy_std": 3.1484505104548846,
+      "empirical_block_stderr": 0.058523700687977936,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7484167001717164,
+      "acceptance": 0.47124444444444447,
+      "final_step": 0.13028051942257815,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -11.690490292526944,
+          -27.11226071199866,
+          2.224245980448389,
+          146.02106542542714,
+          0.0,
+          0.7309067458202466
+        ],
+        [
+          -12.00571452286133,
+          -28.769447509818043,
+          2.1542907647243883,
+          153.08710095971279,
+          0.0,
+          0.7841336578904404
+        ],
+        [
+          -11.652908911349744,
+          -28.50363818325158,
+          2.1054449636420203,
+          146.2260349972324,
+          0.0,
+          0.7136179530400762
+        ],
+        [
+          -11.897328174757888,
+          -27.758726807721583,
+          2.1200649722193496,
+          153.22445287643615,
+          0.0,
+          0.772649329758166
+        ],
+        [
+          -11.696911548227657,
+          -27.61151776999779,
+          2.107304106078051,
+          146.36170080110782,
+          0.0,
+          0.7694963178731155
+        ],
+        [
+          -11.967104045410993,
+          -29.406884860767505,
+          2.0614999194132757,
+          153.38386821471025,
+          0.0,
+          0.7336055747410616
+        ],
+        [
+          -12.264786442223793,
+          -30.232838148887982,
+          2.053238777947788,
+          160.87421193123845,
+          0.0,
+          0.8062087444719165
+        ],
+        [
+          -11.751544069735212,
+          -29.409350573217772,
+          2.0516330852500624,
+          147.57186562096842,
+          0.0,
+          0.7395390485552485
+        ],
+        [
+          -11.737253215160088,
+          -28.209362595640176,
+          2.0525931376939917,
+          147.24695053384693,
+          0.0,
+          0.7417238160911319
+        ],
+        [
+          -12.129352915148752,
+          -27.864556651598264,
+          2.0929084486549896,
+          157.3549204031424,
+          0.0,
+          0.7292822173432891
+        ],
+        [
+          -11.62200572202667,
+          -28.96694095815001,
+          2.0871225941298777,
+          144.46848277865598,
+          0.0,
+          0.7174842624939737
+        ],
+        [
+          -11.866106974142115,
+          -28.557351845237072,
+          2.059742031421485,
+          150.06811589028854,
+          0.0,
+          0.7384262483083921
+        ]
+      ]
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 0.6160000000000001,
+      "b": 0.35,
+      "d": 0.28336000000000006,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -12.577641205808007,
+      "potential": -27.99469619400538,
+      "kinetic": 15.417054988197371,
+      "rms_radius": 1.4403590903257224,
+      "local_energy_std": 2.99000275733076,
+      "empirical_block_stderr": 0.013723328372312979,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.5624349987369448,
+      "acceptance": 0.47733333333333333,
+      "final_step": 0.13464651410156203,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -12.627637803213078,
+          -26.321096784612724,
+          2.2525179695598165,
+          168.81503932863387,
+          0.0,
+          0.5369327872346356
+        ],
+        [
+          -12.642997214227393,
+          -27.283294919584836,
+          2.168096297427073,
+          169.30257643006348,
+          0.0,
+          0.5378068817214826
+        ],
+        [
+          -12.614357657447664,
+          -28.232066920838793,
+          2.103137059462419,
+          167.43802819381128,
+          0.0,
+          0.584544664001224
+        ],
+        [
+          -12.651825483589816,
+          -27.238718920271225,
+          2.0972019187461934,
+          168.79253066035506,
+          0.0,
+          0.5178938876137168
+        ],
+        [
+          -12.570494251836301,
+          -27.814701802334003,
+          2.1201211259053427,
+          166.37454045632916,
+          0.0,
+          0.5026019401634606
+        ],
+        [
+          -12.56458166049852,
+          -28.556266197127325,
+          2.037151136245663,
+          166.70646392439951,
+          0.0,
+          0.5446977990125321
+        ],
+        [
+          -12.52006764917375,
+          -29.305458338684275,
+          1.9949137917128723,
+          165.1849314045789,
+          0.0,
+          0.6016712715016449
+        ],
+        [
+          -12.548657497945655,
+          -29.133051108352802,
+          1.9875075541886933,
+          166.5634574354893,
+          0.0,
+          0.5578520080427636
+        ],
+        [
+          -12.585996000326338,
+          -28.579207511917936,
+          1.9934378695278483,
+          167.0108155008016,
+          0.0,
+          0.5743557251908938
+        ],
+        [
+          -12.55175418928951,
+          -27.86078458114687,
+          2.0176659190235373,
+          167.16079912549634,
+          0.0,
+          0.5847899070254485
+        ],
+        [
+          -12.531247021054686,
+          -27.528685406464817,
+          2.046625172576811,
+          165.8828002312521,
+          0.0,
+          0.6148243957827729
+        ],
+        [
+          -12.514609942876607,
+          -28.08757899674365,
+          2.0670126208450115,
+          166.2841042052496,
+          0.0,
+          0.5984661394655207
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.551866870492336,
+      "potential": -45.8829727319224,
+      "kinetic": 19.331105861430064,
+      "rms_radius": 11.476293142030954,
+      "local_energy_std": 1.8426780978696473,
+      "empirical_block_stderr": 0.030725116569209756,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9999033463928676,
+      "acceptance": 0.48135555555555554,
+      "final_step": 0.15493278306265856,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -26.278083961943338,
+          -44.255538244171895,
+          131.3686087383393,
+          693.8997621945944,
+          0.0,
+          0.9989033984361534
+        ],
+        [
+          -26.487092200085414,
+          -46.16031547705887,
+          133.10850794134208,
+          705.358107358348,
+          0.0,
+          0.9999651418459142
+        ],
+        [
+          -26.606394939696877,
+          -46.402290667536526,
+          132.91139107485787,
+          711.2259416764535,
+          0.0,
+          0.9999999553279542
+        ],
+        [
+          -26.68044284807665,
+          -46.771686048179,
+          133.36451673251875,
+          714.8762036548485,
+          0.0,
+          0.9999999999898869
+        ],
+        [
+          -26.606115299796677,
+          -45.929722424136585,
+          133.00568222704334,
+          711.0419060594106,
+          0.0,
+          0.9999999999829022
+        ],
+        [
+          -26.462895319395816,
+          -45.64610904895847,
+          133.71113655218073,
+          703.6907135978738,
+          0.0,
+          0.9999999980638747
+        ],
+        [
+          -26.613234841291355,
+          -45.57291717546465,
+          130.640327579144,
+          711.8429461133106,
+          0.0,
+          0.999999999999996
+        ],
+        [
+          -26.513673964300473,
+          -45.70701254054137,
+          131.28904212017508,
+          706.3816487971527,
+          0.0,
+          0.9999998649693436
+        ],
+        [
+          -26.61606099876257,
+          -46.470785442312575,
+          131.06878505181862,
+          711.482332100384,
+          0.0,
+          0.9999942044984723
+        ],
+        [
+          -26.596419278929453,
+          -46.20934113217467,
+          130.1071370556052,
+          710.5380346495256,
+          0.0,
+          0.9999999990291599
+        ],
+        [
+          -26.612809973091377,
+          -45.98777040525211,
+          129.81554174628636,
+          711.9842029156026,
+          0.0,
+          0.9999999990376804
+        ],
+        [
+          -26.559616419872388,
+          -45.52082106661524,
+          129.71317589317184,
+          708.9970850507095,
+          0.0,
+          0.9999999963159969
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.55768097347215,
+      "potential": -45.865898820911795,
+      "kinetic": 19.308217847439646,
+      "rms_radius": 11.219134432393682,
+      "local_energy_std": 1.81247690415951,
+      "empirical_block_stderr": 0.06921319486504081,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9999953148340625,
+      "acceptance": 0.4749333333333333,
+      "final_step": 0.15771177258844912,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -25.950269767302863,
+          -41.76248541539478,
+          126.8167293857822,
+          676.5573549290245,
+          0.0,
+          1.0
+        ],
+        [
+          -26.31535577783121,
+          -44.70669489626611,
+          127.13226865669992,
+          695.3691666304637,
+          0.0,
+          0.9999999998354139
+        ],
+        [
+          -26.432841935786563,
+          -45.25092907791097,
+          124.38277317267121,
+          701.498039458974,
+          0.0,
+          0.9999999999918385
+        ],
+        [
+          -26.68445952195403,
+          -46.609815389395244,
+          123.73714920433913,
+          715.4421112974685,
+          0.0,
+          0.9999980616258772
+        ],
+        [
+          -26.684134210078795,
+          -46.40772552383548,
+          122.49074125868944,
+          715.5284518241,
+          0.0,
+          0.9999999446372868
+        ],
+        [
+          -26.721240557399142,
+          -46.51845745513662,
+          125.5617341696929,
+          717.8383219769398,
+          0.0,
+          0.9999982372820995
+        ],
+        [
+          -26.774295782020882,
+          -47.37595927894496,
+          127.88109232716499,
+          720.77037879746,
+          0.0,
+          0.9999487180955587
+        ],
+        [
+          -26.590317991220918,
+          -46.23650400686591,
+          126.36506130081746,
+          709.8905824244018,
+          0.0,
+          0.9999999998538729
+        ],
+        [
+          -26.48969751831831,
+          -46.32392381446166,
+          125.35767183987355,
+          704.7983912047706,
+          0.0,
+          0.9999999777559195
+        ],
+        [
+          -26.610132325462743,
+          -46.58906037117421,
+          125.74973100533079,
+          711.3728203716413,
+          0.0,
+          0.99999993626601
+        ],
+        [
+          -26.81879495546955,
+          -47.09587482972892,
+          127.74610078379483,
+          722.4158751570658,
+          0.0,
+          0.9999999999999808
+        ],
+        [
+          -26.63991460408227,
+          -45.64201951204805,
+          127.36819270442146,
+          712.6562456794641,
+          0.0,
+          0.9999999999993017
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -24.500209997531197,
+      "potential": -62.22099861413506,
+      "kinetic": 37.72078861660387,
+      "rms_radius": 0.940673687123225,
+      "local_energy_std": 6.203831110149012,
+      "empirical_block_stderr": 0.11481054388793756,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7366822181898861,
+      "acceptance": 0.4529,
+      "final_step": 0.09035392244228041,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -25.121289715626467,
+          -59.199103435403565,
+          0.9862699966514216,
+          665.091833392729,
+          0.0,
+          0.76086477675699
+        ],
+        [
+          -24.346929382806426,
+          -60.689379369287295,
+          0.9315558196822566,
+          631.8831561365431,
+          0.0,
+          0.6917909594271037
+        ],
+        [
+          -24.548001340492164,
+          -61.40997526586551,
+          0.9076032801963301,
+          643.6180146454146,
+          0.0,
+          0.6362712640299493
+        ],
+        [
+          -24.769982944279082,
+          -61.918448905623094,
+          0.9013402293300624,
+          655.0865022333226,
+          0.0,
+          0.7438995892590425
+        ],
+        [
+          -24.607701551829848,
+          -62.13084057168402,
+          0.9000615583474346,
+          639.9365655912227,
+          0.0,
+          0.8177719201232135
+        ],
+        [
+          -24.96910987799549,
+          -62.35672367795672,
+          0.8770506059125972,
+          660.1172587938976,
+          0.0,
+          0.766615724025349
+        ],
+        [
+          -24.786487981874625,
+          -63.70724628610636,
+          0.8482333407151518,
+          653.7295296606615,
+          0.0,
+          0.739604565268392
+        ],
+        [
+          -24.57043355493769,
+          -62.50450583353762,
+          0.8638862849051562,
+          640.91711905446,
+          0.0,
+          0.772265934627484
+        ],
+        [
+          -24.037891010468815,
+          -62.39563592824894,
+          0.8537945835896034,
+          616.7653506443468,
+          0.0,
+          0.7044714705387739
+        ],
+        [
+          -24.13140123709693,
+          -64.15312294354385,
+          0.8426881638347321,
+          623.4183548265166,
+          0.0,
+          0.6586171617195348
+        ],
+        [
+          -23.786136744784248,
+          -63.770182480439985,
+          0.8395991846092133,
+          607.8191673938077,
+          0.0,
+          0.8103476450669758
+        ],
+        [
+          -24.21976360508288,
+          -62.657554019899756,
+          0.8577542030673022,
+          621.5660284875681,
+          0.0,
+          0.7354389206859198
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -24.522344039404597,
+      "potential": -60.84738889202037,
+      "kinetic": 36.325044852615775,
+      "rms_radius": 0.9555487588202799,
+      "local_energy_std": 6.11547499936932,
+      "empirical_block_stderr": 0.1342111489874023,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7567778346380339,
+      "acceptance": 0.4517333333333333,
+      "final_step": 0.09153280136634134,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -25.432028735448714,
+          -59.186944614798456,
+          0.994246959978425,
+          682.3702050852892,
+          0.0,
+          0.7373601199244737
+        ],
+        [
+          -24.59367402300484,
+          -60.117508723685994,
+          0.9549470958841326,
+          642.469896149856,
+          0.0,
+          0.7417355191037778
+        ],
+        [
+          -24.172604478768648,
+          -60.61077089108991,
+          0.9095520027819928,
+          622.6190868378326,
+          0.0,
+          0.7552135536043343
+        ],
+        [
+          -24.020674204594116,
+          -60.70170067291062,
+          0.8746251226151138,
+          616.8096427655555,
+          0.0,
+          0.8125017308850581
+        ],
+        [
+          -24.203836510887918,
+          -61.97343002779007,
+          0.8943757660580222,
+          621.5198720223362,
+          0.0,
+          0.7136974110900562
+        ],
+        [
+          -24.69814285722581,
+          -62.51895874008892,
+          0.9182333095277373,
+          648.3964113657651,
+          0.0,
+          0.7168723704300477
+        ],
+        [
+          -23.970946672369987,
+          -60.54236855395916,
+          0.9139364925516249,
+          608.0306239746985,
+          0.0,
+          0.7679900722016844
+        ],
+        [
+          -24.695489420002662,
+          -59.992111763810634,
+          0.9071622724639756,
+          648.3033232364553,
+          0.0,
+          0.7539017573870616
+        ],
+        [
+          -23.94264907767879,
+          -62.24243074142698,
+          0.8871054032944955,
+          612.0882026573363,
+          0.0,
+          0.769386292939396
+        ],
+        [
+          -24.890938949062118,
+          -61.157974882638015,
+          0.8835844643751279,
+          654.52359981944,
+          0.0,
+          0.7545045118383524
+        ],
+        [
+          -24.97056498813697,
+          -61.19360297410533,
+          0.9096348304145663,
+          661.9711942814836,
+          0.0,
+          0.7765216340400455
+        ],
+        [
+          -24.70103826898298,
+          -60.001821439692286,
+          0.9055717222256948,
+          647.0453961495032,
+          0.0,
+          0.7850834261169791
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -23.12782924865302,
+      "potential": -40.75812413133556,
+      "kinetic": 17.630294882682545,
+      "rms_radius": 11.027759403387508,
+      "local_energy_std": 1.449326804466446,
+      "empirical_block_stderr": 0.03138359220105051,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9058431649578209,
+      "acceptance": 0.4782111111111111,
+      "final_step": 0.16125570988722696,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -22.857138760489114,
+          -38.49993552201357,
+          124.58381143411195,
+          524.406634288022,
+          0.0,
+          0.784191156469479
+        ],
+        [
+          -23.18560134894402,
+          -41.15818782353061,
+          125.38425979523551,
+          539.9731293558389,
+          0.0,
+          0.9036881621940842
+        ],
+        [
+          -23.188999757304313,
+          -40.81540509099896,
+          124.50669884671363,
+          540.1833741806205,
+          0.0,
+          0.9600530031670874
+        ],
+        [
+          -23.19934007041971,
+          -41.066701541323404,
+          124.1751190573624,
+          540.4470342883999,
+          0.0,
+          0.9793900600134234
+        ],
+        [
+          -23.27165623394075,
+          -41.96275635908562,
+          123.73131793406591,
+          543.4744493615552,
+          0.0,
+          0.9916307637355944
+        ],
+        [
+          -23.04793150251729,
+          -40.31770729210943,
+          124.08424370416215,
+          533.2192335319187,
+          0.0,
+          0.9658349104080777
+        ],
+        [
+          -23.153409891796603,
+          -41.01082958910797,
+          120.46159850094809,
+          538.2385226113821,
+          0.0,
+          0.9212380013354067
+        ],
+        [
+          -23.131941104778,
+          -41.087169746248144,
+          120.01669418930709,
+          537.1698378795126,
+          0.0,
+          0.9823360609705845
+        ],
+        [
+          -23.170185686989814,
+          -40.97919773326173,
+          119.03665200880576,
+          538.9133807476633,
+          0.0,
+          0.943736369464781
+        ],
+        [
+          -23.200796440277323,
+          -41.534982666553525,
+          118.06674698967969,
+          540.2232007911205,
+          0.0,
+          0.9218144692914282
+        ],
+        [
+          -23.08849177224188,
+          -40.56719652161543,
+          117.54650600030844,
+          534.888314116644,
+          0.0,
+          0.7837995616389936
+        ],
+        [
+          -23.037621871576896,
+          -40.1065634455702,
+          116.8658358104515,
+          532.756299641183,
+          0.0,
+          0.7173044108904613
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -23.03011298722507,
+      "potential": -40.212474762736775,
+      "kinetic": 17.182361775511705,
+      "rms_radius": 10.856240085956996,
+      "local_energy_std": 1.4537197802179074,
+      "empirical_block_stderr": 0.03354311887916405,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9256864495510293,
+      "acceptance": 0.4860333333333333,
+      "final_step": 0.1601842473315413,
+      "variational_estimate": true,
+      "permutation_terms": 64,
+      "blocks": [
+        [
+          -22.726463750893878,
+          -38.02063300060087,
+          118.69401494195623,
+          518.2295756878947,
+          0.0,
+          0.9936634057396122
+        ],
+        [
+          -23.096975399075056,
+          -40.3980806568316,
+          119.45041908414863,
+          535.6825477614801,
+          0.0,
+          0.9855788787112679
+        ],
+        [
+          -23.116844562393144,
+          -41.17491393161715,
+          116.81588316834475,
+          536.5018693157871,
+          0.0,
+          0.9638342336874146
+        ],
+        [
+          -23.116522529917642,
+          -40.29349934868201,
+          115.84837818644628,
+          536.6626433652297,
+          0.0,
+          0.9607228288810115
+        ],
+        [
+          -22.953803798391768,
+          -39.42769606301515,
+          114.0250790921739,
+          529.0971783812716,
+          0.0,
+          0.9512909037165835
+        ],
+        [
+          -23.11148174920713,
+          -41.08430622547356,
+          116.85602569916847,
+          536.483758537665,
+          0.0,
+          0.9609953922262532
+        ],
+        [
+          -23.014140172045902,
+          -40.27142112442983,
+          119.17786942603898,
+          531.8876820736822,
+          0.0,
+          0.9116384831376635
+        ],
+        [
+          -23.07968395202431,
+          -40.49620265044358,
+          117.67134493479746,
+          534.809438351099,
+          0.0,
+          0.8779257713018948
+        ],
+        [
+          -23.034344191726063,
+          -40.23805323890695,
+          117.24007829368283,
+          532.533278526147,
+          0.0,
+          0.8952980529291732
+        ],
+        [
+          -23.04217869341423,
+          -40.23312893166485,
+          118.4994793849512,
+          533.248568952399,
+          0.0,
+          0.857516940358581
+        ],
+        [
+          -23.138882903544314,
+          -41.171348698833974,
+          120.81600427201815,
+          537.2744293931802,
+          0.0,
+          0.8075187684838232
+        ],
+        [
+          -22.93159589305822,
+          -39.7737286011419,
+          119.47109515719976,
+          527.6219288589009,
+          0.0,
+          0.9297438416269909
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.585263189568728,
+      "potential": -59.396342097148334,
+      "kinetic": 32.811078907579606,
+      "rms_radius": 0.9468634566768066,
+      "local_energy_std": 5.98916802953177,
+      "empirical_block_stderr": 0.0801900844490925,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.601529132951223,
+      "acceptance": 0.46073333333333333,
+      "final_step": 0.09400651229326293,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -26.51215925202213,
+          -56.27020038212646,
+          0.9432581833763308,
+          731.8996257724448,
+          0.0,
+          0.6180246036572479
+        ],
+        [
+          -26.71053497332579,
+          -59.72407383844387,
+          0.9073359745738286,
+          750.5779547958829,
+          0.0,
+          0.5841724375216839
+        ],
+        [
+          -26.31733727727272,
+          -61.329983342486415,
+          0.8662617222252561,
+          733.5416900202639,
+          0.0,
+          0.5749560952722
+        ],
+        [
+          -26.557644999573114,
+          -60.102888788563256,
+          0.8608407087962942,
+          744.3805264956522,
+          0.0,
+          0.5403031788277494
+        ],
+        [
+          -27.23355229863329,
+          -59.74120593444958,
+          0.9015544563027975,
+          782.2115038660213,
+          0.0,
+          0.6219980405127757
+        ],
+        [
+          -26.93060964714617,
+          -59.365555012206926,
+          0.9231971598202136,
+          766.370060325102,
+          0.0,
+          0.6280300211553519
+        ],
+        [
+          -26.43987807657215,
+          -57.967967370868486,
+          0.9030530158504679,
+          732.4578510872941,
+          0.0,
+          0.614763914123841
+        ],
+        [
+          -26.41142281425639,
+          -58.96203730472047,
+          0.8926262243151898,
+          730.2787579312666,
+          0.0,
+          0.6854223521813766
+        ],
+        [
+          -26.53483208127219,
+          -60.56516656910947,
+          0.8884282543986309,
+          740.8894638163101,
+          0.0,
+          0.601982149917828
+        ],
+        [
+          -26.369271130278907,
+          -61.23206344264093,
+          0.8845158877629925,
+          730.8684782305131,
+          0.0,
+          0.553367896642064
+        ],
+        [
+          -26.269427045267935,
+          -58.7075091504584,
+          0.890528549897649,
+          723.4211280382954,
+          0.0,
+          0.5500457237168023
+        ],
+        [
+          -26.709549065312967,
+          -58.894130579913295,
+          0.8953969672259683,
+          742.9499932851187,
+          0.0,
+          0.6418183331580981
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -26.367962819958365,
+      "potential": -60.05731360460173,
+      "kinetic": 33.689350784643366,
+      "rms_radius": 0.9466922590011885,
+      "local_energy_std": 5.9722834414642225,
+      "empirical_block_stderr": 0.1423737397107442,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.5952641077968223,
+      "acceptance": 0.4602888888888889,
+      "final_step": 0.09390211862016223,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -26.51144406687217,
+          -56.180213756004434,
+          0.984111005381852,
+          735.7423154617336,
+          0.0,
+          0.6151078725765873
+        ],
+        [
+          -26.29132851458598,
+          -58.40559347382689,
+          0.9592463931863793,
+          724.8103817692694,
+          0.0,
+          0.5972915741877252
+        ],
+        [
+          -27.152800113400428,
+          -58.95829552006526,
+          0.9325369881198646,
+          773.0608207376854,
+          0.0,
+          0.5615383649296986
+        ],
+        [
+          -27.046279932058777,
+          -58.876128378632394,
+          0.9277557797156194,
+          768.1566963323994,
+          0.0,
+          0.5699109857447152
+        ],
+        [
+          -26.0038111806049,
+          -59.83899165741087,
+          0.8971057737106588,
+          707.3495533933252,
+          0.0,
+          0.6082869684956766
+        ],
+        [
+          -25.991008835922894,
+          -61.87333747778292,
+          0.8608416768687968,
+          714.6609827347739,
+          0.0,
+          0.6222850768074585
+        ],
+        [
+          -26.861447402008608,
+          -65.03500890165745,
+          0.830276346668248,
+          759.2790129430343,
+          0.0,
+          0.6115478680456884
+        ],
+        [
+          -25.953220458777537,
+          -60.57850082732131,
+          0.8525999568592059,
+          708.1025859343057,
+          0.0,
+          0.6009886194791254
+        ],
+        [
+          -26.519714937148883,
+          -60.292816346868946,
+          0.8720155443026525,
+          738.0764324977697,
+          0.0,
+          0.5657884240513219
+        ],
+        [
+          -26.51001620376146,
+          -60.380524718368285,
+          0.8551809903271846,
+          741.7431662275128,
+          0.0,
+          0.6283011911042479
+        ],
+        [
+          -25.98485419893042,
+          -59.70659496398593,
+          0.8882483133967978,
+          711.6273227527839,
+          0.0,
+          0.5301722890579734
+        ],
+        [
+          -25.535400623893118,
+          -60.60628466105264,
+          0.8901295270904943,
+          685.9134921324313,
+          0.0,
+          0.6303972798383931
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -23.068046939518936,
+      "potential": -40.525339785317676,
+      "kinetic": 17.45729284579874,
+      "rms_radius": 11.294248886210553,
+      "local_energy_std": 1.496849205181823,
+      "empirical_block_stderr": 0.03805762964722134,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.999726451799706,
+      "acceptance": 0.48196666666666665,
+      "final_step": 0.1610766363799462,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -22.74590070586084,
+          -38.14781727845849,
+          128.1663866505385,
+          519.332999867398,
+          0.0,
+          0.999799393934561
+        ],
+        [
+          -23.03303078359917,
+          -40.206467696294226,
+          128.95487867789524,
+          532.8690900144137,
+          0.0,
+          0.9999960100111868
+        ],
+        [
+          -23.14640861879823,
+          -41.40756624918789,
+          128.46269185547428,
+          538.2428048445802,
+          0.0,
+          0.9999999999813478
+        ],
+        [
+          -23.14739669462748,
+          -40.95093491557783,
+          129.08100698898926,
+          538.0658340797282,
+          0.0,
+          0.999999999999999
+        ],
+        [
+          -23.15619214981803,
+          -41.479015579070406,
+          129.39390352944199,
+          538.2017914554681,
+          0.0,
+          0.9999999996580624
+        ],
+        [
+          -22.957654876192084,
+          -39.4244583873158,
+          129.895126108871,
+          529.2215635523997,
+          0.0,
+          0.9999997543602731
+        ],
+        [
+          -23.14234301090267,
+          -40.75790147517649,
+          126.04634922114064,
+          538.0936817782291,
+          0.0,
+          0.9999912441353092
+        ],
+        [
+          -23.132925545903667,
+          -41.696620472016335,
+          126.41804725532226,
+          537.3123330951247,
+          0.0,
+          0.9999999991105727
+        ],
+        [
+          -23.224597299763104,
+          -41.84220390815467,
+          126.3510355243034,
+          541.8063858321666,
+          0.0,
+          0.9973963806059036
+        ],
+        [
+          -23.002584780308872,
+          -39.98723700876219,
+          126.0182954847685,
+          531.14402614429,
+          0.0,
+          0.9994137759210221
+        ],
+        [
+          -22.97898395899436,
+          -39.52883977577157,
+          125.95181168395499,
+          530.1006618299696,
+          0.0,
+          0.9999975711989502
+        ],
+        [
+          -23.153702545111827,
+          -40.8832606923664,
+          125.61004142217341,
+          538.3419106745541,
+          0.0,
+          0.9999998685046838
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "separated",
+      "a": 1.0,
+      "b": 0.35,
+      "d": 0.04,
+      "length": 15.0,
+      "phase": "diffuse_audit",
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -23.011911613366827,
+      "potential": -40.149567553930204,
+      "kinetic": 17.137655940563377,
+      "rms_radius": 11.109694274571973,
+      "local_energy_std": 1.4588249823736088,
+      "empirical_block_stderr": 0.02965957655236934,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.9959418737806662,
+      "acceptance": 0.4849,
+      "final_step": 0.1605406081354096,
+      "variational_estimate": true,
+      "permutation_terms": 384,
+      "blocks": [
+        [
+          -22.789109324066306,
+          -38.21363940319515,
+          122.89451155623316,
+          521.2704649402317,
+          0.0,
+          1.0
+        ],
+        [
+          -22.975811755797036,
+          -39.91614647664426,
+          124.07183688034887,
+          530.0769113595188,
+          0.0,
+          0.9999999999999732
+        ],
+        [
+          -23.040327775427755,
+          -40.49428097697677,
+          121.68060119378791,
+          533.0146963581464,
+          0.0,
+          0.9999999999818469
+        ],
+        [
+          -23.067123701604054,
+          -40.571831963913986,
+          121.29719219121023,
+          534.4076273782119,
+          0.0,
+          0.9999907533269097
+        ],
+        [
+          -22.957354251494905,
+          -40.16215846731552,
+          119.97040467134653,
+          529.0920118459773,
+          0.0,
+          0.9999730706344865
+        ],
+        [
+          -22.978208713772727,
+          -39.877497012031085,
+          123.4487690569256,
+          530.2311898197971,
+          0.0,
+          0.991712376370843
+        ],
+        [
+          -23.03109871373904,
+          -40.11292282582951,
+          125.58098776210669,
+          532.6939249243215,
+          0.0,
+          0.9942590723375332
+        ],
+        [
+          -22.99336594617635,
+          -40.26545461692625,
+          123.51156801929547,
+          530.597730198591,
+          0.0,
+          0.9999999803909944
+        ],
+        [
+          -22.955684772125803,
+          -39.45929178667201,
+          123.63948757048095,
+          528.8066934001886,
+          0.0,
+          0.9999999895048209
+        ],
+        [
+          -23.042868746142,
+          -39.986948051407424,
+          124.14819804706175,
+          533.1554084027362,
+          0.0,
+          0.9937841323616438
+        ],
+        [
+          -23.109395221240963,
+          -41.02393608579914,
+          126.16950991570452,
+          536.133802038538,
+          0.0,
+          0.9849237110380017
+        ],
+        [
+          -23.219021234118536,
+          -41.809616023489546,
+          124.9997771080101,
+          541.3860849147454,
+          0.0,
+          0.9855093829961191
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -20.86813455145494,
+      "potential": -55.072438937984586,
+      "kinetic": 34.20430438652964,
+      "rms_radius": 0.964010913026794,
+      "local_energy_std": 5.316340640239184,
+      "empirical_block_stderr": 0.11643669085308818,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7611008956601688,
+      "acceptance": 0.45544444444444443,
+      "final_step": 0.09365898399370112,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -21.40980917581874,
+          -53.49245902576674,
+          0.9944821501614638,
+          485.7317954343534,
+          0.0,
+          0.7807954574741113
+        ],
+        [
+          -21.14244172543941,
+          -54.31398374511383,
+          0.9660727144959653,
+          475.9651477046999,
+          0.0,
+          0.7690354891908655
+        ],
+        [
+          -20.947564996778254,
+          -54.470856961983586,
+          0.9241724962600782,
+          465.6162609922397,
+          0.0,
+          0.7135180527394022
+        ],
+        [
+          -20.493999554688795,
+          -55.27847503840945,
+          0.9264005878994941,
+          449.7794344332706,
+          0.0,
+          0.699523544797757
+        ],
+        [
+          -20.847272251819213,
+          -54.44627067634427,
+          0.9272904770390095,
+          461.5565502852138,
+          0.0,
+          0.7600224724793814
+        ],
+        [
+          -20.93592577267121,
+          -55.26405907317371,
+          0.9384579848853991,
+          464.8710026368845,
+          0.0,
+          0.7827108806504168
+        ],
+        [
+          -20.981482425572906,
+          -54.43064098547189,
+          0.9279590650712463,
+          469.0218470930184,
+          0.0,
+          0.7314248285608197
+        ],
+        [
+          -20.54719802505749,
+          -55.68131419142746,
+          0.9152483848216209,
+          452.2125331759451,
+          0.0,
+          0.7488820022804102
+        ],
+        [
+          -20.004962500154917,
+          -55.90317634369322,
+          0.918229969900614,
+          428.4621714758836,
+          0.0,
+          0.7095627598250049
+        ],
+        [
+          -20.62186862703915,
+          -56.70491248344625,
+          0.8933526198643099,
+          455.0968147260723,
+          0.0,
+          0.8080684492947829
+        ],
+        [
+          -21.02590233502432,
+          -55.62689530506728,
+          0.9103811471739439,
+          468.5394301636006,
+          0.0,
+          0.8252312273656326
+        ],
+        [
+          -21.436648632631904,
+          -55.45631416380425,
+          0.9044101665716274,
+          487.1313194026704,
+          0.0,
+          0.8108664855827017
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 15103,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -22.719424040863018,
+      "potential": -54.17420978858386,
+      "kinetic": 31.45478574772084,
+      "rms_radius": 0.9440571420235481,
+      "local_energy_std": 5.248015547106379,
+      "empirical_block_stderr": 0.05304157941790771,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.5882870310517468,
+      "acceptance": 0.47152222222222223,
+      "final_step": 0.09404133596846888,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -22.574484415718306,
+          -52.694125771655706,
+          0.9243611930419768,
+          536.0149483109457,
+          0.0,
+          0.5893303882689296
+        ],
+        [
+          -22.822038675298593,
+          -53.21629597124088,
+          0.9083677938647539,
+          546.2769373900758,
+          0.0,
+          0.5741827949165558
+        ],
+        [
+          -22.92232065313638,
+          -54.40034015384869,
+          0.8680469071296834,
+          555.51209138466,
+          0.0,
+          0.5627790196464983
+        ],
+        [
+          -22.516736027632422,
+          -57.24474494701931,
+          0.8404956495619383,
+          534.6412085569395,
+          0.0,
+          0.5869081569084443
+        ],
+        [
+          -22.91493810730536,
+          -54.913842269314166,
+          0.8830774610237482,
+          553.0370318820045,
+          0.0,
+          0.6277940855387634
+        ],
+        [
+          -22.460507056633425,
+          -53.042165137235635,
+          0.9105238256836695,
+          531.8005565037205,
+          0.0,
+          0.5353546422380093
+        ],
+        [
+          -22.638331971160436,
+          -53.74060736674289,
+          0.9194710630078323,
+          538.2206053742372,
+          0.0,
+          0.5770635745066486
+        ],
+        [
+          -22.69274488067955,
+          -53.40252084913406,
+          0.9155653161619081,
+          542.2473408508763,
+          0.0,
+          0.5981838171031836
+        ],
+        [
+          -22.703082878699707,
+          -53.65979036190012,
+          0.9025691667472442,
+          541.2853562502665,
+          0.0,
+          0.5897882145665152
+        ],
+        [
+          -23.01992413885964,
+          -53.800808195181055,
+          0.8701559314485534,
+          558.4985933121162,
+          0.0,
+          0.5807101744114908
+        ],
+        [
+          -22.528137483993785,
+          -55.17405968892394,
+          0.8775377339883302,
+          535.5269320390049,
+          0.0,
+          0.6193626263143784
+        ],
+        [
+          -22.853172859947396,
+          -54.84740649096462,
+          0.8722572253190075,
+          552.2526772694964,
+          0.0,
+          0.6214056137819771
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "fermion_ABC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -20.7576807560158,
+      "potential": -54.942749862414146,
+      "kinetic": 34.185069106398345,
+      "rms_radius": 0.9641814046476215,
+      "local_energy_std": 5.395202337558477,
+      "empirical_block_stderr": 0.10527921029387383,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.7451709876100309,
+      "acceptance": 0.4647222222222222,
+      "final_step": 0.09207682830667549,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -21.502515340742587,
+          -52.154595441847846,
+          1.0371268280012471,
+          488.86686719123514,
+          0.0,
+          0.6350178726828536
+        ],
+        [
+          -20.99087093306928,
+          -53.290687649981045,
+          0.9839197911769922,
+          467.0872599960664,
+          0.0,
+          0.7950649070731174
+        ],
+        [
+          -20.6871222266054,
+          -54.19177643118316,
+          0.9565667275841461,
+          453.28924351053234,
+          0.0,
+          0.7406206319590987
+        ],
+        [
+          -20.776624624999844,
+          -54.54548552215409,
+          0.9425315796295055,
+          459.1020962725191,
+          0.0,
+          0.7970701058667435
+        ],
+        [
+          -20.958341932648608,
+          -54.656657664009536,
+          0.9255002835626807,
+          467.4761197804356,
+          0.0,
+          0.7861114797445671
+        ],
+        [
+          -20.787095709031142,
+          -55.483478163198335,
+          0.9069342509933166,
+          466.5044594768534,
+          0.0,
+          0.7923066481307907
+        ],
+        [
+          -20.102012068095796,
+          -57.80568239198681,
+          0.8732285175993466,
+          434.4246698611139,
+          0.0,
+          0.7717809707072488
+        ],
+        [
+          -20.227433619107128,
+          -56.99609038516828,
+          0.8785136348630956,
+          440.6151354567794,
+          0.0,
+          0.7608271211506491
+        ],
+        [
+          -20.6913238430969,
+          -54.8548432571451,
+          0.9087591051044976,
+          456.0169188005248,
+          0.0,
+          0.7393642652643412
+        ],
+        [
+          -21.023880804382095,
+          -55.694005751487104,
+          0.9202693492333252,
+          469.23213380043074,
+          0.0,
+          0.6952796776609629
+        ],
+        [
+          -20.73208246528444,
+          -54.891853234265426,
+          0.9197290910625748,
+          462.1088656296934,
+          0.0,
+          0.7054912960888071
+        ],
+        [
+          -20.61470485474049,
+          -54.773939034655136,
+          0.8984730037043865,
+          455.3098474005343,
+          0.0,
+          0.7157773852140179
+        ]
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "family": "compact",
+      "a": 1.12,
+      "b": 0.35,
+      "d": 0.5152000000000001,
+      "length": 0.0,
+      "phase": "multinode_audit",
+      "norient": 3,
+      "seed": 49211,
+      "walkers": 90,
+      "burn": 240,
+      "steps": 1000,
+      "energy": -22.77003748327668,
+      "potential": -54.191203704143824,
+      "kinetic": 31.421166220867143,
+      "rms_radius": 0.9468013548232309,
+      "local_energy_std": 5.34961437075752,
+      "empirical_block_stderr": 0.11263855246300608,
+      "node_cancellation_fraction": 0.0,
+      "mean_block_second_percentile_sign_magnitude": 0.5776813724585201,
+      "acceptance": 0.4625222222222222,
+      "final_step": 0.0957990672476409,
+      "variational_estimate": true,
+      "permutation_terms": 0,
+      "blocks": [
+        [
+          -23.144037658929772,
+          -51.399588871942136,
+          0.9671219582572477,
+          560.545981276634,
+          0.0,
+          0.5166293227946338
+        ],
+        [
+          -22.945223399602956,
+          -52.22710611956298,
+          0.9505631421143399,
+          555.516063469317,
+          0.0,
+          0.5588698409904901
+        ],
+        [
+          -22.737550461492575,
+          -53.37733712434369,
+          0.9358272416687947,
+          543.6599932498522,
+          0.0,
+          0.5170490773997503
+        ],
+        [
+          -22.918450052324303,
+          -54.084982452680855,
+          0.9075902447567205,
+          553.7042185406024,
+          0.0,
+          0.6249075839782915
+        ],
+        [
+          -22.298567962276174,
+          -54.74033293895245,
+          0.8722592502655484,
+          526.5403010748296,
+          0.0,
+          0.6155945492557251
+        ],
+        [
+          -22.802011426994767,
+          -54.58286527270979,
+          0.8616298447381474,
+          545.7286006125458,
+          0.0,
+          0.5406154810259503
+        ],
+        [
+          -22.134979606963512,
+          -55.7588155606155,
+          0.8325254734858634,
+          518.391604724267,
+          0.0,
+          0.5835106812308443
+        ],
+        [
+          -22.444953094208955,
+          -54.773871805293105,
+          0.8615258412822876,
+          535.1824799308425,
+          0.0,
+          0.5822450489808747
+        ],
+        [
+          -22.84425878381938,
+          -54.51959288382287,
+          0.8842656274485307,
+          554.234384043369,
+          0.0,
+          0.5527434231536777
+        ],
+        [
+          -23.51219205537436,
+          -54.64306471527026,
+          0.8787567433722433,
+          587.637488668476,
+          0.0,
+          0.5913402226262161
+        ],
+        [
+          -23.06193584826614,
+          -54.6552070066162,
+          0.9094458128561118,
+          560.5416543820608,
+          0.0,
+          0.6024705745734842
+        ],
+        [
+          -22.442197336781106,
+          -55.69322529085675,
+          0.8945837011574191,
+          525.7751636677762,
+          0.0,
+          0.6513275006180286
+        ]
+      ]
+    }
+  ]
+}

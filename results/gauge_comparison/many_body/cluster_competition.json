@@ -1,0 +1,2740 @@
+{
+  "method": {
+    "hamiltonian": "Free-space translationally invariant equal-mass Coulomb Hamiltonian. Strongest unlike coefficient -3; m0 alpha0^2 energy units.",
+    "compact": "Composition- and spin-resolved harmonic Slater determinant(s), COM-free, times the common cusp-safe Jastrow.",
+    "partial": "Signed spin-resolved sum of correlated trimer Gaussian products, two adjacent centers near while others farther apart; inter-center widths independent of internal trimer widths.",
+    "separated": "Same signed projection and inter/internal widths as partial; all centers scaled farther apart. Structural pins are in wavefunctions, not external Hamiltonian. Center-localization kinetic cost remains at finite width and separation.",
+    "n6_note": "The N=6 compact trial has no like-spin nodes and is identical across sectors. Cluster trials need not be identical: Bose symmetry includes permuting opposite spins assigned to different trimers in a fixed spin representation. Separate calculations retained.",
+    "n12_all_boson": "Only compact control included for N=12. Exact 4! cubed site permutations were not sampled in the clustered all-boson ansatz.",
+    "spin_scope": "Minimal spin polarization independently in each fermionic species; states are not claimed total-spin eigenstates. No fixed-node DMC, no backflow.",
+    "error": "Mean of independent production seeds; empirical envelope max of seed spread and largest within-chain block stderr. Finite pilot-grid, nodal, localization and equilibration bias not represented.",
+    "neutral_reference": "Same level ABC VMC and stronger audited Stage-I explicitly trial-upper ABC are shown separately. Above a channel upper cannot refute physical binding; below a channel upper alone cannot certify it.",
+    "profile": "standard"
+  },
+  "rows": [
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -14.36926351751999,
+        "energy_per_particle": -2.3948772529199984,
+        "empirical_envelope": 0.040774787157637604,
+        "rms_radius": 0.7850871662762214,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -14.34887612394117,
+          -14.389650911098808
+        ],
+        "each_stderr": [
+          0.03757886482580324,
+          0.024058149916121683
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+        "same_family_add_trimer_observed_envelope": 0.09506121426548897
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -13.603595723119618,
+        "energy_per_particle": -2.26726595385327,
+        "empirical_envelope": 0.04364076828455322,
+        "rms_radius": 1.400082912830973,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.614515403207461,
+          -13.592676043031773
+        ],
+        "each_stderr": [
+          0.04084187079745025,
+          0.04364076828455322
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 2.5,
+        "same_family_add_trimer_upper_estimate": 0.626124795595068,
+        "same_family_add_trimer_observed_envelope": 0.09792719539240459
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -13.388090228224133,
+        "energy_per_particle": -2.231348371370689,
+        "empirical_envelope": 0.06589860665907388,
+        "rms_radius": 2.9427488531956154,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.355140924894595,
+          -13.421039531553669
+        ],
+        "each_stderr": [
+          0.02824819606736811,
+          0.02708785128555338
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.4106193006995831,
+        "same_family_add_trimer_observed_envelope": 0.12018503376692524
+      },
+      "neutral_dissociation_independent_trimer_upper": -12.97747092752455,
+      "neutral_dissociation_stage1_CG_upper": -13.663231820700858,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7060316968191316,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.9811732892958567,
+      "finite_separated_minus_compact_observed_envelope": 0.10667339381671148,
+      "best_family_add_trimer_VMC_upper_difference": 1.3917925899954398,
+      "best_family_add_trimer_observed_control_envelope": 0.09506121426548897,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7060316968191316
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -14.36926351751999,
+        "energy_per_particle": -2.3948772529199984,
+        "empirical_envelope": 0.040774787157637604,
+        "rms_radius": 0.7850871662762214,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -14.34887612394117,
+          -14.389650911098808
+        ],
+        "each_stderr": [
+          0.03757886482580324,
+          0.024058149916121683
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+        "same_family_add_trimer_observed_envelope": 0.09506121426548897
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -13.294840700249138,
+        "energy_per_particle": -2.2158067833748563,
+        "empirical_envelope": 0.0971366509631828,
+        "rms_radius": 1.6769155270984824,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.246272374767546,
+          -13.343409025730729
+        ],
+        "each_stderr": [
+          0.04227833658095071,
+          0.03571719382015557
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 2.5,
+        "same_family_add_trimer_upper_estimate": 0.31736977272458766,
+        "same_family_add_trimer_observed_envelope": 0.15142307807103417
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -13.288126202497885,
+        "energy_per_particle": -2.2146877004163144,
+        "empirical_envelope": 0.07720320803300318,
+        "rms_radius": 3.2900024453464765,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.249524598481383,
+          -13.326727806514386
+        ],
+        "each_stderr": [
+          0.013263961431016618,
+          0.029333485717441328
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.31065527497333534,
+        "same_family_add_trimer_observed_envelope": 0.13148963514085454
+      },
+      "neutral_dissociation_independent_trimer_upper": -12.97747092752455,
+      "neutral_dissociation_stage1_CG_upper": -13.663231820700858,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7060316968191316,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 1.0811373150221044,
+      "finite_separated_minus_compact_observed_envelope": 0.11797799519064078,
+      "best_family_add_trimer_VMC_upper_difference": 1.3917925899954398,
+      "best_family_add_trimer_observed_control_envelope": 0.09506121426548897,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7060316968191316
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -14.36926351751999,
+        "energy_per_particle": -2.3948772529199984,
+        "empirical_envelope": 0.040774787157637604,
+        "rms_radius": 0.7850871662762214,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -14.34887612394117,
+          -14.389650911098808
+        ],
+        "each_stderr": [
+          0.03757886482580324,
+          0.024058149916121683
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3917925899954398,
+        "same_family_add_trimer_observed_envelope": 0.09506121426548897
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -13.261753723120691,
+        "energy_per_particle": -2.210292287186782,
+        "empirical_envelope": 0.0794548346945998,
+        "rms_radius": 2.269606697118715,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.222026305773392,
+          -13.301481140467992
+        ],
+        "each_stderr": [
+          0.03031563839027929,
+          0.02967136405576559
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 1.5,
+        "same_family_add_trimer_upper_estimate": 0.2842827955961411,
+        "same_family_add_trimer_observed_envelope": 0.13374126180245116
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -13.261452764215836,
+        "energy_per_particle": -2.210242127369306,
+        "empirical_envelope": 0.04672078063655327,
+        "rms_radius": 3.3359436855865967,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.23809237389756,
+          -13.284813154534113
+        ],
+        "each_stderr": [
+          0.03278116516567448,
+          0.029217383947644303
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.28398183669128585,
+        "same_family_add_trimer_observed_envelope": 0.10100720774440464
+      },
+      "neutral_dissociation_independent_trimer_upper": -12.97747092752455,
+      "neutral_dissociation_stage1_CG_upper": -13.663231820700858,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7060316968191316,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 1.107810753304154,
+      "finite_separated_minus_compact_observed_envelope": 0.08749556779419088,
+      "best_family_add_trimer_VMC_upper_difference": 1.3917925899954398,
+      "best_family_add_trimer_observed_control_envelope": 0.09506121426548897,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7060316968191316
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -23.12472213340917,
+        "energy_per_particle": -2.5694135703787966,
+        "empirical_envelope": 0.052159151644418034,
+        "rms_radius": 0.8510665441992694,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -23.106536329918,
+          -23.142907936900336
+        ],
+        "each_stderr": [
+          0.04633210644349667,
+          0.052159151644418034
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 2.266723152126904,
+        "same_family_add_trimer_observed_envelope": 0.12007715235598132
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -20.480355226819114,
+        "energy_per_particle": -2.275595025202124,
+        "empirical_envelope": 0.05971010335186039,
+        "rms_radius": 2.1733318021801336,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -20.45971528619173,
+          -20.5009951674465
+        ],
+        "each_stderr": [
+          0.05971010335186039,
+          0.05438600174605016
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.38802403993722123,
+        "same_family_add_trimer_observed_envelope": 0.13049408519033928
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -20.143327392043794,
+        "energy_per_particle": -2.238147488004866,
+        "empirical_envelope": 0.05751233686076418,
+        "rms_radius": 3.30739489222701,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -20.172083560474174,
+          -20.11457122361341
+        ],
+        "each_stderr": [
+          0.048699742378741605,
+          0.04328710962626685
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.26650170005738616,
+        "same_family_add_trimer_observed_envelope": 0.15055415707376374
+      },
+      "neutral_dissociation_independent_trimer_upper": -19.466206391286825,
+      "neutral_dissociation_stage1_CG_upper": -20.494847731051287,
+      "best_sampled_minus_stage1_CG_neutral_channel": -2.6298744023578813,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 2.9813947413653743,
+      "finite_separated_minus_compact_observed_envelope": 0.10967148850518221,
+      "best_family_add_trimer_VMC_upper_difference": 2.266723152126904,
+      "best_family_add_trimer_observed_control_envelope": 0.12007715235598132,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 1.9238427055387497
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -19.870804428548404,
+        "energy_per_particle": -2.2078671587276,
+        "empirical_envelope": 0.08497520932044615,
+        "rms_radius": 0.8775040792755432,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -19.847345115253162,
+          -19.894263741843645
+        ],
+        "each_stderr": [
+          0.06996013957747955,
+          0.08497520932044615
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.987194552733861,
+        "same_family_add_trimer_observed_envelope": 0.15289321003200945
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -19.864242771863637,
+        "energy_per_particle": -2.2071380857626264,
+        "empirical_envelope": 0.16870726141780068,
+        "rms_radius": 2.022199157362055,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -19.779889141154737,
+          -19.948596402572537
+        ],
+        "each_stderr": [
+          0.04050042233691401,
+          0.05032816555794096
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.08066660785222268,
+        "same_family_add_trimer_observed_envelope": 0.29298712593490917
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -19.70489110121396,
+        "energy_per_particle": -2.1894323445793287,
+        "empirical_envelope": 0.08843540176415843,
+        "rms_radius": 3.0878666109903388,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -19.74910880209604,
+          -19.66067340033188
+        ],
+        "each_stderr": [
+          0.03806815909012088,
+          0.046601281505488125
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": -0.07197056504620036,
+        "same_family_add_trimer_observed_envelope": 0.1927818233510873
+      },
+      "neutral_dissociation_independent_trimer_upper": -19.466206391286825,
+      "neutral_dissociation_stage1_CG_upper": -20.494847731051287,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.6240433025028835,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.16591332733444375,
+      "finite_separated_minus_compact_observed_envelope": 0.1734106110846046,
+      "best_family_add_trimer_VMC_upper_difference": -0.987194552733861,
+      "best_family_add_trimer_observed_control_envelope": 0.15289321003200945,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -1.3300749993220151
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -18.75127391198707,
+        "energy_per_particle": -2.0834748791096747,
+        "empirical_envelope": 0.07557905660503787,
+        "rms_radius": 0.8879398791952283,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -18.75349290809679,
+          -18.749054915877355
+        ],
+        "each_stderr": [
+          0.07557905660503787,
+          0.0698157516074674
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -2.1067250692951944,
+        "same_family_add_trimer_observed_envelope": 0.14349705731660117
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -19.57376879567797,
+        "energy_per_particle": -2.1748631995197747,
+        "empirical_envelope": 0.10609466296956427,
+        "rms_radius": 1.9213395798592496,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -19.520721464193187,
+          -19.62681612716275
+        ],
+        "each_stderr": [
+          0.05959896937775752,
+          0.037260925479756214
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": -0.17672039120499505,
+        "same_family_add_trimer_observed_envelope": 0.21269271121808975
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -19.544555930801724,
+        "energy_per_particle": -2.171617325644636,
+        "empirical_envelope": 0.03554070553619473,
+        "rms_radius": 3.152734883808954,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -19.559417652038253,
+          -19.529694209565196
+        ],
+        "each_stderr": [
+          0.03302394676905378,
+          0.03554070553619473
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": -0.2056322971763862,
+        "same_family_add_trimer_observed_envelope": 0.10940469972667369
+      },
+      "neutral_dissociation_independent_trimer_upper": -19.466206391286825,
+      "neutral_dissociation_stage1_CG_upper": -20.494847731051287,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.9210789353733162,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": -0.7932820188146543,
+      "finite_separated_minus_compact_observed_envelope": 0.1111197621412326,
+      "best_family_add_trimer_VMC_upper_difference": -1.2842301856042937,
+      "best_family_add_trimer_observed_control_envelope": 0.17401266368112756,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -1.6271106321924478
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -32.396732328148104,
+        "energy_per_particle": -2.699727694012342,
+        "empirical_envelope": 0.16963891817210452,
+        "rms_radius": 0.8931712139468679,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -32.311912869062056,
+          -32.48155178723416
+        ],
+        "each_stderr": [
+          0.08050136029414054,
+          0.1109016070065541
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 2.783274730976661,
+        "same_family_add_trimer_observed_envelope": 0.24894128337044824
+      },
+      "partially_clustered": null,
+      "separated_finite_guide": null,
+      "neutral_dissociation_independent_trimer_upper": -25.9549418550491,
+      "neutral_dissociation_stage1_CG_upper": -27.326463641401716,
+      "best_sampled_minus_stage1_CG_neutral_channel": -5.070268686746388,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "best_family_add_trimer_VMC_upper_difference": 2.783274730976661,
+      "best_family_add_trimer_observed_control_envelope": 0.24894128337044824,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 2.440394284388507
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -26.26879957490594,
+        "energy_per_particle": -2.1890666312421616,
+        "empirical_envelope": 0.1342404321126729,
+        "rms_radius": 0.9384602181103439,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -26.33591979096228,
+          -26.201679358849606
+        ],
+        "each_stderr": [
+          0.10436009124118593,
+          0.13223248273003146
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.09074031740473743,
+        "same_family_add_trimer_observed_envelope": 0.24635885498704474
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -26.78861370112042,
+        "energy_per_particle": -2.2323844750933683,
+        "empirical_envelope": 0.08132027947945701,
+        "rms_radius": 2.040016931027296,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -26.794081601049097,
+          -26.78314580119174
+        ],
+        "each_stderr": [
+          0.04284480922745325,
+          0.08132027947945701
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.4356354654945065,
+        "same_family_add_trimer_observed_envelope": 0.2771707544511834
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -26.526315852231388,
+        "energy_per_particle": -2.2105263210192825,
+        "empirical_envelope": 0.13819785964278708,
+        "rms_radius": 3.4407490966505945,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -26.59541478205278,
+          -26.457216922409994
+        ],
+        "each_stderr": [
+          0.0568824423519695,
+          0.049941355685200695
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.33268928725515323,
+        "same_family_add_trimer_observed_envelope": 0.2537764749608712
+      },
+      "neutral_dissociation_independent_trimer_upper": -25.9549418550491,
+      "neutral_dissociation_stage1_CG_upper": -27.326463641401716,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.5378499402812977,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -26.554773921982243,
+        "multinode_audit": -26.476613004763546
+      },
+      "best_including_audit_family": "partial",
+      "best_including_audit_energy": -26.78861370112042,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.5378499402812977,
+      "finite_separated_minus_compact": -0.2575162773254469,
+      "finite_separated_minus_compact_observed_envelope": 0.27243829175545997,
+      "best_family_add_trimer_VMC_upper_difference": 0.4290738088097399,
+      "best_family_add_trimer_observed_control_envelope": 0.19343870235382885,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.0861933622215858
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "separated",
+        "partial",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -24.440738216406277,
+        "energy_per_particle": -2.036728184700523,
+        "empirical_envelope": 0.32002162375824383,
+        "rms_radius": 0.9494671994756828,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -24.280727404527155,
+          -24.6007490282854
+        ],
+        "each_stderr": [
+          0.11159934908625184,
+          0.136511823520286
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.7992711593430677,
+        "same_family_add_trimer_observed_envelope": 0.4227438939172074
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -26.110450540634446,
+        "energy_per_particle": -2.175870878386204,
+        "empirical_envelope": 0.06273390200195114,
+        "rms_radius": 1.8633075346290304,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -26.083349549495782,
+          -26.137551531773106
+        ],
+        "each_stderr": [
+          0.055473270166229244,
+          0.06273390200195114
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.04794628119419997,
+        "same_family_add_trimer_observed_envelope": 0.1959717785254411
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_0.5",
+        "eta": 0.5,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -26.18636568075687,
+        "energy_per_particle": -2.1821971400630726,
+        "empirical_envelope": 0.06891794620626612,
+        "rms_radius": 3.0344384026188918,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -26.220824653860003,
+          -26.151906707653737
+        ],
+        "each_stderr": [
+          0.05788943887327696,
+          0.055438893733126264
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.15307428619287222,
+        "same_family_add_trimer_observed_envelope": 0.13160186529638654
+      },
+      "neutral_dissociation_independent_trimer_upper": -25.9549418550491,
+      "neutral_dissociation_stage1_CG_upper": -27.326463641401716,
+      "best_sampled_minus_stage1_CG_neutral_channel": 1.1400979606448445,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -26.519946162918792,
+        "multinode_audit": -24.511277018467897
+      },
+      "best_including_audit_family": "diffuse_audit",
+      "best_including_audit_energy": -26.519946162918792,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.8065174784829239,
+      "finite_separated_minus_compact": -1.7456274643505942,
+      "finite_separated_minus_compact_observed_envelope": 0.38893956996450996,
+      "best_family_add_trimer_VMC_upper_difference": 0.12386142131662581,
+      "best_family_add_trimer_observed_control_envelope": 0.20215582272975607,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -0.21901902527152828
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -12.56757045651036,
+        "energy_per_particle": -2.09459507608506,
+        "empirical_envelope": 0.027547710904652294,
+        "rms_radius": 0.7960595193974965,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.557831535343624,
+          -12.577309377677095
+        ],
+        "each_stderr": [
+          0.027547710904652294,
+          0.026194226326422994
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+        "same_family_add_trimer_observed_envelope": 0.06498037448267249
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -11.905173508042079,
+        "energy_per_particle": -1.9841955846736798,
+        "empirical_envelope": 0.079050180309725,
+        "rms_radius": 1.4118482946046285,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.865648417887217,
+          -11.944698598196942
+        ],
+        "each_stderr": [
+          0.01681097535482248,
+          0.011849571699939835
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 2.5,
+        "same_family_add_trimer_upper_estimate": 0.6699955357687255,
+        "same_family_add_trimer_observed_envelope": 0.11648284388774519
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -11.672291512300568,
+        "energy_per_particle": -1.9453819187167614,
+        "empirical_envelope": 0.029766371014932562,
+        "rms_radius": 2.890342357571431,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.66514937733151,
+          -11.679433647269626
+        ],
+        "each_stderr": [
+          0.017549353793509206,
+          0.029766371014932562
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.43711354002721414,
+        "same_family_add_trimer_observed_envelope": 0.06719903459295276
+      },
+      "neutral_dissociation_independent_trimer_upper": -11.235177972273354,
+      "neutral_dissociation_stage1_CG_upper": -11.812618285468787,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7549521710415732,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.8952789442097924,
+      "finite_separated_minus_compact_observed_envelope": 0.057314081919584856,
+      "best_family_add_trimer_VMC_upper_difference": 1.3323924842370065,
+      "best_family_add_trimer_observed_control_envelope": 0.06498037448267249,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7549521710415732
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -12.56757045651036,
+        "energy_per_particle": -2.09459507608506,
+        "empirical_envelope": 0.027547710904652294,
+        "rms_radius": 0.7960595193974965,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.557831535343624,
+          -12.577309377677095
+        ],
+        "each_stderr": [
+          0.027547710904652294,
+          0.026194226326422994
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+        "same_family_add_trimer_observed_envelope": 0.06498037448267249
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -11.663653644655191,
+        "energy_per_particle": -1.9439422741091985,
+        "empirical_envelope": 0.05804456197875929,
+        "rms_radius": 2.030742461854678,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.634631363665813,
+          -11.692675925644572
+        ],
+        "each_stderr": [
+          0.0173386055346402,
+          0.025361560817998948
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 1.5,
+        "same_family_add_trimer_upper_estimate": 0.4284756723818379,
+        "same_family_add_trimer_observed_envelope": 0.09547722555677948
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -11.55977161962819,
+        "energy_per_particle": -1.926628603271365,
+        "empirical_envelope": 0.055342500446672105,
+        "rms_radius": 3.2972325525778965,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.532100369404855,
+          -11.587442869851527
+        ],
+        "each_stderr": [
+          0.025302786401074476,
+          0.017464325685936456
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.32459364735483653,
+        "same_family_add_trimer_observed_envelope": 0.0927751640246923
+      },
+      "neutral_dissociation_independent_trimer_upper": -11.235177972273354,
+      "neutral_dissociation_stage1_CG_upper": -11.812618285468787,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7549521710415732,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 1.00779883688217,
+      "finite_separated_minus_compact_observed_envelope": 0.0828902113513244,
+      "best_family_add_trimer_VMC_upper_difference": 1.3323924842370065,
+      "best_family_add_trimer_observed_control_envelope": 0.06498037448267249,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7549521710415732
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "separated",
+        "partial"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -12.56757045651036,
+        "energy_per_particle": -2.09459507608506,
+        "empirical_envelope": 0.027547710904652294,
+        "rms_radius": 0.7960595193974965,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.557831535343624,
+          -12.577309377677095
+        ],
+        "each_stderr": [
+          0.027547710904652294,
+          0.026194226326422994
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.3323924842370065,
+        "same_family_add_trimer_observed_envelope": 0.06498037448267249
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -11.489243006742818,
+        "energy_per_particle": -1.9148738344571363,
+        "empirical_envelope": 0.0879153572217124,
+        "rms_radius": 1.8079155466156884,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.445285328131963,
+          -11.533200685353675
+        ],
+        "each_stderr": [
+          0.03531724305293327,
+          0.03127547331372878
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 2.5,
+        "same_family_add_trimer_upper_estimate": 0.2540650344694644,
+        "same_family_add_trimer_observed_envelope": 0.1253480207997326
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -11.532837477486476,
+        "energy_per_particle": -1.9221395795810794,
+        "empirical_envelope": 0.07310963409580395,
+        "rms_radius": 3.3717892778566445,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.496282660438574,
+          -11.569392294534378
+        ],
+        "each_stderr": [
+          0.023494543799592718,
+          0.022292421945240653
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.29765950521312234,
+        "same_family_add_trimer_observed_envelope": 0.11054229767382415
+      },
+      "neutral_dissociation_independent_trimer_upper": -11.235177972273354,
+      "neutral_dissociation_stage1_CG_upper": -11.812618285468787,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.7549521710415732,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 1.0347329790238842,
+      "finite_separated_minus_compact_observed_envelope": 0.10065734500045626,
+      "best_family_add_trimer_VMC_upper_difference": 1.3323924842370065,
+      "best_family_add_trimer_observed_control_envelope": 0.06498037448267249,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.7549521710415732
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -20.279783564922095,
+        "energy_per_particle": -2.253309284991344,
+        "empirical_envelope": 0.06507381738166422,
+        "rms_radius": 0.8572066713149806,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -20.269605381595753,
+          -20.289961748248437
+        ],
+        "each_stderr": [
+          0.06507381738166422,
+          0.055711235588965416
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 2.0946241222750572,
+        "same_family_add_trimer_observed_envelope": 0.11133786007532662
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -18.19589696748075,
+        "energy_per_particle": -2.021766329720083,
+        "empirical_envelope": 0.15024951227479733,
+        "rms_radius": 2.0856590208648,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -18.271021723618148,
+          -18.12077221134335
+        ],
+        "each_stderr": [
+          0.05640049062230119,
+          0.033643533963008836
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 2.7,
+        "same_family_add_trimer_upper_estimate": 0.6731344733019924,
+        "same_family_add_trimer_observed_envelope": 0.24801602437353243
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -17.63859532868154,
+        "energy_per_particle": -1.9598439254090598,
+        "empirical_envelope": 0.0776399523881075,
+        "rms_radius": 3.322318367384788,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -17.677415304875595,
+          -17.599775352487487
+        ],
+        "each_stderr": [
+          0.040708667687402125,
+          0.030884640531921425
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.34871483024429395,
+        "same_family_add_trimer_observed_envelope": 0.12612265519205015
+      },
+      "neutral_dissociation_independent_trimer_upper": -16.85276695841003,
+      "neutral_dissociation_stage1_CG_upper": -17.71892742820318,
+      "best_sampled_minus_stage1_CG_neutral_channel": -2.5608561367189147,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 2.6411882362405557,
+      "finite_separated_minus_compact_observed_envelope": 0.14271376976977174,
+      "best_family_add_trimer_VMC_upper_difference": 2.0946241222750572,
+      "best_family_add_trimer_observed_control_envelope": 0.11133786007532662,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 1.8059039656773415
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "partial",
+        "compact",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -17.38068382652049,
+        "energy_per_particle": -1.9311870918356098,
+        "empirical_envelope": 0.06042372230189841,
+        "rms_radius": 1.0174026240377165,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -17.35047196536954,
+          -17.410895687671438
+        ],
+        "each_stderr": [
+          0.04353300143109574,
+          0.03624362975527878
+        ],
+        "a": 0.82,
+        "b": 0.35,
+        "d": 0.13119999999999998,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.8044756161265489,
+        "same_family_add_trimer_observed_envelope": 0.10668776499556079
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -17.393149325183337,
+        "energy_per_particle": -1.932572147242593,
+        "empirical_envelope": 0.036069377487876864,
+        "rms_radius": 1.997777551470754,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -17.3751146364394,
+          -17.411184013927276
+        ],
+        "each_stderr": [
+          0.028371709992552015,
+          0.025500203318916486
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.11190669439146816,
+        "same_family_add_trimer_observed_envelope": 0.11283027125564625
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -17.1751054446393,
+        "energy_per_particle": -1.9083450494043666,
+        "empirical_envelope": 0.07085495595342906,
+        "rms_radius": 3.0900419199052163,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -17.139677966662585,
+          -17.210532922616014
+        ],
+        "each_stderr": [
+          0.03294201625233719,
+          0.02748199067566566
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": -0.002255161125567895,
+        "same_family_add_trimer_observed_envelope": 0.14491378818911127
+      },
+      "neutral_dissociation_independent_trimer_upper": -16.85276695841003,
+      "neutral_dissociation_stage1_CG_upper": -17.71892742820318,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.325778103019843,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.20557838188118893,
+      "finite_separated_minus_compact_observed_envelope": 0.13127867825532746,
+      "best_family_add_trimer_VMC_upper_difference": -0.7920101174637004,
+      "best_family_add_trimer_observed_control_envelope": 0.08233342018153925,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -1.0807302740614162
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -16.165313855934954,
+        "energy_per_particle": -1.7961459839927727,
+        "empirical_envelope": 0.07694366404196655,
+        "rms_radius": 0.9052100615303317,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -16.18517047940396,
+          -16.14545723246595
+        ],
+        "each_stderr": [
+          0.07216921694940998,
+          0.07694366404196655
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -2.0198455867120835,
+        "same_family_add_trimer_observed_envelope": 0.12320770673562895
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -17.07790007704298,
+        "energy_per_particle": -1.8975444530047756,
+        "empirical_envelope": 0.2092795809069301,
+        "rms_radius": 1.987234100124808,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -16.973260286589515,
+          -17.182539867496445
+        ],
+        "each_stderr": [
+          0.02651452547514647,
+          0.03464992752692609
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": -0.028931915836515998,
+        "same_family_add_trimer_observed_envelope": 0.3159112699176526
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -17.073583054210072,
+        "energy_per_particle": -1.8970647838011192,
+        "empirical_envelope": 0.030828929050443987,
+        "rms_radius": 4.562183051690832,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -17.07016310853809,
+          -17.077002999882055
+        ],
+        "each_stderr": [
+          0.0279342926643306,
+          0.030828929050443987
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 8.0,
+        "same_family_add_trimer_upper_estimate": -0.07684340941307966,
+        "same_family_add_trimer_observed_envelope": 0.12265489493525804
+      },
+      "neutral_dissociation_independent_trimer_upper": -16.85276695841003,
+      "neutral_dissociation_stage1_CG_upper": -17.71892742820318,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.6410273511602007,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": -0.9082691982751179,
+      "finite_separated_minus_compact_observed_envelope": 0.10777259309241054,
+      "best_family_add_trimer_VMC_upper_difference": -1.1072593656040581,
+      "best_family_add_trimer_observed_control_envelope": 0.2555436236005925,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -1.395979522201774
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -28.512703143980822,
+        "energy_per_particle": -2.376058595331735,
+        "empirical_envelope": 0.086394381054974,
+        "rms_radius": 0.8969114357454459,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -28.49706599616681,
+          -28.528340291794834
+        ],
+        "each_stderr": [
+          0.086394381054974,
+          0.08077685415676816
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 2.6153305929220494,
+        "same_family_add_trimer_observed_envelope": 0.17018453022564833
+      },
+      "partially_clustered": null,
+      "separated_finite_guide": null,
+      "neutral_dissociation_independent_trimer_upper": -22.470355944546707,
+      "neutral_dissociation_stage1_CG_upper": -23.625236570937574,
+      "best_sampled_minus_stage1_CG_neutral_channel": -4.887466573043248,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "best_family_add_trimer_VMC_upper_difference": 2.6153305929220494,
+      "best_family_add_trimer_observed_control_envelope": 0.17018453022564833,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 2.3266104363243336
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -22.61012457892766,
+        "energy_per_particle": -1.8841770482439717,
+        "empirical_envelope": 0.1733773961235805,
+        "rms_radius": 0.9372624033122222,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -22.523435880865872,
+          -22.696813276989452
+        ],
+        "each_stderr": [
+          0.05572355140914976,
+          0.11388885193126756
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.38814823372950613,
+        "same_family_add_trimer_observed_envelope": 0.252517450214489
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -23.371498604944655,
+        "energy_per_particle": -1.947624883745388,
+        "empirical_envelope": 0.05317135461081509,
+        "rms_radius": 2.135481483051233,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -23.349163688648204,
+          -23.39383352124111
+        ],
+        "each_stderr": [
+          0.05317135461081509,
+          0.0487318729656019
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 2.7,
+        "same_family_add_trimer_upper_estimate": 0.3607602936246401,
+        "same_family_add_trimer_observed_envelope": 0.10795706388770204
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -23.201921091575176,
+        "energy_per_particle": -1.9334934242979314,
+        "empirical_envelope": 0.08322527916475764,
+        "rms_radius": 3.277904289378344,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -23.243533731157555,
+          -23.160308451992798
+        ],
+        "each_stderr": [
+          0.05246628799625827,
+          0.06388539030660732
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.4092266607991988,
+        "same_family_add_trimer_observed_envelope": 0.1727965669071968
+      },
+      "neutral_dissociation_independent_trimer_upper": -22.470355944546707,
+      "neutral_dissociation_stage1_CG_upper": -23.625236570937574,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.25373796599291865,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -23.03997927644288,
+        "multinode_audit": -22.74473076206985
+      },
+      "best_including_audit_family": "partial",
+      "best_including_audit_energy": -23.371498604944655,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.25373796599291865,
+      "finite_separated_minus_compact": -0.591796512647516,
+      "finite_separated_minus_compact_observed_envelope": 0.25660267528833813,
+      "best_family_add_trimer_VMC_upper_difference": 0.3607602936246401,
+      "best_family_add_trimer_observed_control_envelope": 0.10795706388770204,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.07204013702692436
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -21.161914710216994,
+        "energy_per_particle": -1.7634928925180828,
+        "empirical_envelope": 0.11759853969051856,
+        "rms_radius": 0.9748399778545624,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -21.145847247505753,
+          -21.177982172928235
+        ],
+        "each_stderr": [
+          0.07407950965912516,
+          0.11759853969051856
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.620988131854638,
+        "same_family_add_trimer_observed_envelope": 0.2132585355214952
+      },
+      "partially_clustered": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -22.809203941406988,
+        "energy_per_particle": -1.900766995117249,
+        "empirical_envelope": 0.0446976442507534,
+        "rms_radius": 1.912807893642954,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -22.78685511928161,
+          -22.831552763532365
+        ],
+        "each_stderr": [
+          0.042722925334084255,
+          0.035675418155135495
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.11371487822733073,
+        "same_family_add_trimer_observed_envelope": 0.2726935569466936
+      },
+      "separated_finite_guide": {
+        "candidate": "II_rank2_eta_1",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -22.751157399363457,
+        "energy_per_particle": -1.8959297832802882,
+        "empirical_envelope": 0.05322773108642916,
+        "rms_radius": 5.604556522527172,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -22.746713847230097,
+          -22.755600951496817
+        ],
+        "each_stderr": [
+          0.01966110340485529,
+          0.05322773108642916
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 8.0,
+        "same_family_add_trimer_upper_estimate": 0.05998535901670721,
+        "same_family_add_trimer_observed_envelope": 0.10277299192588324
+      },
+      "neutral_dissociation_independent_trimer_upper": -22.470355944546707,
+      "neutral_dissociation_stage1_CG_upper": -23.625236570937574,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.8160326295305858,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -23.078971117939044,
+        "multinode_audit": -20.812907653735373
+      },
+      "best_including_audit_family": "diffuse_audit",
+      "best_including_audit_energy": -23.078971117939044,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.5462654529985294,
+      "finite_separated_minus_compact": -1.589242689146463,
+      "finite_separated_minus_compact_observed_envelope": 0.17082627077694773,
+      "best_family_add_trimer_VMC_upper_difference": 0.11371487822733073,
+      "best_family_add_trimer_observed_control_envelope": 0.2726935569466936,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -0.17500527837038504
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -6.977054127446052,
+        "energy_per_particle": -1.162842354574342,
+        "empirical_envelope": 0.07902620001342697,
+        "rms_radius": 1.039275002813078,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -7.016567227452765,
+          -6.937541027439338
+        ],
+        "each_stderr": [
+          0.014704539465025741,
+          0.01762372246895469
+        ],
+        "a": 0.82,
+        "b": 0.35,
+        "d": 0.13119999999999998,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+        "same_family_add_trimer_observed_envelope": 0.11267731614341159
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -6.595247945619014,
+        "energy_per_particle": -1.0992079909365022,
+        "empirical_envelope": 0.050047883259702886,
+        "rms_radius": 1.8150989619556492,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.570224003989162,
+          -6.620271887248865
+        ],
+        "each_stderr": [
+          0.019265682406514988,
+          0.020544614964621875
+        ],
+        "a": 0.55,
+        "b": 0.35,
+        "d": 0.25300000000000006,
+        "length": 2.5,
+        "same_family_add_trimer_upper_estimate": 0.15561231995757474,
+        "same_family_add_trimer_observed_envelope": 0.0836989993896875
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -6.591642798286558,
+        "energy_per_particle": -1.0986071330477596,
+        "empirical_envelope": 0.01881601291747943,
+        "rms_radius": 2.8968481276381413,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.600988797162148,
+          -6.582296799410968
+        ],
+        "each_stderr": [
+          0.013236266889270792,
+          0.01881601291747943
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.15200717262511887,
+        "same_family_add_trimer_observed_envelope": 0.05246712904746405
+      },
+      "neutral_dissociation_independent_trimer_upper": -6.439635625661439,
+      "neutral_dissociation_stage1_CG_upper": -6.612665690188251,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.36438843725780057,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.38541132915949383,
+      "finite_separated_minus_compact_observed_envelope": 0.0978422129309064,
+      "best_family_add_trimer_VMC_upper_difference": 0.5374185017846127,
+      "best_family_add_trimer_observed_control_envelope": 0.11267731614341159,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.36438843725780057
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -6.977054127446052,
+        "energy_per_particle": -1.162842354574342,
+        "empirical_envelope": 0.07902620001342697,
+        "rms_radius": 1.039275002813078,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -7.016567227452765,
+          -6.937541027439338
+        ],
+        "each_stderr": [
+          0.014704539465025741,
+          0.01762372246895469
+        ],
+        "a": 0.82,
+        "b": 0.35,
+        "d": 0.13119999999999998,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+        "same_family_add_trimer_observed_envelope": 0.11267731614341159
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -6.556145585507105,
+        "energy_per_particle": -1.0926909309178507,
+        "empirical_envelope": 0.01856653690318133,
+        "rms_radius": 2.1514218374022676,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.565428853958696,
+          -6.546862317055514
+        ],
+        "each_stderr": [
+          0.013769722942522222,
+          0.018353397571899428
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 1.5,
+        "same_family_add_trimer_upper_estimate": 0.11650995984566581,
+        "same_family_add_trimer_observed_envelope": 0.052217653033165945
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -6.465832568508865,
+        "energy_per_particle": -1.0776387614181442,
+        "empirical_envelope": 0.017183854069830626,
+        "rms_radius": 3.3068416620706462,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.460344698223132,
+          -6.4713204387945975
+        ],
+        "each_stderr": [
+          0.01388324200754525,
+          0.017183854069830626
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.026196942847425575,
+        "same_family_add_trimer_observed_envelope": 0.05083497019981524
+      },
+      "neutral_dissociation_independent_trimer_upper": -6.439635625661439,
+      "neutral_dissociation_stage1_CG_upper": -6.612665690188251,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.36438843725780057,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.5112215589371871,
+      "finite_separated_minus_compact_observed_envelope": 0.0962100540832576,
+      "best_family_add_trimer_VMC_upper_difference": 0.5374185017846127,
+      "best_family_add_trimer_observed_control_envelope": 0.11267731614341159,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.36438843725780057
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 6,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -6.977054127446052,
+        "energy_per_particle": -1.162842354574342,
+        "empirical_envelope": 0.07902620001342697,
+        "rms_radius": 1.039275002813078,
+        "seeds": [
+          49211,
+          15103
+        ],
+        "each_energy": [
+          -6.937541027439338,
+          -7.016567227452765
+        ],
+        "each_stderr": [
+          0.01762372246895469,
+          0.014704539465025741
+        ],
+        "a": 0.82,
+        "b": 0.35,
+        "d": 0.13119999999999998,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 0.5374185017846127,
+        "same_family_add_trimer_observed_envelope": 0.11267731614341159
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -6.465034949682533,
+        "energy_per_particle": -1.0775058249470888,
+        "empirical_envelope": 0.014846502340556457,
+        "rms_radius": 2.334856684184807,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.469356627352703,
+          -6.460713272012363
+        ],
+        "each_stderr": [
+          0.011621747011351047,
+          0.014846502340556457
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 1.5,
+        "same_family_add_trimer_upper_estimate": 0.025399324021093683,
+        "same_family_add_trimer_observed_envelope": 0.04849761847054107
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 6,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -6.424488263896151,
+        "energy_per_particle": -1.070748043982692,
+        "empirical_envelope": 0.013416933942809814,
+        "rms_radius": 3.3999015745968415,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -6.423472643101047,
+          -6.425503884691255
+        ],
+        "each_stderr": [
+          0.012646604626128662,
+          0.013416933942809814
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": -0.015147361765287748,
+        "same_family_add_trimer_observed_envelope": 0.04706805007279443
+      },
+      "neutral_dissociation_independent_trimer_upper": -6.439635625661439,
+      "neutral_dissociation_stage1_CG_upper": -6.612665690188251,
+      "best_sampled_minus_stage1_CG_neutral_channel": -0.36438843725780057,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 0.5525658635499004,
+      "finite_separated_minus_compact_observed_envelope": 0.09244313395623678,
+      "best_family_add_trimer_VMC_upper_difference": 0.5374185017846127,
+      "best_family_add_trimer_observed_control_envelope": 0.11267731614341159,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.36438843725780057
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact",
+        "partial",
+        "separated"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -11.400505164047225,
+        "energy_per_particle": -1.2667227960052472,
+        "empirical_envelope": 0.04133497402786368,
+        "rms_radius": 0.9930658694193916,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.421172651061156,
+          -11.379837677033292
+        ],
+        "each_stderr": [
+          0.04003831399979526,
+          0.034156754539341715
+        ],
+        "a": 1.12,
+        "b": 0.75,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.2036332237704528,
+        "same_family_add_trimer_observed_envelope": 0.13718673210628296
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "partial",
+        "energy": -10.479512293130568,
+        "energy_per_particle": -1.1643902547922853,
+        "empirical_envelope": 0.06470486520058749,
+        "rms_radius": 2.156302200444961,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -10.511864725730861,
+          -10.447159860530274
+        ],
+        "each_stderr": [
+          0.04507409239867299,
+          0.04947179981284181
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 2.7,
+        "same_family_add_trimer_upper_estimate": 0.6644465346808346,
+        "same_family_add_trimer_observed_envelope": 0.13157830652528268
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_ABC",
+        "family": "separated",
+        "energy": -9.996746086328793,
+        "energy_per_particle": -1.1107495651476436,
+        "empirical_envelope": 0.07444251528436396,
+        "rms_radius": 3.3610649644848967,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -10.033967343970975,
+          -9.959524828686611
+        ],
+        "each_stderr": [
+          0.023424093069384533,
+          0.01978121145226981
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.18528547521151495,
+        "same_family_add_trimer_observed_envelope": 0.1100840862668357
+      },
+      "neutral_dissociation_independent_trimer_upper": -9.659453438492159,
+      "neutral_dissociation_stage1_CG_upper": -9.918998535282377,
+      "best_sampled_minus_stage1_CG_neutral_channel": -1.4815066287648477,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": 1.4037590777184317,
+      "finite_separated_minus_compact_observed_envelope": 0.11577748931222764,
+      "best_family_add_trimer_VMC_upper_difference": 1.2036332237704528,
+      "best_family_add_trimer_observed_control_envelope": 0.13718673210628296,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 1.1171181915070463
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -9.254368172529311,
+        "energy_per_particle": -1.0282631302810346,
+        "empirical_envelope": 0.06065780073071636,
+        "rms_radius": 1.18001217895838,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.28469707289467,
+          -9.224039272163953
+        ],
+        "each_stderr": [
+          0.037072612821980544,
+          0.04190635794192935
+        ],
+        "a": 0.82,
+        "b": 0.35,
+        "d": 0.13119999999999998,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.9425037677474606,
+        "same_family_add_trimer_observed_envelope": 0.15650955880913564
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -9.693513856082493,
+        "energy_per_particle": -1.077057095120277,
+        "empirical_envelope": 0.11375370737335189,
+        "rms_radius": 2.5041989514374934,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.636637002395817,
+          -9.750390709769169
+        ],
+        "each_stderr": [
+          0.027856016024713843,
+          0.019501897531996354
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 2.7,
+        "same_family_add_trimer_upper_estimate": -0.08244954225533085,
+        "same_family_add_trimer_observed_envelope": 0.14914580234152552
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -9.625223275647635,
+        "energy_per_particle": -1.0694692528497372,
+        "empirical_envelope": 0.02391547841934467,
+        "rms_radius": 3.5278138596059043,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.620912102127193,
+          -9.629534449168077
+        ],
+        "each_stderr": [
+          0.022004626541863616,
+          0.02391547841934467
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": -0.06042710569195009,
+        "same_family_add_trimer_observed_envelope": 0.05792489055416761
+      },
+      "neutral_dissociation_independent_trimer_upper": -9.659453438492159,
+      "neutral_dissociation_stage1_CG_upper": -9.918998535282377,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.2254846791998837,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": -0.37085510311832337,
+      "finite_separated_minus_compact_observed_envelope": 0.08457327915006103,
+      "best_family_add_trimer_VMC_upper_difference": -0.5033580841942786,
+      "best_family_add_trimer_observed_control_envelope": 0.20960546545177117,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -0.5898731164576851
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 9,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "separated",
+        "partial",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -9.23721937409847,
+        "energy_per_particle": -1.0263577082331632,
+        "empirical_envelope": 0.03935545657449573,
+        "rms_radius": 1.573931262137343,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.22211057815368,
+          -9.25232817004326
+        ],
+        "each_stderr": [
+          0.0290404464432678,
+          0.03935545657449573
+        ],
+        "a": 0.451,
+        "b": 0.35,
+        "d": 0.07216,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.9596525661783026,
+        "same_family_add_trimer_observed_envelope": 0.13520721465291502
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -9.440781346619401,
+        "energy_per_particle": -1.0489757051799335,
+        "empirical_envelope": 0.04634089351490189,
+        "rms_radius": 2.237452228968318,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.41761089986195,
+          -9.463951793376852
+        ],
+        "each_stderr": [
+          0.030528010610769582,
+          0.02206937293629954
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": -0.24407141589385084,
+        "same_family_add_trimer_observed_envelope": 0.07801295392045066
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 9,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -9.46737649209877,
+        "energy_per_particle": -1.0519307213443079,
+        "empirical_envelope": 0.03519654243267212,
+        "rms_radius": 4.70500314255128,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -9.449778220882434,
+          -9.484974763315106
+        ],
+        "each_stderr": [
+          0.021047600425219214,
+          0.014129504383670933
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 8.0,
+        "same_family_add_trimer_upper_estimate": -0.17692958462810005,
+        "same_family_add_trimer_observed_envelope": 0.06543903444047423
+      },
+      "neutral_dissociation_independent_trimer_upper": -9.659453438492159,
+      "neutral_dissociation_stage1_CG_upper": -9.918998535282377,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.45162204318360644,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "finite_separated_minus_compact": -0.23015711800030125,
+      "finite_separated_minus_compact_observed_envelope": 0.07455199900716786,
+      "best_family_add_trimer_VMC_upper_difference": -0.7294954481780014,
+      "best_family_add_trimer_observed_control_envelope": 0.1310483005110914,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -0.8160104804414079
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "boson_ABC",
+      "trial_family_ranking": [
+        "compact"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_ABC",
+        "family": "compact",
+        "energy": -15.715716924474343,
+        "energy_per_particle": -1.3096430770395286,
+        "empirical_envelope": 0.1635416592789305,
+        "rms_radius": 0.9820210137494791,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -15.633946094834878,
+          -15.797487754113808
+        ],
+        "each_stderr": [
+          0.047928041868689326,
+          0.04447709105491692
+        ],
+        "a": 1.12,
+        "b": 0.35,
+        "d": 0.5152000000000001,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 1.0953939475963992,
+        "same_family_add_trimer_observed_envelope": 0.22170219137178648
+      },
+      "partially_clustered": null,
+      "separated_finite_guide": null,
+      "neutral_dissociation_independent_trimer_upper": -12.879271251322878,
+      "neutral_dissociation_stage1_CG_upper": -13.225331380376502,
+      "best_sampled_minus_stage1_CG_neutral_channel": -2.4903855440978404,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "best_family_add_trimer_VMC_upper_difference": 1.0953939475963992,
+      "best_family_add_trimer_observed_control_envelope": 0.22170219137178648,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 1.0088789153329927
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "boson_A_fermion_BC",
+      "trial_family_ranking": [
+        "partial",
+        "separated",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "compact",
+        "energy": -12.63710580294887,
+        "energy_per_particle": -1.053092150245739,
+        "empirical_envelope": 0.11091318310739773,
+        "rms_radius": 1.4426256268216249,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.692562394502568,
+          -12.58164921139517
+        ],
+        "each_stderr": [
+          0.0309734556205837,
+          0.04274269697399973
+        ],
+        "a": 0.6160000000000001,
+        "b": 0.35,
+        "d": 0.28336000000000006,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": 0.16291981758883978,
+        "same_family_add_trimer_observed_envelope": 0.1883965419031064
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "partial",
+        "energy": -13.121176757890382,
+        "energy_per_particle": -1.093431396490865,
+        "empirical_envelope": 0.05863600891338194,
+        "rms_radius": 2.4427678252315723,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -13.09185875343369,
+          -13.150494762347073
+        ],
+        "each_stderr": [
+          0.042601960467671854,
+          0.03230684422496336
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 4.2,
+        "same_family_add_trimer_upper_estimate": 0.20784508897716947,
+        "same_family_add_trimer_observed_envelope": 0.18921527435172614
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "boson_A_fermion_BC",
+        "family": "separated",
+        "energy": -12.939149724274236,
+        "energy_per_particle": -1.078262477022853,
+        "empirical_envelope": 0.033451883208787336,
+        "rms_radius": 4.08613605062609,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.922423782669842,
+          -12.95587566587863
+        ],
+        "each_stderr": [
+          0.025640662156744633,
+          0.02255155626557363
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 5.0,
+        "same_family_add_trimer_upper_estimate": 0.09410863579588202,
+        "same_family_add_trimer_observed_envelope": 0.07419291969312432
+      },
+      "neutral_dissociation_independent_trimer_upper": -12.879271251322878,
+      "neutral_dissociation_stage1_CG_upper": -13.225331380376502,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.10415462248612073,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -12.967897562633325,
+        "multinode_audit": -12.559418529071142
+      },
+      "best_including_audit_family": "partial",
+      "best_including_audit_energy": -13.121176757890382,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.10415462248612073,
+      "finite_separated_minus_compact": -0.3020439213253656,
+      "finite_separated_minus_compact_observed_envelope": 0.14436506631618506,
+      "best_family_add_trimer_VMC_upper_difference": 0.20784508897716947,
+      "best_family_add_trimer_observed_control_envelope": 0.18921527435172614,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": 0.12133005671376296
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "n": 12,
+      "sector": "fermion_ABC",
+      "trial_family_ranking": [
+        "separated",
+        "partial",
+        "compact"
+      ],
+      "compact": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "compact",
+        "energy": -11.925184808696745,
+        "energy_per_particle": -0.9937654007247287,
+        "empirical_envelope": 0.06745155729627585,
+        "rms_radius": 1.450509036756155,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -11.932944056115957,
+          -11.917425561277534
+        ],
+        "each_stderr": [
+          0.0431235029774716,
+          0.06745155729627585
+        ],
+        "a": 0.6160000000000001,
+        "b": 0.35,
+        "d": 0.28336000000000006,
+        "length": 0.0,
+        "same_family_add_trimer_upper_estimate": -0.5318523782324434,
+        "same_family_add_trimer_observed_envelope": 0.12363257193576388
+      },
+      "partially_clustered": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "partial",
+        "energy": -12.488789621821137,
+        "energy_per_particle": -1.0407324684850947,
+        "empirical_envelope": 0.06836028299029628,
+        "rms_radius": 2.7046052562161558,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.45460948032599,
+          -12.522969763316286
+        ],
+        "each_stderr": [
+          0.031181220582364933,
+          0.058812327155054696
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.16,
+        "length": 2.7,
+        "same_family_add_trimer_upper_estimate": -0.17180953762898277,
+        "same_family_add_trimer_observed_envelope": 0.13152673457019048
+      },
+      "separated_finite_guide": {
+        "candidate": "I_rank1_matched",
+        "eta": 1.0,
+        "n": 12,
+        "sector": "fermion_ABC",
+        "family": "separated",
+        "energy": -12.600187219791877,
+        "energy_per_particle": -1.0500156016493232,
+        "empirical_envelope": 0.07166772576776204,
+        "rms_radius": 5.775239990838284,
+        "seeds": [
+          15103,
+          49211
+        ],
+        "each_energy": [
+          -12.636021082675759,
+          -12.564353356907997
+        ],
+        "each_stderr": [
+          0.021889247049929533,
+          0.021490007804157454
+        ],
+        "a": 1.0,
+        "b": 0.35,
+        "d": 0.46,
+        "length": 8.0,
+        "same_family_add_trimer_upper_estimate": -0.08700708513761235,
+        "same_family_add_trimer_observed_envelope": 0.12368982626542646
+      },
+      "neutral_dissociation_independent_trimer_upper": -12.879271251322878,
+      "neutral_dissociation_stage1_CG_upper": -13.225331380376502,
+      "best_sampled_minus_stage1_CG_neutral_channel": 0.6251441605846253,
+      "warning": "Only competition among trial expectations; neither finite localization nor differences between upper estimates are spectral gap bounds.",
+      "audit_family_energies": {
+        "diffuse_audit": -12.919933849626297,
+        "multinode_audit": -11.885627641936239
+      },
+      "best_including_audit_family": "diffuse_audit",
+      "best_including_audit_energy": -12.919933849626297,
+      "best_including_audit_minus_stage1_CG_neutral_channel": 0.3053975307502057,
+      "finite_separated_minus_compact": -0.6750024110951323,
+      "finite_separated_minus_compact_observed_envelope": 0.13911928306403787,
+      "best_family_add_trimer_VMC_upper_difference": -0.08700708513761235,
+      "best_family_add_trimer_observed_control_envelope": 0.12368982626542646,
+      "best_family_add_trimer_stage1_CG_ABC_mixed_upper_difference": -0.17352211740101886
+    }
+  ]
+}

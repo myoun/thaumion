@@ -1,0 +1,1130 @@
+{
+  "model": "Leading-order canonical-vacuum spontaneous E1 decays from bright L=1 states with all computed energetically lower L=0 and L=2 destinations.",
+  "prefactor": "Gamma/(m0 alpha0^5)=(4/3) Delta^3 sum of squared weighted dipoles; L1 m=0 to L2 sums over m yielding 5/2 times axial element squared.",
+  "limitations": [
+    "No absolute lifetime without m0,alpha0.",
+    "Excited energies are Ritz gaps, not measured.",
+    "No E2, M1, higher multipoles, two-boson transitions, environment or backreaction in pulse evolution.",
+    "Computed leading E1 lifetime is conditional; pump/stimulated rates depend on prescribed field."
+  ],
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "delta": 0.0,
+      "seed": 329,
+      "current_form_pairs": 96,
+      "lower_form_pairs": 64,
+      "E1_rows": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 0.9563094466053692,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 0.9563094466053692,
+              "z_dipole": [
+                0.6830136189944134
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.5439923607247082
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.06778569200518092,
+              "z_dipole": [
+                0.002510115402581915
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                2.616617344783844e-09
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 2,
+              "omega_Ritz": 0.06240808439958556,
+              "z_dipole": [
+                -3.1616740869081146
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.003239630602748102
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 0.5472319939440737,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.5439923607247082
+          ],
+          "gauge_branch_fractions": [
+            1.0
+          ],
+          "lifetime_times_m0_alpha0_5": 1.8273785360988934,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.0550645553233722,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9999924755883918
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9999398062923801
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9983760410286887
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.9925037978125463
+            }
+          ]
+        }
+      ],
+      "lower_basis": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 0.9844594394484458,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 0.9844594394484458,
+              "z_dipole": [
+                -0.7559447999133345
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.7269631335424889
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 2,
+              "omega_Ritz": 0.05764495218065324,
+              "z_dipole": [
+                -2.8947271981219362
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.0021401187387671498
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 0.729103252281256,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.7269631335424889
+          ],
+          "gauge_branch_fractions": [
+            1.0
+          ],
+          "lifetime_times_m0_alpha0_5": 1.3715478526136704,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.05004180329197487,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.999989974880533
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.999919801858292
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9978369062072725
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.9900249147867909
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "delta": 0.0,
+      "seed": 329,
+      "current_form_pairs": 96,
+      "lower_form_pairs": 64,
+      "E1_rows": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.3490372561610093,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.3490372561610093,
+              "z_dipole": [
+                0.7980777199568736,
+                -3.001422750513441e-14
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                31.89987979815341,
+                4.5118329690477916e-26
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.3535291001817873,
+              "z_dipole": [
+                1.5773551817040137,
+                6.477721387093655e-13
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.14657949928141925,
+                2.472058645785046e-26
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 32.04645929743483,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            31.89987979815341,
+            4.5118329690477916e-26
+          ],
+          "gauge_branch_fractions": [
+            1.0,
+            2.1793021032410486e-27
+          ],
+          "lifetime_times_m0_alpha0_5": 0.03120469536801669,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.0141797730184943,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995594582516854
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9964810953850689
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9092110949356171
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.643625132120845
+            }
+          ]
+        },
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.7328845982665486,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.7328845982665486,
+              "z_dipole": [
+                7.022907553674636e-15,
+                0.8812082294157123
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                1.3422596009764051e-27,
+                21.13292951100339
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 21.13292951100339,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            1.3422596009764051e-27,
+            21.13292951100339
+          ],
+          "gauge_branch_fractions": [
+            6.351507491081745e-29,
+            1.0
+          ],
+          "lifetime_times_m0_alpha0_5": 0.047319516183467365,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.016290811871776327,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997094644328581
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9976780775956408
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9391643385586289
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.7478313601462117
+            }
+          ]
+        }
+      ],
+      "lower_basis": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.3722727848204808,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.3722727848204808,
+              "z_dipole": [
+                0.8257434913976718,
+                1.5932576932062974e-13
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                34.86560037766607,
+                1.2980125096088581e-24
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.32889191933293116,
+              "z_dipole": [
+                -1.4687373805593888,
+                -3.3159328052062964e-13
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.10232615201397242,
+                5.215666201144638e-27
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 34.96792652968004,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            34.86560037766607,
+            1.2980125096088581e-24
+          ],
+          "gauge_branch_fractions": [
+            1.0,
+            3.726924370834085e-26
+          ],
+          "lifetime_times_m0_alpha0_5": 0.028597635011364513,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.013773342153510731,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.999519306580336
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9961609162789775
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9013562173002395
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6182830047954974
+            }
+          ]
+        },
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.7412976315266677,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.7412976315266677,
+              "z_dipole": [
+                -4.1206948695178835e-14,
+                0.8865088228262125
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                4.663889186163711e-26,
+                21.586062668347534
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 21.586062668347534,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            4.663889186163711e-26,
+            21.586062668347534
+          ],
+          "gauge_branch_fractions": [
+            2.1606020782115813e-27,
+            1.0
+          ],
+          "lifetime_times_m0_alpha0_5": 0.046326188122595334,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.016176012929751803,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997032356815544
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9976283499230757
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9379012561699395
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.7431864217059961
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "delta": 0.1,
+      "seed": 329,
+      "current_form_pairs": 96,
+      "lower_form_pairs": 64,
+      "E1_rows": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.3340708520461977,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.3340708520461977,
+              "z_dipole": [
+                0.7978723002771637,
+                0.03241812437991336
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                31.457918773237015,
+                0.05193247004101677
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.3569553259198779,
+              "z_dipole": [
+                1.5683158948923306,
+                -0.17909427372351258
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.1491582994394656,
+                0.0019451080690584197
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 31.660954650786557,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            31.457918773237015,
+            0.05193247004101677
+          ],
+          "gauge_branch_fractions": [
+            0.9982982958440662,
+            0.0017017041559338041
+          ],
+          "lifetime_times_m0_alpha0_5": 0.031584644589204035,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.014237092105474771,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995647566194445
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9965233525712139
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9102526912616519
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6470458467715868
+            }
+          ]
+        },
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.7172692233001046,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.7172692233001046,
+              "z_dipole": [
+                0.07074071607387433,
+                -0.886953723276874
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.13386765305081122,
+                21.044502749114574
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 21.178370402165385,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.13386765305081122,
+            21.044502749114574
+          ],
+          "gauge_branch_fractions": [
+            0.006320960985606518,
+            0.9936790390143935
+          ],
+          "lifetime_times_m0_alpha0_5": 0.04721798613446457,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.016279152191415333,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.99970883980233
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9976730907162009
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9390375980116981
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.7473642518915344
+            }
+          ]
+        }
+      ],
+      "lower_basis": [
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.3583356537918463,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.3583356537918463,
+              "z_dipole": [
+                0.8281370383506154,
+                0.015581885496621673
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                34.63502096327592,
+                0.012261710391823244
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.32784230561254235,
+              "z_dipole": [
+                1.460256836109456,
+                -0.06835938094003893
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.10018258156686617,
+                0.0002195482424564335
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 34.74768480347707,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            34.63502096327592,
+            0.012261710391823244
+          ],
+          "gauge_branch_fractions": [
+            0.9996408031584012,
+            0.0003591968415988027
+          ],
+          "lifetime_times_m0_alpha0_5": 0.028778895792790596,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.013802380808650008,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995223334529593
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9961850501532925
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9019460034342411
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6201582038158165
+            }
+          ]
+        },
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.726959221690051,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.726959221690051,
+              "z_dipole": [
+                -0.06620566175868933,
+                0.8932218633509398
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.11851271006794958,
+                21.57214630354027
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 21.69065901360822,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.11851271006794958,
+            21.57214630354027
+          ],
+          "gauge_branch_fractions": [
+            0.005463767144815538,
+            0.9945362328551844
+          ],
+          "lifetime_times_m0_alpha0_5": 0.04610279472710456,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.01614996978715726,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997017979096473
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9976168716783814
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9376099413214039
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.7421183394240137
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "delta": 0.0,
+      "seed": 329,
+      "current_form_pairs": 96,
+      "lower_form_pairs": 64,
+      "E1_rows": [
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.349937825649788,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.349937825649788,
+              "z_dipole": [
+                0.9277801625967905,
+                1.0296140870086332e-06
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                14.893542776772346,
+                1.8342427202560115e-11
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 14.893542776790689,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            14.893542776772346,
+            1.8342427202560115e-11
+          ],
+          "gauge_branch_fractions": [
+            0.9999999999987684,
+            1.231569108670637e-12
+          ],
+          "lifetime_times_m0_alpha0_5": 0.06714319185078968,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.018306133458278216,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997952347540844
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9983630515585729
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9567302266973735
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.814821495887876
+            }
+          ]
+        },
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.0256919208816617,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.0256919208816617,
+              "z_dipole": [
+                -5.349613431529273e-06,
+                0.894925138894109
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                1.056957816084929e-09,
+                29.57918945636922
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.46414050613904534,
+              "z_dipole": [
+                -1.6295479609643987e-05,
+                -1.0023426412499634
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                3.540148219257385e-11,
+                0.13394285872787454
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 29.713132316189455,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            1.056957816084929e-09,
+            29.57918945636922
+          ],
+          "gauge_branch_fractions": [
+            3.676351879207032e-11,
+            0.9999999999632364
+          ],
+          "lifetime_times_m0_alpha0_5": 0.033655152521740075,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.014541632034291173,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995915278781143
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9967368909955566
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.915533793457598
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6646095395468135
+            }
+          ]
+        }
+      ],
+      "lower_basis": [
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.348073742241536,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.348073742241536,
+              "z_dipole": [
+                0.92941374975975,
+                1.29486991665883e-11
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                14.910496971930264,
+                2.8941845104895866e-21
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 14.910496971930264,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            14.910496971930264,
+            2.8941845104895866e-21
+          ],
+          "gauge_branch_fractions": [
+            1.0,
+            1.9410382604537123e-22
+          ],
+          "lifetime_times_m0_alpha0_5": 0.06706684571832505,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.018299192409317024,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997950016816634
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9983611896516894
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9566820527551088
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.8146315666905293
+            }
+          ]
+        },
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.0269687501113864,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.0269687501113864,
+              "z_dipole": [
+                2.394755698663505e-10,
+                -0.8970158792460924
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                2.1207280448835574e-18,
+                29.755195706314947
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.46266625295848574,
+              "z_dipole": [
+                9.941038936417512e-10,
+                1.0231080524476968
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                1.3049857081507124e-19,
+                0.13822455850009838
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 29.893420264815045,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            2.1207280448835574e-18,
+            29.755195706314947
+          ],
+          "gauge_branch_fractions": [
+            7.530843228228229e-20,
+            1.0
+          ],
+          "lifetime_times_m0_alpha0_5": 0.03345217747388422,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.014512339420840271,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995890499344778
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9967171242301276
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9150436973442917
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6629640399580522
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "delta": 0.1,
+      "seed": 329,
+      "current_form_pairs": 96,
+      "lower_form_pairs": 64,
+      "E1_rows": [
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.337389712876533,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.337389712876533,
+              "z_dipole": [
+                0.9293584447256563,
+                0.02632360574907626
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                14.706137448408965,
+                0.011798393509493138
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 14.717935841918457,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            14.706137448408965,
+            0.011798393509493138
+          ],
+          "gauge_branch_fractions": [
+            0.9991983662902043,
+            0.0008016337097957642
+          ],
+          "lifetime_times_m0_alpha0_5": 0.06794431031231155,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.018378652294603236,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997976488579282
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9983823368871284
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9572293419774461
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.816791337314508
+            }
+          ]
+        },
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.0065703512474315,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.0065703512474315,
+              "z_dipole": [
+                0.05867151802491922,
+                -0.9020680881179409
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.1247405049868969,
+                29.487060888342622
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.45772368212850534,
+              "z_dipole": [
+                0.09240284286859506,
+                -1.014490542734647
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.0010917408262728072,
+                0.13159666735617861
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 29.744489801511968,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.1247405049868969,
+            29.487060888342622
+          ],
+          "gauge_branch_fractions": [
+            0.004230438869614547,
+            0.9957695611303855
+          ],
+          "lifetime_times_m0_alpha0_5": 0.03361967230478998,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.014536520170448012,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995910968889031
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9967334529336188
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9154485321805776
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6643230446612249
+            }
+          ]
+        }
+      ],
+      "lower_basis": [
+        {
+          "odd_index": 0,
+          "excitation_gap_Ritz": 2.3355099258817096,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 2.3355099258817096,
+              "z_dipole": [
+                0.931000082453181,
+                0.02653397240181074
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                14.722559820507778,
+                0.011958822913870489
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 14.734518643421648,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            14.722559820507778,
+            0.011958822913870489
+          ],
+          "gauge_branch_fractions": [
+            0.9991883804823709,
+            0.0008116195176290749
+          ],
+          "lifetime_times_m0_alpha0_5": 0.06786784313761472,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.018371755022626023,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9997974208905723
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9983805157314166
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9571821987121923
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.8166051190769799
+            }
+          ]
+        },
+        {
+          "odd_index": 1,
+          "excitation_gap_Ritz": 3.008063363999793,
+          "below_exact_breakup": true,
+          "channels": [
+            {
+              "final_L": 0,
+              "final_Ritz_index": 0,
+              "omega_Ritz": 3.008063363999793,
+              "z_dipole": [
+                0.05903175517061913,
+                -0.9044086599006615
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.12646521008324435,
+                29.68445650691306
+              ]
+            },
+            {
+              "final_L": 0,
+              "final_Ritz_index": 1,
+              "omega_Ritz": 0.4564467270759134,
+              "z_dipole": [
+                -0.0915900293571327,
+                1.0353177378576224
+              ],
+              "angular_factor_m_sum": 1.0,
+              "gamma_over_m0_alpha0_5": [
+                0.0010636663619999287,
+                0.135911541461459
+              ]
+            }
+          ],
+          "E1_sum_over_m0_alpha0_5": 29.947896924819766,
+          "direct_ground_E1_over_m0_alpha0_5": [
+            0.12646521008324435,
+            29.68445650691306
+          ],
+          "gauge_branch_fractions": [
+            0.004258358333654903,
+            0.9957416416663452
+          ],
+          "lifetime_times_m0_alpha0_5": 0.03339132635958938,
+          "dimensionless_hold_duration": 110.0,
+          "at_1percent_E1_loss_alpha0_max": 0.014503534532832613,
+          "leading_E1_survival_for_fully_excited_hold": [
+            {
+              "alpha0": 0.005,
+              "probability": 0.9995883011885071
+            },
+            {
+              "alpha0": 0.01,
+              "probability": 0.9967111514878345
+            },
+            {
+              "alpha0": 0.03,
+              "probability": 0.9148956592031431
+            },
+            {
+              "alpha0": 0.05,
+              "probability": 0.6624676299844675
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1171 @@
+{
+  "model": "IR massless photon and r massless Abelian mana fields. epsilon_IR = cos(thetaW) epsilon_Y at tree level; effects of massive Z are not included.",
+  "consistency": "K=[[1,eps^T],[eps,I]], positive iff eps\u22c5eps<1. All pair factors q_i^T K^-1 q_j invariant under real invertible field basis changes. Physical Coulomb coefficients proportional to this bilinear, charges need consistent canonical normalization.",
+  "rows": [
+    {
+      "candidate": "I_rank1_matched",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.0001
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00024494897672780756,
+        0.00012247448836390378,
+        0.00012247448836390378
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 1.3951834903058e-08,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.001
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0024494921922753703,
+        0.0012247460961376851,
+        0.0012247460961376851
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 1.3951862527732406e-06,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.01
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.02449734716254803,
+        0.012248673581274015,
+        0.012248673581274015
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.00013954625409556956,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.1
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.24742320634173517,
+        0.12371160317086759,
+        0.12371160317086759
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.014235113380289058,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.4
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -1.1664236870396085,
+        0.5832118435198043,
+        0.5832118435198043
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.3163681320639752,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.0001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00024494897672780756,
+        0.00012247448836390378,
+        0.00012247448836390378
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.224637505366964e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0024494921922753703,
+        0.0012247460961376851,
+        0.0012247460961376851
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.224647850164689e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.01,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.02449734716254803,
+        0.012248673581274015,
+        0.012248673581274015
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.22568248511441e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.1,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.24742320634173517,
+        0.12371160317086759,
+        0.12371160317086759
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.005330718703065213,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.4,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -1.1664236870396085,
+        0.5832118435198043,
+        0.5832118435198043
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.118472503421184,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.0001
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.00012247448836390378,
+        0.00012247448836390378
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.122659050903245e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.001
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.0012247460961376851,
+        0.0012247460961376851
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.122669193783329e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.01
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.012248673581274015,
+        0.012248673581274015
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.123683633940014e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.1
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.12371160317086759,
+        0.12371160317086759
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.005226669674982211,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.4
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.5832118435198043,
+        0.5832118435198043
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.11616006685827811,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        7.071067811865475e-05,
+        7.071067811865475e-05
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.00000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0001732050824889385,
+        -2.5278734680880265e-21,
+        0.0001732050824889385
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.173648278135104e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0007071067811865475,
+        0.0007071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.0000010000009998,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0017320525396214165,
+        -1.677505265067608e-20,
+        0.0017320525396214165
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.173658521974007e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0070710678118654745,
+        0.0070710678118654745
+      ],
+      "kinetic_min_eigenvalue": 0.9899999999999998,
+      "same_SM_charge_coulomb_ratio": 1.0001000100010002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.017322240299718742,
+        -8.367168663699249e-19,
+        0.017322240299718742
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 5.1746830595272136e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.07071067811865475,
+        0.07071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.01010101010101,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.17495462702715928,
+        -6.27829858241758e-18,
+        0.17495462702715928
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.00527869418902371,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.25",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.282842712474619,
+        0.282842712474619
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761902,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.8247860988423223,
+        1.1635115459604385e-17,
+        0.8247860988423223
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.117316285139731,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.0001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00024494897672780756,
+        0.00012247448836390378,
+        0.00012247448836390378
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.7426419958373684e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0024494921922753703,
+        0.0012247460961376851,
+        0.0012247460961376851
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.7426474262766387e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.01,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.02449734716254803,
+        0.012248673581274015,
+        0.012248673581274015
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.743190551662955e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.1,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.24742320634173517,
+        0.12371160317086759,
+        0.12371160317086759
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.002798328681751382,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.4,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -1.1664236870396085,
+        0.5832118435198043,
+        0.5832118435198043
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.06219142723320928,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.0001
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.00017320508248893856,
+        0.00017320508248893856
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.1995632775110125e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.001
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.0017320525396214168,
+        0.0017320525396214168
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.199569612655773e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.01
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.017322240299718742,
+        0.017322240299718742
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.2002032221621465e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.1
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.17495462702715933,
+        0.17495462702715933
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.003264527306927607,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.4
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.8247860988423226,
+        0.8247860988423226
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.07255245382130947,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        7.071067811865475e-05,
+        7.071067811865475e-05
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.00000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0001732050824889385,
+        -3.587194711943451e-05,
+        0.00020907702960837302
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.9711026366741905e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0007071067811865475,
+        0.0007071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.0000010000009998,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0017320525396214165,
+        -0.0003587198263269767,
+        0.0020907723659483934
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.9711085194662047e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0070710678118654745,
+        0.0070710678118654745
+      ],
+      "kinetic_min_eigenvalue": 0.9899999999999998,
+      "same_SM_charge_coulomb_ratio": 1.0001000100010002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.017322240299718742,
+        -0.0035875534314146465,
+        0.02090979373113339
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.9716968869125514e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.07071067811865475,
+        0.07071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.01010101010101,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.17495462702715928,
+        -0.03623428965728792,
+        0.2111889166844472
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.0030314279943394933,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.282842712474619,
+        0.282842712474619
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761902,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.8247860988423223,
+        -0.170818794098643,
+        0.9956048929409653
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.06737194052725934,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.0001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00020000000200000003,
+        0.00010000000100000001,
+        0.00010000000100000001
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 4.220053096767663e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.002000002000002,
+        0.001000001000001,
+        0.001000001000001
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 4.2200614524852857e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.01,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.02000200020002,
+        0.01000100010001,
+        0.01000100010001
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 4.220897149587546e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.1,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.20202020202020204,
+        0.10101010101010102,
+        0.10101010101010102
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.004305737182294257,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.4,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.9523809523809524,
+        0.4761904761904762,
+        0.4761904761904762
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.09569281207180502,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.0001
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.00020000000200000003,
+        0.00020000000200000003
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.2236528101684645e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.001
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.002000002000002,
+        0.002000002000002
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.22365919301057e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.01
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.02000200020002,
+        0.02000200020002
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.2242975729670245e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.1
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.20202020202020204,
+        0.20202020202020204
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.003289105954183663,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.4
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.9523809523809524,
+        0.9523809523809524
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.07309870171644917,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        7.071067811865475e-05,
+        7.071067811865475e-05
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.00000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00014142135765152306,
+        -7.071067882576153e-05,
+        0.0002121320364772846
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.7218529534680635e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0007071067811865475,
+        0.0007071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.0000010000009998,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0014142149765880715,
+        -0.0007071074882940357,
+        0.0021213224648821073
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.721860322747927e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0070710678118654745,
+        0.0070710678118654745
+      ],
+      "kinetic_min_eigenvalue": 0.9899999999999998,
+      "same_SM_charge_coulomb_ratio": 1.0001000100010002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.014143549978728822,
+        -0.007071774989364413,
+        0.021215324968093235
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 3.722597361277286e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.07071067811865475,
+        0.07071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.01010101010101,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.1428498547851611,
+        -0.07142492739258055,
+        0.21427478217774165
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.003797421568238959,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.282842712474619,
+        0.282842712474619
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761902,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.6734350297014737,
+        -0.33671751485073687,
+        1.0101525445522106
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.08439575689412705,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.0001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.00013093073545090278,
+        6.546536772545139e-05,
+        6.546536772545139e-05
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.7572955105314853e-08,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.001,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.001309308650724605,
+        0.0006546543253623025,
+        0.0006546543253623025
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 2.757300969984758e-06,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.01,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.013094382852444785,
+        0.006547191426222392,
+        0.006547191426222392
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.0002757846997206546,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.1,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.13225326680969235,
+        0.06612663340484617,
+        0.06612663340484617
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.028132797218503987,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel0",
+      "epsilon_photon": [
+        0.4,
+        0.0
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.6234796863885497,
+        0.31173984319427483,
+        0.31173984319427483
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.6252370647132823,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.0001
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.0000000100000002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.0001851640218061505,
+        0.0001851640218061505
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 6.175925714782704e-09,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.001
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.000001000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.001851642051187154,
+        0.001851642051187154
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 6.1759379431339e-07,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.01
+      ],
+      "kinetic_min_eigenvalue": 0.99,
+      "same_SM_charge_coulomb_ratio": 1.000100010001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.018518253820833108,
+        0.018518253820833108
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 6.177160961684915e-05,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.1
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.0101010101010102,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.18703436359041445,
+        0.18703436359041445
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.006301321897014786,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "channel1",
+      "epsilon_photon": [
+        0.0,
+        0.4
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761905,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        0.0,
+        -0.8817334283548109,
+        0.8817334283548109
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.14004366420100206,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        7.071067811865475e-05,
+        7.071067811865475e-05
+      ],
+      "kinetic_min_eigenvalue": 0.9999,
+      "same_SM_charge_coulomb_ratio": 1.00000001,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -9.258201090307524e-05,
+        -8.463972999936514e-05,
+        0.00017722174090244037
+      ],
+      "neutral_ABC_monopole": -2.710505431213761e-20,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 1.687444041004878e-08,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0007071067811865475,
+        0.0007071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9990000000000001,
+      "same_SM_charge_coulomb_ratio": 1.0000010000009998,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0009258210255935769,
+        -0.0008463981379278164,
+        0.0017722191635213933
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 1.6874473821490732e-06,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.0070710678118654745,
+        0.0070710678118654745
+      ],
+      "kinetic_min_eigenvalue": 0.9899999999999998,
+      "same_SM_charge_coulomb_ratio": 1.0001000100010002,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.009259126910416554,
+        -0.00846481939723651,
+        0.017723946307653064
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.00016877815466875192,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.07071067811865475,
+        0.07071067811865475
+      ],
+      "kinetic_min_eigenvalue": 0.9,
+      "same_SM_charge_coulomb_ratio": 1.01010101010101,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.0935171817952072,
+        -0.08549467591208873,
+        0.17901185770729594
+      ],
+      "neutral_ABC_monopole": 0.0,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.01721705955775938,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    },
+    {
+      "candidate": "II_rank2_eta_2",
+      "direction": "equal_projection",
+      "epsilon_photon": [
+        0.282842712474619,
+        0.282842712474619
+      ],
+      "kinetic_min_eigenvalue": 0.6,
+      "same_SM_charge_coulomb_ratio": 1.1904761904761902,
+      "Coulomb_SM_unit_to_ABC_in_geometric_coupling_units": [
+        -0.44086671417740536,
+        -0.40304632929984685,
+        0.8439130434772523
+      ],
+      "neutral_ABC_monopole": 1.1102230246251565e-16,
+      "leading_induction_dimensionless_C4_per_ordinary_charge_squared_weak_probe": 0.38264036445714206,
+      "approximation": "Stage III internal susceptibility held fixed. Corrections to internal Hamiltonian start at epsilon\u00b2; C4 is leading-small-epsilon response (not quantitative for large mixing). Unit ordinary charge and common gauge/energy scales used."
+    }
+  ]
+}

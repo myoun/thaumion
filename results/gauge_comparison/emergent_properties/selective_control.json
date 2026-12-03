@@ -1,0 +1,3717 @@
+{
+  "quadrupole_benchmark": {
+    "hydrogen_D_lowest": -0.027777777778244986,
+    "analytic": -0.027777777777777776,
+    "d_gaussian_diagonal_absolute_error": 4.440892098500626e-16,
+    "p_to_d_moment_absolute_error": 0.0,
+    "max_relative_hermiticity_defect": 2.557101400340357e-14
+  },
+  "method": "Axial L=0,1,2 Gaussian Ritz network; order-2 split evolution plus exact diagonal free/field substeps.",
+  "validation": "time, energy cutoff and spatial forms changes reported. Pseudostate occupancy not physical ionization.",
+  "pulse_shape": "smooth sin-squared envelope with continuous-phase cosine carrier; RWA area = dipole*amplitude*duration/4",
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "delta": 0.0,
+      "seed": 329,
+      "duration": 72.0,
+      "base_step": 0.035,
+      "base_cutoff": 13.0,
+      "sector_counts": [
+        81,
+        150,
+        207
+      ],
+      "omega_Ritz": 0.9563094466053692,
+      "target_idx": 82,
+      "target_branches": [
+        1
+      ],
+      "breakup_from_ground_Ritz": 1.0588056221522923,
+      "one_photon_below_breakup": true,
+      "two_photon_above_breakup": true,
+      "time_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.036693852148667466,
+          "maximum_continuum_pseudostate_population": 0.13778178234528984,
+          "continuum_pseudostate_population": 0.12372713670141897,
+          "sector_population": [
+            0.0712618070561623,
+            0.8694260509274996,
+            0.05931214202993777
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0858655146032776,
+          "mean_work": 1.0856600100356246,
+          "positive_work_integral": 1.1020289607804135,
+          "negative_work_integral": -0.01636895074478859,
+          "energy_work_discrepancy": -0.00020550456765300318,
+          "max_norm_error": 1.3599787962448318e-11,
+          "trace": [],
+          "target_population": 0.8395749926836573,
+          "non_target_excitation": 0.12373115516767522,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "time_scan_duration": [
+        72.0
+      ],
+      "detuning_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.22037875585186534
+          ],
+          "ground_population": 0.5940731498131576,
+          "maximum_continuum_pseudostate_population": 0.10103534454945638,
+          "continuum_pseudostate_population": 0.10102464992491403,
+          "sector_population": [
+            0.6055689432330623,
+            0.30916249678154295,
+            0.08526856000395736
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.5000009828817717,
+          "mean_work": 0.4999111108997963,
+          "positive_work_integral": 0.7270752241421418,
+          "negative_work_integral": -0.22716411324234498,
+          "energy_work_discrepancy": -8.987198197546453e-05,
+          "max_norm_error": 1.8562484882522767e-11,
+          "trace": [],
+          "target_population": 0.304897230232445,
+          "non_target_excitation": 0.10102961995439741,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": -4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.036693852148667466,
+          "maximum_continuum_pseudostate_population": 0.13778178234528984,
+          "continuum_pseudostate_population": 0.12372713670141897,
+          "sector_population": [
+            0.0712618070561623,
+            0.8694260509274996,
+            0.05931214202993777
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0858655146032776,
+          "mean_work": 1.0856600100356246,
+          "positive_work_integral": 1.1020289607804135,
+          "negative_work_integral": -0.01636895074478859,
+          "energy_work_discrepancy": -0.00020550456765300318,
+          "max_norm_error": 1.3599787962448318e-11,
+          "trace": [],
+          "target_population": 0.8395749926836573,
+          "non_target_excitation": 0.12373115516767522,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0,
+          "detuning_times_duration": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.22037880523111278
+          ],
+          "ground_population": 0.2855466539556493,
+          "maximum_continuum_pseudostate_population": 0.09460786959426272,
+          "continuum_pseudostate_population": 0.07391974078308072,
+          "sector_population": [
+            0.3344740259495672,
+            0.6568924302841604,
+            0.008633543780891926
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.7886073294224915,
+          "mean_work": 0.7884549293477331,
+          "positive_work_integral": 0.9414622538282922,
+          "negative_work_integral": -0.15300732448055765,
+          "energy_work_discrepancy": -0.00015240007475836315,
+          "max_norm_error": 1.461941678826406e-11,
+          "trace": [],
+          "target_population": 0.6405315562269482,
+          "non_target_excitation": 0.07392178981740244,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": 4
+        }
+      ],
+      "area_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0550946929054393
+          ],
+          "ground_population": 0.5050905610923565,
+          "maximum_continuum_pseudostate_population": 0.013766492104402284,
+          "continuum_pseudostate_population": 0.010893413527121452,
+          "sector_population": [
+            0.5113844211462081,
+            0.48544812731254483,
+            0.003167451560412201
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.48543793816380093,
+          "mean_work": 0.48534705222999336,
+          "positive_work_integral": 0.4892487629661492,
+          "negative_work_integral": -0.0039017107361560676,
+          "energy_work_discrepancy": -9.088593380757182e-05,
+          "max_norm_error": 1.9165113940289302e-11,
+          "trace": [],
+          "target_population": 0.48401584064608016,
+          "non_target_excitation": 0.01089359826156322,
+          "amplitude": 0.06388339864159448,
+          "rotating_wave_area_reference": 0.7853981633974483,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.036693852148667466,
+          "maximum_continuum_pseudostate_population": 0.13778178234528984,
+          "continuum_pseudostate_population": 0.12372713670141897,
+          "sector_population": [
+            0.0712618070561623,
+            0.8694260509274996,
+            0.05931214202993777
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0858655146032776,
+          "mean_work": 1.0856600100356246,
+          "positive_work_integral": 1.1020289607804135,
+          "negative_work_integral": -0.01636895074478859,
+          "energy_work_discrepancy": -0.00020550456765300318,
+          "max_norm_error": 1.3599787962448318e-11,
+          "trace": [],
+          "target_population": 0.8395749926836573,
+          "non_target_excitation": 0.12373115516767522,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "space_time_checks": [
+        {
+          "variant": "L01",
+          "sector_counts": [
+            81,
+            150,
+            0
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.02566544293443895,
+          "maximum_continuum_pseudostate_population": 0.08682014616644096,
+          "continuum_pseudostate_population": 0.08493563343909284,
+          "sector_population": [
+            0.06702763247241252,
+            0.9329723675253373,
+            0.0
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0621650282125321,
+          "mean_work": 1.0619562355631493,
+          "positive_work_integral": 1.0809086697152732,
+          "negative_work_integral": -0.01895243415212372,
+          "energy_work_discrepancy": -0.00020879264938278297,
+          "max_norm_error": 3.1252778143198157e-12,
+          "trace": [],
+          "target_population": 0.8893985475109147,
+          "non_target_excitation": 0.08493600955464631,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012",
+          "sector_counts": [
+            81,
+            150,
+            207
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.036693852148667466,
+          "maximum_continuum_pseudostate_population": 0.13778178234528984,
+          "continuum_pseudostate_population": 0.12372713670141897,
+          "sector_population": [
+            0.0712618070561623,
+            0.8694260509274996,
+            0.05931214202993777
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0858655146032776,
+          "mean_work": 1.0856600100356246,
+          "positive_work_integral": 1.1020289607804135,
+          "negative_work_integral": -0.01636895074478859,
+          "energy_work_discrepancy": -0.00020550456765300318,
+          "max_norm_error": 1.3599787962448318e-11,
+          "trace": [],
+          "target_population": 0.8395749926836573,
+          "non_target_excitation": 0.12373115516767522,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_dt_half",
+          "sector_counts": [
+            81,
+            150,
+            207
+          ],
+          "cutoff": 13.0,
+          "dt": 0.01749696233292831,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.22037877162175704
+          ],
+          "ground_population": 0.03669359839247694,
+          "maximum_continuum_pseudostate_population": 0.1377836865188896,
+          "continuum_pseudostate_population": 0.12372825993458923,
+          "sector_population": [
+            0.0712617962424876,
+            0.8694254152686159,
+            0.059312788516104706
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.085867776125166,
+          "mean_work": 1.0858163727044932,
+          "positive_work_integral": 1.1021788809430095,
+          "negative_work_integral": -0.016362508238516822,
+          "energy_work_discrepancy": -5.140342067289083e-05,
+          "max_norm_error": 2.720823566448871e-11,
+          "trace": [],
+          "target_population": 0.8395741232308779,
+          "non_target_excitation": 0.12373227837664519,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_higher_cut",
+          "sector_counts": [
+            92,
+            174,
+            246
+          ],
+          "cutoff": 18.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.2203787716217572
+          ],
+          "ground_population": 0.03669442408809312,
+          "maximum_continuum_pseudostate_population": 0.1377802783189047,
+          "continuum_pseudostate_population": 0.12372351892882022,
+          "sector_population": [
+            0.07126491385326311,
+            0.8694293658603559,
+            0.059305720280965084
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.085865484985093,
+          "mean_work": 1.0856600688105391,
+          "positive_work_integral": 1.1020336790910243,
+          "negative_work_integral": -0.016373610280486384,
+          "energy_work_discrepancy": -0.00020541617455394068,
+          "max_norm_error": 5.415889958726439e-12,
+          "trace": [],
+          "target_population": 0.8395780351290232,
+          "non_target_excitation": 0.12372754078288371,
+          "amplitude": 0.12776679728318896,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "target_gauge_channel": 0,
+      "basis_size_check": {
+        "basis_form_pairs": 64,
+        "coarse_while_retuned": {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.17990710966455947
+          ],
+          "ground_population": 0.01254370451184587,
+          "maximum_continuum_pseudostate_population": 0.1328026490569226,
+          "continuum_pseudostate_population": 0.05580245618944267,
+          "sector_population": [
+            0.015402051082787692,
+            0.9573631982386196,
+            0.027234750678180864
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.0790218007128736,
+          "mean_work": 1.078804321102828,
+          "positive_work_integral": 1.0917496912324174,
+          "negative_work_integral": -0.012945370129589366,
+          "energy_work_discrepancy": -0.00021747961004559002,
+          "max_norm_error": 2.070787985530842e-12,
+          "trace": [],
+          "target_population": 0.9316521525324447,
+          "non_target_excitation": 0.055804142955709415,
+          "amplitude": 0.11544025782004343,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        "lower_basis_frequency_Ritz": 0.9844594394484458,
+        "target_population_absolute_difference": 0.0920771598487874
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "delta": 0.0,
+      "seed": 329,
+      "duration": 72.0,
+      "base_step": 0.035,
+      "base_cutoff": 13.0,
+      "sector_counts": [
+        43,
+        77,
+        103
+      ],
+      "omega_Ritz": 3.3490372561610093,
+      "target_idx": 44,
+      "target_branches": [
+        1,
+        0
+      ],
+      "breakup_from_ground_Ritz": 4.585210862786066,
+      "one_photon_below_breakup": true,
+      "two_photon_above_breakup": true,
+      "time_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 36.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.3228257263838785,
+            0.0
+          ],
+          "ground_population": 0.008807153224923776,
+          "maximum_continuum_pseudostate_population": 0.039139522342916504,
+          "continuum_pseudostate_population": 0.013227108082144818,
+          "sector_population": [
+            0.01629494027939093,
+            0.9779798559420749,
+            0.005725203778145542
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3665241941413,
+          "mean_work": 3.3587857276614854,
+          "positive_work_integral": 3.3684698526396066,
+          "negative_work_integral": -0.009684124978124159,
+          "energy_work_discrepancy": -0.007738466479814576,
+          "max_norm_error": 7.66053886991358e-13,
+          "trace": [],
+          "target_population": 0.9779641995501525,
+          "non_target_excitation": 0.013228647224923767,
+          "amplitude": 0.2186916397175758,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020824898185364924,
+          "maximum_continuum_pseudostate_population": 0.00863231858171929,
+          "continuum_pseudostate_population": 0.00047013762831577243,
+          "sector_population": [
+            0.0021566196634256346,
+            0.9974473726637428,
+            0.00039600767218018866
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436142418558945,
+          "mean_work": 3.3359623335261657,
+          "positive_work_integral": 3.33742925554994,
+          "negative_work_integral": -0.001466922023772365,
+          "energy_work_discrepancy": -0.00765190832972884,
+          "max_norm_error": 1.4598322550796183e-12,
+          "trace": [],
+          "target_population": 0.9974473478976889,
+          "non_target_excitation": 0.0004701622837746562,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03499241982507289,
+          "total_duration": 120.024,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0968283517258754,
+            0.0
+          ],
+          "ground_population": 0.0007526035496520928,
+          "maximum_continuum_pseudostate_population": 0.0028966287313232676,
+          "continuum_pseudostate_population": 1.9881146594712682e-05,
+          "sector_population": [
+            0.0007577837021134786,
+            0.999227515313744,
+            1.4700982921439899e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3465824993267512,
+          "mean_work": 3.338925094169804,
+          "positive_work_integral": 3.339567251955332,
+          "negative_work_integral": -0.0006421577855257075,
+          "energy_work_discrepancy": -0.007657405156947128,
+          "max_norm_error": 2.4452662117369073e-12,
+          "trace": [],
+          "target_population": 0.9992275140110725,
+          "non_target_excitation": 1.9882439275447543e-05,
+          "amplitude": 0.06559437304066461,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "time_scan_duration": [
+        36.0,
+        72.0,
+        120.024
+      ],
+      "detuning_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286237207997,
+            0.0
+          ],
+          "ground_population": 0.9645412515189367,
+          "maximum_continuum_pseudostate_population": 0.0028889015318842998,
+          "continuum_pseudostate_population": 0.0006017161896450314,
+          "sector_population": [
+            0.9645444469441536,
+            0.03486246765715566,
+            0.0005930853957537833
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.12070821692919628,
+          "mean_work": 0.12043164868172948,
+          "positive_work_integral": 1.2617348818541052,
+          "negative_work_integral": -1.1413032331723767,
+          "energy_work_discrepancy": -0.00027656824746680186,
+          "max_norm_error": 2.942535104466515e-12,
+          "trace": [],
+          "target_population": 0.034857025786133894,
+          "non_target_excitation": 0.0006017226949296406,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.1111111111111111,
+          "phase": 0.0,
+          "detuning_times_duration": -8
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286233296048,
+            0.0
+          ],
+          "ground_population": 0.5131247294782628,
+          "maximum_continuum_pseudostate_population": 0.00590462244058516,
+          "continuum_pseudostate_population": 0.0015008673358855378,
+          "sector_population": [
+            0.513133216926464,
+            0.4853744044908221,
+            0.001492378580924111
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.635401622994789,
+          "mean_work": 1.6316586659198011,
+          "positive_work_integral": 2.390968043322462,
+          "negative_work_integral": -0.7593093774026582,
+          "energy_work_discrepancy": -0.0037429570749878405,
+          "max_norm_error": 1.8364199050324714e-12,
+          "trace": [],
+          "target_population": 0.4853743677200919,
+          "non_target_excitation": 0.0015009028016451653,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": -4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286235509059,
+            0.0
+          ],
+          "ground_population": 0.17559228210115407,
+          "maximum_continuum_pseudostate_population": 0.007425618396165581,
+          "continuum_pseudostate_population": 0.0010011259640698637,
+          "sector_population": [
+            0.17560305164047751,
+            0.8234065921213042,
+            0.0009903562370936194
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.7642016339139226,
+          "mean_work": 2.75787571182111,
+          "positive_work_integral": 3.004491051731921,
+          "negative_work_integral": -0.24661533991081708,
+          "energy_work_discrepancy": -0.006325922092812686,
+          "max_norm_error": 1.5197842984093768e-12,
+          "trace": [],
+          "target_population": 0.8234065855016378,
+          "non_target_excitation": 0.0010011323972081154,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.027777777777777776,
+          "phase": 0.0,
+          "detuning_times_duration": -2
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1614128623434061,
+            0.0
+          ],
+          "ground_population": 0.056637358886933165,
+          "maximum_continuum_pseudostate_population": 0.008068692252881718,
+          "continuum_pseudostate_population": 0.0006729409444161406,
+          "sector_population": [
+            0.05665615334856389,
+            0.942689699834444,
+            0.0006541468161529156
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.161534741914335,
+          "mean_work": 3.154299594441227,
+          "positive_work_integral": 3.2249458831119293,
+          "negative_work_integral": -0.07064628867070376,
+          "energy_work_discrepancy": -0.00723514747310805,
+          "max_norm_error": 1.4811485371524213e-12,
+          "trace": [],
+          "target_population": 0.9426896873265406,
+          "non_target_excitation": 0.0006729537865262786,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.013888888888888888,
+          "phase": 0.0,
+          "detuning_times_duration": -1
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020824898185364924,
+          "maximum_continuum_pseudostate_population": 0.00863231858171929,
+          "continuum_pseudostate_population": 0.00047013762831577243,
+          "sector_population": [
+            0.0021566196634256346,
+            0.9974473726637428,
+            0.00039600767218018866
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436142418558945,
+          "mean_work": 3.3359623335261657,
+          "positive_work_integral": 3.33742925554994,
+          "negative_work_integral": -0.001466922023772365,
+          "energy_work_discrepancy": -0.00765190832972884,
+          "max_norm_error": 1.4598322550796183e-12,
+          "trace": [],
+          "target_population": 0.9974473478976889,
+          "non_target_excitation": 0.0004701622837746562,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0,
+          "detuning_times_duration": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1614128623446281,
+            0.0
+          ],
+          "ground_population": 0.022277090112064066,
+          "maximum_continuum_pseudostate_population": 0.0091284165839143,
+          "continuum_pseudostate_population": 0.000541133132114099,
+          "sector_population": [
+            0.022556080061191294,
+            0.9771817783490893,
+            0.0002621415890586004
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.2762942992364,
+          "mean_work": 3.2687961227720703,
+          "positive_work_integral": 3.3263002586772568,
+          "negative_work_integral": -0.05750413590518688,
+          "energy_work_discrepancy": -0.00749817646432982,
+          "max_norm_error": 1.4688250615790821e-12,
+          "trace": [],
+          "target_population": 0.9771817517880286,
+          "non_target_excitation": 0.0005411580999073601,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.013888888888888888,
+          "phase": 0.0,
+          "detuning_times_duration": 1
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286235142344,
+            0.0
+          ],
+          "ground_population": 0.11302978152784467,
+          "maximum_continuum_pseudostate_population": 0.009611229274565281,
+          "continuum_pseudostate_population": 0.0010468840970604735,
+          "sector_population": [
+            0.1138322840236712,
+            0.8859233397094737,
+            0.00024437626603967345
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.9741877188319084,
+          "mean_work": 2.9673801919670164,
+          "positive_work_integral": 3.19575440431338,
+          "negative_work_integral": -0.22837421234636573,
+          "energy_work_discrepancy": -0.006807526864891944,
+          "max_norm_error": 1.4607204334993185e-12,
+          "trace": [],
+          "target_population": 0.8859233201065957,
+          "non_target_excitation": 0.0010468983655596426,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.027777777777777776,
+          "phase": 0.0,
+          "detuning_times_duration": 2
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1614128623340902,
+            0.0
+          ],
+          "ground_population": 0.4276348196952098,
+          "maximum_continuum_pseudostate_population": 0.010704702736982971,
+          "continuum_pseudostate_population": 0.003729498184316513,
+          "sector_population": [
+            0.4309836065418948,
+            0.5686357190447051,
+            0.000380674412009398
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.9301150786605186,
+          "mean_work": 1.9256941283689115,
+          "positive_work_integral": 2.6641202830731,
+          "negative_work_integral": -0.7384261547041876,
+          "energy_work_discrepancy": -0.004420950291607051,
+          "max_norm_error": 1.458055898240218e-12,
+          "trace": [],
+          "target_population": 0.5686356231682433,
+          "non_target_excitation": 0.003729557136546713,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": 4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286235911076,
+            0.0
+          ],
+          "ground_population": 0.9292951202986373,
+          "maximum_continuum_pseudostate_population": 0.013655964916307417,
+          "continuum_pseudostate_population": 0.010880852292671982,
+          "sector_population": [
+            0.9365414384683963,
+            0.05982606330804437,
+            0.003632498220932798
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.27590984319032197,
+          "mean_work": 0.2752665359278864,
+          "positive_work_integral": 1.4441951442828633,
+          "negative_work_integral": -1.1689286083549821,
+          "energy_work_discrepancy": -0.0006433072624355551,
+          "max_norm_error": 2.6397772856512347e-12,
+          "trace": [],
+          "target_population": 0.059823936318689784,
+          "non_target_excitation": 0.010880943382672759,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.1111111111111111,
+          "phase": 0.0,
+          "detuning_times_duration": 8
+        }
+      ],
+      "area_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0006541816904902996,
+            0.0
+          ],
+          "ground_population": 0.9900335022434467,
+          "maximum_continuum_pseudostate_population": 6.475061246840769e-07,
+          "continuum_pseudostate_population": 1.3379688993694167e-08,
+          "sector_population": [
+            0.9900335034195246,
+            0.009966484374125046,
+            1.2203035564198855e-08
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.03337821660153726,
+          "mean_work": 0.03330189820305473,
+          "positive_work_integral": 0.03330269692285328,
+          "negative_work_integral": -7.987197985589431e-07,
+          "energy_work_discrepancy": -7.631839848253053e-05,
+          "max_norm_error": 3.31479288462333e-12,
+          "trace": [],
+          "target_population": 0.00996648389041463,
+          "non_target_excitation": 1.3866138681706275e-08,
+          "amplitude": 0.0069611710947848114,
+          "rotating_wave_area_reference": 0.1,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.010466907047844793,
+            0.0
+          ],
+          "ground_population": 0.848405405505788,
+          "maximum_continuum_pseudostate_population": 5.509747975552324e-05,
+          "continuum_pseudostate_population": 3.3040706618003733e-06,
+          "sector_population": [
+            0.8484056905477652,
+            0.15159129042621977,
+            3.0190229765036574e-06
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.5077067933695294,
+          "mean_work": 0.5065458844331789,
+          "positive_work_integral": 0.5065578487695613,
+          "negative_work_integral": -1.1964336382509911e-05,
+          "energy_work_discrepancy": -0.0011609089363504577,
+          "max_norm_error": 3.0384583737941284e-12,
+          "trace": [],
+          "target_population": 0.15159128330221458,
+          "non_target_excitation": 3.3111919975903348e-06,
+          "amplitude": 0.027844684379139246,
+          "rotating_wave_area_reference": 0.4,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.040353215572344586,
+            0.0
+          ],
+          "ground_population": 0.500597335835281,
+          "maximum_continuum_pseudostate_population": 0.0007351612671514219,
+          "continuum_pseudostate_population": 4.3927149008144604e-05,
+          "sector_population": [
+            0.500601085096931,
+            0.4993587370104479,
+            4.017789041661467e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.6726623148974904,
+          "mean_work": 1.6688371096738566,
+          "positive_work_integral": 1.6688750109328956,
+          "negative_work_integral": -3.790125903914441e-05,
+          "energy_work_discrepancy": -0.003825205223633832,
+          "max_norm_error": 2.2045698599981733e-12,
+          "trace": [],
+          "target_population": 0.4993587158673181,
+          "non_target_excitation": 4.3948297400953074e-05,
+          "amplitude": 0.05467290992939395,
+          "rotating_wave_area_reference": 0.7853981633974483,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020824898185364924,
+          "maximum_continuum_pseudostate_population": 0.00863231858171929,
+          "continuum_pseudostate_population": 0.00047013762831577243,
+          "sector_population": [
+            0.0021566196634256346,
+            0.9974473726637428,
+            0.00039600767218018866
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436142418558945,
+          "mean_work": 3.3359623335261657,
+          "positive_work_integral": 3.33742925554994,
+          "negative_work_integral": -0.001466922023772365,
+          "energy_work_discrepancy": -0.00765190832972884,
+          "max_norm_error": 1.4598322550796183e-12,
+          "trace": [],
+          "target_population": 0.9974473478976889,
+          "non_target_excitation": 0.0004701622837746562,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.31636921008718155,
+            0.0
+          ],
+          "ground_population": 0.3401796938836942,
+          "maximum_continuum_pseudostate_population": 0.023471865704181173,
+          "continuum_pseudostate_population": 0.001359499257671263,
+          "sector_population": [
+            0.3407466117776856,
+            0.6584608116375148,
+            0.0007925765841325525
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.2143543975021758,
+          "mean_work": 2.2092790501213564,
+          "positive_work_integral": 3.3847634578003536,
+          "negative_work_integral": -1.175484407678996,
+          "energy_work_discrepancy": -0.005075347380819384,
+          "max_norm_error": 1.2685408279367039e-12,
+          "trace": [],
+          "target_population": 0.6584607973111813,
+          "non_target_excitation": 0.0013595088051244764,
+          "amplitude": 0.15308414780230306,
+          "rotating_wave_area_reference": 2.199114857512855,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "space_time_checks": [
+        {
+          "variant": "L01",
+          "sector_counts": [
+            43,
+            77,
+            0
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0005997895973737297,
+          "maximum_continuum_pseudostate_population": 0.0024568780831156433,
+          "continuum_pseudostate_population": 5.7559990372988245e-05,
+          "sector_population": [
+            0.0006573494900192645,
+            0.9993426505272536,
+            0.0
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.347233003604301,
+          "mean_work": 3.3395675080179195,
+          "positive_work_integral": 3.3401156840370803,
+          "negative_work_integral": -0.0005481760191615513,
+          "energy_work_discrepancy": -0.007665495586381521,
+          "max_norm_error": 1.7854828726626693e-11,
+          "trace": [],
+          "target_population": 0.9993426234434137,
+          "non_target_excitation": 5.758695921253491e-05,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012",
+          "sector_counts": [
+            43,
+            77,
+            103
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020824898185364924,
+          "maximum_continuum_pseudostate_population": 0.00863231858171929,
+          "continuum_pseudostate_population": 0.00047013762831577243,
+          "sector_population": [
+            0.0021566196634256346,
+            0.9974473726637428,
+            0.00039600767218018866
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436142418558945,
+          "mean_work": 3.3359623335261657,
+          "positive_work_integral": 3.33742925554994,
+          "negative_work_integral": -0.001466922023772365,
+          "energy_work_discrepancy": -0.00765190832972884,
+          "max_norm_error": 1.4598322550796183e-12,
+          "trace": [],
+          "target_population": 0.9974473478976889,
+          "non_target_excitation": 0.0004701622837746562,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_dt_half",
+          "sector_counts": [
+            43,
+            77,
+            103
+          ],
+          "cutoff": 13.0,
+          "dt": 0.01749696233292831,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937776,
+            0.0
+          ],
+          "ground_population": 0.002082420833828607,
+          "maximum_continuum_pseudostate_population": 0.008628725562840223,
+          "continuum_pseudostate_population": 0.000470149270539873,
+          "sector_population": [
+            0.0021565474478856816,
+            0.9974474300056189,
+            0.00039602254509900017
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.343614511753009,
+          "mean_work": 3.341699617437404,
+          "positive_work_integral": 3.3431692330453555,
+          "negative_work_integral": -0.0014696156079489363,
+          "energy_work_discrepancy": -0.0019148943156048759,
+          "max_norm_error": 2.9632962750270053e-12,
+          "trace": [],
+          "target_population": 0.997447405239551,
+          "non_target_excitation": 0.00047017392662039364,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_higher_cut",
+          "sector_counts": [
+            52,
+            97,
+            130
+          ],
+          "cutoff": 18.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020809358392346396,
+          "maximum_continuum_pseudostate_population": 0.008642023094817049,
+          "continuum_pseudostate_population": 0.000475449789889625,
+          "sector_population": [
+            0.002155391184791737,
+            0.9974439580972961,
+            0.00040065071810995904
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436691004227304,
+          "mean_work": 3.3360182038234827,
+          "positive_work_integral": 3.337485665889067,
+          "negative_work_integral": -0.0014674620655832059,
+          "energy_work_discrepancy": -0.00765089659924767,
+          "max_norm_error": 4.3232084578903596e-12,
+          "trace": [],
+          "target_population": 0.9974435897134615,
+          "non_target_excitation": 0.0004754744473038845,
+          "amplitude": 0.1093458198587879,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "protocols": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.0
+          ],
+          "ground_population": 0.0020824898185364924,
+          "maximum_continuum_pseudostate_population": 0.00863231858171929,
+          "continuum_pseudostate_population": 0.00047013762831577243,
+          "sector_population": [
+            0.0021566196634256346,
+            0.9974473726637428,
+            0.00039600767218018866
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3436142418558945,
+          "mean_work": 3.3359623335261657,
+          "positive_work_integral": 3.33742925554994,
+          "negative_work_integral": -0.001466922023772365,
+          "energy_work_discrepancy": -0.00765190832972884,
+          "max_norm_error": 1.4598322550796183e-12,
+          "trace": [],
+          "target_populations": [
+            0.9974473478976889,
+            8.704031181541645e-17
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.1093458198587879,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.0004701622837745001,
+          "protocol": "single_reference"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937834,
+            0.1323949511105288
+          ],
+          "ground_population": 0.3583991817626555,
+          "maximum_continuum_pseudostate_population": 0.020302989928415772,
+          "continuum_pseudostate_population": 0.015475270388712551,
+          "sector_population": [
+            0.3635463429219384,
+            0.6263679372833494,
+            0.010085719784276768
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.994865604633727,
+          "mean_work": 1.9909940810934155,
+          "positive_work_integral": 3.0842849213883325,
+          "negative_work_integral": -1.0932908402949209,
+          "energy_work_discrepancy": -0.0038715235403115056,
+          "max_norm_error": 1.0446532527907948e-11,
+          "trace": [],
+          "target_populations": [
+            0.31951899409692486,
+            0.3062344649755133
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.1093458198587879,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09903046713213148,
+              "omega": 2.7328845982665486,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.015847359164906316,
+          "protocol": "dual_individual_pi_simultaneous"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.08867739700641333,
+            0.07273546528296504
+          ],
+          "ground_population": 0.007592111410800759,
+          "maximum_continuum_pseudostate_population": 0.008667407364866353,
+          "continuum_pseudostate_population": 0.006754181165722289,
+          "sector_population": [
+            0.009896046952187907,
+            0.985701011578279,
+            0.004402941458839116
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0372470412984174,
+          "mean_work": 3.0313434873548624,
+          "positive_work_integral": 3.0487708826680153,
+          "negative_work_integral": -0.01742739531315323,
+          "energy_work_discrepancy": -0.005903553943555018,
+          "max_norm_error": 1.0693890217794433e-11,
+          "trace": [],
+          "target_populations": [
+            0.4967518677335209,
+            0.48881730190091777
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.08104749271951417,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.0734017182757121,
+              "omega": 2.7328845982665486,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.006838718954760625,
+          "protocol": "dual_simultaneous_equal_total_fluence"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16141286228937793,
+            0.13239495132759413
+          ],
+          "ground_population": 4.790665819327849e-06,
+          "maximum_continuum_pseudostate_population": 0.0086287197706026,
+          "continuum_pseudostate_population": 0.0007002912653050676,
+          "sector_population": [
+            9.110581980938511e-05,
+            0.9994547053460424,
+            0.000454188833051181
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.350377212951371,
+          "mean_work": 3.342711318747106,
+          "positive_work_integral": 3.4204526821851506,
+          "negative_work_integral": -0.07774136343805413,
+          "energy_work_discrepancy": -0.007665894204265111,
+          "max_norm_error": 1.5067946890212625e-12,
+          "trace": [],
+          "target_populations": [
+            0.9972638386082168,
+            0.002031035798979384
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.1093458198587879,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09903046713213148,
+              "omega": 2.7328845982665486,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.0007003349269845138,
+          "protocol": "dual_individual_pi_sequential_0_then_1"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.08867739694089849,
+            0.07273546534847981
+          ],
+          "ground_population": 0.02522698525730375,
+          "maximum_continuum_pseudostate_population": 0.0031170469820576306,
+          "continuum_pseudostate_population": 0.0015360068094035664,
+          "sector_population": [
+            0.025694222222004823,
+            0.973277736988887,
+            0.0010280407873871343
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.187093268193647,
+          "mean_work": 3.180079729023637,
+          "positive_work_integral": 3.181599683323657,
+          "negative_work_integral": -0.0015199543000181009,
+          "energy_work_discrepancy": -0.007013539170009686,
+          "max_norm_error": 1.7554846465372975e-12,
+          "trace": [],
+          "target_populations": [
+            0.8416418660104295,
+            0.13159510092411333
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.08104749268957526,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.07340171824859752,
+              "omega": 2.7328845982665486,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.001536047808153529,
+          "protocol": "dual_sequential_equal_total_fluence"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.16141286228937834
+          ],
+          "ground_population": 0.9999910618525369,
+          "maximum_continuum_pseudostate_population": 7.724844230620717e-05,
+          "continuum_pseudostate_population": 8.610213876145856e-06,
+          "sector_population": [
+            0.9999918648191509,
+            2.3253816759710012e-06,
+            5.809798482236897e-06
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 6.545890824210797e-05,
+          "mean_work": 6.530562841553391e-05,
+          "positive_work_integral": 0.1643644857480135,
+          "negative_work_integral": -0.16429918011959763,
+          "energy_work_discrepancy": -1.5327982657405896e-07,
+          "max_norm_error": 6.912248551316225e-13,
+          "trace": [],
+          "target_populations": [
+            8.040039796105544e-15,
+            1.283201763102479e-07
+          ],
+          "drives": [
+            {
+              "channel": 1,
+              "amplitude": 0.1093458198587879,
+              "omega": 3.3490372561610093,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 8.809827278705368e-06,
+          "protocol": "wrong_gauge_same_amplitude_and_frequency"
+        }
+      ],
+      "fluence_interpretation": "Sum integral of classical field amplitude squared; proxy only for equal canonical far-field irradiation geometry, not actual incident energy in this model.",
+      "target_gauge_channel": 0,
+      "basis_size_check": {
+        "basis_form_pairs": 64,
+        "coarse_while_retuned": {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.15077807488912676,
+            0.0
+          ],
+          "ground_population": 0.0065911150122780855,
+          "maximum_continuum_pseudostate_population": 0.19128411988543736,
+          "continuum_pseudostate_population": 0.19005957350333624,
+          "sector_population": [
+            0.05806134365085983,
+            0.8033493367375227,
+            0.13858931960611823
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.99232482466702,
+          "mean_work": 3.9830554851764073,
+          "positive_work_integral": 3.9866569552263185,
+          "negative_work_integral": -0.003601470049913069,
+          "energy_work_discrepancy": -0.009269339490612705,
+          "max_norm_error": 5.499156685573325e-12,
+          "trace": [],
+          "target_population": 0.8033493042489649,
+          "non_target_excitation": 0.19005958073875703,
+          "amplitude": 0.105682289365681,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        "lower_basis_frequency_Ritz": 3.3722727848204808,
+        "target_population_absolute_difference": 0.19409804364872396
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "delta": 0.1,
+      "seed": 329,
+      "duration": 72.0,
+      "base_step": 0.035,
+      "base_cutoff": 13.0,
+      "sector_counts": [
+        43,
+        77,
+        103
+      ],
+      "omega_Ritz": 3.3340708520461977,
+      "target_idx": 44,
+      "target_branches": [
+        1,
+        0
+      ],
+      "breakup_from_ground_Ritz": 4.448688713422758,
+      "one_photon_below_breakup": true,
+      "two_photon_above_breakup": true,
+      "time_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.002236468870552312,
+          "maximum_continuum_pseudostate_population": 0.00973101995387362,
+          "continuum_pseudostate_population": 0.003484358627367538,
+          "sector_population": [
+            0.003961728574574233,
+            0.9944982060547711,
+            0.0015400653712220908
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391291112805646,
+          "mean_work": 3.331554730250118,
+          "positive_work_integral": 3.3332739273399308,
+          "negative_work_integral": -0.001719197089812152,
+          "energy_work_discrepancy": -0.00757438103044672,
+          "max_norm_error": 8.55071569105803e-12,
+          "trace": [],
+          "target_population": 0.9942791407214087,
+          "non_target_excitation": 0.0034843904080390274,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "time_scan_duration": [
+        72.0
+      ],
+      "detuning_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598755961325,
+            0.0
+          ],
+          "ground_population": 0.5139403367577232,
+          "maximum_continuum_pseudostate_population": 0.006156618235704632,
+          "continuum_pseudostate_population": 0.0018018226688665724,
+          "sector_population": [
+            0.5145303908409938,
+            0.4842610135362467,
+            0.0012085956151731427
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.6264350473256686,
+          "mean_work": 1.6227455423161892,
+          "positive_work_integral": 2.3784760884300526,
+          "negative_work_integral": -0.755730546113869,
+          "energy_work_discrepancy": -0.003689505009479399,
+          "max_norm_error": 8.812950369474493e-12,
+          "trace": [],
+          "target_population": 0.4842577877563486,
+          "non_target_excitation": 0.0018018754859281394,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": -4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.002236468870552312,
+          "maximum_continuum_pseudostate_population": 0.00973101995387362,
+          "continuum_pseudostate_population": 0.003484358627367538,
+          "sector_population": [
+            0.003961728574574233,
+            0.9944982060547711,
+            0.0015400653712220908
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391291112805646,
+          "mean_work": 3.331554730250118,
+          "positive_work_integral": 3.3332739273399308,
+          "negative_work_integral": -0.001719197089812152,
+          "energy_work_discrepancy": -0.00757438103044672,
+          "max_norm_error": 8.55071569105803e-12,
+          "trace": [],
+          "target_population": 0.9942791407214087,
+          "non_target_excitation": 0.0034843904080390274,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0,
+          "detuning_times_duration": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1614959874935141,
+            0.0
+          ],
+          "ground_population": 0.4240320483504168,
+          "maximum_continuum_pseudostate_population": 0.011126099174949009,
+          "continuum_pseudostate_population": 0.009269246282519072,
+          "sector_population": [
+            0.42929086052251575,
+            0.5674583201984209,
+            0.0032508192728205342
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.9550298565259965,
+          "mean_work": 1.9505894466115834,
+          "positive_work_integral": 2.671816130351798,
+          "negative_work_integral": -0.7212266837402116,
+          "energy_work_discrepancy": -0.004440409914413079,
+          "max_norm_error": 8.83271233931282e-12,
+          "trace": [],
+          "target_population": 0.5666986362461596,
+          "non_target_excitation": 0.009269315403423628,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": 4
+        }
+      ],
+      "area_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.04037399688693644,
+            0.0
+          ],
+          "ground_population": 0.5006844683142762,
+          "maximum_continuum_pseudostate_population": 0.0008368237104661323,
+          "continuum_pseudostate_population": 0.00028356940170011556,
+          "sector_population": [
+            0.5008267990214267,
+            0.499035735333339,
+            0.00013746563305556524
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.6657221994385094,
+          "mean_work": 1.6619467517444018,
+          "positive_work_integral": 1.6619820315325973,
+          "negative_work_integral": -3.5279788195662464e-05,
+          "energy_work_discrepancy": -0.0037754476941076476,
+          "max_norm_error": 1.2295831020026071e-11,
+          "trace": [],
+          "target_population": 0.49903194195233047,
+          "non_target_excitation": 0.00028358973339337457,
+          "amplitude": 0.054686985980965865,
+          "rotating_wave_area_reference": 0.7853981633974483,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.002236468870552312,
+          "maximum_continuum_pseudostate_population": 0.00973101995387362,
+          "continuum_pseudostate_population": 0.003484358627367538,
+          "sector_population": [
+            0.003961728574574233,
+            0.9944982060547711,
+            0.0015400653712220908
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391291112805646,
+          "mean_work": 3.331554730250118,
+          "positive_work_integral": 3.3332739273399308,
+          "negative_work_integral": -0.001719197089812152,
+          "energy_work_discrepancy": -0.00757438103044672,
+          "max_norm_error": 8.55071569105803e-12,
+          "trace": [],
+          "target_population": 0.9942791407214087,
+          "non_target_excitation": 0.0034843904080390274,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "space_time_checks": [
+        {
+          "variant": "L01",
+          "sector_counts": [
+            43,
+            77,
+            0
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.0006288874817065299,
+          "maximum_continuum_pseudostate_population": 0.0033145106597620676,
+          "continuum_pseudostate_population": 0.0018131573556509314,
+          "sector_population": [
+            0.0023314222464851085,
+            0.9976685777493678,
+            0.0
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3384674002782337,
+          "mean_work": 3.330889758784439,
+          "positive_work_integral": 3.331465943269106,
+          "negative_work_integral": -0.0005761844846687154,
+          "energy_work_discrepancy": -0.007577641493794918,
+          "max_norm_error": 4.147016063882347e-12,
+          "trace": [],
+          "target_population": 0.9975579193715206,
+          "non_target_excitation": 0.0018131931467728628,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012",
+          "sector_counts": [
+            43,
+            77,
+            103
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.002236468870552312,
+          "maximum_continuum_pseudostate_population": 0.00973101995387362,
+          "continuum_pseudostate_population": 0.003484358627367538,
+          "sector_population": [
+            0.003961728574574233,
+            0.9944982060547711,
+            0.0015400653712220908
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391291112805646,
+          "mean_work": 3.331554730250118,
+          "positive_work_integral": 3.3332739273399308,
+          "negative_work_integral": -0.001719197089812152,
+          "energy_work_discrepancy": -0.00757438103044672,
+          "max_norm_error": 8.55071569105803e-12,
+          "trace": [],
+          "target_population": 0.9942791407214087,
+          "non_target_excitation": 0.0034843904080390274,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_dt_half",
+          "sector_counts": [
+            43,
+            77,
+            103
+          ],
+          "cutoff": 13.0,
+          "dt": 0.01749696233292831,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774572,
+            0.0
+          ],
+          "ground_population": 0.0022363940604365217,
+          "maximum_continuum_pseudostate_population": 0.009732610776776396,
+          "continuum_pseudostate_population": 0.003484349206152565,
+          "sector_population": [
+            0.003961663921115807,
+            0.9944982863773222,
+            0.001540049702364344
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391293128686694,
+          "mean_work": 3.3372338284309193,
+          "positive_work_integral": 3.338980280394385,
+          "negative_work_integral": -0.0017464519634658923,
+          "energy_work_discrepancy": -0.0018954844377501168,
+          "max_norm_error": 1.7077006475574308e-11,
+          "trace": [],
+          "target_population": 0.9942792249530257,
+          "non_target_excitation": 0.003484380986537803,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_higher_cut",
+          "sector_counts": [
+            52,
+            96,
+            130
+          ],
+          "cutoff": 18.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.0022351330389729766,
+          "maximum_continuum_pseudostate_population": 0.009739750786936023,
+          "continuum_pseudostate_population": 0.003491002482497425,
+          "sector_population": [
+            0.003962680771651715,
+            0.9944892607894069,
+            0.001548058436144255
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391860021939546,
+          "mean_work": 3.3316125031929618,
+          "positive_work_integral": 3.333332572794835,
+          "negative_work_integral": -0.0017200696018730129,
+          "energy_work_discrepancy": -0.0075734990009928005,
+          "max_norm_error": 2.7975399774504695e-12,
+          "trace": [],
+          "target_population": 0.9942738326990918,
+          "non_target_excitation": 0.0034910342619352704,
+          "amplitude": 0.10937397196193173,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "protocols": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.0
+          ],
+          "ground_population": 0.002236468870552312,
+          "maximum_continuum_pseudostate_population": 0.00973101995387362,
+          "continuum_pseudostate_population": 0.003484358627367538,
+          "sector_population": [
+            0.003961728574574233,
+            0.9944982060547711,
+            0.0015400653712220908
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3391291112805646,
+          "mean_work": 3.331554730250118,
+          "positive_work_integral": 3.3332739273399308,
+          "negative_work_integral": -0.001719197089812152,
+          "energy_work_discrepancy": -0.00757438103044672,
+          "max_norm_error": 8.55071569105803e-12,
+          "trace": [],
+          "target_populations": [
+            0.9942791407214087,
+            3.4108450076182145e-09
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.10937397196193173,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.003484386997194,
+          "protocol": "single_reference"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.16149598754774577,
+            0.13068525521606422
+          ],
+          "ground_population": 0.35796522839775324,
+          "maximum_continuum_pseudostate_population": 0.022371381358937473,
+          "continuum_pseudostate_population": 0.017236639766862072,
+          "sector_population": [
+            0.3648776230493372,
+            0.6251596179453651,
+            0.009962758998220753
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.9927177254876645,
+          "mean_work": 1.98888407985755,
+          "positive_work_integral": 3.0746002623065722,
+          "negative_work_integral": -1.0857161824490225,
+          "energy_work_discrepancy": -0.0038336456301144572,
+          "max_norm_error": 1.5377699114083043e-11,
+          "trace": [],
+          "target_populations": [
+            0.3177355521887491,
+            0.3067440838098514
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.10937397196193173,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.0983889692432974,
+              "omega": 2.7172692233001046,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.0175551356036463,
+          "protocol": "dual_individual_pi_simultaneous"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.08926293059511933,
+            0.07223305695262633
+          ],
+          "ground_population": 0.008454371592775034,
+          "maximum_continuum_pseudostate_population": 0.009455306754235417,
+          "continuum_pseudostate_population": 0.00757695316863139,
+          "sector_population": [
+            0.011602346577307356,
+            0.9840446560671348,
+            0.004352997350233006
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.022207741950227,
+          "mean_work": 3.016389099502498,
+          "positive_work_integral": 3.035674812771194,
+          "negative_work_integral": -0.019285713268692904,
+          "energy_work_discrepancy": -0.0058186424477288945,
+          "max_norm_error": 1.7706613952839234e-11,
+          "trace": [],
+          "target_populations": [
+            0.4952556272510887,
+            0.4886398239449646
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.08131462926261275,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.07314777377138636,
+              "omega": 2.7172692233001046,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.0076501772111716715,
+          "protocol": "dual_simultaneous_equal_total_fluence"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.161495987547746,
+            0.13068525501269504
+          ],
+          "ground_population": 5.216427477110667e-06,
+          "maximum_continuum_pseudostate_population": 0.009734839332517273,
+          "continuum_pseudostate_population": 0.005075302007913489,
+          "sector_population": [
+            0.0016412832930399225,
+            0.9953887464713053,
+            0.0029699702375624282
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.3503049697622522,
+          "mean_work": 3.3427100046412086,
+          "positive_work_integral": 3.4217812210648324,
+          "negative_work_integral": -0.0790712164236199,
+          "energy_work_discrepancy": -0.007594965121043629,
+          "max_norm_error": 8.52862225286799e-12,
+          "trace": [],
+          "target_populations": [
+            0.9926324218175804,
+            0.002181078730096824
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.10937397196193173,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.0983889692432974,
+              "omega": 2.7172692233001046,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.005181283024845662,
+          "protocol": "dual_individual_pi_sequential_0_then_1"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.08926293065724959,
+            0.072233056890496
+          ],
+          "ground_population": 0.02446157820895371,
+          "maximum_continuum_pseudostate_population": 0.0035841279195784493,
+          "continuum_pseudostate_population": 0.0032263975293706027,
+          "sector_population": [
+            0.02557443530245801,
+            0.9724198466565883,
+            0.002005718037295603
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.1814199224529123,
+          "mean_work": 3.174479427132938,
+          "positive_work_integral": 3.178021811713993,
+          "negative_work_integral": -0.003542384581051087,
+          "energy_work_discrepancy": -0.006940495319974094,
+          "max_norm_error": 9.765965813812727e-12,
+          "trace": [],
+          "target_populations": [
+            0.8421648771686813,
+            0.1301240705297471
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.08131462929091174,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.07314777379684313,
+              "omega": 2.7172692233001046,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.003249474092617999,
+          "protocol": "dual_sequential_equal_total_fluence"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.16149598754774577
+          ],
+          "ground_population": 0.9959352166168177,
+          "maximum_continuum_pseudostate_population": 8.172950491363685e-05,
+          "continuum_pseudostate_population": 2.6803481167994883e-05,
+          "sector_population": [
+            0.9959495635315322,
+            0.004039319962427138,
+            1.1116505912054859e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.013646303366006595,
+          "mean_work": 0.013615368960332554,
+          "positive_work_integral": 0.17108374180858246,
+          "negative_work_integral": -0.15746837284825022,
+          "energy_work_discrepancy": -3.093440567404106e-05,
+          "max_norm_error": 1.2878587085651816e-13,
+          "trace": [],
+          "target_populations": [
+            0.004037641569325309,
+            1.5778836822905216e-07
+          ],
+          "drives": [
+            {
+              "channel": 1,
+              "amplitude": 0.10937397196193173,
+              "omega": 3.3340708520461977,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 2.6984025488742056e-05,
+          "protocol": "wrong_gauge_same_amplitude_and_frequency"
+        }
+      ],
+      "fluence_interpretation": "Sum integral of classical field amplitude squared; proxy only for equal canonical far-field irradiation geometry, not actual incident energy in this model.",
+      "target_gauge_channel": 0,
+      "basis_size_check": {
+        "basis_form_pairs": 64,
+        "coarse_while_retuned": {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.14990775304805992,
+            0.0
+          ],
+          "ground_population": 0.004747090324693241,
+          "maximum_continuum_pseudostate_population": 0.16002969837891892,
+          "continuum_pseudostate_population": 0.15443011293057418,
+          "sector_population": [
+            0.04602377968515088,
+            0.8408228927916396,
+            0.1131533275479402
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.865433452820011,
+          "mean_work": 3.8565176403084958,
+          "positive_work_integral": 3.8683910033329227,
+          "negative_work_integral": -0.01187336302442598,
+          "energy_work_discrepancy": -0.008915812511515409,
+          "max_norm_error": 2.4730661962735212e-11,
+          "trace": [],
+          "target_population": 0.8408227886241655,
+          "non_target_excitation": 0.15443012105114126,
+          "amplitude": 0.10537683808168201,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        "lower_basis_frequency_Ritz": 3.3583356537918463,
+        "target_population_absolute_difference": 0.15345635209724318
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "delta": 0.0,
+      "seed": 329,
+      "duration": 72.0,
+      "base_step": 0.035,
+      "base_cutoff": 13.0,
+      "sector_counts": [
+        46,
+        82,
+        113
+      ],
+      "omega_Ritz": 3.0256919208816617,
+      "target_idx": 47,
+      "target_branches": [
+        0,
+        1
+      ],
+      "breakup_from_ground_Ritz": 3.6577792992099294,
+      "one_photon_below_breakup": true,
+      "two_photon_above_breakup": true,
+      "time_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024284471874455376,
+          "maximum_continuum_pseudostate_population": 0.007291374537617388,
+          "continuum_pseudostate_population": 0.005060667907743375,
+          "sector_population": [
+            0.007118233577221252,
+            0.9925595608402331,
+            0.0003222055825622413
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339082838016127,
+          "mean_work": 3.028239502698755,
+          "positive_work_integral": 3.0293156859084434,
+          "negative_work_integral": -0.0010761832096877486,
+          "energy_work_discrepancy": -0.005668781102857512,
+          "max_norm_error": 3.285149929865838e-13,
+          "trace": [],
+          "target_population": 0.9925108840506504,
+          "non_target_excitation": 0.005060668761904108,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "time_scan_duration": [
+        72.0
+      ],
+      "detuning_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750401106523
+          ],
+          "ground_population": 0.5140156746793699,
+          "maximum_continuum_pseudostate_population": 0.005620968022152229,
+          "continuum_pseudostate_population": 0.001675308097722926,
+          "sector_population": [
+            0.5151997281333224,
+            0.4843512782897069,
+            0.00044899357672962
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.4756320853122193,
+          "mean_work": 1.4728744091008001,
+          "positive_work_integral": 2.138937029043469,
+          "negative_work_integral": -0.666062619942667,
+          "energy_work_discrepancy": -0.002757676211419202,
+          "max_norm_error": 3.105293799876563e-13,
+          "trace": [],
+          "target_population": 0.48430901711932606,
+          "non_target_excitation": 0.0016753082013037934,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": -4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024284471874455376,
+          "maximum_continuum_pseudostate_population": 0.007291374537617388,
+          "continuum_pseudostate_population": 0.005060667907743375,
+          "sector_population": [
+            0.007118233577221252,
+            0.9925595608402331,
+            0.0003222055825622413
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339082838016127,
+          "mean_work": 3.028239502698755,
+          "positive_work_integral": 3.0293156859084434,
+          "negative_work_integral": -0.0010761832096877486,
+          "energy_work_discrepancy": -0.005668781102857512,
+          "max_norm_error": 3.285149929865838e-13,
+          "trace": [],
+          "target_population": 0.9925108840506504,
+          "non_target_excitation": 0.005060668761904108,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0,
+          "detuning_times_duration": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.1283675039558282
+          ],
+          "ground_population": 0.4219445671495918,
+          "maximum_continuum_pseudostate_population": 0.006070951298694058,
+          "continuum_pseudostate_population": 0.0036415452304559854,
+          "sector_population": [
+            0.42402599900489024,
+            0.5745020666675854,
+            0.0014719343273069043
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.7606020717556004,
+          "mean_work": 1.757311260607536,
+          "positive_work_integral": 2.445643372212854,
+          "negative_work_integral": -0.6883321116053164,
+          "energy_work_discrepancy": -0.0032908111480642877,
+          "max_norm_error": 3.290701044988964e-13,
+          "trace": [],
+          "target_population": 0.5744138871405797,
+          "non_target_excitation": 0.003641545709828331,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": 4
+        }
+      ],
+      "area_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.032091876007372844
+          ],
+          "ground_population": 0.5005714098573975,
+          "maximum_continuum_pseudostate_population": 0.0006526421562340087,
+          "continuum_pseudostate_population": 0.00043790685407412577,
+          "sector_population": [
+            0.5009820584954625,
+            0.4989915934709665,
+            2.6348033116869004e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.5124530507507437,
+          "mean_work": 1.5096294283055174,
+          "positive_work_integral": 1.5096466281218475,
+          "negative_work_integral": -1.7199816330058858e-05,
+          "energy_work_discrepancy": -0.0028236224452262704,
+          "max_norm_error": 4.628519789662278e-13,
+          "trace": [],
+          "target_population": 0.4989906831809053,
+          "non_target_excitation": 0.0004379069616973208,
+          "amplitude": 0.048756291899205544,
+          "rotating_wave_area_reference": 0.7853981633974483,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024284471874455376,
+          "maximum_continuum_pseudostate_population": 0.007291374537617388,
+          "continuum_pseudostate_population": 0.005060667907743375,
+          "sector_population": [
+            0.007118233577221252,
+            0.9925595608402331,
+            0.0003222055825622413
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339082838016127,
+          "mean_work": 3.028239502698755,
+          "positive_work_integral": 3.0293156859084434,
+          "negative_work_integral": -0.0010761832096877486,
+          "energy_work_discrepancy": -0.005668781102857512,
+          "max_norm_error": 3.285149929865838e-13,
+          "trace": [],
+          "target_population": 0.9925108840506504,
+          "non_target_excitation": 0.005060668761904108,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "space_time_checks": [
+        {
+          "variant": "L01",
+          "sector_counts": [
+            46,
+            82,
+            0
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0002945748412581621,
+          "maximum_continuum_pseudostate_population": 0.004816294345455312,
+          "continuum_pseudostate_population": 0.004816294345455312,
+          "sector_population": [
+            0.005084838733138258,
+            0.9949151612478825,
+            0.0
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0395305936670733,
+          "mean_work": 3.0338471212438187,
+          "positive_work_integral": 3.0340120217740667,
+          "negative_work_integral": -0.00016490053024740978,
+          "energy_work_discrepancy": -0.005683472423254621,
+          "max_norm_error": 1.897926260596705e-11,
+          "trace": [],
+          "target_population": 0.9948891299436354,
+          "non_target_excitation": 0.004816295215106407,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012",
+          "sector_counts": [
+            46,
+            82,
+            113
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024284471874455376,
+          "maximum_continuum_pseudostate_population": 0.007291374537617388,
+          "continuum_pseudostate_population": 0.005060667907743375,
+          "sector_population": [
+            0.007118233577221252,
+            0.9925595608402331,
+            0.0003222055825622413
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339082838016127,
+          "mean_work": 3.028239502698755,
+          "positive_work_integral": 3.0293156859084434,
+          "negative_work_integral": -0.0010761832096877486,
+          "energy_work_discrepancy": -0.005668781102857512,
+          "max_norm_error": 3.285149929865838e-13,
+          "trace": [],
+          "target_population": 0.9925108840506504,
+          "non_target_excitation": 0.005060668761904108,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_dt_half",
+          "sector_counts": [
+            46,
+            82,
+            113
+          ],
+          "cutoff": 13.0,
+          "dt": 0.01749696233292831,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.1283675040294914
+          ],
+          "ground_population": 0.002428407292690254,
+          "maximum_continuum_pseudostate_population": 0.007287555212546173,
+          "continuum_pseudostate_population": 0.005060649460939489,
+          "sector_population": [
+            0.007118188408829523,
+            0.9925596183473631,
+            0.00032219324428853067
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339083480334037,
+          "mean_work": 3.032489866690721,
+          "positive_work_integral": 3.033564216879376,
+          "negative_work_integral": -0.0010743501886567993,
+          "energy_work_discrepancy": -0.0014184813426827425,
+          "max_norm_error": 5.874190023291703e-13,
+          "trace": [],
+          "target_population": 0.9925109423926746,
+          "non_target_excitation": 0.005060650314635179,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_higher_cut",
+          "sector_counts": [
+            54,
+            100,
+            139
+          ],
+          "cutoff": 18.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024286535614517486,
+          "maximum_continuum_pseudostate_population": 0.007291163503252739,
+          "continuum_pseudostate_population": 0.00505983578475625,
+          "sector_population": [
+            0.007117266440478469,
+            0.9925601502415444,
+            0.0003225833412427068
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.033905672875102,
+          "mean_work": 3.0282370489082053,
+          "positive_work_integral": 3.0293134386533587,
+          "negative_work_integral": -0.0010763897451539872,
+          "energy_work_discrepancy": -0.005668623966896824,
+          "max_norm_error": 2.3265611659439855e-11,
+          "trace": [],
+          "target_population": 0.9925115098228801,
+          "non_target_excitation": 0.005059836615668195,
+          "amplitude": 0.09751258379841109,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "protocols": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12836750402949137
+          ],
+          "ground_population": 0.0024284471874455376,
+          "maximum_continuum_pseudostate_population": 0.007291374537617388,
+          "continuum_pseudostate_population": 0.005060667907743375,
+          "sector_population": [
+            0.007118233577221252,
+            0.9925595608402331,
+            0.0003222055825622413
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0339082838016127,
+          "mean_work": 3.028239502698755,
+          "positive_work_integral": 3.0293156859084434,
+          "negative_work_integral": -0.0010761832096877486,
+          "energy_work_discrepancy": -0.005668781102857512,
+          "max_norm_error": 3.285149929865838e-13,
+          "trace": [],
+          "target_populations": [
+            6.5015727326690356e-18,
+            0.9925108840506504
+          ],
+          "drives": [
+            {
+              "channel": 1,
+              "amplitude": 0.09751258379841109,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.005060668761904141,
+          "protocol": "single_reference"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1194368517112023,
+            0.12836750402949137
+          ],
+          "ground_population": 0.290782836847189,
+          "maximum_continuum_pseudostate_population": 0.20474420637637752,
+          "continuum_pseudostate_population": 0.20474420637637752,
+          "sector_population": [
+            0.29632756354004436,
+            0.5083300995152319,
+            0.19534233694383982
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.462757387881681,
+          "mean_work": 2.458964064641828,
+          "positive_work_integral": 2.997203845023905,
+          "negative_work_integral": -0.5382397803820755,
+          "energy_work_discrepancy": -0.0037933232398530414,
+          "max_norm_error": 8.837375276016246e-13,
+          "trace": [],
+          "target_populations": [
+            0.23034635144338758,
+            0.274126498325332
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09405941851080743,
+              "omega": 2.349937825649788,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09751258379841109,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.2047443133840915,
+          "protocol": "dual_individual_pi_simultaneous"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.06187062570986853,
+            0.06649687831962318
+          ],
+          "ground_population": 0.0035317015184956634,
+          "maximum_continuum_pseudostate_population": 0.08862040768121489,
+          "continuum_pseudostate_population": 0.08862040768121489,
+          "sector_population": [
+            0.005753709388144983,
+            0.908576626891372,
+            0.08566966371950602
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.918223079714624,
+          "mean_work": 2.9137166302228423,
+          "positive_work_integral": 2.913728680776271,
+          "negative_work_integral": -1.2050553427751937e-05,
+          "energy_work_discrepancy": -0.004506449491781694,
+          "max_norm_error": 9.771072839726003e-13,
+          "trace": [],
+          "target_populations": [
+            0.44106425574554803,
+            0.46678362657418826
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.06769792697637579,
+              "omega": 2.349937825649788,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.07018329351572652,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.08862041616176808,
+          "protocol": "dual_simultaneous_equal_total_fluence"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.11943685171120244,
+            0.1283675038975087
+          ],
+          "ground_population": 9.700889357410638e-06,
+          "maximum_continuum_pseudostate_population": 0.24112580794653288,
+          "continuum_pseudostate_population": 0.24112116326625121,
+          "sector_population": [
+            0.0028134460849214503,
+            0.7642880308562572,
+            0.23289852305874875
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.064033291009414,
+          "mean_work": 3.0601374927491407,
+          "positive_work_integral": 3.101809287481242,
+          "negative_work_integral": -0.04167179473210063,
+          "energy_work_discrepancy": -0.00389579826027342,
+          "max_norm_error": 3.517186542012496e-13,
+          "trace": [],
+          "target_populations": [
+            0.7549047610875422,
+            0.003964256054788211
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09405941851080743,
+              "omega": 2.349937825649788,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09751258379841109,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.24112128196831217,
+          "protocol": "dual_individual_pi_sequential_0_then_1"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.06187062574282132,
+            0.06649687828667003
+          ],
+          "ground_population": 0.03407355074311988,
+          "maximum_continuum_pseudostate_population": 0.10592267901834039,
+          "continuum_pseudostate_population": 0.10592097999248636,
+          "sector_population": [
+            0.03533537475614431,
+            0.861367219869143,
+            0.10329740537455047
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.68467429340298,
+          "mean_work": 2.6811112155536208,
+          "positive_work_integral": 2.685194817105276,
+          "negative_work_integral": -0.004083601551654688,
+          "energy_work_discrepancy": -0.003563077849359164,
+          "max_norm_error": 3.057554209817681e-13,
+          "trace": [],
+          "target_populations": [
+            0.7084720233119617,
+            0.15153343684120518
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.06769792699440401,
+              "omega": 2.349937825649788,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.07018329353441662,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.10592098910371328,
+          "protocol": "dual_sequential_equal_total_fluence"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.12836750402949137,
+            0.0
+          ],
+          "ground_population": 0.9999544631410923,
+          "maximum_continuum_pseudostate_population": 9.699610197860281e-05,
+          "continuum_pseudostate_population": 4.337295080487474e-05,
+          "sector_population": [
+            0.9999899767809316,
+            2.6377021346774744e-06,
+            7.385517001139745e-06
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.00027231167035354336,
+          "mean_work": 0.00027179195182021625,
+          "positive_work_integral": 0.09333820505724469,
+          "negative_work_integral": -0.09306641310542456,
+          "energy_work_discrepancy": -5.197185333271162e-07,
+          "max_norm_error": 7.038813976123492e-14,
+          "trace": [],
+          "target_populations": [
+            6.436835088457232e-07,
+            8.877969427786915e-11
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09751258379841109,
+              "omega": 3.0256919208816617,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 4.4893086619195396e-05,
+          "protocol": "wrong_gauge_same_amplitude_and_frequency"
+        }
+      ],
+      "fluence_interpretation": "Sum integral of classical field amplitude squared; proxy only for equal canonical far-field irradiation geometry, not actual incident energy in this model.",
+      "target_gauge_channel": 1,
+      "basis_size_check": {
+        "basis_form_pairs": 64,
+        "coarse_while_retuned": {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12776981036683113
+          ],
+          "ground_population": 0.0026679080922826673,
+          "maximum_continuum_pseudostate_population": 0.007919182738131702,
+          "continuum_pseudostate_population": 0.0019108150229054464,
+          "sector_population": [
+            0.004550187246424883,
+            0.9954356032366432,
+            1.4209515998896234e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0244766007196846,
+          "mean_work": 3.018821930881108,
+          "positive_work_integral": 3.020477196306157,
+          "negative_work_integral": -0.0016552654250521098,
+          "energy_work_discrepancy": -0.005654669838576432,
+          "max_norm_error": 9.33142452197444e-13,
+          "trace": [],
+          "target_population": 0.9954212759732977,
+          "non_target_excitation": 0.0019108159344196738,
+          "amplitude": 0.09728530410527472,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        "lower_basis_frequency_Ritz": 3.0269687501113864,
+        "target_population_absolute_difference": 0.002910391922647304
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "delta": 0.1,
+      "seed": 329,
+      "duration": 72.0,
+      "base_step": 0.035,
+      "base_cutoff": 13.0,
+      "sector_counts": [
+        46,
+        82,
+        113
+      ],
+      "omega_Ritz": 3.0065703512474315,
+      "target_idx": 47,
+      "target_branches": [
+        0,
+        1
+      ],
+      "breakup_from_ground_Ritz": 3.644737714022205,
+      "one_photon_below_breakup": true,
+      "two_photon_above_breakup": true,
+      "time_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845653069198296,
+          "maximum_continuum_pseudostate_population": 0.007336915113031572,
+          "continuum_pseudostate_population": 0.00449803628143859,
+          "sector_population": [
+            0.006510310666046508,
+            0.9930921583051479,
+            0.0003975310270645185
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.013068957790649,
+          "mean_work": 3.007509556416894,
+          "positive_work_integral": 3.008816803876048,
+          "negative_work_integral": -0.0013072474591534443,
+          "energy_work_discrepancy": -0.005559401373754991,
+          "max_norm_error": 1.741162769519633e-12,
+          "trace": [],
+          "target_population": 0.9930173978421951,
+          "non_target_excitation": 0.0044980368508850555,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "time_scan_duration": [
+        72.0
+      ],
+      "detuning_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261848806913
+          ],
+          "ground_population": 0.514672837903625,
+          "maximum_continuum_pseudostate_population": 0.005773535908791091,
+          "continuum_pseudostate_population": 0.0016141741281710952,
+          "sector_population": [
+            0.5151641006367771,
+            0.48380071174493466,
+            0.0010351876164769946
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.4641542147080338,
+          "mean_work": 1.461452656520974,
+          "positive_work_integral": 2.122944501403865,
+          "negative_work_integral": -0.6614918448828884,
+          "energy_work_discrepancy": -0.0027015581870597494,
+          "max_norm_error": 1.8112178423734804e-12,
+          "trace": [],
+          "target_population": 0.4837129872739851,
+          "non_target_excitation": 0.0016141748223899022,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": -0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": -4
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845653069198296,
+          "maximum_continuum_pseudostate_population": 0.007336915113031572,
+          "continuum_pseudostate_population": 0.00449803628143859,
+          "sector_population": [
+            0.006510310666046508,
+            0.9930921583051479,
+            0.0003975310270645185
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.013068957790649,
+          "mean_work": 3.007509556416894,
+          "positive_work_integral": 3.008816803876048,
+          "negative_work_integral": -0.0013072474591534443,
+          "energy_work_discrepancy": -0.005559401373754991,
+          "max_norm_error": 1.741162769519633e-12,
+          "trace": [],
+          "target_population": 0.9930173978421951,
+          "non_target_excitation": 0.0044980368508850555,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0,
+          "detuning_times_duration": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261857274073
+          ],
+          "ground_population": 0.42123828073367964,
+          "maximum_continuum_pseudostate_population": 0.006113399081844285,
+          "continuum_pseudostate_population": 0.004466807615755247,
+          "sector_population": [
+            0.42468858780751684,
+            0.5743613132847011,
+            0.0009500989058810711
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.7540633189863863,
+          "mean_work": 1.7508258012079798,
+          "positive_work_integral": 2.432686940139003,
+          "negative_work_integral": -0.6818611389310247,
+          "energy_work_discrepancy": -0.003237517778406529,
+          "max_norm_error": 1.900923862763193e-12,
+          "trace": [],
+          "target_population": 0.5742949108387595,
+          "non_target_excitation": 0.004466808427560864,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.05555555555555555,
+          "phase": 0.0,
+          "detuning_times_duration": 4
+        }
+      ],
+      "area_scan": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.03158565462527681
+          ],
+          "ground_population": 0.5005880191365342,
+          "maximum_continuum_pseudostate_population": 0.0006538797791520709,
+          "continuum_pseudostate_population": 0.0003785980291245717,
+          "sector_population": [
+            0.5009327089901583,
+            0.49903500442899307,
+            3.228657894533379e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 1.5026770170329995,
+          "mean_work": 1.4999069319166727,
+          "positive_work_integral": 1.4999240520515709,
+          "negative_work_integral": -1.7120134898295112e-05,
+          "energy_work_discrepancy": -0.0027700851163268148,
+          "max_norm_error": 1.9035883980222934e-12,
+          "trace": [],
+          "target_population": 0.4990333826449082,
+          "non_target_excitation": 0.00037859821855779074,
+          "amplitude": 0.048370219359930855,
+          "rotating_wave_area_reference": 0.7853981633974483,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845653069198296,
+          "maximum_continuum_pseudostate_population": 0.007336915113031572,
+          "continuum_pseudostate_population": 0.00449803628143859,
+          "sector_population": [
+            0.006510310666046508,
+            0.9930921583051479,
+            0.0003975310270645185
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.013068957790649,
+          "mean_work": 3.007509556416894,
+          "positive_work_integral": 3.008816803876048,
+          "negative_work_integral": -0.0013072474591534443,
+          "energy_work_discrepancy": -0.005559401373754991,
+          "max_norm_error": 1.741162769519633e-12,
+          "trace": [],
+          "target_population": 0.9930173978421951,
+          "non_target_excitation": 0.0044980368508850555,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "space_time_checks": [
+        {
+          "variant": "L01",
+          "sector_counts": [
+            46,
+            82,
+            0
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.00028944935607828703,
+          "maximum_continuum_pseudostate_population": 0.004114123269138955,
+          "continuum_pseudostate_population": 0.004114063952849281,
+          "sector_population": [
+            0.004351461382446526,
+            0.9956485386174506,
+            0.0
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0184704257777866,
+          "mean_work": 3.0128967996640683,
+          "positive_work_integral": 3.0131611468655652,
+          "negative_work_integral": -0.00026434720149537904,
+          "energy_work_discrepancy": -0.005573626113718255,
+          "max_norm_error": 1.2293499551674358e-12,
+          "trace": [],
+          "target_population": 0.995596486070078,
+          "non_target_excitation": 0.004114064573843711,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012",
+          "sector_counts": [
+            46,
+            82,
+            113
+          ],
+          "cutoff": 13.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845653069198296,
+          "maximum_continuum_pseudostate_population": 0.007336915113031572,
+          "continuum_pseudostate_population": 0.00449803628143859,
+          "sector_population": [
+            0.006510310666046508,
+            0.9930921583051479,
+            0.0003975310270645185
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.013068957790649,
+          "mean_work": 3.007509556416894,
+          "positive_work_integral": 3.008816803876048,
+          "negative_work_integral": -0.0013072474591534443,
+          "energy_work_discrepancy": -0.005559401373754991,
+          "max_norm_error": 1.741162769519633e-12,
+          "trace": [],
+          "target_population": 0.9930173978421951,
+          "non_target_excitation": 0.0044980368508850555,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_dt_half",
+          "sector_counts": [
+            46,
+            82,
+            113
+          ],
+          "cutoff": 13.0,
+          "dt": 0.01749696233292831,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845250681485897,
+          "maximum_continuum_pseudostate_population": 0.00733845668530979,
+          "continuum_pseudostate_population": 0.004497984269771714,
+          "sector_population": [
+            0.0065102222006293495,
+            0.9930922505962227,
+            0.00039752720002679206
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0130689193756006,
+          "mean_work": 3.0116778151475527,
+          "positive_work_integral": 3.0129876691311264,
+          "negative_work_integral": -0.0013098539835734605,
+          "energy_work_discrepancy": -0.0013911042280478902,
+          "max_norm_error": 3.12105896682624e-12,
+          "trace": [],
+          "target_population": 0.9930174900912544,
+          "non_target_excitation": 0.004497984840597015,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        {
+          "variant": "L012_higher_cut",
+          "sector_counts": [
+            54,
+            100,
+            139
+          ],
+          "cutoff": 18.0,
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024847524880381266,
+          "maximum_continuum_pseudostate_population": 0.007336649047111536,
+          "continuum_pseudostate_population": 0.00449757799147971,
+          "sector_population": [
+            0.006509069404328962,
+            0.9930933056068528,
+            0.0003976249916706491
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0130685773123713,
+          "mean_work": 3.0075093186069424,
+          "positive_work_integral": 3.0088167116600313,
+          "negative_work_integral": -0.0013073930530887287,
+          "energy_work_discrepancy": -0.005559258705428949,
+          "max_norm_error": 9.879430606929418e-12,
+          "trace": [],
+          "target_population": 0.9930176689555692,
+          "non_target_excitation": 0.004497578556392674,
+          "amplitude": 0.09674043871986171,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        }
+      ],
+      "protocols": [
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12634261850110723
+          ],
+          "ground_population": 0.0024845653069198296,
+          "maximum_continuum_pseudostate_population": 0.007336915113031572,
+          "continuum_pseudostate_population": 0.00449803628143859,
+          "sector_population": [
+            0.006510310666046508,
+            0.9930921583051479,
+            0.0003975310270645185
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.013068957790649,
+          "mean_work": 3.007509556416894,
+          "positive_work_integral": 3.008816803876048,
+          "negative_work_integral": -0.0013072474591534443,
+          "energy_work_discrepancy": -0.005559401373754991,
+          "max_norm_error": 1.741162769519633e-12,
+          "trace": [],
+          "target_populations": [
+            2.2306920297928864e-10,
+            0.9930173978421951
+          ],
+          "drives": [
+            {
+              "channel": 1,
+              "amplitude": 0.09674043871986171,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.004498036627815782,
+          "protocol": "single_reference"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.11903152918367778,
+            0.12634261850110723
+          ],
+          "ground_population": 0.28739004727419204,
+          "maximum_continuum_pseudostate_population": 0.2206307539352335,
+          "continuum_pseudostate_population": 0.2206307539352335,
+          "sector_population": [
+            0.295210712029048,
+            0.49562501701409156,
+            0.20916427095503226
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.5033953303130714,
+          "mean_work": 2.499575158070997,
+          "positive_work_integral": 2.985204058388949,
+          "negative_work_integral": -0.4856289003179546,
+          "energy_work_discrepancy": -0.0038201722420745376,
+          "max_norm_error": 1.855071651846174e-12,
+          "trace": [],
+          "target_populations": [
+            0.22221052376981984,
+            0.26976851861054285
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09389968218933789,
+              "omega": 2.337389712876533,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09674043871986171,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.22063091034544524,
+          "protocol": "dual_individual_pi_simultaneous"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.06128907720374858,
+            0.06505354129735857
+          ],
+          "ground_population": 0.003225782038506275,
+          "maximum_continuum_pseudostate_population": 0.0947753321723679,
+          "continuum_pseudostate_population": 0.0947753321723679,
+          "sector_population": [
+            0.006503694503785594,
+            0.9027379756572379,
+            0.09075832983662888
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.920139871912433,
+          "mean_work": 2.915679852021647,
+          "positive_work_integral": 2.915682906481572,
+          "negative_work_integral": -3.054459924609078e-06,
+          "energy_work_discrepancy": -0.00446001989078626,
+          "max_norm_error": 2.347677607872356e-12,
+          "trace": [],
+          "target_populations": [
+            0.437121159515249,
+            0.46487770835455217
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.06737901488950566,
+              "omega": 2.337389712876533,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.06941743900452742,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 0.09477535009169247,
+          "protocol": "dual_simultaneous_equal_total_fluence"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.1190315291836779,
+            0.12634261851102926
+          ],
+          "ground_population": 1.0064682998152229e-05,
+          "maximum_continuum_pseudostate_population": 0.28018321696418164,
+          "continuum_pseudostate_population": 0.280183190470556,
+          "sector_population": [
+            0.005935293729145051,
+            0.7256264214280724,
+            0.2684382848439949
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.1673851671969593,
+          "mean_work": 3.1633276729076583,
+          "positive_work_integral": 3.1793476558477365,
+          "negative_work_integral": -0.016019982940081782,
+          "energy_work_discrepancy": -0.004057494289301022,
+          "max_norm_error": 1.212363542890671e-12,
+          "trace": [],
+          "target_populations": [
+            0.7157441750388854,
+            0.004062539939312893
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09389968218933789,
+              "omega": 2.337389712876533,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.09674043871986171,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.2801832203388035,
+          "protocol": "dual_individual_pi_sequential_0_then_1"
+        },
+        {
+          "dt": 0.03499392466585662,
+          "total_duration": 144.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.06128907720127028,
+            0.06505354129983679
+          ],
+          "ground_population": 0.0350966724308419,
+          "maximum_continuum_pseudostate_population": 0.12242210198450444,
+          "continuum_pseudostate_population": 0.122422089290766,
+          "sector_population": [
+            0.03789210642373158,
+            0.8439640331103762,
+            0.11814386046618279
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 2.7193020840768445,
+          "mean_work": 2.715699978445937,
+          "positive_work_integral": 2.7179375958501306,
+          "negative_work_integral": -0.002237617404195063,
+          "energy_work_discrepancy": -0.0036021056309074595,
+          "max_norm_error": 2.9043434324194095e-13,
+          "trace": [],
+          "target_populations": [
+            0.689125204108734,
+            0.15335602517727218
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.06737901488814337,
+              "omega": 2.337389712876533,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            },
+            {
+              "channel": 1,
+              "amplitude": 0.0694174390031239,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 72.0
+            }
+          ],
+          "other_populations": 0.12242209828315187,
+          "protocol": "dual_sequential_equal_total_fluence"
+        },
+        {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.12634261850110723,
+            0.0
+          ],
+          "ground_population": 0.9896054815181456,
+          "maximum_continuum_pseudostate_population": 9.925748093565045e-05,
+          "continuum_pseudostate_population": 4.4772782564997556e-05,
+          "sector_population": [
+            0.9896360036598919,
+            0.010350108155557342,
+            1.3888184508846202e-05
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 0.031389053113603065,
+          "mean_work": 0.0313311934743135,
+          "positive_work_integral": 0.10819631919863766,
+          "negative_work_integral": -0.07686512572432412,
+          "energy_work_discrepancy": -5.785963928956611e-05,
+          "max_norm_error": 4.973799150320701e-14,
+          "trace": [],
+          "target_populations": [
+            9.751565668313931e-07,
+            0.010347091050135721
+          ],
+          "drives": [
+            {
+              "channel": 0,
+              "amplitude": 0.09674043871986171,
+              "omega": 3.0065703512474315,
+              "duration": 72.0,
+              "phase": 0.0,
+              "delay": 0.0
+            }
+          ],
+          "other_populations": 4.6452275151801295e-05,
+          "protocol": "wrong_gauge_same_amplitude_and_frequency"
+        }
+      ],
+      "fluence_interpretation": "Sum integral of classical field amplitude squared; proxy only for equal canonical far-field irradiation geometry, not actual incident energy in this model.",
+      "target_gauge_channel": 1,
+      "basis_size_check": {
+        "basis_form_pairs": 64,
+        "coarse_while_retuned": {
+          "dt": 0.03498542274052478,
+          "total_duration": 72.0,
+          "absolute_start": 0.0,
+          "fluences": [
+            0.0,
+            0.12568952586991522
+          ],
+          "ground_population": 0.002760005399602575,
+          "maximum_continuum_pseudostate_population": 0.010031359389970908,
+          "continuum_pseudostate_population": 0.006152670096171787,
+          "sector_population": [
+            0.008239512698018746,
+            0.9911132712774544,
+            0.0006472160244067921
+          ],
+          "initial_internal_energy": 0.0,
+          "final_internal_energy": 3.0178063507248862,
+          "mean_work": 3.012235383554917,
+          "positive_work_integral": 3.013581771550543,
+          "negative_work_integral": -0.0013463879956250558,
+          "energy_work_discrepancy": -0.005570967169969077,
+          "max_norm_error": 1.2012613126444194e-13,
+          "trace": [],
+          "target_population": 0.9910873239899799,
+          "non_target_excitation": 0.00615267061041753,
+          "amplitude": 0.09649007851085994,
+          "rotating_wave_area_reference": 1.5707963267948966,
+          "detuning": 0.0,
+          "phase": 0.0
+        },
+        "lower_basis_frequency_Ritz": 3.008063363999793,
+        "target_population_absolute_difference": 0.0019300738522152194
+      }
+    }
+  ],
+  "fixed_carrier_calibration": {
+    "candidate": "II_rank2_eta_0.5",
+    "seed": 329,
+    "bright_line": 0,
+    "numeric_reference_frequency": 3.3490372561610093,
+    "equal_per_channel_amplitude_dual": {
+      "dt": 0.03498542274052478,
+      "total_duration": 72.0,
+      "absolute_start": 0.0,
+      "fluences": [
+        0.16141286228937834,
+        0.16141286224874785
+      ],
+      "ground_population": 0.47014178310574223,
+      "maximum_continuum_pseudostate_population": 0.024213727549748553,
+      "continuum_pseudostate_population": 0.020780526510516,
+      "sector_population": [
+        0.47701309579119994,
+        0.5093885553684676,
+        0.013598348829363532
+      ],
+      "initial_internal_energy": 0.0,
+      "final_internal_energy": 1.6533470018908958,
+      "mean_work": 1.6502066861339921,
+      "positive_work_integral": 3.059849338905078,
+      "negative_work_integral": -1.4096426527710866,
+      "energy_work_discrepancy": -0.0031403157569036555,
+      "max_norm_error": 1.0981549003474811e-11,
+      "trace": [],
+      "target_populations": [
+        0.2365856922363782,
+        0.2720745855529595
+      ],
+      "drives": [
+        {
+          "channel": 0,
+          "amplitude": 0.1093458198587879,
+          "omega": 3.3490372561610093,
+          "duration": 72.0,
+          "phase": 0.0,
+          "delay": 0.0
+        },
+        {
+          "channel": 1,
+          "amplitude": 0.1093458198587879,
+          "omega": 2.7328845982665486,
+          "duration": 72.0,
+          "phase": 0.0,
+          "delay": 0.0
+        }
+      ],
+      "other_populations": 0.021197939104920183
+    },
+    "probes": [
+      {
+        "probe": "reference",
+        "delta": 0.0,
+        "current_transition_Ritz": 3.3490372561610093,
+        "dt": 0.03498542274052478,
+        "total_duration": 72.0,
+        "absolute_start": 0.0,
+        "fluences": [
+          0.16141286228937834,
+          0.0
+        ],
+        "ground_population": 0.0020824898185364924,
+        "maximum_continuum_pseudostate_population": 0.00863231858171929,
+        "continuum_pseudostate_population": 0.00047013762831577243,
+        "sector_population": [
+          0.0021566196634256346,
+          0.9974473726637428,
+          0.00039600767218018866
+        ],
+        "initial_internal_energy": 0.0,
+        "final_internal_energy": 3.3436142418558945,
+        "mean_work": 3.3359623335261657,
+        "positive_work_integral": 3.33742925554994,
+        "negative_work_integral": -0.001466922023772365,
+        "energy_work_discrepancy": -0.00765190832972884,
+        "max_norm_error": 1.4598322550796183e-12,
+        "trace": [],
+        "target_populations": [
+          0.9974473478976889
+        ],
+        "drives": [
+          {
+            "channel": 0,
+            "amplitude": 0.1093458198587879,
+            "omega": 3.3490372561610093,
+            "duration": 72.0,
+            "phase": 0.0,
+            "delay": 0.0
+          }
+        ],
+        "other_populations": 0.0004701622837746111
+      },
+      {
+        "probe": "coarser_fixed_carrier",
+        "delta": 0.0,
+        "current_transition_Ritz": 3.3722727848204808,
+        "dt": 0.03498542274052478,
+        "total_duration": 72.0,
+        "absolute_start": 0.0,
+        "fluences": [
+          0.16141286228937834,
+          0.0
+        ],
+        "ground_population": 0.12070938861864383,
+        "maximum_continuum_pseudostate_population": 0.20339174498296703,
+        "continuum_pseudostate_population": 0.19942906701919194,
+        "sector_population": [
+          0.23899236587545714,
+          0.6798616049217409,
+          0.08114602919796554
+        ],
+        "initial_internal_energy": 0.0,
+        "final_internal_energy": 3.6290521796221213,
+        "mean_work": 3.6206694608449586,
+        "positive_work_integral": 3.7266118114447653,
+        "negative_work_integral": -0.10594235059980472,
+        "energy_work_discrepancy": -0.00838271877716279,
+        "max_norm_error": 4.8366866067794945e-12,
+        "trace": [],
+        "target_populations": [
+          0.6798615383211054
+        ],
+        "drives": [
+          {
+            "channel": 0,
+            "amplitude": 0.1093458198587879,
+            "omega": 3.3490372561610093,
+            "duration": 72.0,
+            "phase": 0.0,
+            "delay": 0.0
+          }
+        ],
+        "other_populations": 0.1994290730602507
+      },
+      {
+        "probe": "mass_mismatch_fixed_carrier",
+        "delta": 0.1,
+        "current_transition_Ritz": 3.3340708520461977,
+        "dt": 0.03498542274052478,
+        "total_duration": 72.0,
+        "absolute_start": 0.0,
+        "fluences": [
+          0.16141286228937834,
+          0.0
+        ],
+        "ground_population": 0.02630687013147876,
+        "maximum_continuum_pseudostate_population": 0.010407339943168111,
+        "continuum_pseudostate_population": 0.004713852887114631,
+        "sector_population": [
+          0.02857092845329351,
+          0.9694034494282101,
+          0.0020256221186681408
+        ],
+        "initial_internal_energy": 0.0,
+        "final_internal_energy": 3.263913572013908,
+        "mean_work": 3.25650868852797,
+        "positive_work_integral": 3.3196835317694466,
+        "negative_work_integral": -0.06317484324147683,
+        "energy_work_discrepancy": -0.00740488348593793,
+        "max_norm_error": 8.508971305332125e-12,
+        "trace": [],
+        "target_populations": [
+          0.9689792385156429
+        ],
+        "drives": [
+          {
+            "channel": 0,
+            "amplitude": 0.1093458198587879,
+            "omega": 3.3490372561610093,
+            "duration": 72.0,
+            "phase": 0.0,
+            "delay": 0.0
+          }
+        ],
+        "other_populations": 0.004713891352878252
+      }
+    ]
+  }
+}

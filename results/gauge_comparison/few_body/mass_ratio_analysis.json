@@ -1,0 +1,386 @@
+{
+  "masses": "A varied; B,C fixed. Neither infinite-mass nor continuum limit inferred from m_A=100.",
+  "scope": "Only A-2/A-5: no assumption that the lowest numerical upper identifies the rigorous dissociation channel.",
+  "case_source": "results/gauge_comparison/few_body/refined_thresholds_stage4.json",
+  "raw_source": "results/gauge_comparison/few_body/mass_ratio_raw_stage4.json",
+  "heavy_source": "results/gauge_comparison/few_body/mass_ratio_heavy_raw_stage4.json",
+  "restart_source": "results/gauge_comparison/few_body/mass_ratio_restarts_stage4.json",
+  "figure": "results/gauge_comparison/figures/stage4/mass_thresholds.png",
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -7.021293498919299,
+      "threshold_lower": -21.042133126636397,
+      "threshold_upper": -6.6190376285346995,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -5.941259362938777,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -5.941259362938777,
+      "four_plus_two_upper": -5.559518814267349,
+      "two_neutral_trimers_upper": -6.6190376285346995,
+      "gap_lower_from_rational_threshold": -14.020839627717098,
+      "numerical_margin_to_threshold_upper": 0.4022558703845993,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.1313653862065447,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.7823317268335264,
+        "AB": 1.6040054492037352,
+        "AC": 1.6045372350256897,
+        "BB": 1.8699371846982795,
+        "BC": 1.8741509128026004,
+        "CC": 1.8959202479314121
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -10.887778632441638,
+      "threshold_lower": -33.924224740613774,
+      "threshold_upper": -10.398467791536364,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -8.799233895768182,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -8.799233895768182,
+      "four_plus_two_upper": -8.799233895768182,
+      "two_neutral_trimers_upper": -10.398467791536364,
+      "gap_lower_from_rational_threshold": -23.036446108172136,
+      "numerical_margin_to_threshold_upper": 0.489310840905274,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.1723729991569538,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.1096094778653003,
+        "AB": 1.055703771707828,
+        "AC": 1.0401626361560106,
+        "BB": 1.327477465840816,
+        "BC": 1.2773852303215278,
+        "CC": 1.2909205075530423
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -12.987606276545655,
+      "threshold_lower": -40.603615000100255,
+      "threshold_upper": -11.828808748665608,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -10.005313465241894,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -10.005313465241894,
+      "four_plus_two_upper": -10.005313465241894,
+      "two_neutral_trimers_upper": -11.828808748665608,
+      "gap_lower_from_rational_threshold": -27.6160087235546,
+      "numerical_margin_to_threshold_upper": 1.158797527880047,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.04602353977662865,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.8466675837031004,
+        "AB": 0.8708588516166549,
+        "AC": 0.8701694900116145,
+        "BB": 1.107618128656178,
+        "BC": 1.0990196097623552,
+        "CC": 1.104974781899304
+      }
+    },
+    {
+      "candidate": "I_rank1_matched",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -14.027122653631666,
+      "threshold_lower": -49.60922354152741,
+      "threshold_upper": -12.920391859437702,
+      "lowest_estimated_parts": [
+        "AC2",
+        "AB2"
+      ],
+      "charged_upper": -10.915641474273308,
+      "charged_parts": [
+        "C",
+        "AC",
+        "AB2"
+      ],
+      "five_plus_one_upper": -10.915641474273308,
+      "four_plus_two_upper": -10.915641474273308,
+      "two_neutral_trimers_upper": -12.920391859437702,
+      "gap_lower_from_rational_threshold": -35.58210088789575,
+      "numerical_margin_to_threshold_upper": 1.1067307941939646,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.12098264050417207,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7815909136767766,
+        "AB": 0.7936846785565834,
+        "AC": 0.8163244574103874,
+        "BB": 0.9910060384778151,
+        "BC": 1.0341364587313722,
+        "CC": 1.0316257890580995
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -14.7053676651143,
+      "threshold_lower": -28.059393723484828,
+      "threshold_upper": -13.672000030844684,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -10.090582192410066,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -10.090582192410066,
+      "four_plus_two_upper": -9.315244146864169,
+      "two_neutral_trimers_upper": -13.672000030844684,
+      "gap_lower_from_rational_threshold": -13.354026058370527,
+      "numerical_margin_to_threshold_upper": 1.0333676342696165,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.14749733384051744,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.2178490424329522,
+        "AB": 1.0426418475260422,
+        "AC": 1.0473748943512091,
+        "BB": 1.2493053888841053,
+        "BC": 1.0844998680727977,
+        "CC": 1.2575513577510893
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -21.17764307051093,
+      "threshold_lower": -43.74109390354082,
+      "threshold_upper": -19.975652835975172,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -14.836877464893266,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -14.836877464893266,
+      "four_plus_two_upper": -13.847956940467602,
+      "two_neutral_trimers_upper": -19.975652835975172,
+      "gap_lower_from_rational_threshold": -22.563450833029894,
+      "numerical_margin_to_threshold_upper": 1.2019902345357565,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.27790320690726134,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7778562100600204,
+        "AB": 0.7231101595003911,
+        "AC": 0.7206297614921668,
+        "BB": 0.9433807351868216,
+        "BC": 0.8228857251015892,
+        "CC": 0.9320857864364142
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -23.85588785159889,
+      "threshold_lower": -51.76170575760748,
+      "threshold_upper": -22.329449930090327,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -16.65283628958003,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -16.65283628958003,
+      "four_plus_two_upper": -15.540103378701364,
+      "two_neutral_trimers_upper": -22.329449930090327,
+      "gap_lower_from_rational_threshold": -27.90581790600859,
+      "numerical_margin_to_threshold_upper": 1.5264379215085633,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.23469308344717632,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.6471194097155056,
+        "AB": 0.6220727504140795,
+        "AC": 0.6319394111912662,
+        "BB": 0.8221408980158821,
+        "BC": 0.7350354508952882,
+        "CC": 0.8409037176717998
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -25.887711887747653,
+      "threshold_lower": -62.492042603669056,
+      "threshold_upper": -24.1206935242087,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -18.11647367378409,
+      "charged_parts": [
+        "C",
+        "A2B2C"
+      ],
+      "five_plus_one_upper": -18.11647367378409,
+      "four_plus_two_upper": -16.841242419220343,
+      "two_neutral_trimers_upper": -24.1206935242087,
+      "gap_lower_from_rational_threshold": -36.60433071592141,
+      "numerical_margin_to_threshold_upper": 1.767018363538952,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.6435778130445229,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.5804166580713013,
+        "AB": 0.5838852451176538,
+        "AC": 0.5753362940647972,
+        "BB": 0.7866147265066853,
+        "BC": 0.6923060298480792,
+        "CC": 0.7709124763422422
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 1,
+      "hexamer_upper": -12.728200101122686,
+      "threshold_lower": -25.358840439296074,
+      "threshold_upper": -11.819080798830768,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -9.006485984948425,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -9.006485984948425,
+      "four_plus_two_upper": -8.34223839083456,
+      "two_neutral_trimers_upper": -11.819080798830768,
+      "gap_lower_from_rational_threshold": -12.630640338173388,
+      "numerical_margin_to_threshold_upper": 0.9091193022919182,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.09577654815644365,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 1.3824128926053958,
+        "AB": 1.1634819030601102,
+        "AC": 1.162238619734708,
+        "BB": 1.3327872964364156,
+        "BC": 1.1169613472555118,
+        "CC": 1.330412447789382
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 4,
+      "hexamer_upper": -16.8759434724832,
+      "threshold_lower": -31.197709880276555,
+      "threshold_upper": -15.801390815367089,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -11.41600558294039,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -11.41600558294039,
+      "four_plus_two_upper": -10.467887433151384,
+      "two_neutral_trimers_upper": -15.801390815367089,
+      "gap_lower_from_rational_threshold": -14.321766407793355,
+      "numerical_margin_to_threshold_upper": 1.0745526571161115,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.16806519279070287,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.8969502498271871,
+        "AB": 0.8187334235156943,
+        "AC": 0.8104065663996443,
+        "BB": 1.0334985016784757,
+        "BC": 0.8825059378442727,
+        "CC": 1.0200083029757703
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 10,
+      "hexamer_upper": -18.70481270247625,
+      "threshold_lower": -35.29999164209273,
+      "threshold_upper": -17.29059057869624,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -12.37038591460419,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -12.37038591460419,
+      "four_plus_two_upper": -11.361429218684535,
+      "two_neutral_trimers_upper": -17.29059057869624,
+      "gap_lower_from_rational_threshold": -16.595178939616478,
+      "numerical_margin_to_threshold_upper": 1.4142221237800108,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.4332186865904539,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7322514399023493,
+        "AB": 0.7084459486047745,
+        "AC": 0.7056080820055268,
+        "BB": 0.9231592632640799,
+        "BC": 0.8002744200479891,
+        "CC": 0.9112639653924052
+      }
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "m_A_over_m_B": 100,
+      "hexamer_upper": -19.68020794374239,
+      "threshold_lower": -41.72403660462347,
+      "threshold_upper": -18.427228369216106,
+      "lowest_estimated_parts": [
+        "ABC",
+        "ABC"
+      ],
+      "charged_upper": -13.199510160891345,
+      "charged_parts": [
+        "A",
+        "AB2C2"
+      ],
+      "five_plus_one_upper": -13.199510160891345,
+      "four_plus_two_upper": -12.13159749103253,
+      "two_neutral_trimers_upper": -18.427228369216106,
+      "gap_lower_from_rational_threshold": -22.043828660881083,
+      "numerical_margin_to_threshold_upper": 1.2529795745262824,
+      "stability_certified": false,
+      "hexamer_last_rung_delta": -0.2274969259280688,
+      "hexamer_rms_species_pair_distance": {
+        "AA": 0.7234527875004996,
+        "AB": 0.6866245478718219,
+        "AC": 0.692591992854231,
+        "BB": 0.9059258393597657,
+        "BC": 0.7894237464447204,
+        "CC": 0.9185014964058351
+      }
+    }
+  ]
+}

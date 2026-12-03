@@ -1,0 +1,4220 @@
+{
+  "units": "same dimensionless Coulomb convention as Stage III",
+  "mass_perturbation": "m_A fixed; m_B=1\u2212delta; m_C=1+delta; reflection-closed common basis",
+  "meaning": "Forbidden oscillator ratios are relative to the same overlap-tracked line in its previously allowed channel. Opposite delta reverses static cross-alpha.",
+  "unresolved": [
+    "surrounding-cluster fields",
+    "gauge kinetic mixing",
+    "strong static field ionization"
+  ],
+  "cases": [
+    {
+      "candidate": "I_rank1_matched",
+      "eta": 1.0,
+      "seed": 329,
+      "basis_ladder": [
+        36,
+        64,
+        96
+      ],
+      "rows": [
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -3.2998717058259643,
+          "threshold": -2.25,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              2.728350957470856
+            ]
+          ],
+          "trk": [
+            [
+              9.036271149689266
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998
+            ]
+          ],
+          "trk_relative_error": 0.004030127743252029,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 2.317272202285128e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.2178651108322245,
+              "gap_Ritz": 1.0820065949937399,
+              "dipole_z": [
+                0.9262449896894989
+              ],
+              "oscillator_weight": [
+                1.856571362004552
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000002793,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -3.2960383623557554,
+          "threshold": -2.357142857142857,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              2.8974737242026993
+            ]
+          ],
+          "trk": [
+            [
+              9.06750927779322
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303
+            ]
+          ],
+          "trk_relative_error": 0.004120154923410446,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 1.7365850761892942e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.1900031202265637,
+              "gap_Ritz": 1.1060352421291917,
+              "dipole_z": [
+                -0.8605718014192015
+              ],
+              "oscillator_weight": [
+                1.6382236212818357
+              ],
+              "reference_wavefunction_overlap_squared": 0.9152180167250182,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -3.308166399645478,
+          "threshold": -2.25,
+          "rank0": 123,
+          "rank1": 245,
+          "alpha": [
+            [
+              2.7841151972004705
+            ]
+          ],
+          "trk": [
+            [
+              9.003799587457559
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998
+            ]
+          ],
+          "trk_relative_error": 0.00042217638417341174,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 1.1729897276373928e-12,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.323706960197032,
+              "gap_Ritz": 0.9844594394484458,
+              "dipole_z": [
+                -0.7559447999133345
+              ],
+              "oscillator_weight": [
+                1.1251436954155656
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999942,
+              "below_exact_breakup": true
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -3.3045723332769015,
+          "threshold": -2.357142857142857,
+          "rank0": 123,
+          "rank1": 245,
+          "alpha": [
+            [
+              2.97341377841581
+            ]
+          ],
+          "trk": [
+            [
+              9.033459209899306
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303
+            ]
+          ],
+          "trk_relative_error": 0.0003495098210641465,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 4.2553154086151543e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.300256926112728,
+              "gap_Ritz": 1.0043154071641736,
+              "dipole_z": [
+                -0.6124811251756943
+              ],
+              "oscillator_weight": [
+                0.7535039617751603
+              ],
+              "reference_wavefunction_overlap_squared": 0.823831486282804,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -3.3088056221522923,
+          "threshold": -2.25,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              2.7873015547524727
+            ]
+          ],
+          "trk": [
+            [
+              9.000658824537677
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998
+            ]
+          ],
+          "trk_relative_error": 7.320272640873626e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 9.199838979286431e-13,
+          "rank2": 525,
+          "quadrupole_hermiticity": 8.334485328790923e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.352496175546923,
+              "gap_Ritz": 0.9563094466053692,
+              "dipole_z": [
+                0.6830136189944134
+              ],
+              "oscillator_weight": [
+                0.8922512567239964
+              ],
+              "reference_wavefunction_overlap_squared": 1.000000000000131,
+              "below_exact_breakup": true
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.015,
+          "mass": [
+            1.0,
+            0.985,
+            1.015
+          ],
+          "ground_Ritz": -3.3087248930250914,
+          "threshold": -2.2667493796526053,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              2.7916134437678006
+            ]
+          ],
+          "trk": [
+            [
+              9.001333957826894
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.000675151909178
+            ]
+          ],
+          "trk_relative_error": 7.319516665107314e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 2.33106271452898e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.3520086771387216,
+              "gap_Ritz": 0.9567162158863698,
+              "dipole_z": [
+                -0.6775956084566841
+              ],
+              "oscillator_weight": [
+                0.8785253467630276
+              ],
+              "reference_wavefunction_overlap_squared": 0.992597428836449,
+              "below_exact_breakup": true
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.05,
+          "mass": [
+            1.0,
+            0.95,
+            1.05
+          ],
+          "ground_Ritz": -3.307908935050057,
+          "threshold": -2.3048780487804876,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              2.8354620470315584
+            ]
+          ],
+          "trk": [
+            [
+              9.008176498956296
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.00751879699248
+            ]
+          ],
+          "trk_relative_error": 7.30169959828479e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 1.7056705665773127e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.347632239482243,
+              "gap_Ritz": 0.9602766955678139,
+              "dipole_z": [
+                -0.6237343298294568
+              ],
+              "oscillator_weight": [
+                0.7471807610645061
+              ],
+              "reference_wavefunction_overlap_squared": 0.9214880332732753,
+              "below_exact_breakup": true
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -3.3052228239879873,
+          "threshold": -2.357142857142857,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              2.983159127258932
+            ]
+          ],
+          "trk": [
+            [
+              9.030951866754023
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303
+            ]
+          ],
+          "trk_relative_error": 7.185101638521769e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 7.720386460897354e-13,
+          "rank2": 525,
+          "quadrupole_hermiticity": 4.6503048570467526e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.3377396508555623,
+              "gap_Ritz": 0.9674831731324249,
+              "dipole_z": [
+                0.46497039913632854
+              ],
+              "oscillator_weight": [
+                0.4183348326087833
+              ],
+              "reference_wavefunction_overlap_squared": 0.7240125019420789,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.2,
+          "mass": [
+            1.0,
+            0.8,
+            1.2
+          ],
+          "ground_Ritz": -3.294534366927397,
+          "threshold": -2.454545454545454,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              3.624375226776038
+            ]
+          ],
+          "trk": [
+            [
+              9.12552153356461
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.125
+            ]
+          ],
+          "trk_relative_error": 5.715436324496065e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 2.1690373246423515e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 2,
+              "energy_Ritz": -2.1371682598648425,
+              "gap_Ritz": 1.1573661070625545,
+              "dipole_z": [
+                0.549997784134741
+              ],
+              "oscillator_weight": [
+                0.700200852736044
+              ],
+              "reference_wavefunction_overlap_squared": 0.31695051482599784,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": -0.1,
+          "mass": [
+            1.0,
+            1.1,
+            0.9
+          ],
+          "ground_Ritz": -3.3052228239879926,
+          "threshold": -2.357142857142857,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              2.9831801030233693
+            ]
+          ],
+          "trk": [
+            [
+              9.030950833956478
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303
+            ]
+          ],
+          "trk_relative_error": 7.17366461872522e-05,
+          "mixed_alpha_normalized": null,
+          "odd_hermiticity": 2.874307325159003e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -2.3379875125380765,
+              "gap_Ritz": 0.9672353114499161,
+              "dipole_z": [
+                0.4635270382678651
+              ],
+              "oscillator_weight": [
+                0.4156351643799349
+              ],
+              "reference_wavefunction_overlap_squared": 0.723957722533132,
+              "below_exact_breakup": false
+            }
+          ],
+          "basis_form_pairs": 96
+        }
+      ],
+      "reflection_swap_relative_covariance_error": 7.03134363765787e-06,
+      "stage3_replication_note": "Reflection augmentation keeps exact equal-mass parity while broken-mass lines tracked by global-vector overlaps."
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "seed": 329,
+      "basis_ladder": [
+        36,
+        64,
+        96
+      ],
+      "rows": [
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.82267326777759,
+          "threshold": -2.25,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              0.5488539664729797,
+              9.615202030258439e-16
+            ],
+            [
+              9.615202030258439e-16,
+              0.6357850423075353
+            ]
+          ],
+          "trk": [
+            [
+              9.013671225911256,
+              -1.834748947987455e-14
+            ],
+            [
+              -1.8347489479861624e-14,
+              5.990966252501159
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0015149144902371254,
+          "mixed_alpha_normalized": 1.6277018501715854e-15,
+          "odd_hermiticity": 2.2608085329393543e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.43421986884682,
+              "gap_Ritz": 3.3884533989307704,
+              "dipole_z": [
+                0.8391642511992397,
+                5.869508466294246e-15
+              ],
+              "oscillator_weight": [
+                4.77227499997323,
+                2.3347209462353875e-28
+              ],
+              "reference_wavefunction_overlap_squared": 1.000000000000023,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 4.8922598681938574e-29
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.074864940013847,
+              "gap_Ritz": 2.7478083277637433,
+              "dipole_z": [
+                -3.259607348429147e-15,
+                -0.8875502349824765
+              ],
+              "oscillator_weight": [
+                5.839114715198987e-29,
+                4.329146848365143
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999956,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.3487910943478545e-29
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.793036939624208,
+          "threshold": -2.357142857142857,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              0.5566612164634757,
+              -0.04270069055001062
+            ],
+            [
+              -0.04270069055001063,
+              0.6483808942619247
+            ]
+          ],
+          "trk": [
+            [
+              9.044245038439346,
+              -0.4273514896981493
+            ],
+            [
+              -0.4273514896981493,
+              6.051093984309805
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.001557286422156017,
+          "mixed_alpha_normalized": -0.07107621816477197,
+          "odd_hermiticity": 1.6974209289076807e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4183439871395054,
+              "gap_Ritz": 3.3746929524847022,
+              "dipole_z": [
+                0.8421476796078252,
+                0.006596994458817859
+              ],
+              "oscillator_weight": [
+                4.786750297311231,
+                0.00029373554163329664
+              ],
+              "reference_wavefunction_overlap_squared": 0.9958647360803747,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 6.136429171964351e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.058594853023845,
+              "gap_Ritz": 2.734442086600363,
+              "dipole_z": [
+                -0.06146105105071191,
+                0.8944620165097571
+              ],
+              "oscillator_weight": [
+                0.020658495563542767,
+                4.375448044459205
+              ],
+              "reference_wavefunction_overlap_squared": 0.994090711843905,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004721458317783798
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.829560890559327,
+          "threshold": -2.25,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.5486674897612641,
+              -4.47169494386603e-15
+            ],
+            [
+              -4.47169494386603e-15,
+              0.6388825834351023
+            ]
+          ],
+          "trk": [
+            [
+              9.009047036717202,
+              4.5613536907771667e-14
+            ],
+            [
+              4.5613536907797516e-14,
+              6.018760856114131
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0019255781582603311,
+          "mixed_alpha_normalized": -7.552783402760307e-15,
+          "odd_hermiticity": 2.2608085329393543e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.457288105738846,
+              "gap_Ritz": 3.3722727848204808,
+              "dipole_z": [
+                0.8257434913976718,
+                1.5932576932062974e-13
+              ],
+              "oscillator_weight": [
+                4.598784000743311,
+                1.7120827111233814e-25
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000422,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 3.722903077958551e-26
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.088263259032659,
+              "gap_Ritz": 2.7412976315266677,
+              "dipole_z": [
+                -4.1206948695178835e-14,
+                0.8865088228262125
+              ],
+              "oscillator_weight": [
+                9.309515951222485e-27,
+                4.308760065124233
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000115,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 2.1606020782115813e-27
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.800068803240474,
+          "threshold": -2.357142857142857,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.5566185497778817,
+              -0.04367641507674756
+            ],
+            [
+              -0.04367641507674756,
+              0.6518617387640366
+            ]
+          ],
+          "trk": [
+            [
+              9.039899149322459,
+              -0.43231569117214175
+            ],
+            [
+              -0.4323156911721417,
+              6.08044405901676
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.002081407624520078,
+          "mixed_alpha_normalized": -0.0725087472079054,
+          "odd_hermiticity": 1.6974209289076807e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4417331494486274,
+              "gap_Ritz": 3.3583356537918463,
+              "dipole_z": [
+                0.8281370383506154,
+                0.015581885496621673
+              ],
+              "oscillator_weight": [
+                4.606366759093665,
+                0.0016307752554391886
+              ],
+              "reference_wavefunction_overlap_squared": 0.9944458828706287,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00035402635975952015
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.073109581550423,
+              "gap_Ritz": 2.726959221690051,
+              "dipole_z": [
+                -0.06620566175868933,
+                0.8932218633509398
+              ],
+              "oscillator_weight": [
+                0.023905558867001075,
+                4.351383181189314
+              ],
+              "reference_wavefunction_overlap_squared": 0.9929013763600525,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.005493783900793411
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.835210862786066,
+          "threshold": -2.25,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5487772589880604,
+              -1.9190839557113487e-15
+            ],
+            [
+              -1.9190839557111468e-15,
+              0.6397964946434898
+            ]
+          ],
+          "trk": [
+            [
+              9.00173711746335,
+              6.725070834819712e-13
+            ],
+            [
+              6.725070834819906e-13,
+              6.00341081875975
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0003538706810651775,
+          "mixed_alpha_normalized": -3.238731858571293e-15,
+          "odd_hermiticity": 7.754087010530109e-14,
+          "rank2": 535,
+          "quadrupole_hermiticity": 5.701293200289616e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4861736066250564,
+              "gap_Ritz": 3.3490372561610093,
+              "dipole_z": [
+                0.7980777199568736,
+                -3.001422750513441e-14
+              ],
+              "oscillator_weight": [
+                4.266191518407029,
+                6.033986230297684e-27
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999725,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.4143730313707854e-27
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.102326264519517,
+              "gap_Ritz": 2.7328845982665486,
+              "dipole_z": [
+                7.022907553674636e-15,
+                0.8812082294157123
+              ],
+              "oscillator_weight": [
+                2.695784624427848e-28,
+                4.244322514321274
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999982,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 6.351507491081745e-29
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.015,
+          "mass": [
+            1.0,
+            0.985,
+            1.015
+          ],
+          "ground_Ritz": -6.83455126331794,
+          "threshold": -2.2667493796526053,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5489545160420489,
+              -0.0064814284045222334
+            ],
+            [
+              -0.006481428404522234,
+              0.6400865031653337
+            ]
+          ],
+          "trk": [
+            [
+              9.00241438663436,
+              -0.0637607897672603
+            ],
+            [
+              -0.0637607897672603,
+              6.004764930534909
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.000675151909178,
+              -0.06365393244158814
+            ],
+            [
+              -0.06365393244158747,
+              6.001350303818358
+            ]
+          ],
+          "trk_relative_error": 0.0003544933541685476,
+          "mixed_alpha_normalized": -0.010934104294471616,
+          "odd_hermiticity": 9.892441073642685e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4858516826431236,
+              "gap_Ritz": 3.3486995806748165,
+              "dipole_z": [
+                0.7980728656889523,
+                0.004802623365894234
+              ],
+              "oscillator_weight": [
+                4.265709476027433,
+                0.00015447679216330575
+              ],
+              "reference_wavefunction_overlap_squared": 0.9997950260805061,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 3.621362238367128e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.102016461086613,
+              "gap_Ritz": 2.732534802231327,
+              "dipole_z": [
+                0.01047519228558514,
+                -0.8813361850297359
+              ],
+              "oscillator_weight": [
+                0.0005996801936137675,
+                4.245011784756699
+              ],
+              "reference_wavefunction_overlap_squared": 0.9998043401077585,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00014126702681183204
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.05,
+          "mass": [
+            1.0,
+            0.95,
+            1.05
+          ],
+          "ground_Ritz": -6.82787827897047,
+          "threshold": -2.3048780487804876,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5507533103820358,
+              -0.021723939422346954
+            ],
+            [
+              -0.021723939422346954,
+              0.6430309532063335
+            ]
+          ],
+          "trk": [
+            [
+              9.009279571969381,
+              -0.21302206756492054
+            ],
+            [
+              -0.2130220675649206,
+              6.0184909676877085
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.00751879699248,
+              -0.2126636935899388
+            ],
+            [
+              -0.21266369358993878,
+              6.015037593984961
+            ]
+          ],
+          "trk_relative_error": 0.0003607928644224475,
+          "mixed_alpha_normalized": -0.03650430509929412,
+          "odd_hermiticity": 2.0971164862463489e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4825905818153884,
+              "gap_Ritz": 3.3452876971550816,
+              "dipole_z": [
+                -0.7980243410067747,
+                -0.01605627007065246
+              ],
+              "oscillator_weight": [
+                4.260845094486587,
+                0.0017248558182563697
+              ],
+              "reference_wavefunction_overlap_squared": 0.9977189218840457,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00040481542511092096
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.098884318309139,
+              "gap_Ritz": 2.728993960661331,
+              "dipole_z": [
+                -0.0350226259678547,
+                0.8826333133421274
+              ],
+              "oscillator_weight": [
+                0.006694682455900293,
+                4.251999456460959
+              ],
+              "reference_wavefunction_overlap_squared": 0.9978169662324293,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0015744786716112224
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.805831570565616,
+          "threshold": -2.357142857142857,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5567687555020758,
+              -0.044246988810036754
+            ],
+            [
+              -0.044246988810036754,
+              0.6528967873233769
+            ]
+          ],
+          "trk": [
+            [
+              9.03213657660719,
+              -0.4292810168528854
+            ],
+            [
+              -0.4292810168528854,
+              6.064190363329519
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.00038162544023377675,
+          "mixed_alpha_normalized": -0.07338782671743205,
+          "odd_hermiticity": 1.451508255412823e-13,
+          "rank2": 535,
+          "quadrupole_hermiticity": 4.578737974660485e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.471760718519418,
+              "gap_Ritz": 3.3340708520461977,
+              "dipole_z": [
+                0.7978723002771637,
+                0.03241812437991336
+              ],
+              "oscillator_weight": [
+                4.244940392795178,
+                0.007007782090221645
+              ],
+              "reference_wavefunction_overlap_squared": 0.9908304957740535,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0016508552398322863
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.088562347265511,
+              "gap_Ritz": 2.7172692233001046,
+              "dipole_z": [
+                0.07074071607387433,
+                -0.886953723276874
+              ],
+              "oscillator_weight": [
+                0.027195783101254766,
+                4.275280242804041
+              ],
+              "reference_wavefunction_overlap_squared": 0.991150019062389,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0063611696910464465
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.2,
+          "mass": [
+            1.0,
+            0.8,
+            1.2
+          ],
+          "ground_Ritz": -6.716900730282882,
+          "threshold": -2.454545454545454,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5822176937435122,
+              -0.09532078717083989
+            ],
+            [
+              -0.09532078717083989,
+              0.6949493358885395
+            ]
+          ],
+          "trk": [
+            [
+              9.127155292157275,
+              -0.8854742374212802
+            ],
+            [
+              -0.8854742374212801,
+              6.254159670387599
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.125,
+              -0.883883476483184
+            ],
+            [
+              -0.8838834764831842,
+              6.249999999999999
+            ]
+          ],
+          "trk_relative_error": 0.00046691357386749547,
+          "mixed_alpha_normalized": -0.1498540028678428,
+          "odd_hermiticity": 1.0286055372002643e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.427202958372146,
+              "gap_Ritz": 3.289697771910736,
+              "dipole_z": [
+                0.7974325962193914,
+                0.06702284549199457
+              ],
+              "oscillator_weight": [
+                4.183829372551206,
+                0.029555051506891927
+              ],
+              "reference_wavefunction_overlap_squared": 0.9627315085288177,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.007064114923231181
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.047313029289026,
+              "gap_Ritz": 2.669587700993856,
+              "dipole_z": [
+                -0.1470772802571157,
+                0.9049731705868884
+              ],
+              "oscillator_weight": [
+                0.11549558132564774,
+                4.372658860490229
+              ],
+              "reference_wavefunction_overlap_squared": 0.9628032285579433,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.026413124144950857
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": -0.1,
+          "mass": [
+            1.0,
+            1.1,
+            0.9
+          ],
+          "ground_Ritz": -6.805831570565583,
+          "threshold": -2.357142857142857,
+          "rank0": 180,
+          "rank1": 360,
+          "alpha": [
+            [
+              0.5567687555020697,
+              0.04424698881003014
+            ],
+            [
+              0.04424698881003014,
+              0.6528967873233821
+            ]
+          ],
+          "trk": [
+            [
+              9.032136576606254,
+              0.42928101685382114
+            ],
+            [
+              0.4292810168538212,
+              6.064190363327861
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              0.42854956435548347
+            ],
+            [
+              0.4285495643554832,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.00038162544009483424,
+          "mixed_alpha_normalized": 0.07338782671742118,
+          "odd_hermiticity": 7.672976008955935e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.471760718519382,
+              "gap_Ritz": 3.334070852046201,
+              "dipole_z": [
+                -0.7978723002771423,
+                0.03241812437986738
+              ],
+              "oscillator_weight": [
+                4.2449403927949545,
+                0.007007782090201774
+              ],
+              "reference_wavefunction_overlap_squared": 0.9908304957740856,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0016508552398276925
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.088562347265526,
+              "gap_Ritz": 2.7172692233000566,
+              "dipole_z": [
+                0.07074071607386835,
+                0.8869537232768762
+              ],
+              "oscillator_weight": [
+                0.027195783101249683,
+                4.275280242803986
+              ],
+              "reference_wavefunction_overlap_squared": 0.991150019062403,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00636116969104534
+            }
+          ],
+          "basis_form_pairs": 96
+        }
+      ],
+      "reflection_swap_relative_covariance_error": 1.4328867192512277e-14,
+      "stage3_replication_note": "Reflection augmentation keeps exact equal-mass parity while broken-mass lines tracked by global-vector overlaps.",
+      "projected_dc_bias_channel1": [
+        {
+          "field": -0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020480999764913577,
+          "chosen_reference_index": 14,
+          "reference_overlap_ground": 0.9992802168035771,
+          "alpha_at_bias": [
+            [
+              0.5485577939075867,
+              -2.858823221928209e-07
+            ],
+            [
+              -2.8588232219281315e-07,
+              0.6450314390419774
+            ]
+          ],
+          "normalized_cross_response": -4.806021007682235e-07
+        },
+        {
+          "field": -0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0002876398149611603,
+          "chosen_reference_index": 2,
+          "reference_overlap_ground": 0.9998991861518178,
+          "alpha_at_bias": [
+            [
+              0.5463203560675933,
+              -7.173026337986062e-10
+            ],
+            [
+              -7.173026337995262e-10,
+              0.6399987296840749
+            ]
+          ],
+          "normalized_cross_response": -1.2130792612717128e-09
+        },
+        {
+          "field": 0.0,
+          "field_channel": 1,
+          "E0_dressed_Ritz": 0.0,
+          "chosen_reference_index": 0,
+          "reference_overlap_ground": 1.0,
+          "alpha_at_bias": [
+            [
+              0.545897467388031,
+              -2.5500753110201665e-14
+            ],
+            [
+              -2.550075311020164e-14,
+              0.639063617882785
+            ]
+          ],
+          "normalized_cross_response": -4.3174311438812576e-14
+        },
+        {
+          "field": 0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0002876398149611603,
+          "chosen_reference_index": 2,
+          "reference_overlap_ground": 0.9998991861518178,
+          "alpha_at_bias": [
+            [
+              0.5463203560675933,
+              -7.173026337986062e-10
+            ],
+            [
+              -7.173026337995262e-10,
+              0.6399987296840749
+            ]
+          ],
+          "normalized_cross_response": -1.2130792612717128e-09
+        },
+        {
+          "field": 0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020480999764913577,
+          "chosen_reference_index": 14,
+          "reference_overlap_ground": 0.9992802168035771,
+          "alpha_at_bias": [
+            [
+              0.5485577939075867,
+              -2.858823221928209e-07
+            ],
+            [
+              -2.8588232219281315e-07,
+              0.6450314390419774
+            ]
+          ],
+          "normalized_cross_response": -4.806021007682235e-07
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_0.5",
+      "eta": 0.5,
+      "seed": 1171,
+      "basis_ladder": [
+        36,
+        64,
+        96
+      ],
+      "rows": [
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.817685090603794,
+          "threshold": -2.25,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              0.5482313073973475,
+              2.3525742458328563e-14
+            ],
+            [
+              2.3525742458328563e-14,
+              0.6361443048306649
+            ]
+          ],
+          "trk": [
+            [
+              8.99718658606157,
+              5.465575977126556e-13
+            ],
+            [
+              5.465575977126556e-13,
+              5.997754440309579
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.00033279233421304666,
+          "mixed_alpha_normalized": 3.983672249001098e-14,
+          "odd_hermiticity": 2.2608085329393543e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.42648009005832,
+              "gap_Ritz": 3.3912050005454737,
+              "dipole_z": [
+                0.8363950246858549,
+                -4.1354335551375714e-13
+              ],
+              "oscillator_weight": [
+                4.7446799332836465,
+                1.1599149185355126e-24
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999176,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 2.4446642025287708e-25
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.066722531402353,
+              "gap_Ritz": 2.750962559201441,
+              "dipole_z": [
+                -2.1097110891704756e-13,
+                -0.8886977169961184
+              ],
+              "oscillator_weight": [
+                2.448841331141949e-25,
+                4.345330404072254
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999958,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 5.635569918565921e-26
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.788065919664179,
+          "threshold": -2.357142857142857,
+          "rank0": 69,
+          "rank1": 138,
+          "alpha": [
+            [
+              0.5559974348136263,
+              -0.04192032587078721
+            ],
+            [
+              -0.0419203258707872,
+              0.6483914334701163
+            ]
+          ],
+          "trk": [
+            [
+              9.027385211363598,
+              -0.42459752361388686
+            ],
+            [
+              -0.42459752361388686,
+              6.057747992268636
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.0006355240375443657,
+          "mixed_alpha_normalized": -0.06981835657085422,
+          "odd_hermiticity": 1.6974209289076807e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4109311267686664,
+              "gap_Ritz": 3.3771347928955127,
+              "dipole_z": [
+                -0.8393893469174246,
+                -0.004614892282346366
+              ],
+              "oscillator_weight": [
+                4.758885952269856,
+                0.0001438472381031218
+              ],
+              "reference_wavefunction_overlap_squared": 0.9961686414013,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 3.022708246128712e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.049882946735579,
+              "gap_Ritz": 2.7381829729286,
+              "dipole_z": [
+                -0.05866253079751946,
+                0.8953279797534275
+              ],
+              "oscillator_weight": [
+                0.018845777163905827,
+                4.38992170638004
+              ],
+              "reference_wavefunction_overlap_squared": 0.9945155981662585,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004292964299685924
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.83328724995887,
+          "threshold": -2.25,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.5481327629882008,
+              -9.100184436628931e-15
+            ],
+            [
+              -9.100184436628981e-15,
+              0.6401479737931042
+            ]
+          ],
+          "trk": [
+            [
+              9.00134182726317,
+              -8.723574389109281e-13
+            ],
+            [
+              -8.723574389109281e-13,
+              6.010702687098234
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0009972098319551014,
+          "mixed_alpha_normalized": -1.5362685010353017e-14,
+          "odd_hermiticity": 2.2608085329393543e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4677152931883626,
+              "gap_Ritz": 3.3655719567705074,
+              "dipole_z": [
+                0.8154192906689816,
+                -3.9595260970536304e-16
+              ],
+              "oscillator_weight": [
+                4.475595607848549,
+                1.0552984382754216e-30
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999527,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 2.3578949725145317e-31
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.096354197385667,
+              "gap_Ritz": 2.736933052573203,
+              "dipole_z": [
+                3.269909597746154e-14,
+                0.8846290835776177
+              ],
+              "oscillator_weight": [
+                5.852826660254669e-27,
+                4.28367581939907
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999987,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.3663094284001458e-27
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.803889867735349,
+          "threshold": -2.357142857142857,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.5560727306420443,
+              -0.043964262919497066
+            ],
+            [
+              -0.043964262919497066,
+              0.6530976952187066
+            ]
+          ],
+          "trk": [
+            [
+              9.031535543517652,
+              -0.4290608929424823
+            ],
+            [
+              -0.4290608929424823,
+              6.071562969486392
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.001014440128394937,
+          "mixed_alpha_normalized": -0.0729532966469791,
+          "odd_hermiticity": 1.6974209289076807e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4523680115531667,
+              "gap_Ritz": 3.3515218561821825,
+              "dipole_z": [
+                0.8174334563085927,
+                0.01948893046534329
+              ],
+              "oscillator_weight": [
+                4.47895675265762,
+                0.0025459394095688143
+              ],
+              "reference_wavefunction_overlap_squared": 0.993834095245007,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0005684224140048156
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.081524992140137,
+              "gap_Ritz": 2.722364875595212,
+              "dipole_z": [
+                0.06756846753780556,
+                -0.891075756338229
+              ],
+              "oscillator_weight": [
+                0.024857901730096714,
+                4.323202557361513
+              ],
+              "reference_wavefunction_overlap_squared": 0.9925396006443313,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0057498813438127926
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -6.835502177700306,
+          "threshold": -2.25,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.548489779681295,
+              -7.668442319513138e-09
+            ],
+            [
+              -7.668442319516526e-09,
+              0.6396454946756688
+            ]
+          ],
+          "trk": [
+            [
+              9.001121361120624,
+              2.9431906374902117e-07
+            ],
+            [
+              2.94319063749238e-07,
+              6.004251060791159
+            ]
+          ],
+          "trk_reference": [
+            [
+              8.999999999999998,
+              0.0
+            ],
+            [
+              2.4530874247010007e-16,
+              5.999999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0004064540089860208,
+          "mixed_alpha_normalized": -1.2946524956372414e-08,
+          "odd_hermiticity": 7.754087010530109e-14,
+          "rank2": 533,
+          "quadrupole_hermiticity": 5.701293200289616e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4759037663877193,
+              "gap_Ritz": 3.3595984113125867,
+              "dipole_z": [
+                -0.8121474014193487,
+                1.9047079546758902e-05
+              ],
+              "oscillator_weight": [
+                4.4318706965033865,
+                2.4376657421158126e-09
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000058,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 5.500308806479977e-10
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.099581051823218,
+              "gap_Ritz": 2.7359211258770877,
+              "dipole_z": [
+                -3.6494748314230564e-06,
+                -0.8835812754221205
+              ],
+              "oscillator_weight": [
+                7.287764233899734e-11,
+                4.2719540855944285
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999944,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.7059556558613307e-11
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.015,
+          "mass": [
+            1.0,
+            0.985,
+            1.015
+          ],
+          "ground_Ritz": -6.834842312411949,
+          "threshold": -2.2667493796526053,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.5486662619079644,
+              -0.006465121536542591
+            ],
+            [
+              -0.006465121536542591,
+              0.6399340608855544
+            ]
+          ],
+          "trk": [
+            [
+              9.001796658897351,
+              -0.06371757966336808
+            ],
+            [
+              -0.06371757966336808,
+              6.005604122844653
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.000675151909178,
+              -0.06365393244158814
+            ],
+            [
+              -0.06365393244158747,
+              6.001350303818358
+            ]
+          ],
+          "trk_relative_error": 0.00040672576664714836,
+          "mixed_alpha_normalized": -0.010910758733122819,
+          "odd_hermiticity": 7.237211173202974e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4755605392581375,
+              "gap_Ritz": 3.3592817731538114,
+              "dipole_z": [
+                0.8121874682893844,
+                0.0031783756158984535
+              ],
+              "oscillator_weight": [
+                4.431890255603264,
+                6.78714096965716e-05
+              ],
+              "reference_wavefunction_overlap_squared": 0.999855285142026,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.5314325441782185e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.099253050488469,
+              "gap_Ritz": 2.7355892619234794,
+              "dipole_z": [
+                -0.010167507358126578,
+                0.8837238811166924
+              ],
+              "oscillator_weight": [
+                0.0005656006198311254,
+                4.2728147916576145
+              ],
+              "reference_wavefunction_overlap_squared": 0.9998286100244376,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0001323719017579285
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.05,
+          "mass": [
+            1.0,
+            0.95,
+            1.05
+          ],
+          "ground_Ritz": -6.8281666161394465,
+          "threshold": -2.3048780487804876,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.5504570661917481,
+              -0.02166755908313275
+            ],
+            [
+              -0.02166755908313275,
+              0.642863542286246
+            ]
+          ],
+          "trk": [
+            [
+              9.008641843549437,
+              -0.21287487690389467
+            ],
+            [
+              -0.21287487690389467,
+              6.019319210705179
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.00751879699248,
+              -0.2126636935899388
+            ],
+            [
+              -0.21266369358993878,
+              6.015037593984961
+            ]
+          ],
+          "trk_relative_error": 0.00040944532224299496,
+          "mixed_alpha_normalized": -0.03642410300155666,
+          "odd_hermiticity": 5.89387617846039e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.472090241457546,
+              "gap_Ritz": 3.3560763746819005,
+              "dipole_z": [
+                0.812587644793339,
+                0.010638522346745987
+              ],
+              "oscillator_weight": [
+                4.4320256035232735,
+                0.0007596690825230869
+              ],
+              "reference_wavefunction_overlap_squared": 0.9983907604176637,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00017140448871034994
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.095937170097422,
+              "gap_Ritz": 2.732229446042025,
+              "dipole_z": [
+                -0.03399502691018793,
+                0.885168458133041
+              ],
+              "oscillator_weight": [
+                0.006315066697744655,
+                4.281530313424904
+              ],
+              "reference_wavefunction_overlap_squared": 0.998090500746539,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.001474955503162857
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -6.806110639574773,
+          "threshold": -2.357142857142857,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.5564437442406038,
+              -0.0441201216165653
+            ],
+            [
+              -0.0441201216165653,
+              0.6526750601135701
+            ]
+          ],
+          "trk": [
+            [
+              9.031428578179119,
+              -0.42896039598535285
+            ],
+            [
+              -0.42896039598535274,
+              6.06497847502093
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              -0.42854956435548336
+            ],
+            [
+              -0.4285495643554834,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.00041792303813196043,
+          "mixed_alpha_normalized": -0.0732112058055756,
+          "odd_hermiticity": 5.895920678943102e-14,
+          "rank2": 533,
+          "quadrupole_hermiticity": 4.578737974660485e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4605830775068585,
+              "gap_Ritz": 3.3455275620679146,
+              "dipole_z": [
+                0.8139163480285964,
+                0.021287401345186842
+              ],
+              "oscillator_weight": [
+                4.432555183771881,
+                0.0030320747539965016
+              ],
+              "reference_wavefunction_overlap_squared": 0.993546403863353,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0006840467017979365
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.084984449398342,
+              "gap_Ritz": 2.721126190176431,
+              "dipole_z": [
+                -0.06862038189228581,
+                0.889989743409048
+              ],
+              "oscillator_weight": [
+                0.025626242963402313,
+                4.310708753307404
+              ],
+              "reference_wavefunction_overlap_squared": 0.9922949943800017,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.005944786444628277
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.2,
+          "mass": [
+            1.0,
+            0.8,
+            1.2
+          ],
+          "ground_Ritz": -6.7171366040306335,
+          "threshold": -2.454545454545454,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.5817312680912494,
+              -0.09492242276840089
+            ],
+            [
+              -0.09492242276840089,
+              0.6944175369166519
+            ]
+          ],
+          "trk": [
+            [
+              9.126083854828503,
+              -0.8845801165915935
+            ],
+            [
+              -0.8845801165915936,
+              6.25471769973743
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.125,
+              -0.883883476483184
+            ],
+            [
+              -0.8838834764831842,
+              6.249999999999999
+            ]
+          ],
+          "trk_relative_error": 0.0004438067543735199,
+          "mixed_alpha_normalized": -0.14934726389845465,
+          "odd_hermiticity": 1.0286055372002643e-13,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4134879948424524,
+              "gap_Ritz": 3.303648609188181,
+              "dipole_z": [
+                0.8194273171068993,
+                0.04233222777252814
+              ],
+              "oscillator_weight": [
+                4.43654324342108,
+                0.01184039229711383
+              ],
+              "reference_wavefunction_overlap_squared": 0.973953169035841,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0026688328384202875
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.040789018256228,
+              "gap_Ritz": 2.6763475857744057,
+              "dipole_z": [
+                -0.14229475877489053,
+                0.9102457020004325
+              ],
+              "oscillator_weight": [
+                0.10838029259530876,
+                4.434960800297624
+              ],
+              "reference_wavefunction_overlap_squared": 0.9681882347364257,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.024437711509882012
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": -0.1,
+          "mass": [
+            1.0,
+            1.1,
+            0.9
+          ],
+          "ground_Ritz": -6.806110639574769,
+          "threshold": -2.357142857142857,
+          "rank0": 178,
+          "rank1": 357,
+          "alpha": [
+            [
+              0.5564437939715027,
+              0.04412014393187423
+            ],
+            [
+              0.04412014393187423,
+              0.6526750453787437
+            ]
+          ],
+          "trk": [
+            [
+              9.031429030379972,
+              0.42896093873822794
+            ],
+            [
+              0.42896093873822794,
+              6.064978421937075
+            ]
+          ],
+          "trk_reference": [
+            [
+              9.03030303030303,
+              0.42854956435548347
+            ],
+            [
+              0.4285495643554832,
+              6.06060606060606
+            ]
+          ],
+          "trk_relative_error": 0.00041793762368548136,
+          "mixed_alpha_normalized": 0.07321124038959341,
+          "odd_hermiticity": 3.8320527582300165e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 1,
+              "energy_Ritz": -3.4605923254943027,
+              "gap_Ritz": 3.345518314080466,
+              "dipole_z": [
+                -0.8139062250252079,
+                0.021328329105861965
+              ],
+              "oscillator_weight": [
+                4.432432672996223,
+                0.003043736653862614
+              ],
+              "reference_wavefunction_overlap_squared": 0.993546054251394,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.000686696646833694
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 0,
+              "energy_Ritz": -4.084988667137603,
+              "gap_Ritz": 2.7211219724371656,
+              "dipole_z": [
+                0.06862880176740174,
+                0.8899863063729188
+              ],
+              "oscillator_weight": [
+                0.025632492414099928,
+                4.310668776930324
+              ],
+              "reference_wavefunction_overlap_squared": 0.9922944497244452,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.005946291339125599
+            }
+          ],
+          "basis_form_pairs": 96
+        }
+      ],
+      "reflection_swap_relative_covariance_error": 7.060240768042042e-08,
+      "stage3_replication_note": "Reflection augmentation keeps exact equal-mass parity while broken-mass lines tracked by global-vector overlaps.",
+      "projected_dc_bias_channel1": [
+        {
+          "field": -0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020471557029253518,
+          "chosen_reference_index": 14,
+          "reference_overlap_ground": 0.9992806745959807,
+          "alpha_at_bias": [
+            [
+              0.5487847735664274,
+              -3.1937689809994027e-07
+            ],
+            [
+              -3.193768980999512e-07,
+              0.6446231434937135
+            ]
+          ],
+          "normalized_cross_response": -5.369693848142542e-07
+        },
+        {
+          "field": -0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.00028750879583583355,
+          "chosen_reference_index": 2,
+          "reference_overlap_ground": 0.9998992464004377,
+          "alpha_at_bias": [
+            [
+              0.5470162159925029,
+              -9.792843048913541e-08
+            ],
+            [
+              -9.792843048913855e-08,
+              0.6405437660051614
+            ]
+          ],
+          "normalized_cross_response": -1.654376259112048e-07
+        },
+        {
+          "field": 0.0,
+          "field_channel": 1,
+          "E0_dressed_Ritz": 0.0,
+          "chosen_reference_index": 0,
+          "reference_overlap_ground": 1.0,
+          "alpha_at_bias": [
+            [
+              0.5461742600764103,
+              -8.687209051655463e-08
+            ],
+            [
+              -8.687209051655586e-08,
+              0.6387722771757381
+            ]
+          ],
+          "normalized_cross_response": -1.4707593853336783e-07
+        },
+        {
+          "field": 0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.00028750879583583355,
+          "chosen_reference_index": 2,
+          "reference_overlap_ground": 0.9998992464004377,
+          "alpha_at_bias": [
+            [
+              0.5470162159925029,
+              -9.792843048913541e-08
+            ],
+            [
+              -9.792843048913855e-08,
+              0.6405437660051614
+            ]
+          ],
+          "normalized_cross_response": -1.654376259112048e-07
+        },
+        {
+          "field": 0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020471557029253518,
+          "chosen_reference_index": 14,
+          "reference_overlap_ground": 0.9992806745959807,
+          "alpha_at_bias": [
+            [
+              0.5487847735664274,
+              -3.1937689809994027e-07
+            ],
+            [
+              -3.193768980999512e-07,
+              0.6446231434937135
+            ]
+          ],
+          "normalized_cross_response": -5.369693848142542e-07
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "seed": 329,
+      "basis_ladder": [
+        36,
+        64,
+        96
+      ],
+      "rows": [
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.897865382300228,
+          "threshold": -2.25,
+          "rank0": 68,
+          "rank1": 136,
+          "alpha": [
+            [
+              0.8413897068351959,
+              1.5064475749297294e-15
+            ],
+            [
+              1.5064475749297294e-15,
+              0.6481237064041678
+            ]
+          ],
+          "trk": [
+            [
+              6.027547339137219,
+              -6.392314333573558e-14
+            ],
+            [
+              -6.392314333573397e-14,
+              8.008005387239033
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0028686967744741207,
+          "mixed_alpha_normalized": 2.0399826406299796e-15,
+          "odd_hermiticity": 1.9520524379841135e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.528428114034793,
+              "gap_Ritz": 2.369437268265435,
+              "dipole_z": [
+                0.940956758384377,
+                -3.172353280397963e-15
+              ],
+              "oscillator_weight": [
+                4.195797719318188,
+                4.769120562321417e-29
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000058,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.1366421551648092e-29
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.869488413706863,
+              "gap_Ritz": 3.0283769685933652,
+              "dipole_z": [
+                -1.0460961980584455e-14,
+                -0.9033686805623042
+              ],
+              "oscillator_weight": [
+                6.628010346340249e-28,
+                4.942765305883761
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000027,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.3409518632111481e-28
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.862425104784437,
+          "threshold": -2.2275,
+          "rank0": 68,
+          "rank1": 136,
+          "alpha": [
+            [
+              0.8515081033799609,
+              -0.02157835257137784
+            ],
+            [
+              -0.02157835257137784,
+              0.6630742625793363
+            ]
+          ],
+          "trk": [
+            [
+              6.047337212238248,
+              -0.40418358930386694
+            ],
+            [
+              -0.40418358930386694,
+              8.088721115209317
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.002800568704964737,
+          "mixed_alpha_normalized": -0.028717247203461218,
+          "odd_hermiticity": 2.3972291866892847e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5063123026323657,
+              "gap_Ritz": 2.3561128021520714,
+              "dipole_z": [
+                -0.942325961968401,
+                -0.028186328412814904
+              ],
+              "oscillator_weight": [
+                4.184353697749757,
+                0.0037437176791200954
+              ],
+              "reference_wavefunction_overlap_squared": 0.9968978120299287,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008946943660937111
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8520822088698226,
+              "gap_Ritz": 3.0103428959146146,
+              "dipole_z": [
+                -0.06311054350798495,
+                0.9109450861646756
+              ],
+              "oscillator_weight": [
+                0.02398003449346668,
+                4.996091203472799
+              ],
+              "reference_wavefunction_overlap_squared": 0.9951560005731223,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004799759155076689
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.90452485003229,
+          "threshold": -2.25,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.8468224788330811,
+              -5.706829216229533e-12
+            ],
+            [
+              -5.706829216229326e-12,
+              0.6457866568786789
+            ]
+          ],
+          "trk": [
+            [
+              6.015483869484293,
+              -3.6756230069822463e-11
+            ],
+            [
+              -3.6756230069822463e-11,
+              8.003974908018668
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0015985934691581018,
+          "mixed_alpha_normalized": -7.717100450294064e-12,
+          "odd_hermiticity": 1.7513065363049903e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.556451107790754,
+              "gap_Ritz": 2.348073742241536,
+              "dipole_z": [
+                0.92941374975975,
+                1.29486991665883e-11
+              ],
+              "oscillator_weight": [
+                4.0565787746259465,
+                7.873974608093399e-22
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000053,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.941038260453712e-22
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8775560999209038,
+              "gap_Ritz": 3.0269687501113864,
+              "dipole_z": [
+                2.394755698663505e-10,
+                -0.8970158792460924
+              ],
+              "oscillator_weight": [
+                3.4718452872776243e-19,
+                4.8712250603855765
+              ],
+              "reference_wavefunction_overlap_squared": 0.999999999999996,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 7.127252886572261e-20
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.868970428620126,
+          "threshold": -2.2275,
+          "rank0": 121,
+          "rank1": 242,
+          "alpha": [
+            [
+              0.8567314467829744,
+              -0.021533403831438036
+            ],
+            [
+              -0.021533403831438036,
+              0.6608551982781412
+            ]
+          ],
+          "trk": [
+            [
+              6.03539808991609,
+              -0.40465313301871886
+            ],
+            [
+              -0.40465313301871886,
+              8.084859698563815
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0015605635007189102,
+          "mixed_alpha_normalized": -0.028617861383909662,
+          "odd_hermiticity": 2.573179569617917e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5334605027384165,
+              "gap_Ritz": 2.3355099258817096,
+              "dipole_z": [
+                0.931000082453181,
+                0.02653397240181074
+              ],
+              "oscillator_weight": [
+                4.048658554865853,
+                0.0032886394272906854
+              ],
+              "reference_wavefunction_overlap_squared": 0.9971142153296999,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008122787789398184
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.860907064620333,
+              "gap_Ritz": 3.008063363999793,
+              "dipole_z": [
+                0.05903175517061913,
+                -0.9044086599006615
+              ],
+              "oscillator_weight": [
+                0.020964686296198014,
+                4.920921082809472
+              ],
+              "reference_wavefunction_overlap_squared": 0.9948948003435213,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004260317518489602
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.907779299209929,
+          "threshold": -2.25,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8447354337206613,
+              -8.148587548222739e-08
+            ],
+            [
+              -8.148587548222061e-08,
+              0.6453719659972512
+            ]
+          ],
+          "trk": [
+            [
+              6.01344534370649,
+              9.954339555764968e-09
+            ],
+            [
+              9.954339554897607e-09,
+              8.001085786866504
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0013489114148279634,
+          "mixed_alpha_normalized": -1.1036133158985225e-07,
+          "odd_hermiticity": 4.9272385043577965e-15,
+          "rank2": 533,
+          "quadrupole_hermiticity": 3.4856692118993706e-15,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5578414735601416,
+              "gap_Ritz": 2.349937825649788,
+              "dipole_z": [
+                0.9277801625967905,
+                1.0296140870086332e-06
+              ],
+              "oscillator_weight": [
+                4.045540305127497,
+                4.982362467683146e-12
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999922,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.231569108672154e-12
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8820873783282677,
+              "gap_Ritz": 3.0256919208816617,
+              "dipole_z": [
+                -5.349613431529273e-06,
+                0.894925138894109
+              ],
+              "oscillator_weight": [
+                1.7318070468124722e-10,
+                4.846498881978589
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000147,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 3.573315684136627e-11
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.015,
+          "mass": [
+            1.0,
+            0.985,
+            1.015
+          ],
+          "ground_Ritz": -5.906980871204712,
+          "threshold": -2.2494937499999996,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8449547924802683,
+              -0.003150941065777784
+            ],
+            [
+              -0.003150941065777786,
+              0.6457054867325951
+            ]
+          ],
+          "trk": [
+            [
+              6.013886700922071,
+              -0.06004319417502047
+            ],
+            [
+              -0.060043194175020485,
+              8.002885153297598
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.000450101272786,
+              -0.0600135030381832
+            ],
+            [
+              -0.0600135030381832,
+              8.001800405091146
+            ]
+          ],
+          "trk_relative_error": 0.0013477589717896925,
+          "mixed_alpha_normalized": -0.004265857120291827,
+          "odd_hermiticity": 1.8694257118389914e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5573246835653918,
+              "gap_Ritz": 2.34965618763932,
+              "dipole_z": [
+                0.92781567734045,
+                0.003916361866994928
+              ],
+              "oscillator_weight": [
+                4.045365140064954,
+                7.2077537571759e-05
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999370455169775,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.7817313166099436e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8817184751906852,
+              "gap_Ritz": 3.0252623960140266,
+              "dipole_z": [
+                -0.00871540054092021,
+                0.8950843095210005
+              ],
+              "oscillator_weight": [
+                0.00045958701212275025,
+                4.84753477369814
+              ],
+              "reference_wavefunction_overlap_squared": 0.9998845925762614,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 9.480839923343873e-05
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.05,
+          "mass": [
+            1.0,
+            0.95,
+            1.05
+          ],
+          "ground_Ritz": -5.898904635335905,
+          "threshold": -2.244375,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8471793380378885,
+              -0.010571429751743223
+            ],
+            [
+              -0.010571429751743223,
+              0.6490916774085007
+            ]
+          ],
+          "trk": [
+            [
+              6.018360798198087,
+              -0.2005982611268542
+            ],
+            [
+              -0.2005982611268542,
+              8.021124312356983
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.005012531328321,
+              -0.20050125313283207
+            ],
+            [
+              -0.20050125313283207,
+              8.020050125313283
+            ]
+          ],
+          "trk_relative_error": 0.0013361307380519187,
+          "mixed_alpha_normalized": -0.014255847151054796,
+          "odd_hermiticity": 6.870806675403787e-15,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5520978352628916,
+              "gap_Ritz": 2.346806800073013,
+              "dipole_z": [
+                0.9281749080238024,
+                0.013077698582836169
+              ],
+              "oscillator_weight": [
+                4.043588762679786,
+                0.000802730899350388
+              ],
+              "reference_wavefunction_overlap_squared": 0.9992963905964272,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00019851942085683276
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8779869068647805,
+              "gap_Ritz": 3.020917728471124,
+              "dipole_z": [
+                0.029108503109431524,
+                -0.8966977513018727
+              ],
+              "oscillator_weight": [
+                0.005119277109520264,
+                4.858039647521665
+              ],
+              "reference_wavefunction_overlap_squared": 0.9987110061419471,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0010537742548338133
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.872237714022205,
+          "threshold": -2.2275,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8545988380220716,
+              -0.021602561668863495
+            ],
+            [
+              -0.02160256166886349,
+              0.6604375955301414
+            ]
+          ],
+          "trk": [
+            [
+              6.033260078179605,
+              -0.4042206556432453
+            ],
+            [
+              -0.4042206556432453,
+              8.081846683202228
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0012981044057224676,
+          "mixed_alpha_normalized": -0.028754658279454965,
+          "odd_hermiticity": 8.71777926826462e-15,
+          "rank2": 533,
+          "quadrupole_hermiticity": 1.2223547172523324e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.534848001145672,
+              "gap_Ritz": 2.337389712876533,
+              "dipole_z": [
+                0.9293584447256563,
+                0.02632360574907626
+              ],
+              "oscillator_weight": [
+                4.0376402687627175,
+                0.003239305283780821
+              ],
+              "reference_wavefunction_overlap_squared": 0.9971310729218494,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008022768419568653
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8656673627747735,
+              "gap_Ritz": 3.0065703512474315,
+              "dipole_z": [
+                0.05867151802491922,
+                -0.9020680881179409
+              ],
+              "oscillator_weight": [
+                0.020699317022260987,
+                4.89305395586326
+              ],
+              "reference_wavefunction_overlap_squared": 0.9947553688976376,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004230347183778214
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.2,
+          "mass": [
+            1.0,
+            0.8,
+            1.2
+          ],
+          "ground_Ritz": -5.7649145599047085,
+          "threshold": -2.16,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8856560866367175,
+              -0.04715220282903736
+            ],
+            [
+              -0.04715220282903736,
+              0.708792679732452
+            ]
+          ],
+          "trk": [
+            [
+              6.095245110986948,
+              -0.8335605577077535
+            ],
+            [
+              -0.8335605577077538,
+              8.334217929370958
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.083333333333334,
+              -0.8333333333333335
+            ],
+            [
+              -0.8333333333333335,
+              8.333333333333334
+            ]
+          ],
+          "trk_relative_error": 0.001150634626388001,
+          "mixed_alpha_normalized": -0.059512722617802195,
+          "odd_hermiticity": 1.1808454537043885e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.465554460966432,
+              "gap_Ritz": 2.2993600989382763,
+              "dipole_z": [
+                0.9340793904653386,
+                0.05402337522226617
+              ],
+              "oscillator_weight": [
+                4.012403182517952,
+                0.013421480189284067
+              ],
+              "reference_wavefunction_overlap_squared": 0.9876384918507662,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.003344997892475383
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8161163587657745,
+              "gap_Ritz": 2.948798201138934,
+              "dipole_z": [
+                0.12103904573918702,
+                -0.9243621884165084
+              ],
+              "oscillator_weight": [
+                0.08640244471169811,
+                5.039174443557301
+              ],
+              "reference_wavefunction_overlap_squared": 0.9775765991253542,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.017146150759310506
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": -0.1,
+          "mass": [
+            1.0,
+            1.1,
+            0.9
+          ],
+          "ground_Ritz": -5.8722377140221775,
+          "threshold": -2.2275,
+          "rank0": 177,
+          "rank1": 355,
+          "alpha": [
+            [
+              0.8545988406050499,
+              0.021602400125479888
+            ],
+            [
+              0.021602400125479895,
+              0.6604375183493543
+            ]
+          ],
+          "trk": [
+            [
+              6.0332600794516775,
+              0.4042206749877472
+            ],
+            [
+              0.4042206749877472,
+              8.081846683895877
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              0.404040404040404
+            ],
+            [
+              0.404040404040404,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.001298104589524822,
+          "mixed_alpha_normalized": 0.028754444889594978,
+          "odd_hermiticity": 1.0512246205704e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5348477982118016,
+              "gap_Ritz": 2.337389915810376,
+              "dipole_z": [
+                -0.9293588034774,
+                0.02632146111989069
+              ],
+              "oscillator_weight": [
+                4.037643736541116,
+                0.0032387777629908606
+              ],
+              "reference_wavefunction_overlap_squared": 0.9971310798091623,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008021455022590449
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8656670233242743,
+              "gap_Ritz": 3.0065706906979033,
+              "dipole_z": [
+                0.05866090131780036,
+                0.9020682883315809
+              ],
+              "oscillator_weight": [
+                0.020691828885675733,
+                4.893056680326276
+              ],
+              "reference_wavefunction_overlap_squared": 0.9947553897007497,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004228814468647433
+            }
+          ],
+          "basis_form_pairs": 96
+        }
+      ],
+      "reflection_swap_relative_covariance_error": 2.2319186385563275e-07,
+      "stage3_replication_note": "Reflection augmentation keeps exact equal-mass parity while broken-mass lines tracked by global-vector overlaps.",
+      "projected_dc_bias_channel1": [
+        {
+          "field": -0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020619246402944214,
+          "chosen_reference_index": 18,
+          "reference_overlap_ground": 0.9993575238139858,
+          "alpha_at_bias": [
+            [
+              0.8463130184128546,
+              5.069694797604216e-07
+            ],
+            [
+              5.069694797604215e-07,
+              0.650289419391888
+            ]
+          ],
+          "normalized_cross_response": 6.833810950415501e-07
+        },
+        {
+          "field": -0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0002894830747735,
+          "chosen_reference_index": 4,
+          "reference_overlap_ground": 0.9999101318800204,
+          "alpha_at_bias": [
+            [
+              0.8444358542629362,
+              6.062153234547442e-07
+            ],
+            [
+              6.062153234547471e-07,
+              0.6441573151476155
+            ]
+          ],
+          "normalized_cross_response": 8.219541753845123e-07
+        },
+        {
+          "field": 0.0,
+          "field_channel": 1,
+          "E0_dressed_Ritz": 0.0,
+          "chosen_reference_index": 0,
+          "reference_overlap_ground": 1.0,
+          "alpha_at_bias": [
+            [
+              0.8441205730808033,
+              6.12439726252735e-07
+            ],
+            [
+              6.124397262527397e-07,
+              0.6431240113181861
+            ]
+          ],
+          "normalized_cross_response": 8.312157216900725e-07
+        },
+        {
+          "field": 0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0002894830747735,
+          "chosen_reference_index": 4,
+          "reference_overlap_ground": 0.9999101318800204,
+          "alpha_at_bias": [
+            [
+              0.8444358542629362,
+              6.062153234547442e-07
+            ],
+            [
+              6.062153234547471e-07,
+              0.6441573151476155
+            ]
+          ],
+          "normalized_cross_response": 8.219541753845123e-07
+        },
+        {
+          "field": 0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020619246402944214,
+          "chosen_reference_index": 18,
+          "reference_overlap_ground": 0.9993575238139858,
+          "alpha_at_bias": [
+            [
+              0.8463130184128546,
+              5.069694797604216e-07
+            ],
+            [
+              5.069694797604215e-07,
+              0.650289419391888
+            ]
+          ],
+          "normalized_cross_response": 6.833810950415501e-07
+        }
+      ]
+    },
+    {
+      "candidate": "II_rank2_eta_1",
+      "eta": 1.0,
+      "seed": 1171,
+      "basis_ladder": [
+        36,
+        64,
+        96
+      ],
+      "rows": [
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.8980477225437475,
+          "threshold": -2.25,
+          "rank0": 68,
+          "rank1": 136,
+          "alpha": [
+            [
+              0.849282393147501,
+              -6.0337228445075315e-15
+            ],
+            [
+              -6.0337228445075315e-15,
+              0.6443286757520891
+            ]
+          ],
+          "trk": [
+            [
+              6.028529417985782,
+              -2.0700608807687215e-13
+            ],
+            [
+              -2.0700608807686892e-13,
+              8.004850870231074
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0028938877528442092,
+          "mixed_alpha_normalized": -8.156532423786182e-15,
+          "odd_hermiticity": 1.9520524379841135e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.536781636267361,
+              "gap_Ritz": 2.3612660862763866,
+              "dipole_z": [
+                -0.9432699784301607,
+                -1.6463340502309682e-14
+              ],
+              "oscillator_weight": [
+                4.2019119718448845,
+                1.2800025839871445e-27
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000022,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 3.04623845659753e-28
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.837216470327454,
+              "gap_Ritz": 3.0608312522162935,
+              "dipole_z": [
+                3.428152381017508e-14,
+                -0.9198351792284094
+              ],
+              "oscillator_weight": [
+                7.194317806693863e-27,
+                5.17951879211932
+              ],
+              "reference_wavefunction_overlap_squared": 0.999999999999998,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.388993475154502e-27
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.862596368467102,
+          "threshold": -2.2275,
+          "rank0": 68,
+          "rank1": 136,
+          "alpha": [
+            [
+              0.8590851088175782,
+              -0.021033635409709338
+            ],
+            [
+              -0.02103363540970933,
+              0.6587778882031562
+            ]
+          ],
+          "trk": [
+            [
+              6.048093385519529,
+              -0.4040301488396345
+            ],
+            [
+              -0.4040301488396345,
+              8.084773118375669
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0027912191546458614,
+          "mixed_alpha_normalized": -0.027959328665422743,
+          "odd_hermiticity": 2.3972291866892847e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5140298773056275,
+              "gap_Ritz": 2.3485664911614745,
+              "dipole_z": [
+                -0.9446920495177572,
+                -0.028353570700419422
+              ],
+              "oscillator_weight": [
+                4.191923771530758,
+                0.0037761424987751
+              ],
+              "reference_wavefunction_overlap_squared": 0.9969288283992748,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0009008137324491882
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8182192542107836,
+              "gap_Ritz": 3.0443771142563185,
+              "dipole_z": [
+                0.06400114834322702,
+                -0.9278047945235448
+              ],
+              "oscillator_weight": [
+                0.024940432301415908,
+                5.241331989576608
+              ],
+              "reference_wavefunction_overlap_squared": 0.995292397476637,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004758414912662416
+            }
+          ],
+          "basis_form_pairs": 36
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.905323433981683,
+          "threshold": -2.25,
+          "rank0": 122,
+          "rank1": 244,
+          "alpha": [
+            [
+              0.8440601585011702,
+              2.8565097753803236e-15
+            ],
+            [
+              2.85650977538033e-15,
+              0.6456433806949078
+            ]
+          ],
+          "trk": [
+            [
+              6.009680820025107,
+              8.350247454848178e-14
+            ],
+            [
+              8.350247454848178e-14,
+              8.003753353200104
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0010382963767789851,
+          "mixed_alpha_normalized": 3.8694805019921844e-15,
+          "odd_hermiticity": 1.7513065363049903e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.550450053004002,
+              "gap_Ritz": 2.3548733809776805,
+              "dipole_z": [
+                0.9311810910190955,
+                3.83941510231472e-15
+              ],
+              "oscillator_weight": [
+                4.083813054060002,
+                6.942688721487713e-29
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000044,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.7000505727326335e-29
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8691897499297747,
+              "gap_Ritz": 3.036133684051908,
+              "dipole_z": [
+                1.0564381687861994e-14,
+                -0.9025313167502841
+              ],
+              "oscillator_weight": [
+                6.777024461606679e-28,
+                4.946242974390807
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999867,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.3701357771332202e-28
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.869787950355311,
+          "threshold": -2.2275,
+          "rank0": 122,
+          "rank1": 244,
+          "alpha": [
+            [
+              0.8538878947822283,
+              -0.02138509339753483
+            ],
+            [
+              -0.021385093397534832,
+              0.6605146571065972
+            ]
+          ],
+          "trk": [
+            [
+              6.029623906856347,
+              -0.4045657403576774
+            ],
+            [
+              -0.40456574035767745,
+              8.084209442939194
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0009951998687306699,
+          "mixed_alpha_normalized": -0.028475377701076353,
+          "odd_hermiticity": 2.573179569617917e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5273103656782645,
+              "gap_Ritz": 2.342477584677047,
+              "dipole_z": [
+                -0.9329060060375814,
+                -0.027626529470524765
+              ],
+              "oscillator_weight": [
+                4.077380274711596,
+                0.003575675520918772
+              ],
+              "reference_wavefunction_overlap_squared": 0.9970089115193912,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008769541421229563
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.85173018386456,
+              "gap_Ritz": 3.0180577664907515,
+              "dipole_z": [
+                0.06146774057454729,
+                -0.9100282284861873
+              ],
+              "oscillator_weight": [
+                0.022806153497082447,
+                4.99881738820703
+              ],
+              "reference_wavefunction_overlap_squared": 0.9952499537279782,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00456230978768811
+            }
+          ],
+          "basis_form_pairs": 64
+        },
+        {
+          "delta": 0.0,
+          "mass": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ground_Ritz": -5.90881617808244,
+          "threshold": -2.25,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.8433194148108222,
+              9.885008208783736e-09
+            ],
+            [
+              9.88500820878375e-09,
+              0.644717573384795
+            ]
+          ],
+          "trk": [
+            [
+              6.004782645946163,
+              4.3494624818695956e-10
+            ],
+            [
+              4.3494624818695956e-10,
+              8.002917255339966
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.0,
+              0.0
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "trk_relative_error": 0.0005602149673554706,
+          "mixed_alpha_normalized": 1.3405907882812677e-08,
+          "odd_hermiticity": 4.9272385043577965e-15,
+          "rank2": 532,
+          "quadrupole_hermiticity": 3.4856692118993706e-15,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.558736138719629,
+              "gap_Ritz": 2.3500800393628114,
+              "dipole_z": [
+                -0.9237843983354307,
+                1.9387918967470886e-08
+              ],
+              "oscillator_weight": [
+                4.011011396258404,
+                1.7667497610959087e-15
+              ],
+              "reference_wavefunction_overlap_squared": 1.0000000000000258,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 4.4047487941420155e-16
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8788563381347325,
+              "gap_Ritz": 3.0299598399477077,
+              "dipole_z": [
+                1.809840147494121e-07,
+                0.8963513033998404
+              ],
+              "oscillator_weight": [
+                1.9849396348239982e-13,
+                4.868816161346585
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999999999999891,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 4.0768424377621536e-14
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.015,
+          "mass": [
+            1.0,
+            0.985,
+            1.015
+          ],
+          "ground_Ritz": -5.908016959329952,
+          "threshold": -2.2494937499999996,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.8435384643747368,
+              -0.003132075129152596
+            ],
+            [
+              -0.003132075129152597,
+              0.6450497747547732
+            ]
+          ],
+          "trk": [
+            [
+              6.0052305453179935,
+              -0.06004803700438067
+            ],
+            [
+              -0.060048037004380675,
+              8.004718979533548
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.000450101272786,
+              -0.0600135030381832
+            ],
+            [
+              -0.0600135030381832,
+              8.001800405091146
+            ]
+          ],
+          "trk_relative_error": 0.0005600010681698727,
+          "mixed_alpha_normalized": -0.00424603052127384,
+          "odd_hermiticity": 1.8694257118389914e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5582185575716476,
+              "gap_Ritz": 2.3497984017583047,
+              "dipole_z": [
+                -0.9238190049122167,
+                -0.003949773296084831
+              ],
+              "oscillator_weight": [
+                4.010831198400606,
+                7.331704257414103e-05
+              ],
+              "reference_wavefunction_overlap_squared": 0.9999373029192687,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 1.827976270937994e-05
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.878481363745148,
+              "gap_Ritz": 3.0295355955848042,
+              "dipole_z": [
+                -0.008584108925106226,
+                0.8965134244797283
+              ],
+              "oscillator_weight": [
+                0.00044647433072322694,
+                4.869895583458983
+              ],
+              "reference_wavefunction_overlap_squared": 0.9998879743441471,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 9.168047303513349e-05
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.05,
+          "mass": [
+            1.0,
+            0.95,
+            1.05
+          ],
+          "ground_Ritz": -5.899932737012949,
+          "threshold": -2.244375,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.845759921339109,
+              -0.010508079803022537
+            ],
+            [
+              -0.010508079803022537,
+              0.64842243644872
+            ]
+          ],
+          "trk": [
+            [
+              6.009770956586752,
+              -0.20061573206149286
+            ],
+            [
+              -0.20061573206149286,
+              8.022981941111286
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.005012531328321,
+              -0.20050125313283207
+            ],
+            [
+              -0.20050125313283207,
+              8.020050125313283
+            ]
+          ],
+          "trk_relative_error": 0.0005578589102951945,
+          "mixed_alpha_normalized": -0.014189620974200505,
+          "odd_hermiticity": 6.870806675403787e-15,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5529838815503703,
+              "gap_Ritz": 2.346948855462579,
+              "dipole_z": [
+                -0.9241687604588485,
+                -0.013192706081498794
+              ],
+              "oscillator_weight": [
+                4.00900122845006,
+                0.0008169611325186002
+              ],
+              "reference_wavefunction_overlap_squared": 0.9992991620117777,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.00020378171169442357
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.874688043541605,
+              "gap_Ritz": 3.025244693471344,
+              "dipole_z": [
+                -0.0286911314887816,
+                0.8981571769809819
+              ],
+              "oscillator_weight": [
+                0.004980648061990303,
+                4.8808469848519955
+              ],
+              "reference_wavefunction_overlap_squared": 0.9987497102270316,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0010204474914800744
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.1,
+          "mass": [
+            1.0,
+            0.9,
+            1.1
+          ],
+          "ground_Ritz": -5.873239592625142,
+          "threshold": -2.2275,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.8531697066387134,
+              -0.021471301075857964
+            ],
+            [
+              -0.021471301075857964,
+              0.6597206434378388
+            ]
+          ],
+          "trk": [
+            [
+              6.024891105556919,
+              -0.4042647360329301
+            ],
+            [
+              -0.4042647360329302,
+              8.083782246860537
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              -0.4040404040404044
+            ],
+            [
+              -0.4040404040404044,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0005510567288988842,
+          "mixed_alpha_normalized": -0.028619405725597506,
+          "odd_hermiticity": 8.71777926826462e-15,
+          "rank2": 532,
+          "quadrupole_hermiticity": 1.2223547172523324e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.5357090685099335,
+              "gap_Ritz": 2.3375305241152082,
+              "dipole_z": [
+                -0.9253197013823813,
+                -0.02656261452945912
+              ],
+              "oscillator_weight": [
+                4.00286464066304,
+                0.0032985944676969426
+              ],
+              "reference_wavefunction_overlap_squared": 0.9971409865593706,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008240584590815839
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.862157639215052,
+              "gap_Ritz": 3.01108195341009,
+              "dipole_z": [
+                -0.05789065506593166,
+                0.9036350718680111
+              ],
+              "oscillator_weight": [
+                0.02018224618404993,
+                4.917436137361548
+              ],
+              "reference_wavefunction_overlap_squared": 0.9949253184698089,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004104221309700368
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": 0.2,
+          "mass": [
+            1.0,
+            0.8,
+            1.2
+          ],
+          "ground_Ritz": -5.765812585122292,
+          "threshold": -2.16,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.8841968437311754,
+              -0.04684593266993652
+            ],
+            [
+              -0.04684593266993652,
+              0.7078302419141416
+            ]
+          ],
+          "trk": [
+            [
+              6.087803299328817,
+              -0.8337289634974484
+            ],
+            [
+              -0.8337289634974485,
+              8.336451887752801
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.083333333333334,
+              -0.8333333333333335
+            ],
+            [
+              -0.8333333333333335,
+              8.333333333333334
+            ]
+          ],
+          "trk_relative_error": 0.0005276036434464678,
+          "mixed_alpha_normalized": -0.05921515259841135,
+          "odd_hermiticity": 1.1808454537043885e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.466327896298635,
+              "gap_Ritz": 2.2994846888236573,
+              "dipole_z": [
+                -0.9298901123332813,
+                -0.05456878231535887
+              ],
+              "oscillator_weight": [
+                3.9767086820346447,
+                0.013694590277777266
+              ],
+              "reference_wavefunction_overlap_squared": 0.9876594222212967,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0034436996452982724
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.811638167658778,
+              "gap_Ritz": 2.9541744174635145,
+              "dipole_z": [
+                -0.11986812017602426,
+                0.9264925408495027
+              ],
+              "oscillator_weight": [
+                0.08489331990161261,
+                5.071658269964358
+              ],
+              "reference_wavefunction_overlap_squared": 0.9785173752047044,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.016738769724366546
+            }
+          ],
+          "basis_form_pairs": 96
+        },
+        {
+          "delta": -0.1,
+          "mass": [
+            1.0,
+            1.1,
+            0.9
+          ],
+          "ground_Ritz": -5.873239592625132,
+          "threshold": -2.2275,
+          "rank0": 177,
+          "rank1": 356,
+          "alpha": [
+            [
+              0.8531697150870308,
+              0.021471322058279008
+            ],
+            [
+              0.021471322058279008,
+              0.6597206491680178
+            ]
+          ],
+          "trk": [
+            [
+              6.024891109598711,
+              0.4042647368038655
+            ],
+            [
+              0.40426473680386543,
+              8.083782244527715
+            ]
+          ],
+          "trk_reference": [
+            [
+              6.020202020202021,
+              0.404040404040404
+            ],
+            [
+              0.404040404040404,
+              8.080808080808081
+            ]
+          ],
+          "trk_relative_error": 0.0005510569490806061,
+          "mixed_alpha_normalized": 0.028619433427378473,
+          "odd_hermiticity": 1.0512246205704e-14,
+          "lines": [
+            {
+              "reference_line": 0,
+              "ritz_index": 0,
+              "energy_Ritz": -3.535709066969178,
+              "gap_Ritz": 2.337530525655954,
+              "dipole_z": [
+                0.925319711726454,
+                -0.02656265148182733
+              ],
+              "oscillator_weight": [
+                4.002864732796852,
+                0.0032986036475040354
+              ],
+              "reference_wavefunction_overlap_squared": 0.9971409866883052,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.0008240607334235998
+            },
+            {
+              "reference_line": 1,
+              "ritz_index": 1,
+              "energy_Ritz": -2.8621576510868847,
+              "gap_Ritz": 3.0110819415382473,
+              "dipole_z": [
+                -0.05789099941220345,
+                -0.9036350825388261
+              ],
+              "oscillator_weight": [
+                0.020182486202014856,
+                4.917436234111196
+              ],
+              "reference_wavefunction_overlap_squared": 0.9949253184383521,
+              "below_exact_breakup": true,
+              "forbidden_to_allowed_oscillator_ratio": 0.004104270038523997
+            }
+          ],
+          "basis_form_pairs": 96
+        }
+      ],
+      "reflection_swap_relative_covariance_error": 2.9085267918447663e-08,
+      "stage3_replication_note": "Reflection augmentation keeps exact equal-mass parity while broken-mass lines tracked by global-vector overlaps.",
+      "projected_dc_bias_channel1": [
+        {
+          "field": -0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020619159416774835,
+          "chosen_reference_index": 18,
+          "reference_overlap_ground": 0.9993585143531842,
+          "alpha_at_bias": [
+            [
+              0.8442542657962285,
+              6.2096732704528785e-09
+            ],
+            [
+              6.209673270452848e-09,
+              0.6495719860863278
+            ]
+          ],
+          "normalized_cross_response": 8.385297482276047e-09
+        },
+        {
+          "field": -0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.00028948801973704974,
+          "chosen_reference_index": 4,
+          "reference_overlap_ground": 0.9999102693419931,
+          "alpha_at_bias": [
+            [
+              0.8425495753251833,
+              5.954628994363014e-09
+            ],
+            [
+              5.9546289943631225e-09,
+              0.6441369025957233
+            ]
+          ],
+          "normalized_cross_response": 8.082912648830122e-09
+        },
+        {
+          "field": 0.0,
+          "field_channel": 1,
+          "E0_dressed_Ritz": 0.0,
+          "chosen_reference_index": 0,
+          "reference_overlap_ground": 1.0,
+          "alpha_at_bias": [
+            [
+              0.8422421432275432,
+              5.922681507379684e-09
+            ],
+            [
+              5.922681507379706e-09,
+              0.643137156402178
+            ]
+          ],
+          "normalized_cross_response": 8.047261131612237e-09
+        },
+        {
+          "field": 0.03,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.00028948801973704974,
+          "chosen_reference_index": 4,
+          "reference_overlap_ground": 0.9999102693419931,
+          "alpha_at_bias": [
+            [
+              0.8425495753251833,
+              5.954628994363014e-09
+            ],
+            [
+              5.9546289943631225e-09,
+              0.6441369025957233
+            ]
+          ],
+          "normalized_cross_response": 8.082912648830122e-09
+        },
+        {
+          "field": 0.08,
+          "field_channel": 1,
+          "E0_dressed_Ritz": -0.0020619159416774835,
+          "chosen_reference_index": 18,
+          "reference_overlap_ground": 0.9993585143531842,
+          "alpha_at_bias": [
+            [
+              0.8442542657962285,
+              6.2096732704528785e-09
+            ],
+            [
+              6.209673270452848e-09,
+              0.6495719860863278
+            ]
+          ],
+          "normalized_cross_response": 8.385297482276047e-09
+        }
+      ]
+    }
+  ]
+}
